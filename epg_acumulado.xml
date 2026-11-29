@@ -13890,8 +13890,8 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261130130000 +0100" stop="20261130140300 +0100" channel="DAZN 1">
-    <title>Carrera Moto3 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto3</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) Fin de fiesta para la categoría de Moto3 con el título y el subcampeonato ya decididos. Máximo Quiles llega coronado y en racha. El piloto del Aspar Team aterriza en Cheste tras sumar en Potimao su 12ª victoria de la temporada.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -13899,13 +13899,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261130140300 +0100" stop="20261130150400 +0100" channel="DAZN 1">
-    <title>Carrera Moto2 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El gran plato fuerte del fin de semana en Cheste es la carrera de Moto2, la única que decide el título. Duelo directo entre Manu González e Izan Guevara, quienes llegan a la cita separados por tan solo 4,5 puntos. Va todo al ganador.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -13913,9 +13910,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261130150400 +0100" stop="20261130161000 +0100" channel="DAZN 1">
     <title>Carrera MotoGP T2026 · MotoGP - GP de Valencia</title>
@@ -14087,8 +14081,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261201174000 +0100" stop="20261201174500 +0100" channel="DAZN 1">
-    <title>Carrera Moto2 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El gran plato fuerte del fin de semana en Cheste es la carrera de Moto2, la única que decide el título. Duelo directo entre Manu González e Izan Guevara, quienes llegan a la cita separados por tan solo 4,5 puntos. Va todo al ganador.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -14096,9 +14090,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261201174500 +0100" stop="20261201184000 +0100" channel="DAZN 1">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -14365,7 +14356,7 @@
 	</programme>
 	<programme start="20261203160000 +0100" stop="20261203180000 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 13: Aston Villa - Everton</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los "villanos" de Emery reciben al Everton para intentar recuperar sensaciones de años anterios ante un inicio de curso irregular.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -14373,6 +14364,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203180000 +0100" stop="20261203183000 +0100" channel="DAZN 1">
     <title>Premier Corner by Guiness 0,0 T2024 · Ander Herrera: toque y garra</title>
@@ -14390,7 +14384,7 @@
 	</programme>
 	<programme start="20261203183000 +0100" stop="20261203203000 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 13: Newcastle United - Manchester United</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle quiere urgar en la herida del Manchester United para poder mirar hacia puestos más altos de la clasificación.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -14398,6 +14392,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203203000 +0100" stop="20261203205000 +0100" channel="DAZN 1">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -15166,7 +15163,7 @@
 	</programme>
 	<programme start="20261202202000 +0100" stop="20261202223800 +0100" channel="DAZN 3">
     <title>DIRECTO Jornada 13: Liverpool - Sunderland T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.0/10</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -15175,7 +15172,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>2.0/10</value>
+			<value>5.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202223800 +0100" stop="20261203020000 +0100" channel="DAZN 3">
@@ -16994,7 +16991,7 @@
 	</programme>
 	<programme start="20261129161500 +0100" stop="20261129181500 +0100" channel="DAZN LaLiga">
     <title>DIRECTO Jornada 14: Deportivo - Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -17003,7 +17000,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261129181500 +0100" stop="20261129184500 +0100" channel="DAZN LaLiga">
@@ -17268,7 +17265,7 @@
 	</programme>
 	<programme start="20261130184500 +0100" stop="20261130204500 +0100" channel="DAZN LaLiga">
     <title>Jornada 14: Deportivo - Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -17277,7 +17274,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261130204500 +0100" stop="20261130210000 +0100" channel="DAZN LaLiga">
@@ -17747,7 +17744,7 @@
 	</programme>
 	<programme start="20261202213000 +0100" stop="20261202233000 +0100" channel="DAZN LaLiga">
     <title>DIRECTO Jornada 23: Barcelona - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -17756,7 +17753,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202233000 +0100" stop="20261203001500 +0100" channel="DAZN LaLiga">
@@ -17829,7 +17826,7 @@
 	</programme>
 	<programme start="20261203120000 +0100" stop="20261203140000 +0100" channel="DAZN LaLiga">
     <title>Jornada 23: Barcelona - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -17838,7 +17835,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261203140000 +0100" stop="20261203141500 +0100" channel="DAZN LaLiga">
@@ -17988,19 +17985,16 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261129093000 +0100" stop="20261129104500 +0100" channel="DAZN MotoGP">
-    <title>DIRECTO Warm Up T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | ★6.0/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Warm Up</title>
+    <sub-title>2026</sub-title>
     <desc>(Deportes,Motociclismo) El Mundial de motociclismo pone el broche de oro a su temporada en el circuito de Cheste. La cita valenciana servirá para homenajear a Marc Márquez tras conseguir el título la semana pasada en Portugal.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518477" />
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129104500 +0100" stop="20261129120500 +0100" channel="DAZN MotoGP">
-    <title>DIRECTO Carrera Moto3 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto3</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) Fin de fiesta para la categoría de Moto3 con el título y el subcampeonato ya decididos. Máximo Quiles llega coronado y en racha. El piloto del Aspar Team aterriza en Cheste tras sumar en Potimao su 12ª victoria de la temporada.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -18008,13 +18002,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129120500 +0100" stop="20261129131500 +0100" channel="DAZN MotoGP">
-    <title>DIRECTO Carrera Moto2 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El gran plato fuerte del fin de semana en Cheste es la carrera de Moto2, la única que decide el título. Duelo directo entre Manu González e Izan Guevara, quienes llegan a la cita separados por tan solo 4,5 puntos. Va todo al ganador.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -18022,9 +18013,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129131500 +0100" stop="20261129150500 +0100" channel="DAZN MotoGP">
     <title>DIRECTO Carrera MotoGP T2026 · MotoGP - GP de Valencia</title>
@@ -21135,8 +21123,8 @@
 		</rating>
 	</programme>
 	<programme start="20261129085000 +0100" stop="20261129093000 +0100" channel="Eurosport 1">
-    <title>DIRECTO 10km Salida en masa T26/27 · Copa del mundo de combinada nórdica M - Ruka</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de combinada nórdica M - Ruka T26/27 · 10km Salida en masa</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La Laponia finlandesa acoge la primera cita de la Copa del mundo de combinada nórdica.
 · País: Finlandia</desc>
     <category>Deportes, Deporte invierno</category>
@@ -21144,9 +21132,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129093000 +0100" stop="20261129094500 +0100" channel="Eurosport 1">
     <title>The Power of Sport T2026 · 22/11/2026</title>
@@ -21163,12 +21148,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129094500 +0100" stop="20261129105500 +0100" channel="Eurosport 1">
-    <title>DIRECTO 20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21177,8 +21162,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129105500 +0100" stop="20261129115500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Trampolín largo - Día 3 T26/27 · Copa del mundo de combinada nórdica M - Ruka</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de combinada nórdica M - Ruka T26/27 · Trampolín largo - Día 3</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La Laponia finlandesa acoge la primera cita de la Copa del mundo de combinada nórdica.
 · País: Finlandia</desc>
     <category>Deportes, Deporte invierno</category>
@@ -21186,12 +21171,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129115500 +0100" stop="20261129130000 +0100" channel="Eurosport 1">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -21219,8 +21201,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129142000 +0100" stop="20261129160500 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21228,9 +21210,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129160500 +0100" stop="20261129174500 +0100" channel="Eurosport 1">
     <title>DIRECTO Esprín (7,5 km) T26/27 · Copa del mundo de biatlón F - Kontiolahti</title>
@@ -21317,12 +21296,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130000000 +0100" stop="20261130004500 +0100" channel="Eurosport 1">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21331,7 +21310,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130004500 +0100" stop="20261130013000 +0100" channel="Eurosport 1">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -21499,8 +21478,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130173000 +0100" stop="20261130190000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21508,9 +21487,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261130190000 +0100" stop="20261130200000 +0100" channel="Eurosport 1">
     <title>Día 3 - 1ª ronda T26/27 · Campeonato del Reino Unido de snooker</title>
@@ -21652,8 +21628,8 @@
 		</rating>
 	</programme>
 	<programme start="20261201110000 +0100" stop="20261201120000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21661,9 +21637,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261201120000 +0100" stop="20261201140000 +0100" channel="Eurosport 1">
     <title>Día 3 - 1ª ronda T26/27 · Campeonato del Reino Unido de snooker</title>
@@ -21775,8 +21748,8 @@
 		</rating>
 	</programme>
 	<programme start="20261202003000 +0100" stop="20261202013000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21784,9 +21757,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261202013000 +0100" stop="20261202040000 +0100" channel="Eurosport 1">
     <title>Día 4 - 1ª ronda T26/27 · Campeonato del Reino Unido de snooker</title>
@@ -21814,12 +21784,12 @@
 		</rating>
 	</programme>
 	<programme start="20261202050000 +0100" stop="20261202054500 +0100" channel="Eurosport 1">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21828,7 +21798,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261202054500 +0100" stop="20261202063000 +0100" channel="Eurosport 1">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -21867,8 +21837,8 @@
 		</rating>
 	</programme>
 	<programme start="20261202091500 +0100" stop="20261202100000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21876,9 +21846,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261202100000 +0100" stop="20261202110000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de biatlón M - Kontiolahti T26/27 · Individual (20km)</title>
@@ -22033,8 +22000,8 @@
 		</rating>
 	</programme>
 	<programme start="20261203050000 +0100" stop="20261203063000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22042,9 +22009,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261203063000 +0100" stop="20261203083000 +0100" channel="Eurosport 1">
     <title>Día 5 - 2ª ronda T26/27 · Campeonato del Reino Unido de snooker</title>
@@ -22072,12 +22036,12 @@
 		</rating>
 	</programme>
 	<programme start="20261203093000 +0100" stop="20261203101500 +0100" channel="Eurosport 1">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22086,7 +22050,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261203101500 +0100" stop="20261203110000 +0100" channel="Eurosport 1">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -22113,8 +22077,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261203120000 +0100" stop="20261203130000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22122,9 +22086,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261203130000 +0100" stop="20261203140000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de salto ecuestre T26/27 · Madrid</title>
@@ -22247,8 +22208,8 @@
 		</rating>
 	</programme>
 	<programme start="20261129100000 +0100" stop="20261129120000 +0100" channel="Eurosport 2">
-    <title>DIRECTO Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22256,9 +22217,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129120000 +0100" stop="20261129124000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Copper Mountain T26/27 · Supergigante</title>
@@ -22272,8 +22230,8 @@
 		</rating>
 	</programme>
 	<programme start="20261129124000 +0100" stop="20261129140000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22281,9 +22239,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129140000 +0100" stop="20261129173000 +0100" channel="Eurosport 2">
     <title>DIRECTO Día 2 - 1ª ronda T26/27 · Campeonato del Reino Unido de snooker</title>
@@ -22328,7 +22283,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129183000 +0100" stop="20261129190000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -22409,8 +22364,8 @@
 		</rating>
 	</programme>
 	<programme start="20261130030000 +0100" stop="20261130040000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22418,9 +22373,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261130040000 +0100" stop="20261130063000 +0100" channel="Eurosport 2">
     <title>Día 2 - 1ª ronda T26/27 · Campeonato del Reino Unido de snooker</title>
@@ -22490,12 +22442,12 @@
 		</rating>
 	</programme>
 	<programme start="20261130113000 +0100" stop="20261130121500 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22504,7 +22456,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130121500 +0100" stop="20261130130000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -22557,8 +22509,8 @@
 		</rating>
 	</programme>
 	<programme start="20261130160000 +0100" stop="20261130170000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22566,9 +22518,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261130170000 +0100" stop="20261130180000 +0100" channel="Eurosport 2">
     <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Copper Mountain</title>
@@ -22610,12 +22559,12 @@
 		</rating>
 	</programme>
 	<programme start="20261130193000 +0100" stop="20261130200000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22624,7 +22573,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130200000 +0100" stop="20261130203000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -22677,8 +22626,8 @@
 		</rating>
 	</programme>
 	<programme start="20261130230000 +0100" stop="20261201000000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22686,9 +22635,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261201000000 +0100" stop="20261201020000 +0100" channel="Eurosport 2">
     <title>6 Horas de Spa - Mundial de resistencia de la FIA T2026 · Carrera</title>
@@ -22758,12 +22704,12 @@
 		</rating>
 	</programme>
 	<programme start="20261201070000 +0100" stop="20261201074500 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22772,7 +22718,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261201074500 +0100" stop="20261201083000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -22839,12 +22785,12 @@
 		</rating>
 	</programme>
 	<programme start="20261201133000 +0100" stop="20261201141500 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22853,7 +22799,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261201141500 +0100" stop="20261201150000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -22906,8 +22852,8 @@
 		</rating>
 	</programme>
 	<programme start="20261201180000 +0100" stop="20261201190000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22915,9 +22861,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261201190000 +0100" stop="20261201200000 +0100" channel="Eurosport 2">
     <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Copper Mountain</title>
@@ -22959,12 +22902,12 @@
 		</rating>
 	</programme>
 	<programme start="20261201213000 +0100" stop="20261201221500 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22973,7 +22916,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261201221500 +0100" stop="20261201230000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -23023,12 +22966,12 @@
 		</rating>
 	</programme>
 	<programme start="20261202023000 +0100" stop="20261202031500 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23037,7 +22980,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261202031500 +0100" stop="20261202040000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -23076,8 +23019,8 @@
 		</rating>
 	</programme>
 	<programme start="20261202073000 +0100" stop="20261202083000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -23085,9 +23028,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261202083000 +0100" stop="20261202110000 +0100" channel="Eurosport 2">
     <title>Día 4 - 1ª ronda T26/27 · Campeonato del Reino Unido de snooker</title>
@@ -23115,8 +23055,8 @@
 		</rating>
 	</programme>
 	<programme start="20261202120000 +0100" stop="20261202130000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -23124,9 +23064,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261202130000 +0100" stop="20261202140000 +0100" channel="Eurosport 2">
     <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Copper Mountain</title>
@@ -23168,12 +23105,12 @@
 		</rating>
 	</programme>
 	<programme start="20261202153000 +0100" stop="20261202161500 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23182,7 +23119,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261202161500 +0100" stop="20261202170000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo F - Ruka</title>
+    <title>Copa del mundo de esquí de fondo F - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
@@ -23235,8 +23172,8 @@
 		</rating>
 	</programme>
 	<programme start="20261202200000 +0100" stop="20261202210000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -23244,9 +23181,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261202210000 +0100" stop="20261202220000 +0100" channel="Eurosport 2">
     <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Copper Mountain</title>
@@ -23277,8 +23211,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261202230000 +0100" stop="20261203000000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -23286,9 +23220,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261203000000 +0100" stop="20261203020000 +0100" channel="Eurosport 2">
     <title>6 Horas de Sao Paulo - Mundial de resistencia de la FIA T2026 · Carrera</title>
@@ -23422,8 +23353,8 @@
 		</rating>
 	</programme>
 	<programme start="20261203140000 +0100" stop="20261203150000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -23431,9 +23362,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261203150000 +0100" stop="20261203160000 +0100" channel="Eurosport 2">
     <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Copper Mountain</title>
@@ -23464,12 +23392,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261203170000 +0100" stop="20261203174500 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo libre T26/27 · Copa del mundo de esquí de fondo M - Ruka</title>
+    <title>Copa del mundo de esquí de fondo M - Ruka T26/27 · 20km Salida en masa estilo libre</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí de fondo) La temporada de la Copa del mundo de esquí de fondo arranca en Ruka.
 · País: Finlandia</desc>
     <category>Deportes, Esquí de fondo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4456498" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4456498" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23478,8 +23406,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261203174500 +0100" stop="20261203183000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Ruka</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Ruka T26/27 · Trampolín largo - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de la Copa del Mundo en Ruka es una de las citas más exigentes del calendario.
 · País: Finlandia</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -23487,9 +23415,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261203183000 +0100" stop="20261203193000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de salto ecuestre T26/27 · Madrid</title>
@@ -29944,15 +29869,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129121000 +0100" stop="20261129142500 +0100" channel="M+ Baloncesto">
-    <title>DIRECTO Jornada 9: Casademont Zaragoza - Hozono Global Jairis T26/27 · LF Endesa</title>
-    <sub-title>2026 | ★5.8/10</sub-title>
+    <title>LF Endesa T26/27 · Jornada 9: Casademont Zaragoza - Hozono Global Jairis</title>
+    <sub-title>2026</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MARAGTVP4417146" />
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129142500 +0100" stop="20261129174000 +0100" channel="M+ Baloncesto">
     <title>M+ Baloncesto</title>
@@ -30341,7 +30263,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129121000 +0100" stop="20261129142500 +0100" channel="M+ Baloncesto 2">
-    <title>DIRECTO Jornada 9: Valencia Basket - Impulso 360 Estepona T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 9: Valencia Basket - Impulso 360 Estepona</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -30710,13 +30632,16 @@
 	</programme>
 	<programme start="20261203204600 +0100" stop="20261203210000 +0100" channel="M+ Baloncesto 3">
     <title>DIRECTO Jornada 15: Virtus - Partizan T26/27 · Previa Euroliga de baloncesto</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★5.0/10</sub-title>
     <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>5.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203210000 +0100" stop="20261203231500 +0100" channel="M+ Baloncesto 3">
     <title>DIRECTO Jornada 15: Virtus - Partizan (VO) T26/27 · Euroliga de baloncesto</title>
@@ -30871,13 +30796,16 @@
 	</programme>
 	<programme start="20261203194600 +0100" stop="20261203200000 +0100" channel="M+ Baloncesto 4">
     <title>DIRECTO Jornada 15: Bayern Munich - París T26/27 · Previa Euroliga de baloncesto</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★3.0/10</sub-title>
     <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>3.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203200000 +0100" stop="20261203221500 +0100" channel="M+ Baloncesto 4">
     <title>DIRECTO Jornada 15: Bayern Munich - París (VO) T26/27 · Euroliga de baloncesto</title>
@@ -31032,13 +30960,16 @@
 	</programme>
 	<programme start="20261203193100 +0100" stop="20261203194500 +0100" channel="M+ Baloncesto 5">
     <title>DIRECTO Jornada 15: Hapoel Tel Aviv - Milan T26/27 · Previa Euroliga de baloncesto</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203194500 +0100" stop="20261203220000 +0100" channel="M+ Baloncesto 5">
     <title>DIRECTO Jornada 15: Hapoel Tel Aviv - Milan (VO) T26/27 · Euroliga de baloncesto</title>
@@ -35127,7 +35058,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129143000 +0100" stop="20261129150000 +0100" channel="M+ Deportes 2">
-    <title>DIRECTO TBC T2026 · La Pista del Tenis. Finales Copa Davis</title>
+    <title>DIRECTO Final Italia-España T2026 · La Pista del Tenis. Finales Copa Davis</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category>Deportes, Programa deportes</category>
@@ -35140,11 +35071,11 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129150000 +0100" stop="20261129170000 +0100" channel="M+ Deportes 2">
-    <title>DIRECTO Final Partido 1 T2026 · Copa Davis. Fase Final</title>
+    <title>DIRECTO Final: Italia - España T2026 · Copa Davis. Fase Final</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522445" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -35153,7 +35084,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129170000 +0100" stop="20261129171500 +0100" channel="M+ Deportes 2">
-    <title>TBC T2026 · La Pista del Tenis. Finales Copa Davis</title>
+    <title>Final Italia-España T2026 · La Pista del Tenis. Finales Copa Davis</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category>Deportes, Programa deportes</category>
@@ -35166,11 +35097,11 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129171500 +0100" stop="20261129191500 +0100" channel="M+ Deportes 2">
-    <title>DIRECTO Final Partido 2 T2026 · Copa Davis. Fase Final</title>
+    <title>DIRECTO Final: Alcaraz - Cobolli T2026 · Copa Davis. Fase Final</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522447" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -35179,7 +35110,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129191500 +0100" stop="20261129193000 +0100" channel="M+ Deportes 2">
-    <title>TBC T2026 · La Pista del Tenis. Finales Copa Davis</title>
+    <title>Final Italia-España T2026 · La Pista del Tenis. Finales Copa Davis</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category>Deportes, Programa deportes</category>
@@ -35196,7 +35127,7 @@
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522449" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -35205,7 +35136,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129213000 +0100" stop="20261129214500 +0100" channel="M+ Deportes 2">
-    <title>TBC T2026 · La Pista del Tenis. Finales Copa Davis</title>
+    <title>Final Italia-España T2026 · La Pista del Tenis. Finales Copa Davis</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category>Deportes, Programa deportes</category>
@@ -35302,7 +35233,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129111500 +0100" stop="20261129144500 +0100" channel="M+ Deportes 3">
-    <title>DIRECTO Hipódromo de La Zarzuela 29/11/2026 T2026 · Las Carreras</title>
+    <title>Las Carreras T2026 · Hipódromo de La Zarzuela 29/11/2026</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Hípica) Las mejores carreras de caballos del Circuito Profesional donde están presentes los mejores jinetes y caballos de nuestro país desde los hipódromos más prestigiosos y famosos.</desc>
     <category>Deportes, Hípica</category>
@@ -35410,17 +35341,14 @@
 		</rating>
 	</programme>
 	<programme start="20261129091500 +0100" stop="20261129122500 +0100" channel="M+ Deportes 4">
-    <title>DIRECTO Domingo Dubai Session 2 (VO) T26/27 · World Rugby Sevens Series</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>World Rugby Sevens Series T26/27 · Domingo Dubai Session 2 (VO)</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Domingo Dubai Session 2 (VO) -.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4521224" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129122500 +0100" stop="20261129133500 +0100" channel="M+ Deportes 4">
     <title>M+ Deportes 4</title>
@@ -35684,7 +35612,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129110000 +0100" stop="20261129123000 +0100" channel="M+ Deportes">
-    <title>DIRECTO Abu Dabi Jornada 2 T2026 · SailGP</title>
+    <title>SailGP T2026 · Abu Dabi Jornada 2</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Vela) La temporada 2025/26 de SailGP reúne a los mejores equipos en una competición global de alta velocidad con los espectaculares catamaranes F50. Entre los grandes protagonistas está el equipo español "Los Gallos", liderado por Diego Botín, que afronta un.</desc>
     <category>Deportes, Vela</category>
@@ -35744,7 +35672,7 @@
 		</rating>
 	</programme>
 	<programme start="20261129191000 +0100" stop="20261129203800 +0100" channel="M+ Deportes">
-    <title>Abu Dabi Jornada 2 T2026 · SailGP</title>
+    <title>SailGP T2026 · Abu Dabi Jornada 2</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Vela) La temporada 2025/26 de SailGP reúne a los mejores equipos en una competición global de alta velocidad con los espectaculares catamaranes F50. Entre los grandes protagonistas está el equipo español "Los Gallos", liderado por Diego Botín, que afronta un.</desc>
     <category>Deportes, Vela</category>
@@ -35758,13 +35686,17 @@
 	</programme>
 	<programme start="20261129203800 +0100" stop="20261129210500 +0100" channel="M+ Deportes">
     <title>Vela Panorama T2026 · Copa de España de Snipe. Clasificatoria para el Mundial. Los Nietos Cartagena</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Las mejores competiciones vinculadas a la vela y el mar.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2563934V4305990" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261129210500 +0100" stop="20261129230000 +0100" channel="M+ Deportes">
     <title>Finales: Sudáfrica - Francia T2026 · Nations Championship</title>
@@ -35848,11 +35780,11 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130083000 +0100" stop="20261130103000 +0100" channel="M+ Deportes">
-    <title>Final Partido 2 T2026 · Copa Davis. Fase Final</title>
+    <title>Final: Alcaraz - Cobolli T2026 · Copa Davis. Fase Final</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522447" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -35915,7 +35847,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130153000 +0100" stop="20261130170000 +0100" channel="M+ Deportes">
-    <title>Abu Dabi Jornada 2 T2026 · SailGP</title>
+    <title>SailGP T2026 · Abu Dabi Jornada 2</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Vela) La temporada 2025/26 de SailGP reúne a los mejores equipos en una competición global de alta velocidad con los espectaculares catamaranes F50. Entre los grandes protagonistas está el equipo español "Los Gallos", liderado por Diego Botín, que afronta un.</desc>
     <category>Deportes, Vela</category>
@@ -35942,11 +35874,11 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130180000 +0100" stop="20261130201500 +0100" channel="M+ Deportes">
-    <title>Final Partido 2 T2026 · Copa Davis. Fase Final</title>
+    <title>Final: Alcaraz - Cobolli T2026 · Copa Davis. Fase Final</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522447" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -35955,7 +35887,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130201500 +0100" stop="20261130221000 +0100" channel="M+ Deportes">
-    <title>Jornada 9: Valencia Basket - Impulso 360 Estepona T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 9: Valencia Basket - Impulso 360 Estepona</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -36034,7 +35966,7 @@
 		</rating>
 	</programme>
 	<programme start="20261201063000 +0100" stop="20261201080000 +0100" channel="M+ Deportes">
-    <title>Abu Dabi Jornada 2 T2026 · SailGP</title>
+    <title>SailGP T2026 · Abu Dabi Jornada 2</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Vela) La temporada 2025/26 de SailGP reúne a los mejores equipos en una competición global de alta velocidad con los espectaculares catamaranes F50. Entre los grandes protagonistas está el equipo español "Los Gallos", liderado por Diego Botín, que afronta un.</desc>
     <category>Deportes, Vela</category>
@@ -36072,7 +36004,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261201100000 +0100" stop="20261201115000 +0100" channel="M+ Deportes">
-    <title>Jornada 9: Valencia Basket - Impulso 360 Estepona T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 9: Valencia Basket - Impulso 360 Estepona</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -36110,7 +36042,7 @@
 		</rating>
 	</programme>
 	<programme start="20261201155500 +0100" stop="20261201172500 +0100" channel="M+ Deportes">
-    <title>Abu Dabi Jornada 2 T2026 · SailGP</title>
+    <title>SailGP T2026 · Abu Dabi Jornada 2</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Vela) La temporada 2025/26 de SailGP reúne a los mejores equipos en una competición global de alta velocidad con los espectaculares catamaranes F50. Entre los grandes protagonistas está el equipo español "Los Gallos", liderado por Diego Botín, que afronta un.</desc>
     <category>Deportes, Vela</category>
@@ -36190,7 +36122,7 @@
 	</programme>
 	<programme start="20261201224500 +0100" stop="20261201231500 +0100" channel="M+ Deportes">
     <title>Highlights Top 14 T26/27 · Jornada 10</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Resumen con los mejores momentos de cada jornada del TOP14, la mejor liga de rugby del mundo. Los 14 colosos franceses nos ofrecen el mejor espectáculo con ensayos, rupturas o placajes de otra galaxia.
 · País: Francia</desc>
     <category>Deportes, Programa deportes</category>
@@ -36198,6 +36130,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261201231500 +0100" stop="20261202011500 +0100" channel="M+ Deportes">
     <title>Ventana 5: España - Grecia T2026 · FIBA Copa del Mundo. Clasificatorios</title>
@@ -36370,7 +36305,7 @@
 	</programme>
 	<programme start="20261202113000 +0100" stop="20261202123000 +0100" channel="M+ Deportes">
     <title>OXER Hípica T2026 · Madrid Horse Week. Trofeo Estrella Damm</title>
-    <sub-title>2026 | TP | ★4.0/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.
 · País: España</desc>
     <category>Deportes, Hípica</category>
@@ -36379,7 +36314,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202123000 +0100" stop="20261202130000 +0100" channel="M+ Deportes">
@@ -36410,7 +36345,7 @@
 	</programme>
 	<programme start="20261202150000 +0100" stop="20261202153000 +0100" channel="M+ Deportes">
     <title>Highlights Top 14 T26/27 · Jornada 10</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Resumen con los mejores momentos de cada jornada del TOP14, la mejor liga de rugby del mundo. Los 14 colosos franceses nos ofrecen el mejor espectáculo con ensayos, rupturas o placajes de otra galaxia.
 · País: Francia</desc>
     <category>Deportes, Programa deportes</category>
@@ -36418,6 +36353,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261202153000 +0100" stop="20261202160000 +0100" channel="M+ Deportes">
     <title>Eurofighters T26/27 E10</title>
@@ -36508,11 +36446,11 @@
 		</star-rating>
 	</programme>
 	<programme start="20261202232000 +0100" stop="20261203012000 +0100" channel="M+ Deportes">
-    <title>Final Partido 2 T2026 · Copa Davis. Fase Final</title>
+    <title>Final: Alcaraz - Cobolli T2026 · Copa Davis. Fase Final</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522447" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -36548,7 +36486,7 @@
 	</programme>
 	<programme start="20261203034000 +0100" stop="20261203041000 +0100" channel="M+ Deportes">
     <title>Highlights Top 14 T26/27 · Jornada 10</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Resumen con los mejores momentos de cada jornada del TOP14, la mejor liga de rugby del mundo. Los 14 colosos franceses nos ofrecen el mejor espectáculo con ensayos, rupturas o placajes de otra galaxia.
 · País: Francia</desc>
     <category>Deportes, Programa deportes</category>
@@ -36556,6 +36494,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203041000 +0100" stop="20261203044000 +0100" channel="M+ Deportes">
     <title>Eurofighters T26/27 E10</title>
@@ -36635,23 +36576,29 @@
 	</programme>
 	<programme start="20261203090000 +0100" stop="20261203103000 +0100" channel="M+ Deportes">
     <title>DIRECTO Octavos de Final Femenino Evento 1 T2026 · CUPRA FIP Finals Tarragona</title>
-    <sub-title>TP</sub-title>
+    <sub-title>TP | ★10.0/10</sub-title>
     <desc>(Deportes,Pádel) Octavos de Final Femenino Evento 1 -.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719272V4461973" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203103000 +0100" stop="20261203120000 +0100" channel="M+ Deportes">
     <title>DIRECTO Octavos de final Masculino Evento 1 T2026 · CUPRA FIP Finals Tarragona</title>
-    <sub-title>TP</sub-title>
+    <sub-title>TP | ★5.4/10</sub-title>
     <desc>(Deportes,Pádel) Octavos de final Masculino Evento 1 -.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719273V4461977" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>5.4/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203120000 +0100" stop="20261203133000 +0100" channel="M+ Deportes">
     <title>DIRECTO Octavos de Final Femenino Evento 2 T2026 · CUPRA FIP Finals Tarragona</title>
@@ -36681,7 +36628,7 @@
 	</programme>
 	<programme start="20261203150000 +0100" stop="20261203170000 +0100" channel="M+ Deportes">
     <title>DIRECTO Octavos de Final Femenino Evento 3 T2026 · CUPRA FIP Finals Tarragona</title>
-    <sub-title>TP | ★10.0/10</sub-title>
+    <sub-title>TP | ★6.6/10</sub-title>
     <desc>(Deportes,Pádel) Octavos de Final Femenino Evento 3 -.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719279V4461975" />
@@ -36689,22 +36636,25 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>10.0/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261203170000 +0100" stop="20261203190000 +0100" channel="M+ Deportes">
     <title>DIRECTO Octavos de final Masculino Evento 3 T2026 · CUPRA FIP Finals Tarragona</title>
-    <sub-title>TP</sub-title>
+    <sub-title>TP | ★10.0/10</sub-title>
     <desc>(Deportes,Pádel) Octavos de final Masculino Evento 3 -.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719282V4461979" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203190000 +0100" stop="20261203210000 +0100" channel="M+ Deportes">
     <title>DIRECTO Octavos de Final Femenino Evento 4 T2026 · CUPRA FIP Finals Tarragona</title>
-    <sub-title>TP | ★4.0/10</sub-title>
+    <sub-title>TP | ★7.0/10</sub-title>
     <desc>(Deportes,Pádel) Octavos de Final Femenino Evento 4 -.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719283V4461976" />
@@ -36712,18 +36662,21 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261203210000 +0100" stop="20261203230000 +0100" channel="M+ Deportes">
     <title>DIRECTO Octavos de final Masculino Evento 4 T2026 · CUPRA FIP Finals Tarragona</title>
-    <sub-title>TP</sub-title>
+    <sub-title>TP | ★8.0/10</sub-title>
     <desc>(Deportes,Pádel) Octavos de final Masculino Evento 4 -.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719284V4461980" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>8.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203230000 +0100" stop="20261204000000 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2022 · Nitto ATP Finals</title>
@@ -36857,7 +36810,6 @@
     <desc>(Documentales,Sociedad) Chiquito de la Calzada fue un ídolo indiscutible cuyo humor y lenguaje revolucionan España. Pero tras la aparición en televisión de Lucas Grijander, Gregorio siente arrebatada su identidad. Nace un litigio insólito: Chiquito contra Lucas Grijander.
 · País: España</desc>
     <category>Documentales, Sociedad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502699" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -41018,7 +40970,12 @@
     <title>M+ Golf 2</title>
     <desc>Programa por determinar...</desc>
 	</programme>
-	<programme start="20261129070000 +0100" stop="20261129080000 +0100" channel="M+ Golf">
+	<programme start="20261129070000 +0100" stop="20261129075900 +0100" channel="M+ Golf">
+    <title>M+ Golf</title>
+    <desc>(Deportes) Programa por determinar...</desc>
+    <category>Deportes</category>
+	</programme>
+	<programme start="20261129075900 +0100" stop="20261129085900 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Presidents Cup. Película Oficial 2026</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Con Medinah como testigo de excepción, el equipo Internacional estuvo cerca de conseguir hacer historia. Pero el orgullo estadounidense salió a relucir en la última jornada.</desc>
@@ -41028,14 +40985,14 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261129080000 +0100" stop="20261129082500 +0100" channel="M+ Golf">
+	<programme start="20261129085900 +0100" stop="20261129092400 +0100" channel="M+ Golf">
     <title>Santander Golf Tour T2026 · Empordá Letas</title>
     <sub-title>2026</sub-title>
     <desc>(Deportes,Golf) El Santander Golf Tour es el único circuito de golf profesional femenino que se celebra en España. En esta undécima edición habrá 8 pruebas, de marzo a noviembre.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2713670V4191016" />
 	</programme>
-	<programme start="20261129082500 +0100" stop="20261129102500 +0100" channel="M+ Golf">
+	<programme start="20261129092400 +0100" stop="20261129112300 +0100" channel="M+ Golf">
     <title>Ladies European Tour T2026 · Andalucía Costa del Sol. Open de España. Jornada 3</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) La Cala Resort en Mijas pone el broche de oro a la temporada en el Ladies European Tour. En esta 24 edición de nuestro Open, 14 españolas pelearán por ganar en casa y sumar el quinto trofeo para España en este torneo.</desc>
@@ -41045,7 +41002,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261129102500 +0100" stop="20261129134500 +0100" channel="M+ Golf">
+	<programme start="20261129112300 +0100" stop="20261129132200 +0100" channel="M+ Golf">
     <title>DP World Tour T26/27 · BMW Australian PGA Championship (World Feed). Jornada 4. Parte 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Primer torneo de la temporada en el DP World Tour. Defiende título David Puig y seis españoles lucharán por la victoria el domingo.</desc>
@@ -41054,6 +41011,13 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+	</programme>
+	<programme start="20261129132200 +0100" stop="20261129134500 +0100" channel="M+ Golf">
+    <title>Santander Golf Tour T2026 · Empordá Letas</title>
+    <sub-title>2026</sub-title>
+    <desc>(Deportes,Golf) El Santander Golf Tour es el único circuito de golf profesional femenino que se celebra en España. En esta undécima edición habrá 8 pruebas, de marzo a noviembre.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2713670V4191016" />
 	</programme>
 	<programme start="20261129134500 +0100" stop="20261129140000 +0100" channel="M+ Golf">
     <title>Ladies European Tour T2026 · Andalucía Costa del Sol. Open de España. Previa Jornada 4</title>
@@ -44520,7 +44484,7 @@
 	</programme>
 	<programme start="20261203201500 +0100" stop="20261203205000 +0100" channel="M+ LaLiga 2">
     <title>Segunda ronda T26/27 · El fútbol de todos</title>
-    <sub-title>TP | ★4.0/10</sub-title>
+    <sub-title>TP | ★7.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El fútbol de todos (26/27): Segunda ronda -.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719064V4461428" />
@@ -44528,7 +44492,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261203205000 +0100" stop="20261203225000 +0100" channel="M+ LaLiga 2">
@@ -44770,7 +44734,7 @@
 	</programme>
 	<programme start="20261203201500 +0100" stop="20261203205000 +0100" channel="M+ LaLiga 3">
     <title>Segunda ronda T26/27 · El fútbol de todos</title>
-    <sub-title>TP | ★4.0/10</sub-title>
+    <sub-title>TP | ★7.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El fútbol de todos (26/27): Segunda ronda -.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719064V4461428" />
@@ -44778,7 +44742,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261203205000 +0100" stop="20261203225000 +0100" channel="M+ LaLiga 3">
@@ -44954,7 +44918,7 @@
 	</programme>
 	<programme start="20261203201500 +0100" stop="20261203205000 +0100" channel="M+ LaLiga 4">
     <title>Segunda ronda T26/27 · El fútbol de todos</title>
-    <sub-title>TP | ★4.0/10</sub-title>
+    <sub-title>TP | ★7.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El fútbol de todos (26/27): Segunda ronda -.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719064V4461428" />
@@ -44962,7 +44926,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261203205000 +0100" stop="20261203225000 +0100" channel="M+ LaLiga 4">
@@ -45059,18 +45023,18 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129113500 +0100" stop="20261129133500 +0100" channel="M+ LaLiga">
-    <title>LALIGA EA SPORTS T26/27 · Jornada 14: Elche CF - Atlético de Madrid</title>
+	<programme start="20261129113500 +0100" stop="20261129133100 +0100" channel="M+ LaLiga">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 14: Real Betis - Rayo Vallecano</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4490960" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4490966" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261129133500 +0100" stop="20261129151100 +0100" channel="M+ LaLiga">
+	<programme start="20261129133100 +0100" stop="20261129150700 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. Vivir vale la pena</title>
     <sub-title>2022 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Juan Carlos Unzué, ex portero y ex entrenador de fútbol, fue diagnosticado de ELA en 2019. La supervivencia de un paciente de esclerosis lateral amiotrófica oscila entre 3 y 5 años de media.
@@ -45084,7 +45048,7 @@
 			<value>7.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129151100 +0100" stop="20261129163200 +0100" channel="M+ LaLiga">
+	<programme start="20261129150700 +0100" stop="20261129163200 +0100" channel="M+ LaLiga">
     <title>DeportePlus T26/27 · 28/11/2026</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
@@ -45098,7 +45062,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129163200 +0100" stop="20261129170900 +0100" channel="M+ LaLiga">
+	<programme start="20261129163200 +0100" stop="20261129171000 +0100" channel="M+ LaLiga">
     <title>Informe Plus+ T20/21 · Canales. El 10</title>
     <sub-title>2021 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Sergio Canales se ha convertido en un clásico de nuestra liga, a pesar de tener tan solo 30 años. Desde sus comienzos en el Racing de Santander y posterior traspaso al Madrid a su asentamiento en el Betis, su carrera ha sido una batalla.
@@ -45113,7 +45077,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129170900 +0100" stop="20261129180000 +0100" channel="M+ LaLiga">
+	<programme start="20261129171000 +0100" stop="20261129180000 +0100" channel="M+ LaLiga">
     <title>Los Otros T4 · Fichajes Bomba</title>
     <sub-title>2020 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Ese fichaje que iba a cambiar la historia del club y no hizo nada. Ese otro del que no esperabas nada y confirmó la expectativa. Fichajes carísimos con vidas poco profesionales o intrahistorias de fichajes inexplicables.
@@ -45214,7 +45178,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261130001500 +0100" stop="20261130020400 +0100" channel="M+ LaLiga">
+	<programme start="20261130001500 +0100" stop="20261130020500 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 14: Real Madrid - Deportivo Alavés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -45225,7 +45189,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261130020400 +0100" stop="20261130023400 +0100" channel="M+ LaLiga">
+	<programme start="20261130020500 +0100" stop="20261130023500 +0100" channel="M+ LaLiga">
     <title>90 años de historias T2019 · Diego Rodríguez</title>
     <sub-title>2019 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Diego Rodríguez fue futbolista profesional desde 1977 en su Tenerife natal hasta 1998 cuando decidió dejar el Albacete Balompié para jugar en el Dos Hermanas. Defensa expeditivo y aguerrido jugó 6 años y 198 partidos con el Betis.
@@ -45239,7 +45203,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261130023400 +0100" stop="20261130043500 +0100" channel="M+ LaLiga">
+	<programme start="20261130023500 +0100" stop="20261130043500 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 14: Real Betis - Rayo Vallecano</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -46722,7 +46686,7 @@
 	</programme>
 	<programme start="20261202180000 +0100" stop="20261202185400 +0100" channel="M+ LaLiga">
     <title>DIRECTO Real Sociedad - Real Madrid T26/27 · La Casa del Fútbol Previa</title>
-    <sub-title>2026 | TP | ★5.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -46731,7 +46695,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.0/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202185400 +0100" stop="20261202210000 +0100" channel="M+ LaLiga">
@@ -46750,7 +46714,7 @@
 	</programme>
 	<programme start="20261202210000 +0100" stop="20261202213000 +0100" channel="M+ LaLiga">
     <title>Real Sociedad - Real Madrid T26/27 · La Casa del Fútbol Post</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -46759,7 +46723,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>5.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202213000 +0100" stop="20261202223000 +0100" channel="M+ LaLiga">
@@ -47346,7 +47310,7 @@
 	</programme>
 	<programme start="20261203181500 +0100" stop="20261203185000 +0100" channel="M+ LaLiga">
     <title>DIRECTO Segunda ronda T26/27 · El fútbol de todos</title>
-    <sub-title>TP | ★4.0/10</sub-title>
+    <sub-title>TP | ★7.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El fútbol de todos (26/27): Segunda ronda -.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719064V4461428" />
@@ -47354,7 +47318,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261203185000 +0100" stop="20261203205000 +0100" channel="M+ LaLiga">
@@ -47546,7 +47510,7 @@
 	</programme>
 	<programme start="20261202180000 +0100" stop="20261202185400 +0100" channel="M+ LaLiga HDR">
     <title>DIRECTO Real Sociedad - Real Madrid T26/27 · La Casa del Fútbol Previa</title>
-    <sub-title>2026 | TP | ★5.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -47555,7 +47519,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.0/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202185400 +0100" stop="20261202210000 +0100" channel="M+ LaLiga HDR">
@@ -47574,7 +47538,7 @@
 	</programme>
 	<programme start="20261202210000 +0100" stop="20261202213000 +0100" channel="M+ LaLiga HDR">
     <title>Real Sociedad - Real Madrid T26/27 · La Casa del Fútbol Post</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -47583,7 +47547,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>5.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202213000 +0100" stop="20261203043000 +0100" channel="M+ LaLiga HDR">
@@ -48252,7 +48216,7 @@
 	</programme>
 	<programme start="20261129103000 +0100" stop="20261129123000 +0100" channel="M+ Liga de Campeones">
     <title>Liga Saudí T26/27 · Jornada 13: Al Hazem - Al Nasser</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -48260,9 +48224,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129123000 +0100" stop="20261129143000 +0100" channel="M+ Liga de Campeones">
     <title>Liga Saudí T26/27 · Jornada 13: Al Ahli - Al Taawoun</title>
@@ -48408,7 +48369,7 @@
 	</programme>
 	<programme start="20261130043000 +0100" stop="20261130063000 +0100" channel="M+ Liga de Campeones">
     <title>Liga Saudí T26/27 · Jornada 13: Al Hazem - Al Nasser</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -48416,13 +48377,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261130063000 +0100" stop="20261130083000 +0100" channel="M+ Liga de Campeones">
     <title>Liga Saudí T26/27 · Jornada 13: Al Hazem - Al Nasser</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -48430,9 +48388,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261130083000 +0100" stop="20261130093000 +0100" channel="M+ Liga de Campeones">
     <title>Universo Valdano T9 · Andrés Iniesta</title>
@@ -48631,7 +48586,7 @@
 	</programme>
 	<programme start="20261201023000 +0100" stop="20261201043000 +0100" channel="M+ Liga de Campeones">
     <title>Liga Saudí T26/27 · Jornada 13: Al Hazem - Al Nasser</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -48639,9 +48594,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261201043000 +0100" stop="20261201050000 +0100" channel="M+ Liga de Campeones">
     <title>Magazine Champions League T26/27 E13</title>
@@ -49557,7 +49509,7 @@
 	</programme>
 	<programme start="20261129162800 +0100" stop="20261129172500 +0100" channel="M+ Originales">
     <title>El Castillo T1 E2 · David, el crítico</title>
-    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.4/10</sub-title>
     <desc>(Series,Drama) Claudia cree estar a punto de saldar su deuda, pero descubre que Suizo tiene otros planes. Mientras el negocio de los clubes sigue creciendo, la UCRIF aumenta la presión para encontrar pruebas contra los proxenetas.
 · País: España
 · Dirección: Elena Martín Gimeno, Sandra Romero.
@@ -49569,7 +49521,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261129172500 +0100" stop="20261129181100 +0100" channel="M+ Originales">
@@ -51560,7 +51512,7 @@
 	</programme>
 	<programme start="20261203105000 +0100" stop="20261203115000 +0100" channel="M+ Originales">
     <title>DIRECTO Segunda ronda: 02/12/2026 T26/27 · Resumen Copa del Rey</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -51568,6 +51520,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203115000 +0100" stop="20261203124500 +0100" channel="M+ Originales">
     <title>Streetviú T1 · San Nicolás, el mirador de las culturas</title>
@@ -51914,7 +51869,7 @@
 	</programme>
 	<programme start="20261129100000 +0100" stop="20261129120000 +0100" channel="M+ Vamos 2">
     <title>Copa Libertadores T2026 · Final: Palmeiras - Estudiantes de la Plata</title>
-    <sub-title>2026 | TP | ★7.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Estadio Centenario de Montevideo acoge la LXVII edición de la final de la Copa Libertadores. Palmeiras y Estudiantes, brasileños y argentinos, se disputan el título. El equipo de Abel Ferreira perdió la final la pasada temporada ante Flamengo.
 · País: Brasil</desc>
     <category>Deportes, Fútbol</category>
@@ -51922,9 +51877,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>7.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129120000 +0100" stop="20261129135000 +0100" channel="M+ Vamos 2">
     <title>Premier Padel. México T2026 · Cuartos de Final: Alfonso/Libaak - Leal/Guerrero</title>
@@ -51992,7 +51944,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129201000 +0100" stop="20261129214000 +0100" channel="M+ Vamos 2">
-    <title>Abu Dabi Jornada 2 T2026 · SailGP</title>
+    <title>SailGP T2026 · Abu Dabi Jornada 2</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Vela) La temporada 2025/26 de SailGP reúne a los mejores equipos en una competición global de alta velocidad con los espectaculares catamaranes F50. Entre los grandes protagonistas está el equipo español "Los Gallos", liderado por Diego Botín, que afronta un.</desc>
     <category>Deportes, Vela</category>
@@ -52006,7 +51958,7 @@
 	</programme>
 	<programme start="20261129214000 +0100" stop="20261129234000 +0100" channel="M+ Vamos 2">
     <title>Copa Libertadores T2026 · Final: Palmeiras - Estudiantes de la Plata</title>
-    <sub-title>2026 | TP | ★7.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Estadio Centenario de Montevideo acoge la LXVII edición de la final de la Copa Libertadores. Palmeiras y Estudiantes, brasileños y argentinos, se disputan el título. El equipo de Abel Ferreira perdió la final la pasada temporada ante Flamengo.
 · País: Brasil</desc>
     <category>Deportes, Fútbol</category>
@@ -52014,19 +51966,19 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>7.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129234000 +0100" stop="20261130001000 +0100" channel="M+ Vamos 2">
     <title>Magazine Liga Argentina. Torneo Clausura T2026 E17</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Toda la información de actualidad de la Liga Profesional de Fútbol AFA de Argentina para los amantes del mejor fútbol.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500788" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261130001000 +0100" stop="20261130022000 +0100" channel="M+ Vamos 2">
     <title>DIRECTO Cuartos de Final: Boca Juniors - Gimnasia T2026 · Liga Argentina. Torneo Clausura</title>
@@ -52200,13 +52152,16 @@
 	</programme>
 	<programme start="20261203181000 +0100" stop="20261203183000 +0100" channel="M+ Vamos 2">
     <title>DIRECTO Jornada 15: Efes - Valencia Basket T26/27 · Previa Euroliga de baloncesto</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203183000 +0100" stop="20261203203000 +0100" channel="M+ Vamos 2">
     <title>Jornada 15: Efes - Valencia Basket T26/27 · Euroliga de baloncesto</title>
@@ -52244,8 +52199,8 @@
 		</rating>
 	</programme>
 	<programme start="20261129104500 +0100" stop="20261129120500 +0100" channel="M+ Vamos 3">
-    <title>DIRECTO Carrera Moto3 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto3</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) Fin de fiesta para la categoría de Moto3 con el título y el subcampeonato ya decididos. Máximo Quiles llega coronado y en racha. El piloto del Aspar Team aterriza en Cheste tras sumar en Potimao su 12ª victoria de la temporada.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -52253,13 +52208,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129120500 +0100" stop="20261129131500 +0100" channel="M+ Vamos 3">
-    <title>DIRECTO Carrera Moto2 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El gran plato fuerte del fin de semana en Cheste es la carrera de Moto2, la única que decide el título. Duelo directo entre Manu González e Izan Guevara, quienes llegan a la cita separados por tan solo 4,5 puntos. Va todo al ganador.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -52267,9 +52219,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129131500 +0100" stop="20261129150500 +0100" channel="M+ Vamos 3">
     <title>DIRECTO Carrera MotoGP T2026 · MotoGP - GP de Valencia</title>
@@ -52356,7 +52305,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129220000 +0100" stop="20261129230000 +0100" channel="M+ Vamos 3">
-    <title>Hipódromo de La Zarzuela 29/11/2026 T2026 · Las Carreras</title>
+    <title>Las Carreras T2026 · Hipódromo de La Zarzuela 29/11/2026</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Hípica) Las mejores carreras de caballos del Circuito Profesional donde están presentes los mejores jinetes y caballos de nuestro país desde los hipódromos más prestigiosos y famosos.</desc>
     <category>Deportes, Hípica</category>
@@ -52492,7 +52441,7 @@
 	</programme>
 	<programme start="20261129091200 +0100" stop="20261129110000 +0100" channel="M+ Vamos">
     <title>Liga Saudí T26/27 · Jornada 13: Al Hazem - Al Nasser</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -52500,9 +52449,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129110000 +0100" stop="20261129120200 +0100" channel="M+ Vamos">
     <title>Vamos al Frontón T2026 · P. Etxeberria // Zabala (Bilbo)</title>
@@ -52666,11 +52612,11 @@
 		</star-rating>
 	</programme>
 	<programme start="20261130043000 +0100" stop="20261130063000 +0100" channel="M+ Vamos">
-    <title>Final Partido 2 T2026 · Copa Davis. Fase Final</title>
+    <title>Final: Alcaraz - Cobolli T2026 · Copa Davis. Fase Final</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522447" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -52741,7 +52687,7 @@
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522449" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -52958,7 +52904,7 @@
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522449" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -53562,7 +53508,7 @@
 	</programme>
 	<programme start="20261203033000 +0100" stop="20261203043000 +0100" channel="M+ Vamos">
     <title>Segunda ronda: 02/12/2026 T26/27 · Resumen Copa del Rey</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -53570,6 +53516,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203043000 +0100" stop="20261203061500 +0100" channel="M+ Vamos">
     <title>Liga Argentina. Torneo Clausura T2026 · Cuartos de Final: Instituto - River Plate</title>
@@ -53631,7 +53580,7 @@
 	</programme>
 	<programme start="20261203090000 +0100" stop="20261203100000 +0100" channel="M+ Vamos">
     <title>Segunda ronda: 02/12/2026 T26/27 · Resumen Copa del Rey</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -53639,6 +53588,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203100000 +0100" stop="20261203110000 +0100" channel="M+ Vamos">
     <title>El último duelo</title>
@@ -53715,7 +53667,7 @@
 	</programme>
 	<programme start="20261203160000 +0100" stop="20261203170000 +0100" channel="M+ Vamos">
     <title>Segunda ronda: 02/12/2026 T26/27 · Resumen Copa del Rey</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -53723,6 +53675,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203170000 +0100" stop="20261203181500 +0100" channel="M+ Vamos">
     <title>Los secretos de La Roja: campeones del mundo</title>
@@ -53742,7 +53697,7 @@
 	</programme>
 	<programme start="20261203181500 +0100" stop="20261203185000 +0100" channel="M+ Vamos">
     <title>DIRECTO Segunda ronda T26/27 · El fútbol de todos</title>
-    <sub-title>TP | ★4.0/10</sub-title>
+    <sub-title>TP | ★7.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El fútbol de todos (26/27): Segunda ronda -.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2719064V4461428" />
@@ -53750,7 +53705,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261203185000 +0100" stop="20261203210000 +0100" channel="M+ Vamos">
@@ -53896,8 +53851,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129104500 +0100" stop="20261129120500 +0100" channel="Movistar Plus">
-    <title>DIRECTO Carrera Moto3 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto3</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) Fin de fiesta para la categoría de Moto3 con el título y el subcampeonato ya decididos. Máximo Quiles llega coronado y en racha. El piloto del Aspar Team aterriza en Cheste tras sumar en Potimao su 12ª victoria de la temporada.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -53905,13 +53860,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129120500 +0100" stop="20261129131500 +0100" channel="Movistar Plus">
-    <title>DIRECTO Carrera Moto2 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El gran plato fuerte del fin de semana en Cheste es la carrera de Moto2, la única que decide el título. Duelo directo entre Manu González e Izan Guevara, quienes llegan a la cita separados por tan solo 4,5 puntos. Va todo al ganador.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -53919,9 +53871,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129131500 +0100" stop="20261129145500 +0100" channel="Movistar Plus">
     <title>DIRECTO Carrera MotoGP T2026 · MotoGP - GP de Valencia</title>
@@ -53937,8 +53886,8 @@
 			<value>7.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129145500 +0100" stop="20261129150000 +0100" channel="Movistar Plus">
-    <title>TBC T2026 · La Pista del Tenis. Finales Copa Davis</title>
+	<programme start="20261129145500 +0100" stop="20261129150700 +0100" channel="Movistar Plus">
+    <title>Final Italia-España T2026 · La Pista del Tenis. Finales Copa Davis</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category>Deportes, Programa deportes</category>
@@ -53950,12 +53899,12 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129150000 +0100" stop="20261129171000 +0100" channel="Movistar Plus">
-    <title>DIRECTO Final Partido 1 T2026 · Copa Davis. Fase Final</title>
+	<programme start="20261129150700 +0100" stop="20261129171000 +0100" channel="Movistar Plus">
+    <title>Final: Italia - España T2026 · Copa Davis. Fase Final</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522445" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -53964,24 +53913,21 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129171000 +0100" stop="20261129172500 +0100" channel="Movistar Plus">
-    <title>TBC T2026 · La Pista del Tenis. Finales Copa Davis</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>DIRECTO Programa 19 T2026 · La Pista del Tenis. Finales Copa Davis</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2713305V4438288" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2713294V4438246" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129172500 +0100" stop="20261129193000 +0100" channel="Movistar Plus">
-    <title>Final Partido 2 T2026 · Copa Davis. Fase Final</title>
+    <title>Final: Alcaraz - Cobolli T2026 · Copa Davis. Fase Final</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) España afronta la Final a 8 de la Copa Davis en Bolonia con el objetivo de conquistar su séptima Ensaladera. La selección capitaneada por David Ferrer está compuesta por Carlos Alcaraz, que viene de ganar las ATP Finals, Rafa Jódar, Dani Mérida, Pedro Ma.</desc>
     <category>Deportes, Tenis</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518123" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522447" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -53990,17 +53936,14 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129193000 +0100" stop="20261129200000 +0100" channel="Movistar Plus">
-    <title>TBC T2026 · La Pista del Tenis. Finales Copa Davis</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>DIRECTO Programa 18 T2026 · La Pista del Tenis. Finales Copa Davis</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Toda la emoción de las Finales de Copa Davis en La Pista del Tenis.</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2713305V4438288" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2713294V4438246" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129200000 +0100" stop="20261129203000 +0100" channel="Movistar Plus">
     <title>29/11/2026 T26/27 · DeportePlus Domingo</title>
@@ -54960,7 +54903,7 @@
 	</programme>
 	<programme start="20261202180000 +0100" stop="20261202185300 +0100" channel="Movistar Plus">
     <title>DIRECTO Real Sociedad - Real Madrid T26/27 · La Casa del Fútbol Previa</title>
-    <sub-title>2026 | TP | ★5.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -54969,7 +54912,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.0/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202185300 +0100" stop="20261202210000 +0100" channel="Movistar Plus">
@@ -54988,7 +54931,7 @@
 	</programme>
 	<programme start="20261202210000 +0100" stop="20261202213000 +0100" channel="Movistar Plus">
     <title>Real Sociedad - Real Madrid T26/27 · La Casa del Fútbol Post</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -54997,7 +54940,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>5.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202213000 +0100" stop="20261202224500 +0100" channel="Movistar Plus">
@@ -55059,7 +55002,7 @@
 	</programme>
 	<programme start="20261203010400 +0100" stop="20261203020900 +0100" channel="Movistar Plus">
     <title>DIRECTO Segunda ronda: 02/12/2026 T26/27 · Resumen Copa del Rey</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -55067,6 +55010,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203020900 +0100" stop="20261203023900 +0100" channel="Movistar Plus">
     <title>Bakalá T26/27 E13</title>
@@ -55247,7 +55193,7 @@
 	</programme>
 	<programme start="20261203143100 +0100" stop="20261203153500 +0100" channel="Movistar Plus">
     <title>Segunda ronda: 02/12/2026 T26/27 · Resumen Copa del Rey</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) No te pierdas los mejores momentos de la Copa del Rey. El mejor resumen con las mejores jugadas, goles e imágenes de cada uno de los partidos de la competición copera.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -55255,6 +55201,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261203153500 +0100" stop="20261203175000 +0100" channel="Movistar Plus">
     <title>Diamante de sangre</title>
@@ -59736,8 +59685,8 @@
 		</rating>
 	</programme>
 	<programme start="20261129120000 +0100" stop="20261129140000 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 14: Racing Ferrol - Mérida T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 14: Racing Ferrol - Mérida</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59745,9 +59694,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129140000 +0100" stop="20261129160000 +0100" channel="Primera Federación">
     <title>Resúmenes Primera Federación T26/27 · Jornada 13</title>
@@ -59806,8 +59752,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129223500 +0100" stop="20261130011500 +0100" channel="Primera Federación">
-    <title>Jornada 14: Racing Ferrol - Mérida T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 14: Racing Ferrol - Mérida</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59815,9 +59761,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261130011500 +0100" stop="20261130033500 +0100" channel="Primera Federación">
     <title>Jornada 14: Rayo Majadahonda - Real Madrid Castilla T26/27 · Primera Federación</title>
@@ -60079,8 +60022,8 @@
 		</rating>
 	</programme>
 	<programme start="20261202152500 +0100" stop="20261202174500 +0100" channel="Primera Federación">
-    <title>Jornada 14: Racing Ferrol - Mérida T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 14: Racing Ferrol - Mérida</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -60088,9 +60031,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261202174500 +0100" stop="20261202200500 +0100" channel="Primera Federación">
     <title>Jornada 14: Rayo Majadahonda - Real Madrid Castilla T26/27 · Primera Federación</title>
@@ -60108,7 +60048,7 @@
 	</programme>
 	<programme start="20261202200500 +0100" stop="20261202210500 +0100" channel="Primera Federación">
     <title>El fútbol de Primera T26/27 · Programa 14</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
+    <sub-title>2026 | TP | ★4.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Programa que repasa todo lo acontecido en la jornada de Primera Federación.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -60117,7 +60057,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>2.0/10</value>
+			<value>4.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202210500 +0100" stop="20261202232500 +0100" channel="Primera Federación">
@@ -60136,7 +60076,7 @@
 	</programme>
 	<programme start="20261202232500 +0100" stop="20261202235000 +0100" channel="Primera Federación">
     <title>Resúmenes Primera Federación T26/27 · Jornada 14</title>
-    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Los mejores momentos de la Jornada 14 de Primera Federación 2026/2027.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -60145,7 +60085,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.0/10</value>
+			<value>5.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261202235000 +0100" stop="20261203012500 +0100" channel="Primera Federación">
@@ -60239,7 +60179,7 @@
 	</programme>
 	<programme start="20261203200500 +0100" stop="20261203210500 +0100" channel="Primera Federación">
     <title>El fútbol de Primera T26/27 · Programa 14</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
+    <sub-title>2026 | TP | ★4.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Programa que repasa todo lo acontecido en la jornada de Primera Federación.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -60248,7 +60188,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>2.0/10</value>
+			<value>4.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261203210500 +0100" stop="20261203232500 +0100" channel="Primera Federación">
@@ -60267,7 +60207,7 @@
 	</programme>
 	<programme start="20261203232500 +0100" stop="20261204012500 +0100" channel="Primera Federación">
     <title>Resúmenes Primera Federación T26/27 · Jornada 14</title>
-    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Los mejores momentos de la Jornada 14 de Primera Federación 2026/2027.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -60276,7 +60216,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.0/10</value>
+			<value>5.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261129020000 +0100" stop="20261129034500 +0100" channel="RunTime Clásicos">
@@ -62790,7 +62730,7 @@
 	</programme>
 	<programme start="20261129233700 +0100" stop="20261130003200 +0100" channel="SkyShowtime">
     <title>Lioness T3 E4 · Avispones asesinos</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Series,Acción) Se ha desatado una búsqueda frenética mientras el equipo compite contra el reloj; Neal pasa apuros en casa.
 · País: Estados Unidos
 · Reparto: Zoe Saldaña, Laysla de Oliveira, Michael Kelly, Morgan Freeman, Nicole Kidman, Dave Annable, Jill Wagner, LaMonica Garrett, James Jordan, Austin Hébert, Jonah Wharton, Stephanie Nur, Hannah Love Lanier.</desc>
@@ -62800,7 +62740,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261130003200 +0100" stop="20261130011400 +0100" channel="SkyShowtime">
@@ -63129,7 +63069,7 @@
 	</programme>
 	<programme start="20261130111400 +0100" stop="20261130113700 +0100" channel="SkyShowtime">
     <title>The Good Place T2 E7 · Derek</title>
-    <sub-title>2017 | ⑫ | ★5.8/10</sub-title>
+    <sub-title>2017 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Eleanor le cuenta un secreto a Chidi; Jason pone a Tahani en una situación complicada.
 · País: Estados Unidos</desc>
     <category>Series, Comedia</category>
@@ -63138,7 +63078,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261130113700 +0100" stop="20261130120300 +0100" channel="SkyShowtime">
@@ -63295,7 +63235,7 @@
 	</programme>
 	<programme start="20261130181800 +0100" stop="20261130184400 +0100" channel="SkyShowtime">
     <title>The Good Place T2 E9 · Mi mejor yo</title>
-    <sub-title>2018 | ⑫ | ★5.4/10</sub-title>
+    <sub-title>2018 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Comedia) Michael presenta su último diseño; Eleanor tiene una idea que afecta al grupo.
 · País: Estados Unidos</desc>
     <category>Series, Comedia</category>
@@ -63304,7 +63244,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.4/10</value>
+			<value>5.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261130184400 +0100" stop="20261130192600 +0100" channel="SkyShowtime">
@@ -63517,7 +63457,7 @@
 	</programme>
 	<programme start="20261201053700 +0100" stop="20261201060000 +0100" channel="SkyShowtime">
     <title>The Good Place T2 E9 · Mi mejor yo</title>
-    <sub-title>2018 | ⑫ | ★5.4/10</sub-title>
+    <sub-title>2018 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Comedia) Michael presenta su último diseño; Eleanor tiene una idea que afecta al grupo.
 · País: Estados Unidos</desc>
     <category>Series, Comedia</category>
@@ -63526,7 +63466,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.4/10</value>
+			<value>5.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261201060000 +0100" stop="20261201062000 +0100" channel="SkyShowtime">
@@ -63734,7 +63674,7 @@
 	</programme>
 	<programme start="20261201111000 +0100" stop="20261201113500 +0100" channel="SkyShowtime">
     <title>The Good Place T2 E9 · Mi mejor yo</title>
-    <sub-title>2018 | ⑫ | ★5.4/10</sub-title>
+    <sub-title>2018 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Comedia) Michael presenta su último diseño; Eleanor tiene una idea que afecta al grupo.
 · País: Estados Unidos</desc>
     <category>Series, Comedia</category>
@@ -63743,7 +63683,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.4/10</value>
+			<value>5.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261201113500 +0100" stop="20261201120000 +0100" channel="SkyShowtime">
@@ -67423,7 +67363,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129074500 +0100" stop="20261129080000 +0100" channel="Telecinco">
+	<programme start="20261129075500 +0100" stop="20261129080900 +0100" channel="Telecinco">
     <title>Enphorma</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Salud y bienestar) Programa especializado en temas actuales de alimentación, psicología y ejercicio.
@@ -67437,7 +67377,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129080000 +0100" stop="20261129084500 +0100" channel="Telecinco">
+	<programme start="20261129080900 +0100" stop="20261129085000 +0100" channel="Telecinco">
     <title>Love Shopping TV T1</title>
     <sub-title>2024 | TP | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Televenta) Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.
@@ -67451,7 +67391,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129084500 +0100" stop="20261129094500 +0100" channel="Telecinco">
+	<programme start="20261129085000 +0100" stop="20261129095000 +0100" channel="Telecinco">
     <title>Got Talent: All-Stars. Momentazos T1 E1</title>
     <sub-title>2023 | ⑦ | ★5.4/10</sub-title>
     <desc>(Entretenimiento,Concurso) Selección de los mejores momentos del concurso que busca a los mejores entre los finalistas de otras ediciones de ‘Got Talent’.
@@ -67465,7 +67405,7 @@
 			<value>5.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261129094500 +0100" stop="20261129104500 +0100" channel="Telecinco">
+	<programme start="20261129095000 +0100" stop="20261129104500 +0100" channel="Telecinco">
     <title>Got Talent: All-Stars. Momentazos T1 E2</title>
     <sub-title>2023 | ⑦ | ★5.8/10</sub-title>
     <desc>(Entretenimiento,Concurso) Selección de los mejores momentos del concurso que busca a los mejores entre los finalistas de otras ediciones de ‘Got Talent’.
@@ -67480,8 +67420,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261129104500 +0100" stop="20261129115500 +0100" channel="Telecinco">
-    <title>DIRECTO Carrera Moto3 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto3</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) Fin de fiesta para la categoría de Moto3 con el título y el subcampeonato ya decididos. Máximo Quiles llega coronado y en racha. El piloto del Aspar Team aterriza en Cheste tras sumar en Potimao su 12ª victoria de la temporada.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -67489,13 +67429,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129115500 +0100" stop="20261129135000 +0100" channel="Telecinco">
-    <title>DIRECTO Carrera Moto2 T2026 · MotoGP - GP de Valencia</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>MotoGP - GP de Valencia T2026 · Carrera Moto2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El gran plato fuerte del fin de semana en Cheste es la carrera de Moto2, la única que decide el título. Duelo directo entre Manu González e Izan Guevara, quienes llegan a la cita separados por tan solo 4,5 puntos. Va todo al ganador.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -67503,9 +67440,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261129135000 +0100" stop="20261129150500 +0100" channel="Telecinco">
     <title>DIRECTO Carrera MotoGP T2026 · MotoGP - GP de Valencia</title>
@@ -67571,14 +67505,14 @@
 	</programme>
 	<programme start="20261129193000 +0100" stop="20261129223000 +0100" channel="Telecinco">
     <title>29N: España decide</title>
-    <sub-title>2026 | ★4.0/10</sub-title>
+    <sub-title>2026 | ★7.0/10</sub-title>
     <desc>(Información,Política) Carlos Franganillo presenta este especial sobre las elecciones generales del 29N. Además, Diego Losada analiza el escrutinio, el reparto de escaños y los posibles pactos. El espacio incluye conexiones en directo desde las sedes de los partidos.
 · País: España
 · Presenta: Carlos Franganillo.</desc>
     <category>Información, Política</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P4464467" />
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261129223000 +0100" stop="20261130020000 +0100" channel="Telecinco">
