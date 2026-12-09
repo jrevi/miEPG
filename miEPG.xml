@@ -5603,7 +5603,7 @@
 	</programme>
 	<programme start="20261209070200 +0100" stop="20261209082900 +0100" channel="Canal FlixOlé 1">
     <title>Los nuevos españoles</title>
-    <sub-title>1974 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>1974 | ⑫ | ★6.4/10</sub-title>
     <desc>(Cine,Comedia) Cinco empleados de una aseguradora afrontan la absorción por una multinacional estadounidense y son obligados a adaptarse a sus nuevas dinámicas.
 · País: España
 · Dirección: Roberto Bodegas.
@@ -5616,7 +5616,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261209082900 +0100" stop="20261209100300 +0100" channel="Canal FlixOlé 1">
@@ -6029,7 +6029,7 @@
 	</programme>
 	<programme start="20261210172700 +0100" stop="20261210183900 +0100" channel="Canal FlixOlé 1">
     <title>La condesa María</title>
-    <sub-title>1942 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>1942 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Drama) La condesa María cree que su hijo murió en Rusia, pero la llegada de una mujer que dice ser su esposa transforma su vida.
 · País: España
 · Dirección: Gonzalo Delgrás.
@@ -6043,7 +6043,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210183900 +0100" stop="20261210201300 +0100" channel="Canal FlixOlé 1">
@@ -14076,7 +14076,7 @@
 	</programme>
 	<programme start="20261210130000 +0100" stop="20261210160000 +0100" channel="DAZN 1">
     <title>NFL T26/27 · Jornada 13: Dallas Cowboys @ Seattle Seahawks</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol americano) Vive el cierre de la decimotercera semana de la temporada regular de la NFL con el Monday Night Football que enfrentará a los Cowboys y los Seahawks.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol americano</category>
@@ -14085,7 +14085,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210160000 +0100" stop="20261210165500 +0100" channel="DAZN 1">
@@ -15811,16 +15811,13 @@
 	</programme>
 	<programme start="20261209124000 +0100" stop="20261209143500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Bélgica: Carrera</title>
-    <sub-title>2024 | TP | ★5.8/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4251186" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209143500 +0100" stop="20261209151000 +0100" channel="DAZN F1">
     <title>Gearbox T2026 E27</title>
@@ -16017,13 +16014,16 @@
 	</programme>
 	<programme start="20261210145000 +0100" stop="20261210165500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Italia T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4497310" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261210165500 +0100" stop="20261210171500 +0100" channel="DAZN F1">
     <title>Código F1 T2026 · Italia</title>
@@ -16918,7 +16918,7 @@
 		</rating>
 	</programme>
 	<programme start="20261209150000 +0100" stop="20261209163000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Programa 50 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 50</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -16980,7 +16980,7 @@
 	</programme>
 	<programme start="20261209193000 +0100" stop="20261209194500 +0100" channel="DAZN LaLiga">
     <title>Luis de la Fuente y la Copa visitan DAZN</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Luis de la Fuente, seleccionador nacional, visita DAZN.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -16989,7 +16989,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>5.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261209194500 +0100" stop="20261209200000 +0100" channel="DAZN LaLiga">
@@ -17035,7 +17035,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261209223000 +0100" stop="20261210000000 +0100" channel="DAZN LaLiga">
-    <title>Programa 50 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 50</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -21155,8 +21155,8 @@
 		</rating>
 	</programme>
 	<programme start="20261209140000 +0100" stop="20261209180000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Día 1 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Otros deportes) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Otros deportes</category>
@@ -21164,9 +21164,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209180000 +0100" stop="20261209190000 +0100" channel="Eurosport 1">
     <title>Grand Prix Series de esgrima - Resumen T26/27 · Orleans</title>
@@ -21183,8 +21180,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261209190000 +0100" stop="20261209200000 +0100" channel="Eurosport 1">
-    <title>Día 1 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Otros deportes) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Otros deportes</category>
@@ -21192,13 +21189,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209200000 +0100" stop="20261210000000 +0100" channel="Eurosport 1">
-    <title>Día 1 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Otros deportes) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Otros deportes</category>
@@ -21206,9 +21200,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210000000 +0100" stop="20261210013000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de saltos de esquí M - Wisla T26/27 · Trampolín largo - Día 2</title>
@@ -21222,8 +21213,8 @@
 		</rating>
 	</programme>
 	<programme start="20261210013000 +0100" stop="20261210033000 +0100" channel="Eurosport 1">
-    <title>Día 1 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Otros deportes) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Otros deportes</category>
@@ -21231,9 +21222,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210033000 +0100" stop="20261210041500 +0100" channel="Eurosport 1">
     <title>Copa del mundo de saltos de esquí F - Wisla T26/27 · Trampolín largo - Día 2</title>
@@ -21258,8 +21246,8 @@
 		</rating>
 	</programme>
 	<programme start="20261210050000 +0100" stop="20261210070000 +0100" channel="Eurosport 1">
-    <title>Día 1 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Otros deportes) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Otros deportes</category>
@@ -21267,9 +21255,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210070000 +0100" stop="20261210083000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de saltos de esquí M - Wisla T26/27 · Trampolín largo - Día 2</title>
@@ -21283,8 +21268,8 @@
 		</rating>
 	</programme>
 	<programme start="20261210083000 +0100" stop="20261210100000 +0100" channel="Eurosport 1">
-    <title>Día 1 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Otros deportes) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Otros deportes</category>
@@ -21292,9 +21277,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210100000 +0100" stop="20261210110000 +0100" channel="Eurosport 1">
     <title>Mundial de Resistencia de la FIA - Resumen T2026 · Resumen de la temporada</title>
@@ -21616,7 +21598,7 @@
 	</programme>
 	<programme start="20261212000000 +0100" stop="20261212003000 +0100" channel="Eurosport 1">
     <title>Lo mejor de la UFC T2026 · 11/12/2026</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
+    <sub-title>2026 | TP | ★3.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El auge de las artes marciales mixtas viene de la mano del UFC, un campeonato que aglutina a la mayoría de las estrellas de este deporte. Este espacio repasa los mejores momentos de esta exigente competición.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -21625,7 +21607,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>2.0/10</value>
+			<value>3.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212003000 +0100" stop="20261212013000 +0100" channel="Eurosport 1">
@@ -21756,7 +21738,7 @@
 	</programme>
 	<programme start="20261212130000 +0100" stop="20261212140000 +0100" channel="Eurosport 1">
     <title>DIRECTO Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Val d'Isere</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Esquí alpino) Las pruebas de Val d'Isère se disputan en la pista olímpica 'Face de Bellevarde'.
 · País: Francia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -21765,7 +21747,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212140000 +0100" stop="20261212180000 +0100" channel="Eurosport 1">
@@ -21869,7 +21851,7 @@
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471179" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471179" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21945,11 +21927,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213070000 +0100" stop="20261213074500 +0100" channel="Eurosport 1">
-    <title>Copa del mundo de saltos de esquí F - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí F - Titisee-Neustadt</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí. El trampolín Hochfirstschanze, construido aprovechando la ladera natural de la montaña, permite vuelos muy largos. La competición femenina incluye dos citas puntuables.</desc>
+    <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí. El trampolín Hochfirstschanze, construido aprovechando la ladera natural de la montaña, permite vuelos muy largos. La competición femenina incluye dos citas puntuables.
+· País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC24555" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473351" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21960,7 +21943,7 @@
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471179" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471179" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21970,7 +21953,7 @@
 	</programme>
 	<programme start="20261213083000 +0100" stop="20261213090500 +0100" channel="Eurosport 1">
     <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Val d'Isere</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Esquí alpino) Las pruebas de Val d'Isère se disputan en la pista olímpica 'Face de Bellevarde'.
 · País: Francia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -21979,15 +21962,16 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213090500 +0100" stop="20261213095500 +0100" channel="Eurosport 1">
     <title>DIRECTO Trampolín por equipos mixtos T26/27 · Copa del mundo de combinada nórdica - Val di Fiemme</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Deporte invierno) Val di Fiemme, escenario de los recientes Juegos Olímpicos, acoge la tercera parada de la Copa del mundo de combinada nórdica. El evento cuenta con una prueba por equipos mixtos.</desc>
+    <desc>(Deportes,Deporte invierno) Val di Fiemme, escenario de los recientes Juegos Olímpicos, acoge la tercera parada de la Copa del mundo de combinada nórdica. El evento cuenta con una prueba por equipos mixtos.
+· País: Italia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2265" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4473353" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22051,7 +22035,7 @@
 		</rating>
 	</programme>
 	<programme start="20261213153000 +0100" stop="20261213173000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
+    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
@@ -22100,7 +22084,7 @@
     <desc>(Deportes,Patinaje artístico) La Final del Grand Prix reúne a la flor y nata de este deporte en China.
 · País: China</desc>
     <category>Deportes, Patinaje artístico</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4469221" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4473357" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22372,8 +22356,8 @@
 		</rating>
 	</programme>
 	<programme start="20261210033000 +0100" stop="20261210050000 +0100" channel="Eurosport 2">
-    <title>Día 1 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Otros deportes) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Otros deportes</category>
@@ -22381,9 +22365,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210050000 +0100" stop="20261210060000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de saltos de esquí F - Wisla T26/27 · Trampolín largo - Día 2</title>
@@ -22408,8 +22389,8 @@
 		</rating>
 	</programme>
 	<programme start="20261210070000 +0100" stop="20261210083000 +0100" channel="Eurosport 2">
-    <title>Día 1 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Otros deportes) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Otros deportes</category>
@@ -22417,9 +22398,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210083000 +0100" stop="20261210100000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de saltos de esquí M - Wisla T26/27 · Trampolín largo - Día 2</title>
@@ -22433,8 +22411,8 @@
 		</rating>
 	</programme>
 	<programme start="20261210100000 +0100" stop="20261210105000 +0100" channel="Eurosport 2">
-    <title>Día 1 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Otros deportes) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Otros deportes</category>
@@ -22442,9 +22420,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210105000 +0100" stop="20261210115500 +0100" channel="Eurosport 2">
     <title>DIRECTO Programa corto M T2026 · Final del Grand Prix ISU</title>
@@ -22897,7 +22872,7 @@
 	</programme>
 	<programme start="20261212000000 +0100" stop="20261212013000 +0100" channel="Eurosport 2">
     <title>Lo mejor de la UFC T2026 · 11/12/2026</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
+    <sub-title>2026 | TP | ★3.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El auge de las artes marciales mixtas viene de la mano del UFC, un campeonato que aglutina a la mayoría de las estrellas de este deporte. Este espacio repasa los mejores momentos de esta exigente competición.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -22906,7 +22881,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>2.0/10</value>
+			<value>3.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212013000 +0100" stop="20261212020000 +0100" channel="Eurosport 2">
@@ -23008,61 +22983,67 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212090500 +0100" stop="20261212100500 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de combinada nórdica M - Val di Fiemme T26/27 · Trampolín largo - Día 2</title>
+    <title>DIRECTO Trampolín largo - Día 2 T26/27 · Copa del mundo de combinada nórdica M - Val di Fiemme</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Deporte invierno) La tercera parada de la Copa del mundo de combinada nórdica.</desc>
+    <desc>(Deportes,Deporte invierno) La tercera parada de la Copa del mundo de combinada nórdica.
+· País: Italia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2265" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473393" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261212100500 +0100" stop="20261212110000 +0100" channel="Eurosport 2">
-    <title>Clasificación - Copa del mundo de... T26/27 · Clasificación</title>
+    <title>DIRECTO Clasificación T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.</desc>
+    <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
+· País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC24555" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473407" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261212110000 +0100" stop="20261212120500 +0100" channel="Eurosport 2">
-    <title>Campo a través - Copa del mundo de snowboard - Cervinia T26/27 · Campo a través</title>
+    <title>DIRECTO Campo a través T26/27 · Copa del mundo de snowboard - Cervinia</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Snowboard) La parada de Breuil-Cervinia (Italia) abre oficialmente la temporada 2026/2027 de la Copa del Mundo de Snowboard Cross (SBX) del 11 al 13 de diciembre, poniendo en juego los primeros puntos hacia el Globo de Cristal.</desc>
+    <desc>(Deportes,Snowboard) La parada de Breuil-Cervinia (Italia) abre oficialmente la temporada 2026/2027 de la Copa del Mundo de Snowboard Cross (SBX) del 11 al 13 de diciembre, poniendo en juego los primeros puntos hacia el Globo de Cristal.
+· País: Italia</desc>
     <category>Deportes, Snowboard</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC24567" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473409" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261212120500 +0100" stop="20261212124500 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de combinada nórdica M - Val di Fiemme T26/27 · Trampolín largo - Día 2</title>
+    <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de combinada nórdica M - Val di Fiemme</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Deporte invierno) La tercera parada de la Copa del mundo de combinada nórdica.</desc>
+    <desc>(Deportes,Deporte invierno) La tercera parada de la Copa del mundo de combinada nórdica.
+· País: Italia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2265" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473393" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261212124500 +0100" stop="20261212143000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de saltos de esquí F - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí F - Titisee-Neustadt</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí. El trampolín Hochfirstschanze, construido aprovechando la ladera natural de la montaña, permite vuelos muy largos. La competición femenina incluye dos citas puntuables.</desc>
+    <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí. El trampolín Hochfirstschanze, construido aprovechando la ladera natural de la montaña, permite vuelos muy largos. La competición femenina incluye dos citas puntuables.
+· País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC24555" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473351" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261212143000 +0100" stop="20261212153000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
+    <title>DIRECTO Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.</desc>
+    <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
+· País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2265" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473339" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23073,7 +23054,7 @@
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471179" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471179" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23082,11 +23063,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212172500 +0100" stop="20261212190000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de esquí de fondo M - Davos T26/27 · Esprín estilo libre - Finales</title>
+    <title>DIRECTO Esprín estilo libre - Finales T26/27 · Copa del mundo de esquí de fondo M - Davos</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Otros deportes) La parada de Davos cierra el primer bloque de la temporada.</desc>
+    <desc>(Deportes,Otros deportes) La parada de Davos cierra el primer bloque de la temporada.
+· País: Suiza</desc>
     <category>Deportes, Otros deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC24519" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473395" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23097,7 +23079,7 @@
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471179" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471179" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23106,11 +23088,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212195500 +0100" stop="20261212230000 +0100" channel="Eurosport 2">
-    <title>ASOBAL T26/27 · Jornada 13: La Rioja - Torrelavega</title>
+    <title>DIRECTO Jornada 13: La Rioja - Torrelavega T26/27 · ASOBAL</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.</desc>
+    <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
+· País: España</desc>
     <category>Deportes, Balonmano</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2164" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473387" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23120,16 +23103,17 @@
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Triatlón) Doha reúne a los 20 mejores hombres y las 20 mejores mujeres del circuito profesional para decidir el título mundial absoluto sobre la distancia oficial de 100 kilómetros. El evento entrega 100.000 dólares para cada campeón del mundo.</desc>
     <category>Deportes, Triatlón</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473359" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261213010000 +0100" stop="20261213063000 +0100" channel="Eurosport 2">
-    <title>Main Card - UFC 335: Oliveira vs. Lopes T2026 · Main Card</title>
+    <title>DIRECTO Main Card T2026 · UFC 335: Oliveira vs. Lopes</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Artes marciales mixtas) El auge de las artes marciales mixtas viene de la mano del Ultimate Fighting Championship.</desc>
     <category>Deportes, Artes marciales mixtas</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC24503" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473413" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23140,7 +23124,7 @@
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471179" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471179" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23168,16 +23152,18 @@
     <desc>(Deportes,Luge) La parada en Pyeongchang (Corea del Sur) corresponde a la segunda cita de la Copa del Mundo de luge 2026/2027, que se disputa este fin de semana del 12 y 13 de diciembre en el exigente trazado olímpico del Alpensia Sliding Centre.
 · País: Corea del Sur</desc>
     <category>Deportes, Luge</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473397" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261213084500 +0100" stop="20261213095000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de luge - Pyeongchang T26/27 · Individual M - 1ª manga</title>
+    <title>DIRECTO Individual M - 1ª manga T26/27 · Copa del mundo de luge - Pyeongchang</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Luge) La parada en Pyeongchang (Corea del Sur) corresponde a la segunda cita de la Copa del Mundo de luge 2026/2027, que se disputa este fin de semana del 12 y 13 de diciembre en el exigente trazado olímpico del Alpensia Sliding Centre.</desc>
+    <desc>(Deportes,Luge) La parada en Pyeongchang (Corea del Sur) corresponde a la segunda cita de la Copa del Mundo de luge 2026/2027, que se disputa este fin de semana del 12 y 13 de diciembre en el exigente trazado olímpico del Alpensia Sliding Centre.
+· País: Corea del Sur</desc>
     <category>Deportes, Luge</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2265" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473399" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23188,16 +23174,18 @@
     <desc>(Deportes,Luge) La parada en Pyeongchang (Corea del Sur) corresponde a la segunda cita de la Copa del Mundo de luge 2026/2027, que se disputa este fin de semana del 12 y 13 de diciembre en el exigente trazado olímpico del Alpensia Sliding Centre.
 · País: Corea del Sur</desc>
     <category>Deportes, Luge</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473401" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 	</programme>
 	<programme start="20261213102000 +0100" stop="20261213110000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de luge - Pyeongchang T26/27 · Individual M - 2ª manga</title>
+    <title>DIRECTO Individual M - 2ª manga T26/27 · Copa del mundo de luge - Pyeongchang</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Luge) La parada en Pyeongchang (Corea del Sur) corresponde a la segunda cita de la Copa del Mundo de luge 2026/2027, que se disputa este fin de semana del 12 y 13 de diciembre en el exigente trazado olímpico del Alpensia Sliding Centre.</desc>
+    <desc>(Deportes,Luge) La parada en Pyeongchang (Corea del Sur) corresponde a la segunda cita de la Copa del Mundo de luge 2026/2027, que se disputa este fin de semana del 12 y 13 de diciembre en el exigente trazado olímpico del Alpensia Sliding Centre.
+· País: Corea del Sur</desc>
     <category>Deportes, Luge</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2265" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473403" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23233,7 +23221,7 @@
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471179" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471179" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23253,11 +23241,12 @@
 		</rating>
 	</programme>
 	<programme start="20261213150000 +0100" stop="20261213163000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de ciclocrós M T26/27 · Glasgow</title>
+    <title>DIRECTO Glasgow T26/27 · Copa del mundo de ciclocrós M</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Ciclismo) Glasgow acoge la tercera parada de la temporada 2026/2027 en la Copa del mundo de ciclocrós. La cita significa el regreso del certamen al Reino Unido tras 12 años de ausencia. El parque urbano de Kelvingrove contará con un ambiente inigualable.</desc>
+    <desc>(Deportes,Ciclismo) Glasgow acoge la tercera parada de la temporada 2026/2027 en la Copa del mundo de ciclocrós. La cita significa el regreso del certamen al Reino Unido tras 12 años de ausencia. El parque urbano de Kelvingrove contará con un ambiente inigualable.
+· País: Reino Unido</desc>
     <category>Deportes, Ciclismo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2178" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473389" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23268,7 +23257,7 @@
     <desc>(Deportes,Ciclismo) Glasgow acoge la tercera parada de la temporada 2026/2027 en la Copa del mundo de ciclocrós. La cita significa el regreso del certamen al Reino Unido tras 12 años de ausencia. El parque urbano de Kelvingrove contará con un ambiente inigualable.
 · País: Reino Unido</desc>
     <category>Deportes, Ciclismo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4453271" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473391" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23318,11 +23307,12 @@
 		</rating>
 	</programme>
 	<programme start="20261213203000 +0100" stop="20261213213000 +0100" channel="Eurosport 2">
-    <title>ASOBAL T26/27 · Jornada 13: La Rioja - Torrelavega</title>
+    <title>Jornada 13: La Rioja - Torrelavega T26/27 · ASOBAL</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.</desc>
+    <desc>(Deportes,Balonmano) La máxima competición del balonmano español. Con el Barça defendiendo corona, 16 equipos se lanzan a por la gloria en 30 jornadas vibrantes. Todos intentarán plantar cara a la hegemonía culé.
+· País: España</desc>
     <category>Deportes, Balonmano</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2164" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4473387" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24870,7 +24860,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261210200000 +0100" stop="20261211000000 +0100" channel="Iberalia TV">
+	<programme start="20261210200000 +0100" stop="20261211001900 +0100" channel="Iberalia TV">
     <title>Iberalia TV</title>
     <sub-title>2018 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento) Iberalia TV -.</desc>
@@ -24883,12 +24873,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211000000 +0100" stop="20261211040000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211001900 +0100" stop="20261211005500 +0100" channel="Iberalia TV">
+    <title>La pasa del zorzal, historia de una migración</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este documental sentirás la emoción que nuestros tres protagonistas viven día a día durante la pasa de uno de los pájaros cinegéticos más astutos, el zorzal.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4309417" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24896,12 +24887,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211040000 +0100" stop="20261211080000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211005500 +0100" stop="20261211012600 +0100" channel="Iberalia TV">
+    <title>The summer bass pursuit HD</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En esta estación, el bass modifica sus hábitos, buscando refugio, alimento y equilibrio en un entorno cambiante. Cada movimiento responde a factores sutiles: la temperatura, la presión y la vida que se reorganiza bajo la superficie.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4114328" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24909,12 +24901,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211080000 +0100" stop="20261211120000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211012600 +0100" stop="20261211020700 +0100" channel="Iberalia TV">
+    <title>Instinto salvaje - Cuatro patas en la mesa</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Cuatro patas en la mesa -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4389782" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24922,12 +24915,27 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211120000 +0100" stop="20261211160000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211020700 +0100" stop="20261211024200 +0100" channel="Iberalia TV">
+    <title>Silencio se caza</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Silencio se caza -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4345080" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211024200 +0100" stop="20261211031100 +0100" channel="Iberalia TV">
+    <title>Surfcasting desde El Portil y a ras de agua</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) El documental muestra una pesca directa, intensa y muy técnica, donde la precisión en la colocación y la interpretación del entorno determinan el resultado. Cada picada rompe el silencio del mar y transforma la espera en pura adrenalina.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4272873" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24935,12 +24943,41 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211160000 +0100" stop="20261211200000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211031100 +0100" stop="20261211034600 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fronteras t3 ep7 Berrea en el zumajo I</title>
+    <sub-title>2025 | TP | ★5.6/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos vamos hasta El Zumajo, la casa de Lolo de Juan, quien nos enseñará muchísimas cosas del campo que desconocíamos y donde la berrea entra con un especial protagonismo.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4155552" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211034600 +0100" stop="20261211041500 +0100" channel="Iberalia TV">
+    <title>¿Te apuntas? Zorzales 2025 Tirada 1</title>
+    <sub-title>2025 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Primera tirada de Zorzales de ¿Te Apuntas? junto a Carlos Zahínos. Los afortunados protagonistas de esta jornada vivirán una tirada única en Extremadura.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3930847" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211041500 +0100" stop="20261211055100 +0100" channel="Iberalia TV">
+    <title>Feeder en santa amalia</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Después de dos meses de borrascas continuadas, las aguas de los embalses y ríos están muy crecidas amenazando las poblaciones circundantes. Nos desplazamos hasta Santa Amalia, donde poder desempeñar la pesca a feeder.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4251443" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24948,12 +24985,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211200000 +0100" stop="20261212000000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211055100 +0100" stop="20261211062700 +0100" channel="Iberalia TV">
+    <title>Xarnego, el podenco valenciano</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este documental conoceremos al Xarnego, una joya de la comunidad Valenciana.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3968522" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24961,12 +24999,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212000000 +0100" stop="20261212040000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211062700 +0100" stop="20261211065900 +0100" channel="Iberalia TV">
+    <title>Chambel en Almería</title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Junto a dos amigos amantes de la pesca, nos embarcamos desde la costa de Almería para disfrutar de una jornada llena de emociones y capturas, donde el mar será el protagonista.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3344558" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24974,12 +25013,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212040000 +0100" stop="20261212080000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211065900 +0100" stop="20261211074200 +0100" channel="Iberalia TV">
+    <title>A los pies del cabezo, berrea con blaser</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) A los pies del cabezo, berrea con blaser -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4443132" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -24987,12 +25027,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212080000 +0100" stop="20261212120000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211074200 +0100" stop="20261211081900 +0100" channel="Iberalia TV">
+    <title>Aquellas sierras extremeñas, los pasos del zorzal</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En las sierras de Extremadura, Fran y Raúl disfrutan de una intensa jornada de caza de zorzales, marcada por lances emocionantes, la destreza de sus perros y la camaradería entre cazadores.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4072360" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -25000,12 +25041,41 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212120000 +0100" stop="20261212160000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211081900 +0100" stop="20261211084800 +0100" channel="Iberalia TV">
+    <title>Bases en post freza</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Bases en post freza -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4317166" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211084800 +0100" stop="20261211092000 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fronteras T4 - Ep.3 Sentimientos de caza muy africanos (?) E3 · Cazadores sin fronteras T4 - Sentimientos de caza muy africanos</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este tercer episodio de la cuarta temporada de "Cazadores Sin Fronteras", de forma inesperada decidimos volar hasta Lanka Safaris en Sudáfrica para seguir narrando las peripecias de estos cuatro magníficos y sus historias más humanas.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4343913" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211092000 +0100" stop="20261211100200 +0100" channel="Iberalia TV">
+    <title>Extraños bajo tierra</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Extraños bajo tierra retrata la caza del conejo con hurón como una modalidad tradicional y de gestión.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4321484" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -25013,12 +25083,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212160000 +0100" stop="20261212200000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211100200 +0100" stop="20261211104100 +0100" channel="Iberalia TV">
+    <title>Fabricando señuelos en Tenerife</title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Con SeaRiver, aprenderemos a fabricar señuelos artesanales, que luego pondremos a prueba en las rocosas orillas de la costa Canaria, buscando meros, pargos y sargos en un ambiente lleno de retos.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3218938" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -25026,12 +25097,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212200000 +0100" stop="20261213000000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211104100 +0100" stop="20261211111400 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fonteras - Cuando la niebla amenaza, barrunta un gran día de caza</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Cuando la niebla amenaza, barrunta un gran día de caza.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4380167" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -25039,12 +25111,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213000000 +0100" stop="20261213040000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211111400 +0100" stop="20261211121000 +0100" channel="Iberalia TV">
+    <title>Campeonato autonómico de CLM de trabajo para podenco, maneto y orito español</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) El Tarazona de la Mancha, Albacete, tiene lugar el tercer campeonato autonómico de trabajo para podenco andaluz, maneto y orito español. Una cita que ha unido 22 perros inscritos de toda Castilla la Mancha.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4186652" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -25052,12 +25125,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213040000 +0100" stop="20261213080000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211121000 +0100" stop="20261211125000 +0100" channel="Iberalia TV">
+    <title>Alpujarreños Team Ep. 3 Cuerpo a tierra con caycam</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Pedro Alejandre junto a un grupo de cazadores se desplazan hasta Sudáfrica para unas jornada de caza inolvidables. Vive una aventura sin igual tras las principales especies de la parte sur del continente africano.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4180017" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -25065,12 +25139,24 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213080000 +0100" stop="20261213120000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211125000 +0100" stop="20261211132300 +0100" channel="Iberalia TV">
+    <title>II encuentro de jóvenes cazadores</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) II encuentro de jóvenes cazadores -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4467631" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261211132300 +0100" stop="20261211135900 +0100" channel="Iberalia TV">
+    <title>A treinta metros del fondo</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Cuatro amigos recorren la costa de Huelva en una apasionante jornada de pesca al vivo y al fino. Entre risas y técnica, exploran los fondos marinos buscando depredadores, celebrando la amistad y la riqueza natural del Atlántico onubense.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4421560" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -25078,12 +25164,27 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213120000 +0100" stop="20261213160000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211135900 +0100" stop="20261211143300 +0100" channel="Iberalia TV">
+    <title>México con Jesús Riquelme Ep. 1 Cacerías de otro continente</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Acompaña a Jesús Riquelme en su inolvidable aventura de caza en México, donde enfrenta el emocionante reto de cazar el ciervo de cola blanca.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4253078" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211143300 +0100" stop="20261211155500 +0100" channel="Iberalia TV">
+    <title>Días de caza menor - descaste de conejos</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) descaste de conejos.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4370362" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -25091,12 +25192,13 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213160000 +0100" stop="20261213200000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211155500 +0100" stop="20261211162500 +0100" channel="Iberalia TV">
+    <title>La conservacion del cazador</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Alberto Monje se enfrenta a la dura realidad del conflicto Humano-Animal. Su trabajo como presidente de la www.wwcef.com lleva a preocuparse por las condiciones de vida de muchos afectados por la vida salvaje.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4439459" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -25104,12 +25206,1227 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213200000 +0100" stop="20261214000000 +0100" channel="Iberalia TV">
-    <title>Iberalia TV</title>
-    <sub-title>2018 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Iberalia TV -.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1460148" />
+	<programme start="20261211162500 +0100" stop="20261211165700 +0100" channel="Iberalia TV">
+    <title>La conservación del cazador Ep 1 Con Alberto Monje Luna (?) Ep 1 · La conservación del cazador Con Alberto Monje Luna</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En las zonas rurales de Zimbabue, la convivencia entre comunidades y fauna salvaje se ha convertido en un desafío diario. El episodio sigue a Alberto Monje Luna, presidente de la ONG WWCEF, en su labor apoyando a víctimas y niños huérfanos de este confli.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4235441" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211165700 +0100" stop="20261211173100 +0100" channel="Iberalia TV">
+    <title>Instinto salvaje - Que la naturaleza provea</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Que la naturaleza provea -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4377292" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211173100 +0100" stop="20261211181100 +0100" channel="Iberalia TV">
+    <title>La pasa del zorzal, historia de una migración</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este documental sentirás la emoción que nuestros tres protagonistas viven día a día durante la pasa de uno de los pájaros cinegéticos más astutos, el zorzal.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4309417" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211181100 +0100" stop="20261211184200 +0100" channel="Iberalia TV">
+    <title>The summer bass pursuit HD</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En esta estación, el bass modifica sus hábitos, buscando refugio, alimento y equilibrio en un entorno cambiante. Cada movimiento responde a factores sutiles: la temperatura, la presión y la vida que se reorganiza bajo la superficie.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4114328" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211184200 +0100" stop="20261211192400 +0100" channel="Iberalia TV">
+    <title>Instinto salvaje - Cuatro patas en la mesa</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Cuatro patas en la mesa -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4389782" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211192400 +0100" stop="20261211195900 +0100" channel="Iberalia TV">
+    <title>Silencio se caza</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Silencio se caza -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4345080" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211195900 +0100" stop="20261211202800 +0100" channel="Iberalia TV">
+    <title>Surfcasting desde El Portil y a ras de agua</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) El documental muestra una pesca directa, intensa y muy técnica, donde la precisión en la colocación y la interpretación del entorno determinan el resultado. Cada picada rompe el silencio del mar y transforma la espera en pura adrenalina.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4272873" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211202800 +0100" stop="20261211210200 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fronteras t3 ep7 Berrea en el zumajo I</title>
+    <sub-title>2025 | TP | ★5.6/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos vamos hasta El Zumajo, la casa de Lolo de Juan, quien nos enseñará muchísimas cosas del campo que desconocíamos y donde la berrea entra con un especial protagonismo.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4155552" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211210200 +0100" stop="20261211213200 +0100" channel="Iberalia TV">
+    <title>¿Te apuntas? Zorzales 2025 Tirada 1</title>
+    <sub-title>2025 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Primera tirada de Zorzales de ¿Te Apuntas? junto a Carlos Zahínos. Los afortunados protagonistas de esta jornada vivirán una tirada única en Extremadura.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3930847" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211213200 +0100" stop="20261211230700 +0100" channel="Iberalia TV">
+    <title>Feeder en santa amalia</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Después de dos meses de borrascas continuadas, las aguas de los embalses y ríos están muy crecidas amenazando las poblaciones circundantes. Nos desplazamos hasta Santa Amalia, donde poder desempeñar la pesca a feeder.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4251443" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211230700 +0100" stop="20261211234300 +0100" channel="Iberalia TV">
+    <title>Xarnego, el podenco valenciano</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este documental conoceremos al Xarnego, una joya de la comunidad Valenciana.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3968522" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211234300 +0100" stop="20261212002300 +0100" channel="Iberalia TV">
+    <title>Chambel en Almería</title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Junto a dos amigos amantes de la pesca, nos embarcamos desde la costa de Almería para disfrutar de una jornada llena de emociones y capturas, donde el mar será el protagonista.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3344558" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212002300 +0100" stop="20261212010500 +0100" channel="Iberalia TV">
+    <title>La pasa del zorzal, historia de una migración</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este documental sentirás la emoción que nuestros tres protagonistas viven día a día durante la pasa de uno de los pájaros cinegéticos más astutos, el zorzal.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4309417" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212010500 +0100" stop="20261212014900 +0100" channel="Iberalia TV">
+    <title>Expedición Guadiana</title>
+    <sub-title>2024 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Hoy afrontamos, junto a Felix Valero, el segundo día de esta apasionante expedición por las aguas del Guadiana en busca de las imponentes carpas. Con cada lance, la emoción se mezcla con el desafío de capturar a estos cyprinidos.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4313779" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212014900 +0100" stop="20261212022600 +0100" channel="Iberalia TV">
+    <title>Human &amp; wildlife conflict Ep.2 Cuando la naturaleza se desborda (?) E2 · Human &amp; wildlife conflict Cuando la naturaleza se desborda</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En un ecosistema desbordado por la sequía, la sobrepoblación y la presión humana, comunidades enfrentan las consecuencias del conflicto entre hombres y animales.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4279494" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212022600 +0100" stop="20261212032100 +0100" channel="Iberalia TV">
+    <title>Setters: los guardianes del Báltico</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) El documental recorre los primeros pasos de esta aventura.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4454127" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212032100 +0100" stop="20261212035200 +0100" channel="Iberalia TV">
+    <title>Pesca en el Golfo de Bengala</title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos desplazamos hasta Andamán, en el Golfo de Bengala, para vivir una experiencia única.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3230435" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212035200 +0100" stop="20261212042600 +0100" channel="Iberalia TV">
+    <title>Tras las huellas del gamo blanco - El fantasma de la dehesa</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) El fantasma de la dehesa.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4420774" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212042600 +0100" stop="20261212051500 +0100" channel="Iberalia TV">
+    <title>XXXIII Sky Trial Villa de Turleque</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) La localidad Toledana de Turleque es testigo de la XXXIII Sky Trial, una competición que reúne cada año a los mejores altaneros de España y que se ha convertido en un referente nacional e internacional para los apasionados de la cetrería.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3938272" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212051500 +0100" stop="20261212055000 +0100" channel="Iberalia TV">
+    <title>Black Bass en Rules</title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos trasladamos hasta el embalse de Rules en busca de Black Bass. En esta aventura, Manuel Romero y David Martín pondrán a prueba los señuelos que han fabricado este invierno, confiando en su ingenio para atraer a los depredadores.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3225230" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212055000 +0100" stop="20261212062600 +0100" channel="Iberalia TV">
+    <title>Entre perdices y jabalíes</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Como vimos en el primer episodio de esta temporada, los nervios se templaban con los primeros lances, aunque esta vez a las ya veloces patirrojas se ha añadido la siempre incierta caza nocturna a los jabalíes.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4019475" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212062600 +0100" stop="20261212065500 +0100" channel="Iberalia TV">
+    <title>Tallares ep.1 mostrando la finca antes de la tirada de media veda</title>
+    <sub-title>2025 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Abierta ya la Media Veda, nuestro Pro-Hunter Fran García intentará hacerse con unas buenas perchas. Entre tiradas de mañana y tarde, las palomas no serán fáciles de bajar, pero Fran hará todo lo posible para conseguirlo.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4114326" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212065500 +0100" stop="20261212072700 +0100" channel="Iberalia TV">
+    <title>Jigging en Valencia</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Acompaña a Vicente en una desafiante jornada de pesca a Jigging frente a Valencia. Descubre los secretos para engañar a meros y dentones en un entorno técnico donde la estrategia, la lectura del fondo y la pericia son claves para el éxito.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4453798" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212072700 +0100" stop="20261212080500 +0100" channel="Iberalia TV">
+    <title>El legado de una pasión - Frente a la mirada fiera de un león</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Frente a la mirada fiera de un león.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4420776" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212080500 +0100" stop="20261212083900 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fronteras especial T3 Mejores momentos</title>
+    <sub-title>2025 | TP | ★6.4/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Termina la tercera temporada de cazadores sin fronteras con sus mejores momentos en este especial T3.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4200455" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212083900 +0100" stop="20261212090800 +0100" channel="Iberalia TV">
+    <title>Original bass ep.3 "entre charcas y recuerdos"</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Original bass ep.3 "entre charcas y recuerdos" -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4345074" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212090800 +0100" stop="20261212094400 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fronteras - Últimos días en Lanka Safaris</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Últimos días en Lanka Safaris -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4422668" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212094400 +0100" stop="20261212102400 +0100" channel="Iberalia TV">
+    <title>Serafín Marín caza y toros</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Serafín Marín caza y toros.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4421558" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212102400 +0100" stop="20261212105300 +0100" channel="Iberalia TV">
+    <title>Atún rojo a spinning en las costas de Barcelona</title>
+    <sub-title>2024 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Junto a Rapabass, nos desplazamos hasta las costas de Barcelona en busca de las pajareras, donde practicaremos spinning y viviremos una jornada cargada de acción y de grandes capturas.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3271586" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212105300 +0100" stop="20261212113100 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fronteras de caza y de bromas en el Easter Cape</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Cazadores sin fronteras de caza y de bromas en el Easter Cape.</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4358128" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212113100 +0100" stop="20261212122200 +0100" channel="Iberalia TV">
+    <title>El laberinto indomable</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) El laberinto indomable -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4337447" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212122200 +0100" stop="20261212125600 +0100" channel="Iberalia TV">
+    <title>Jabalís a la espera en la traviesa</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) "Jabalíes a la espera en La Traviesa" es un documental que, como bien anticipa su título, nos sumerge en una jornada donde la estrategia y el conocimiento del terreno marcan la diferencia.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4288930" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212125600 +0100" stop="20261212133800 +0100" channel="Iberalia TV">
+    <title>Los fogones de la caza con Luís Moreno Maldonado</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este episodio de la serie Los Fogones de la Caza, Silvia Lodares y Luis Moreno Maldonado, escritor, gestor de fincas cinegéticas y apasionado por la gastronomía, prepararán unas increíbles perdices en escabeche.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4204174" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212133800 +0100" stop="20261212140600 +0100" channel="Iberalia TV">
+    <title>Montería Las Navas</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) "Montería Las Navas" pone el foco en el ambiente, en la camaradería entre cazadores y en el profundo vínculo con el entorno.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4260068" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212140600 +0100" stop="20261212144000 +0100" channel="Iberalia TV">
+    <title>Montería las navas y el bosque</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Montería las navas y el bosque.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4408399" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212144000 +0100" stop="20261212151500 +0100" channel="Iberalia TV">
+    <title>Introducción a la caza del árrui</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Con este documental, nos adentramos a la caza del arruí en España y su historia, desde su introducción. Un contenido protagonizado por Lorenzo Fernández, propietario de la empresa Iberian Grand Slam.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4467387" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261212151500 +0100" stop="20261212155200 +0100" channel="Iberalia TV">
+    <title>Instinto salvage: Sangre, peces y dos platos en el menú</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Sexto capítulo de la serie Instinto Salvaje, en esta nueva aventura los hermanos Lizcano de adentran en el valle de Alcudia en Ciudad Real para vivir una aventura de hambre y supervivencia tras la berrea.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4443136" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212155200 +0100" stop="20261212163100 +0100" channel="Iberalia TV">
+    <title>Desde el Atlas al Levante: el Arruí</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Manuel Mateos se desplaza hasta la Marina Alta en Alicante para un rececho extraordinario de arruí con el BRX1 de Beretta.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4260064" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212163100 +0100" stop="20261212170300 +0100" channel="Iberalia TV">
+    <title>Corzos en cedemonio: los primeros compases</title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Corzos en cedemonio: los primeros compases -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4342146" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212170300 +0100" stop="20261212174300 +0100" channel="Iberalia TV">
+    <title>Recechando en las alturas</title>
+    <sub-title>2021 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Junto a Fernando un apasionado de las cacerías de alta montaña, ponemos rumbo hasta Camprodón en la provincia de Girona, donde nuestro protagonista disfrutará de una verdadera aventura tras los sarrios.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP1910091" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212174300 +0100" stop="20261212182500 +0100" channel="Iberalia TV">
+    <title>La pasa del zorzal, historia de una migración</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este documental sentirás la emoción que nuestros tres protagonistas viven día a día durante la pasa de uno de los pájaros cinegéticos más astutos, el zorzal.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4309417" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212182500 +0100" stop="20261212190900 +0100" channel="Iberalia TV">
+    <title>Expedición Guadiana</title>
+    <sub-title>2024 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Hoy afrontamos, junto a Felix Valero, el segundo día de esta apasionante expedición por las aguas del Guadiana en busca de las imponentes carpas. Con cada lance, la emoción se mezcla con el desafío de capturar a estos cyprinidos.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4313779" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212190900 +0100" stop="20261212194700 +0100" channel="Iberalia TV">
+    <title>Human &amp; wildlife conflict Ep.2 Cuando la naturaleza se desborda (?) E2 · Human &amp; wildlife conflict Cuando la naturaleza se desborda</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En un ecosistema desbordado por la sequía, la sobrepoblación y la presión humana, comunidades enfrentan las consecuencias del conflicto entre hombres y animales.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4279494" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212194700 +0100" stop="20261212204200 +0100" channel="Iberalia TV">
+    <title>Setters: los guardianes del Báltico</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) El documental recorre los primeros pasos de esta aventura.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4454127" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212204200 +0100" stop="20261212211200 +0100" channel="Iberalia TV">
+    <title>Pesca en el Golfo de Bengala</title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos desplazamos hasta Andamán, en el Golfo de Bengala, para vivir una experiencia única.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3230435" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212211200 +0100" stop="20261212214700 +0100" channel="Iberalia TV">
+    <title>Tras las huellas del gamo blanco - El fantasma de la dehesa</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) El fantasma de la dehesa.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4420774" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212214700 +0100" stop="20261212223500 +0100" channel="Iberalia TV">
+    <title>XXXIII Sky Trial Villa de Turleque</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) La localidad Toledana de Turleque es testigo de la XXXIII Sky Trial, una competición que reúne cada año a los mejores altaneros de España y que se ha convertido en un referente nacional e internacional para los apasionados de la cetrería.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3938272" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212223500 +0100" stop="20261212231000 +0100" channel="Iberalia TV">
+    <title>Black Bass en Rules</title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos trasladamos hasta el embalse de Rules en busca de Black Bass. En esta aventura, Manuel Romero y David Martín pondrán a prueba los señuelos que han fabricado este invierno, confiando en su ingenio para atraer a los depredadores.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3225230" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212231000 +0100" stop="20261212234600 +0100" channel="Iberalia TV">
+    <title>Entre perdices y jabalíes</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Como vimos en el primer episodio de esta temporada, los nervios se templaban con los primeros lances, aunque esta vez a las ya veloces patirrojas se ha añadido la siempre incierta caza nocturna a los jabalíes.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4019475" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212234600 +0100" stop="20261213010300 +0100" channel="Iberalia TV">
+    <title>Tallares ep.1 mostrando la finca antes de la tirada de media veda</title>
+    <sub-title>2025 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Abierta ya la Media Veda, nuestro Pro-Hunter Fran García intentará hacerse con unas buenas perchas. Entre tiradas de mañana y tarde, las palomas no serán fáciles de bajar, pero Fran hará todo lo posible para conseguirlo.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4114326" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213010300 +0100" stop="20261213013500 +0100" channel="Iberalia TV">
+    <title>Colosos de Ruidera</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Acompañaremos en una sesión de carpfishing a Alex y David por estas preciosas lagunas que esconden unos peces de ensueño. En el mes de diciembre en pleno invierno, estos dos amigos, van a tentar a los grandes barbos.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4227550" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213013500 +0100" stop="20261213021800 +0100" channel="Iberalia TV">
+    <title>Los fogones de la caza con Elena Lucas</title>
+    <sub-title>2025 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En el programa disfrutaremos de la compañía de Elena Lucas, una chef que de niña soñaba con ser pintora y hoy asegura que sigue pintando pero con ingredientes.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4062251" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213021800 +0100" stop="20261213031100 +0100" channel="Iberalia TV">
+    <title>¿Te apuntas? Media veda en Madrid</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Una increíble tirada de paloma torcaz en Madrid.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4236615" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213031100 +0100" stop="20261213034000 +0100" channel="Iberalia TV">
+    <title>Bautismo de sal, surfcasting</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Documentales,Caza y pesca) Bautismo de Sal es un documental de pesca urbana que nos adentra en un escenario tan cercano como exigente: la costa, los puertos y los entornos marinos donde la ciudad se encuentra con el mar.
+· País: España</desc>
+    <category>Documentales, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4321480" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213034000 +0100" stop="20261213040800 +0100" channel="Iberalia TV">
+    <title>Sombras en la noche con thermtec ep2</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos vamos hasta las serranías de Cádiz en busca de los mejores aguardos. Noches de espera entre alcornoques y fincas ganaderas en busca del descaste. Un documental protagonizado por Thermtec.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4353813" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213040800 +0100" stop="20261213044300 +0100" channel="Iberalia TV">
+    <title>Días de caza menor: caza en mano</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Días de caza menor: caza en mano -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4293654" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213044300 +0100" stop="20261213051200 +0100" channel="Iberalia TV">
+    <title>Feeder en santa amalia</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Después de dos meses de borrascas continuadas, las aguas de los embalses y ríos están muy crecidas amenazando las poblaciones circundantes. Nos desplazamos hasta Santa Amalia, donde poder desempeñar la pesca a feeder.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4251443" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213051200 +0100" stop="20261213055200 +0100" channel="Iberalia TV">
+    <title>Tras la sombra del macho montés el desafío del Beceite</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este segundo capítulo de la segunda temporada acompañamos de nuevo a Alain junto a Lorenzo para dar con un bonito macho montés en Beceite.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4204176" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213055200 +0100" stop="20261213062700 +0100" channel="Iberalia TV">
+    <title>Tallares - Palomas en media veda</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Fran García y Mario Aparicio intentará hacerse con unas buenas perchas.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4425247" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213062700 +0100" stop="20261213065700 +0100" channel="Iberalia TV">
+    <title>Omán destroyer Ep. 5 Serviolas en superficie</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Último día de pesca en Oman, los protagonistas harán jigging del pesado.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4236611" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213065700 +0100" stop="20261213073200 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fonteras - Cuando la niebla amenaza, barrunta un gran día de caza</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Cuando la niebla amenaza, barrunta un gran día de caza.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4380167" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213073200 +0100" stop="20261213081100 +0100" channel="Iberalia TV">
+    <title>III Open de caza menor con Jocamancha</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En los paisajes abiertos y variados de Castilla-La Mancha, donde la tradición cinegética forma parte de la identidad del territorio, se celebra esta cita que reúne pasión, técnica y compañerismo.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4279496" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213081100 +0100" stop="20261213084600 +0100" channel="Iberalia TV">
+    <title>Barbos de canal a mosca</title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos encontramos en Valencia, en un canal de aguas cristalinas, donde acompañamos a David Calo en una jornada de pesca a mosca. Nuestro objetivo: dar con los esquivos barbos y las astutas asecas.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3428773" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213084600 +0100" stop="20261213091500 +0100" channel="Iberalia TV">
+    <title>Rondeños tocando el cielo</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Hispania Hunting, nos ofrece este espectacular documental cargado de sensibilidad y buen hacer en la caza. Su título lo dice todo y poco queda que añadir hablando de los machos Rondeños.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4416773" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213091500 +0100" stop="20261213095200 +0100" channel="Iberalia TV">
+    <title>A perdices con jocamancha</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) A perdices con jocamancha -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4398074" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213095200 +0100" stop="20261213102200 +0100" channel="Iberalia TV">
+    <title>Surfcasting en Vilanova de Milfontes</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Surfcasting en Vilanova de Milfontes -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4293576" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213102200 +0100" stop="20261213110300 +0100" channel="Iberalia TV">
+    <title>Sombras en la noche con thermtec T1 Ep1 Entre alcornocales</title>
+    <sub-title>2025 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Sombras en la noche con Thermtec EP 1 Entre alcornoques es el primer episodio de una miniserie de caza de jabalíes en el Parque de los Arcornocales de con los nuevos productos de Thermtec.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4195271" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213110300 +0100" stop="20261213113400 +0100" channel="Iberalia TV">
+    <title>La pasa del zorzal, historia de una migración</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este documental sentirás la emoción que nuestros tres protagonistas viven día a día durante la pasa de uno de los pájaros cinegéticos más astutos, el zorzal.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4309417" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213113400 +0100" stop="20261213120300 +0100" channel="Iberalia TV">
+    <title>La conservación del cazador</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Alberto Monje Luna profundiza en el papel del cazador.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4439457" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213120300 +0100" stop="20261213124500 +0100" channel="Iberalia TV">
+    <title>Guinea Visau - Cuando la tórtola canta, la niebla se levanta</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Si no has visto los anteriores capítulos, te aconsejamos verlos. Pues con esta magnífica entrega finalizamos esta miniserie, donde las emociones de la caza de migratorias son enormes. Hemos vivido una experiencia humana y cinegética única.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4392569" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213124500 +0100" stop="20261213131400 +0100" channel="Iberalia TV">
+    <title>Fiebre azul</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Fiebre azul -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4467633" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213131400 +0100" stop="20261213134600 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fronteras T4 - Ep.3 Sentimientos de caza muy africanos (?) E3 · Cazadores sin fronteras T4 - Sentimientos de caza muy africanos</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este tercer episodio de la cuarta temporada de "Cazadores Sin Fronteras", de forma inesperada decidimos volar hasta Lanka Safaris en Sudáfrica para seguir narrando las peripecias de estos cuatro magníficos y sus historias más humanas.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4343913" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213134600 +0100" stop="20261213142100 +0100" channel="Iberalia TV">
+    <title>Fly Fishing</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos encontramos en las Maldivas. Usando moscas de diferentes colores y pesos, comenzamos nuestra búsqueda grouper, bluefin trevally y snapper, especies comunes en estas aguas, pero que requieren habilidad y paciencia para poder pescarlas.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP3979268" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213142100 +0100" stop="20261213145500 +0100" channel="Iberalia TV">
+    <title>Human &amp; wildlife conflict Ep3 el valor de la vida salvaje</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En el centro de Extremadura, en un lago a rebosar de carpas, nuestro protagonista se dispone a pasar una jornada a carpfishing.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4303440" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213145500 +0100" stop="20261213152900 +0100" channel="Iberalia TV">
+    <title>Embarcados en dos tierras</title>
+    <sub-title>2023 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos desplazamos hasta Galicia para embarcarnos en una jornada de pesca al estilo más tradicional, donde el tiempo parece detenerse y cada lance es una conexión profunda con el mar y sus riquezas.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP2175404" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213152900 +0100" stop="20261213163900 +0100" channel="Iberalia TV">
+    <title>Montería en la ribera a jabalíes</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) La lluvia convirtió la montería en La Ribera en una jornada tan exigente como inolvidable. Entre barrancos embarrados, monte cerrado y un agua constante que apenas dio tregua durante el día, los jabalíes demostraron toda su dureza y astucia.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4313781" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213163900 +0100" stop="20261213171000 +0100" channel="Iberalia TV">
+    <title>Colosos de Ruidera</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Acompañaremos en una sesión de carpfishing a Alex y David por estas preciosas lagunas que esconden unos peces de ensueño. En el mes de diciembre en pleno invierno, estos dos amigos, van a tentar a los grandes barbos.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4227550" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213171000 +0100" stop="20261213175400 +0100" channel="Iberalia TV">
+    <title>Los fogones de la caza con Elena Lucas</title>
+    <sub-title>2025 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En el programa disfrutaremos de la compañía de Elena Lucas, una chef que de niña soñaba con ser pintora y hoy asegura que sigue pintando pero con ingredientes.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4062251" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213175400 +0100" stop="20261213184700 +0100" channel="Iberalia TV">
+    <title>¿Te apuntas? Media veda en Madrid</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Una increíble tirada de paloma torcaz en Madrid.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4236615" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213184700 +0100" stop="20261213191600 +0100" channel="Iberalia TV">
+    <title>Bautismo de sal, surfcasting</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Documentales,Caza y pesca) Bautismo de Sal es un documental de pesca urbana que nos adentra en un escenario tan cercano como exigente: la costa, los puertos y los entornos marinos donde la ciudad se encuentra con el mar.
+· País: España</desc>
+    <category>Documentales, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4321480" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213191600 +0100" stop="20261213194400 +0100" channel="Iberalia TV">
+    <title>Sombras en la noche con thermtec ep2</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Nos vamos hasta las serranías de Cádiz en busca de los mejores aguardos. Noches de espera entre alcornoques y fincas ganaderas en busca del descaste. Un documental protagonizado por Thermtec.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4353813" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213194400 +0100" stop="20261213210800 +0100" channel="Iberalia TV">
+    <title>Días de caza menor: caza en mano</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Días de caza menor: caza en mano -.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4293654" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213210800 +0100" stop="20261213213700 +0100" channel="Iberalia TV">
+    <title>Feeder en santa amalia</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Después de dos meses de borrascas continuadas, las aguas de los embalses y ríos están muy crecidas amenazando las poblaciones circundantes. Nos desplazamos hasta Santa Amalia, donde poder desempeñar la pesca a feeder.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4251443" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213213700 +0100" stop="20261213221700 +0100" channel="Iberalia TV">
+    <title>Tras la sombra del macho montés el desafío del Beceite</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En este segundo capítulo de la segunda temporada acompañamos de nuevo a Alain junto a Lorenzo para dar con un bonito macho montés en Beceite.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4204176" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213221700 +0100" stop="20261213225200 +0100" channel="Iberalia TV">
+    <title>Tallares - Palomas en media veda</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Fran García y Mario Aparicio intentará hacerse con unas buenas perchas.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4425247" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213225200 +0100" stop="20261213232200 +0100" channel="Iberalia TV">
+    <title>Omán destroyer Ep. 5 Serviolas en superficie</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Último día de pesca en Oman, los protagonistas harán jigging del pesado.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4236611" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213232200 +0100" stop="20261213235600 +0100" channel="Iberalia TV">
+    <title>Cazadores sin fonteras - Cuando la niebla amenaza, barrunta un gran día de caza</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) Cuando la niebla amenaza, barrunta un gran día de caza.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4380167" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213235600 +0100" stop="20261214004000 +0100" channel="Iberalia TV">
+    <title>III Open de caza menor con Jocamancha</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Caza y pesca) En los paisajes abiertos y variados de Castilla-La Mancha, donde la tradición cinegética forma parte de la identidad del territorio, se celebra esta cita que reúne pasión, técnica y compañerismo.
+· País: España</desc>
+    <category>Ocio y Aficiones, Caza y pesca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MIBERALP4279496" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -27450,7 +28767,7 @@
 	<programme start="20261211203000 +0100" stop="20261211223000 +0100" channel="LaLiga TV Hypermotion 2">
     <title>DIRECTO Jornada 18: UD Almería - Albacete BP T26/27 · LALIGA HYPERMOTION</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fútbol) La igualdad es la nota imperante en LaLiga HyperMotion, la Segunda División de fútbol español. Muchos son los aspirantes al ascenso, bien en busca de las dos plazas directas o por la vía del emocionante playoff con el que culmina la temporada.
+    <desc>(Deportes,Fútbol) El UD Almería abre la jornada con la obligación de reaccionar tras perder en Castalia (2-0) el duelo por el liderato, un tropiezo que cortó una racha de cuatro victorias. El Albacete BP aterriza con mejor dinámica de la que sugiere su posición.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4505357" />
@@ -28039,7 +29356,7 @@
 	</programme>
 	<programme start="20261213160000 +0100" stop="20261213161500 +0100" channel="LaLiga TV Hypermotion">
     <title>Eibar - Sporting T26/27 · Post LaLiga HyperMotion</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Post del partido SD Eibar vs Real Sporting de la Jornada 18 de LALIGA HYPERMOTION 2026/2027.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -28048,7 +29365,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213161500 +0100" stop="20261213183000 +0100" channel="LaLiga TV Hypermotion">
@@ -28231,7 +29548,7 @@
 	</programme>
 	<programme start="20261209210300 +0100" stop="20261209220000 +0100" channel="M+ Acción">
     <title>Cómo La jungla de cristal cambió Hollywood</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Documentales,Documental cine) “La jungla de cristal” revolucionó el cine de acción al redefinir al héroe del género. En una época en que estas películas estaban protagonizadas por actores musculados, el director decidió escoger a un actor que representara a un tipo normal.
 · País: Francia
 · Dirección: Nathalie Labarthe.</desc>
@@ -28241,7 +29558,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261209220000 +0100" stop="20261209234000 +0100" channel="M+ Acción">
@@ -34261,30 +35578,24 @@
 		</star-rating>
 	</programme>
 	<programme start="20261209140500 +0100" stop="20261209154500 +0100" channel="M+ Deportes 2">
-    <title>DIRECTO Round Robin: Kouame - Basile T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Next Gen ATP Finals T2026 · Round Robin: Kouame - Basile</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209154500 +0100" stop="20261209172500 +0100" channel="M+ Deportes 2">
-    <title>DIRECTO Round Robin: Sakamoto - Kumstat T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Next Gen ATP Finals T2026 · Round Robin: Sakamoto - Kumstat</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209172500 +0100" stop="20261209193500 +0100" channel="M+ Deportes 2">
     <title>M+ Deportes 2</title>
@@ -34353,7 +35664,7 @@
 	</programme>
 	<programme start="20261210140500 +0100" stop="20261210154000 +0100" channel="M+ Deportes 2">
     <title>DIRECTO Round Robin Evento 5 T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
@@ -34361,7 +35672,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210154000 +0100" stop="20261210171500 +0100" channel="M+ Deportes 2">
@@ -34444,7 +35755,7 @@
 	</programme>
 	<programme start="20261211140500 +0100" stop="20261211154000 +0100" channel="M+ Deportes 2">
     <title>DIRECTO Round Robin Evento 9 T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
@@ -34452,7 +35763,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>5.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211154000 +0100" stop="20261211171500 +0100" channel="M+ Deportes 2">
@@ -34659,7 +35970,7 @@
 	</programme>
 	<programme start="20261212155500 +0100" stop="20261212174000 +0100" channel="M+ Deportes 3">
     <title>Liga Iberdrola de Rugby T26/27 · Jornada 7: Turia - CR Sant Cugat</title>
-    <sub-title>2026 | TP | ★5.0/10</sub-title>
+    <sub-title>2026 | TP | ★4.0/10</sub-title>
     <desc>(Deportes,Rugby) La Liga Iberdrola es la máxima categoría del rugby femenino en España y reúne a los 8 mejores clubes de nuestro país, que se miden durante 14 jornadas de liga regular y unos playoffs.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4510546" />
@@ -34667,7 +35978,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.0/10</value>
+			<value>4.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212174000 +0100" stop="20261212182500 +0100" channel="M+ Deportes 3">
@@ -34685,7 +35996,7 @@
 	</programme>
 	<programme start="20261212182500 +0100" stop="20261212202500 +0100" channel="M+ Deportes 3">
     <title>DIRECTO Jornada 2: Leinster - Sale Sharks T26/27 · Investec Champions Cup</title>
-    <sub-title>2026 | TP | ★7.2/10</sub-title>
+    <sub-title>2026 | TP | ★7.6/10</sub-title>
     <desc>(Deportes,Rugby) Leinster, uno de los grandes favoritos al título, recibe en el Laya Arena a Sale Sharks por la 2ª jornada de la Investec Champions Cup.
 · País: Francia</desc>
     <category>Deportes, Rugby</category>
@@ -34694,7 +36005,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.2/10</value>
+			<value>7.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212202500 +0100" stop="20261213080000 +0100" channel="M+ Deportes 3">
@@ -34748,7 +36059,7 @@
 	</programme>
 	<programme start="20261213161000 +0100" stop="20261213180000 +0100" channel="M+ Deportes 3">
     <title>DIRECTO Jornada 2: Bordeaux-Begles - Stromers T26/27 · Investec Champions Cup</title>
-    <sub-title>2026 | TP | ★7.2/10</sub-title>
+    <sub-title>2026 | TP | ★7.6/10</sub-title>
     <desc>(Deportes,Rugby) Bordeaux-Bègles y Stormers, dos de los colosos del torneo, miden sus fuerzas en un partidazo en el Chaban-Delmas por la 2ª jornada de la Champions Cup.
 · País: Francia</desc>
     <category>Deportes, Rugby</category>
@@ -34757,7 +36068,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.2/10</value>
+			<value>7.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213180000 +0100" stop="20261214060000 +0100" channel="M+ Deportes 3">
@@ -34820,7 +36131,7 @@
 	</programme>
 	<programme start="20261213115500 +0100" stop="20261213134500 +0100" channel="M+ Deportes 4">
     <title>DIRECTO Jornada 7: Complutense Cisneros - Vulcanizados Álvarez El Salvador T26/27 · División de Honor de rugby</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Rugby) La División de Honor es la máxima categoría del rugby masculino en España y reúne a los 10 mejores clubes, que se miden durante dieciocho jornadas de temporada regular y unos playoffs, El VRAC Quesos Entrepinares de Valladolid es el vigente campeón.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523154" />
@@ -34828,7 +36139,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213134500 +0100" stop="20261214014500 +0100" channel="M+ Deportes 4">
@@ -34980,7 +36291,7 @@
 	</programme>
 	<programme start="20261209125300 +0100" stop="20261209145600 +0100" channel="M+ Deportes">
     <title>EuroCup T26/27 · Jornada 9: La Laguna Tenerife - London</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Competición europea de baloncesto que reúne a destacados equipos del continente en la lucha por el título de la EuroCup.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -34988,9 +36299,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209145600 +0100" stop="20261209152600 +0100" channel="M+ Deportes">
     <title>Vela Panorama T2026 · Motonáutica Mazarrón. Copa Del Rey</title>
@@ -34998,6 +36306,7 @@
     <desc>(Deportes,Programa deportes) Las mejores competiciones vinculadas a la vela y el mar.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2691811V4314743" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -35019,16 +36328,13 @@
 	</programme>
 	<programme start="20261209155900 +0100" stop="20261209174400 +0100" channel="M+ Deportes">
     <title>NHL T26/27 · Temporada Regular: Minnesota Wild - Edmonton Oilers</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Hockey hielo) La NHL (National Hockey League), regresa con su calendario oficial de 82 partidos, que disputan sus 32 equipos, empezando en octubre, finalizando en abril la temporada.</desc>
     <category>Deportes, Hockey hielo</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2724427V4402428" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209174400 +0100" stop="20261209184500 +0100" channel="M+ Deportes">
     <title>OXER Hípica T2026 · Madrid Horse Week. Gran Premio Copa del Mundo de Salto</title>
@@ -35168,16 +36474,13 @@
 	</programme>
 	<programme start="20261210042400 +0100" stop="20261210061000 +0100" channel="M+ Deportes">
     <title>NHL T26/27 · Temporada Regular: Minnesota Wild - Edmonton Oilers</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Hockey hielo) La NHL (National Hockey League), regresa con su calendario oficial de 82 partidos, que disputan sus 32 equipos, empezando en octubre, finalizando en abril la temporada.</desc>
     <category>Deportes, Hockey hielo</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2724427V4402428" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210061000 +0100" stop="20261210070500 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · Nitto Finals</title>
@@ -35233,17 +36536,14 @@
 		</star-rating>
 	</programme>
 	<programme start="20261210093000 +0100" stop="20261210111500 +0100" channel="M+ Deportes">
-    <title>Round Robin: Sakamoto - Kumstat T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Next Gen ATP Finals T2026 · Round Robin: Sakamoto - Kumstat</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210111500 +0100" stop="20261210130000 +0100" channel="M+ Deportes">
     <title>Round Robin: Landaluce - Schwaerzler T2026 · Next Gen ATP Finals</title>
@@ -35453,7 +36753,7 @@
 	</programme>
 	<programme start="20261211090000 +0100" stop="20261211104500 +0100" channel="M+ Deportes">
     <title>Round Robin Evento 5 T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
@@ -35461,7 +36761,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211104500 +0100" stop="20261211123000 +0100" channel="M+ Deportes">
@@ -36376,7 +37676,7 @@
 	</programme>
 	<programme start="20261210022500 +0100" stop="20261210032100 +0100" channel="M+ Documentales">
     <title>Cómo La jungla de cristal cambió Hollywood</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Documentales,Documental cine) “La jungla de cristal” revolucionó el cine de acción al redefinir al héroe del género. En una época en que estas películas estaban protagonizadas por actores musculados, el director decidió escoger a un actor que representara a un tipo normal.
 · País: Francia
 · Dirección: Nathalie Labarthe.</desc>
@@ -36386,7 +37686,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210032100 +0100" stop="20261210050400 +0100" channel="M+ Documentales">
@@ -39000,7 +40300,7 @@
 	</programme>
 	<programme start="20261209131800 +0100" stop="20261209151100 +0100" channel="M+ Estrenos">
     <title>Andy</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.0/10</sub-title>
     <desc>(Cine,Drama) Acompañamos a Andy, una niña de 12 años, en su peligrosa travesía de cruzar de México a EEUU, una ruta llena de violencia y redes criminales que sufren tantos menores que se enfrentan a esta odisea en la vida real.
 · País: España
 · Dirección: Román Parrado.
@@ -39012,7 +40312,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>8.2/10</value>
+			<value>8.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261209151100 +0100" stop="20261209172000 +0100" channel="M+ Estrenos">
@@ -44846,7 +46146,8 @@
 	<programme start="20261211203000 +0100" stop="20261211205400 +0100" channel="M+ LaLiga">
     <title>DIRECTO Elche CF - Sevilla FC T26/27 · La Casa del Fútbol Previa</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.</desc>
+    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4495671" />
 		<rating system="ES">
@@ -44870,7 +46171,8 @@
 	<programme start="20261211230000 +0100" stop="20261211233000 +0100" channel="M+ LaLiga">
     <title>Elche CF - Sevilla FC T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Postpartido Liga.</desc>
+    <desc>(Deportes,Programa deportes) Postpartido Liga.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502856" />
 		<rating system="ES">
@@ -45010,7 +46312,8 @@
 	<programme start="20261212133000 +0100" stop="20261212135400 +0100" channel="M+ LaLiga">
     <title>DIRECTO Levante UD - Deportivo Alavés T26/27 · La Casa del Fútbol Previa</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.</desc>
+    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4495671" />
 		<rating system="ES">
@@ -45019,7 +46322,7 @@
 	</programme>
 	<programme start="20261212135400 +0100" stop="20261212160000 +0100" channel="M+ LaLiga">
     <title>DIRECTO Jornada 16: Levante UD - Deportivo Alavés T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★4.0/10</sub-title>
+    <sub-title>2026 | TP | ★3.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -45028,13 +46331,14 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>3.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212160000 +0100" stop="20261212163000 +0100" channel="M+ LaLiga">
     <title>Levante UD - Deportivo Alavés T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Postpartido Liga.</desc>
+    <desc>(Deportes,Programa deportes) Postpartido Liga.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502856" />
 		<rating system="ES">
@@ -45058,7 +46362,8 @@
 	<programme start="20261212173000 +0100" stop="20261212182400 +0100" channel="M+ LaLiga">
     <title>DIRECTO Málaga CF - FC Barcelona T26/27 · La Casa del Fútbol Previa</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.</desc>
+    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4495671" />
 		<rating system="ES">
@@ -45066,8 +46371,8 @@
 		</rating>
 	</programme>
 	<programme start="20261212182400 +0100" stop="20261212203000 +0100" channel="M+ LaLiga">
-    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Málaga CF - FC Barcelona</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>DIRECTO Jornada 16: Málaga CF - FC Barcelona T26/27 · LALIGA EA SPORTS</title>
+    <sub-title>2026 | TP | ★2.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -45075,11 +46380,15 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>2.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261212203000 +0100" stop="20261212210000 +0100" channel="M+ LaLiga">
     <title>Málaga CF - FC Barcelona T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Postpartido Liga.</desc>
+    <desc>(Deportes,Programa deportes) Postpartido Liga.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502856" />
 		<rating system="ES">
@@ -46202,7 +47511,7 @@
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) La máxima competición del deporte europeo garantiza emoción y buen fútbol. 36 equipos se juegan el pase a la gloria durante una fase liga antes de llegar a las eliminatorias, en las que los partidos son a cara de perro. El PSG defiende título.</desc>
     <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500770" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4501075" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -47287,8 +48596,8 @@
 		</rating>
 	</programme>
 	<programme start="20261209135500 +0100" stop="20261209155500 +0100" channel="M+ Liga de Campeones">
-    <title>DIRECTO Jornada 6: Arsenal - Real Madrid T26/27 · UEFA Youth League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>UEFA Youth League T26/27 · Jornada 6: Arsenal - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Las futuras estrellas del fútbol continental protagonizan la Youth League. El torneo de la UEFA da la oportunidad a los juveniles de los clubes que participan en Champions de mostrar su talento más allá de sus países. El Barcelona se impuso en 2025.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -47296,13 +48605,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209155500 +0100" stop="20261209180000 +0100" channel="M+ Liga de Campeones">
-    <title>DIRECTO Jornada 6: PSV Eindhoven - Atlético de Madrid T26/27 · UEFA Youth League</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>UEFA Youth League T26/27 · Jornada 6: PSV Eindhoven - Atlético de Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Las futuras estrellas del fútbol continental protagonizan la Youth League. El torneo de la UEFA da la oportunidad a los juveniles de los clubes que participan en Champions de mostrar su talento más allá de sus países. El Barcelona se impuso en 2025.
 · País: Países Bajos</desc>
     <category>Deportes, Fútbol</category>
@@ -47310,9 +48616,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209180000 +0100" stop="20261209200000 +0100" channel="M+ Liga de Campeones">
     <title>UEFA Champions League T26/27 · Jornada 6: Barcelona - Manchester City</title>
@@ -47340,7 +48643,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261209205300 +0100" stop="20261209230000 +0100" channel="M+ Liga de Campeones">
-    <title>Jornada 6: Arsenal - Real Madrid T26/27 · UEFA Champions League</title>
+    <title>DIRECTO Jornada 6: Arsenal - Real Madrid T26/27 · UEFA Champions League</title>
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) La máxima competición del deporte europeo garantiza emoción y buen fútbol. 36 equipos se juegan el pase a la gloria durante una fase liga antes de llegar a las eliminatorias, en las que los partidos son a cara de perro. El PSG defiende título.
 · País: Reino Unido</desc>
@@ -47885,8 +49188,8 @@
 		</rating>
 	</programme>
 	<programme start="20261212083000 +0100" stop="20261212103000 +0100" channel="M+ Liga de Campeones">
-    <title>Jornada 6: Arsenal - Real Madrid T26/27 · UEFA Youth League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>UEFA Youth League T26/27 · Jornada 6: Arsenal - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Las futuras estrellas del fútbol continental protagonizan la Youth League. El torneo de la UEFA da la oportunidad a los juveniles de los clubes que participan en Champions de mostrar su talento más allá de sus países. El Barcelona se impuso en 2025.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -47894,9 +49197,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212103000 +0100" stop="20261212123000 +0100" channel="M+ Liga de Campeones">
     <title>Jornada 15: Al Kholood - Al Hilal T26/27 · Liga Saudí</title>
@@ -48065,8 +49365,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213063000 +0100" stop="20261213083000 +0100" channel="M+ Liga de Campeones">
-    <title>Jornada 6: PSV Eindhoven - Atlético de Madrid T26/27 · UEFA Youth League</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>UEFA Youth League T26/27 · Jornada 6: PSV Eindhoven - Atlético de Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Las futuras estrellas del fútbol continental protagonizan la Youth League. El torneo de la UEFA da la oportunidad a los juveniles de los clubes que participan en Champions de mostrar su talento más allá de sus países. El Barcelona se impuso en 2025.
 · País: Países Bajos</desc>
     <category>Deportes, Fútbol</category>
@@ -48074,9 +49374,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213083000 +0100" stop="20261213093000 +0100" channel="M+ Liga de Campeones">
     <title>Universo Valdano T9 · Diego Forlán</title>
@@ -48224,7 +49521,7 @@
 	</programme>
 	<programme start="20261209071000 +0100" stop="20261209081000 +0100" channel="M+ Originales">
     <title>El día después T26/27 E13</title>
-    <sub-title>2026 | TP | ★7.2/10</sub-title>
+    <sub-title>2026 | TP | ★7.6/10</sub-title>
     <desc>(Deportes,Programa deportes) 'El Día Después', uno de nuestros grandes clásicos, que una temporada más ofrece la visión más entretenida y original de la jornada liguera, y donde no va a faltar 'Lo que el ojo no ve'.
 · País: España
 · Presenta: Julio Maldonado, Carlos Martínez, Noemí de Miguel, Álvaro Benito, Mateu Lahoz.</desc>
@@ -48234,7 +49531,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.2/10</value>
+			<value>7.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261209081000 +0100" stop="20261209084500 +0100" channel="M+ Originales">
@@ -50837,7 +52134,7 @@
 	</programme>
 	<programme start="20261211083000 +0100" stop="20261211093500 +0100" channel="M+ Vamos 2">
     <title>El día después T26/27 E13</title>
-    <sub-title>2026 | TP | ★7.2/10</sub-title>
+    <sub-title>2026 | TP | ★7.6/10</sub-title>
     <desc>(Deportes,Programa deportes) 'El Día Después', uno de nuestros grandes clásicos, que una temporada más ofrece la visión más entretenida y original de la jornada liguera, y donde no va a faltar 'Lo que el ojo no ve'.
 · País: España
 · Presenta: Julio Maldonado, Carlos Martínez, Noemí de Miguel, Álvaro Benito, Mateu Lahoz.</desc>
@@ -50847,7 +52144,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.2/10</value>
+			<value>7.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211093500 +0100" stop="20261211112500 +0100" channel="M+ Vamos 2">
@@ -51224,7 +52521,7 @@
 	</programme>
 	<programme start="20261213115500 +0100" stop="20261213140000 +0100" channel="M+ Vamos 2">
     <title>DIRECTO Jornada 7: Complutense Cisneros - Vulcanizados Álvarez El Salvador T26/27 · División de Honor de rugby</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Rugby) La División de Honor es la máxima categoría del rugby masculino en España y reúne a los 10 mejores clubes, que se miden durante dieciocho jornadas de temporada regular y unos playoffs, El VRAC Quesos Entrepinares de Valladolid es el vigente campeón.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523154" />
@@ -51232,7 +52529,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213140000 +0100" stop="20261213151000 +0100" channel="M+ Vamos 2">
@@ -51822,7 +53119,7 @@
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4505702" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523940" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -51935,7 +53232,7 @@
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4505702" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523940" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -52030,8 +53327,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261209135500 +0100" stop="20261209154600 +0100" channel="M+ Vamos">
-    <title>DIRECTO Jornada 6: Arsenal - Real Madrid T26/27 · UEFA Youth League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>UEFA Youth League T26/27 · Jornada 6: Arsenal - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Las futuras estrellas del fútbol continental protagonizan la Youth League. El torneo de la UEFA da la oportunidad a los juveniles de los clubes que participan en Champions de mostrar su talento más allá de sus países. El Barcelona se impuso en 2025.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -52039,9 +53336,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261209154600 +0100" stop="20261209172400 +0100" channel="M+ Vamos">
     <title>Noche de Champions T26/27 · 08/12/2026</title>
@@ -52058,17 +53352,18 @@
 		</star-rating>
 	</programme>
 	<programme start="20261209172400 +0100" stop="20261209180000 +0100" channel="M+ Vamos">
-    <title>Informe Plus+. El mejor equipo de Zupo</title>
-    <sub-title>2025 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Zupo Equisoain se ha convertido en una de las figuras más relevantes en los banquillos del balonmano español. Consiguió todos los títulos posibles y también salvar a varios equipos del descenso. Después de 36 años como técnico, Zupo ha vuelto a Cuenca.
-· País: España</desc>
+    <title>Bakalá T26/27 E13</title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
+· País: España
+· Presenta: Raúl Pérez.</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4442964" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4414957" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>5.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261209180000 +0100" stop="20261209183600 +0100" channel="M+ Vamos">
@@ -52216,8 +53511,8 @@
 		</rating>
 	</programme>
 	<programme start="20261210045500 +0100" stop="20261210064400 +0100" channel="M+ Vamos">
-    <title>Jornada 6: Arsenal - Real Madrid T26/27 · UEFA Youth League</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>UEFA Youth League T26/27 · Jornada 6: Arsenal - Real Madrid</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Las futuras estrellas del fútbol continental protagonizan la Youth League. El torneo de la UEFA da la oportunidad a los juveniles de los clubes que participan en Champions de mostrar su talento más allá de sus países. El Barcelona se impuso en 2025.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -52225,9 +53520,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210064400 +0100" stop="20261210083500 +0100" channel="M+ Vamos">
     <title>Liga Argentina. Torneo Clausura T2026 · Semifinales: Rosario Central - Boca Juniors</title>
@@ -52328,7 +53620,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261210150000 +0100" stop="20261210170000 +0100" channel="M+ Vamos">
+	<programme start="20261210150000 +0100" stop="20261210173000 +0100" channel="M+ Vamos">
     <title>Cuartos de Final: Guerrero/Yanguas - Stupaczuk/Sanz T2026 · Premier Padel Finals. Barcelona</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
@@ -52341,7 +53633,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261210170000 +0100" stop="20261210175500 +0100" channel="M+ Vamos">
+	<programme start="20261210173000 +0100" stop="20261210182500 +0100" channel="M+ Vamos">
     <title>Una vida en diez fotos: Beckham</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Documentales,Sociedad) Una mirada más allá de la visión popular sobre la carrera de David Beckham para descubrir una historia más profunda: cómo el futbolista utilizó su imagen para transformarse en una marca global.
@@ -52357,7 +53649,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261210175500 +0100" stop="20261210201000 +0100" channel="M+ Vamos">
+	<programme start="20261210182500 +0100" stop="20261210201000 +0100" channel="M+ Vamos">
     <title>Soy Carl Lewis</title>
     <sub-title>2025 | ⑦ | ★6.6/10</sub-title>
     <desc>(Documentales,Biografía) El documental explora la vida del legendario nueve veces campeón olímpico. Revela su lucha por profesionalizar el atletismo y exigir un pago justo para los atletas, transformando un deporte ‘amateur’ en un negocio millonario.
@@ -52695,7 +53987,22 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212022000 +0100" stop="20261212041000 +0100" channel="M+ Vamos">
+	<programme start="20261212022000 +0100" stop="20261212023000 +0100" channel="M+ Vamos">
+    <title>Top Bakalá T26/27 E14</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
+· País: España
+· Presenta: Raúl Pérez.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4414957" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212023000 +0100" stop="20261212042000 +0100" channel="M+ Vamos">
     <title>Jornada 15: Al Kholood - Al Hilal T26/27 · Liga Saudí</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
@@ -52709,7 +54016,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212041000 +0100" stop="20261212055500 +0100" channel="M+ Vamos">
+	<programme start="20261212042000 +0100" stop="20261212061000 +0100" channel="M+ Vamos">
     <title>Jornada 16: París - Real Madrid T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
@@ -52723,7 +54030,7 @@
 			<value>5.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212055500 +0100" stop="20261212074500 +0100" channel="M+ Vamos">
+	<programme start="20261212061000 +0100" stop="20261212080000 +0100" channel="M+ Vamos">
     <title>Jornada 15: Al Ittihad - Al Ahli T26/27 · Liga Saudí</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) Quinto y cuarto respectivamente de la Saudí Pro League. El alemán Jens Wissing y el neerlandés Marino Pusic intentan relanzar a los suyos para recortar diferencias al líder Al Hilal. En Nesyri suma once goles con los locales y Toney ya está en veinte.
@@ -52737,18 +54044,19 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212074500 +0100" stop="20261212084500 +0100" channel="M+ Vamos">
-    <title>Informe Plus+. Gregarios. Ganar perdiendo</title>
-    <sub-title>2023 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Son la mayoría del pelotón, pero los focos nunca se fijan en ellos. Deportistas cuyo éxito consiste en la victoria de su líder.
-· País: España</desc>
+	<programme start="20261212080000 +0100" stop="20261212084500 +0100" channel="M+ Vamos">
+    <title>Informe Plus. Atypical Spanish</title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <desc>(Deportes,Programa deportes) El patinaje sobre hielo español vive una etapa de transformación, frescura y vanguardia. La británica Olivia Smart y el alemán Tim Dieck conforman una alianza tan singular como brillante que compite con orgullo y entusiasmo representando a España.
+· País: España
+· Productora: Movistar+.</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4335218" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504049" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212084500 +0100" stop="20261212091500 +0100" channel="M+ Vamos">
@@ -52852,7 +54160,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212182500 +0100" stop="20261212203500 +0100" channel="M+ Vamos">
+	<programme start="20261212182500 +0100" stop="20261212203000 +0100" channel="M+ Vamos">
     <title>DIRECTO Jornada 15: Al Nasser - Al Shabab T26/27 · Liga Saudí</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
@@ -52866,7 +54174,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212203500 +0100" stop="20261212220500 +0100" channel="M+ Vamos">
+	<programme start="20261212203000 +0100" stop="20261212215500 +0100" channel="M+ Vamos">
     <title>Yo soy Joe Frazier</title>
     <sub-title>2025 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Biografía) Joe Frazier fue campeón mundial de los pesos pesados entre 1970 y 1973. Este documental narra su ascenso, tanto dentro como fuera del ring, hasta alcanzar la cima del boxeo mundial.
@@ -52883,7 +54191,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212220500 +0100" stop="20261212230000 +0100" channel="M+ Vamos">
+	<programme start="20261212215500 +0100" stop="20261212225000 +0100" channel="M+ Vamos">
     <title>Chava. El ciclista del pueblo</title>
     <sub-title>2024 | ⑫ | ★6.4/10</sub-title>
     <desc>(Documentales,Biografía) El Chava llegó desde Ávila al corazón de todos los aficionados al ciclismo. Firmó diez años de logros, conquistó 28 victorias y llegó a convertirse en uno de los clásicos en la Vuelta llegando a subir al pódium en 1998.
@@ -52898,21 +54206,17 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212230000 +0100" stop="20261213005000 +0100" channel="M+ Vamos">
-    <title>Jornada 15: Manchester City - Chelsea T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
-· País: Reino Unido</desc>
+	<programme start="20261212225000 +0100" stop="20261213012500 +0100" channel="M+ Vamos">
+    <title>DIRECTO Trofeo de Campeones: Rosario Central - River Plate T2026 · Liga Argentina. Torneo Clausura</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol) El Torneo Clausura cierra la Primera División argentina. Se trata de una competición independiente del Apertura, con su propia clasificación, playoffs y campeón, aunque los puntos de ambas.</desc>
     <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500108" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4486732" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
-	<programme start="20261213005000 +0100" stop="20261213022000 +0100" channel="M+ Vamos">
+	<programme start="20261213012500 +0100" stop="20261213025500 +0100" channel="M+ Vamos">
     <title>12/12/2026 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
@@ -52926,7 +54230,21 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213022000 +0100" stop="20261213040500 +0100" channel="M+ Vamos">
+	<programme start="20261213025500 +0100" stop="20261213044500 +0100" channel="M+ Vamos">
+    <title>Jornada 15: Manchester City - Chelsea T26/27 · Premier League</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
+· País: Reino Unido</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500108" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213044500 +0100" stop="20261213063000 +0100" channel="M+ Vamos">
     <title>Jornada 15: Al Nasser - Al Shabab T26/27 · Liga Saudí</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
@@ -52940,20 +54258,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213040500 +0100" stop="20261213055000 +0100" channel="M+ Vamos">
-    <title>Semifinal Femenina Evento 2 T2026 · Premier Padel Finals. Barcelona</title>
-    <sub-title>TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
-    <category>Deportes, Pádel</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4521145" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261213055000 +0100" stop="20261213074000 +0100" channel="M+ Vamos">
+	<programme start="20261213063000 +0100" stop="20261213090000 +0100" channel="M+ Vamos">
     <title>Semifinal Evento 2 T2026 · Premier Padel Finals. Barcelona</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
@@ -52966,13 +54271,14 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213074000 +0100" stop="20261213093000 +0100" channel="M+ Vamos">
-    <title>Jornada 15: Manchester City - Chelsea T26/27 · Premier League</title>
+	<programme start="20261213090000 +0100" stop="20261213093000 +0100" channel="M+ Vamos">
+    <title>T26/27 E12 · Eurofighters</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
-· País: Reino Unido</desc>
-    <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500108" />
+    <desc>(Deportes,Programa deportes) Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
+· País: España
+· Presenta: Sara Giménez.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4503389" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -53060,7 +54366,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213180000 +0100" stop="20261213201500 +0100" channel="M+ Vamos">
+	<programme start="20261213180000 +0100" stop="20261213203000 +0100" channel="M+ Vamos">
     <title>Final Masculina T2026 · Premier Padel Finals. Barcelona</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
@@ -53073,7 +54379,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213201500 +0100" stop="20261213215000 +0100" channel="M+ Vamos">
+	<programme start="20261213203000 +0100" stop="20261213220500 +0100" channel="M+ Vamos">
     <title>El rey Puma</title>
     <sub-title>2024 | TP | ★7.0/10</sub-title>
     <desc>(Documentales,Deportes) Durante la década de 1970, Puma y Adidas se encontraban en una feroz competencia. Hans Henningsen, un visionario español, cambió la historia del marketing deportivo y llevó a Puma al éxito. Esta es la historia de un hombre que se convirtió en un mito.
@@ -53088,7 +54394,7 @@
 			<value>7.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213215000 +0100" stop="20261213225000 +0100" channel="M+ Vamos">
+	<programme start="20261213220500 +0100" stop="20261213230500 +0100" channel="M+ Vamos">
     <title>Merckx: el caníbal del ciclismo</title>
     <sub-title>2024 | ⑫ | ★6.4/10</sub-title>
     <desc>(Documentales,Biografía) De 1967 a 1975, en apenas una década, Eddy Merckx lo ganó todo. Esta película narra la grandeza y los reveses de una figura icónica del ciclismo mundial.
@@ -53103,15 +54409,21 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213225000 +0100" stop="20261214012000 +0100" channel="M+ Vamos">
-    <title>DIRECTO Trofeo de Campeones: Rosario Central - River Plate T2026 · Liga Argentina. Torneo Clausura</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol) El Torneo Clausura cierra la Primera División argentina. Se trata de una competición independiente del Apertura, con su propia clasificación, playoffs y campeón, aunque los puntos de ambas.</desc>
-    <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4486732" />
+	<programme start="20261213230500 +0100" stop="20261214005000 +0100" channel="M+ Vamos">
+    <title>Montezemolo: corazón rojo</title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <desc>(Documentales,Biografía) Luca Cordero di Montezemolo fue el hombre que Enzo Ferrari eligió como director de la Scudería en 1974 y que rescató a Ferrari hasta en dos ocasiones. Esta es su historia jamás contada.
+· País: Reino Unido
+· Dirección: Manish Pandey, Christopher M. Armstrong.
+· Productora: Religion of Sports.</desc>
+    <category>Documentales, Biografía</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4462750" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261209062300 +0100" stop="20261209071200 +0100" channel="Movistar Plus">
     <title>Agallas T1 E7 · A cualquier precio</title>
@@ -54575,7 +55887,7 @@
 	</programme>
 	<programme start="20261213154500 +0100" stop="20261213160800 +0100" channel="Movistar Plus">
     <title>DIRECTO RC Deportivo - Athletic Club T26/27 · La Casa del Fútbol Previa</title>
-    <sub-title>2026 | TP | ★4.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -54584,7 +55896,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>4.0/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213160800 +0100" stop="20261213182000 +0100" channel="Movistar Plus">
@@ -57874,12 +59186,12 @@
 		</rating>
 	</programme>
 	<programme start="20261211161500 +0100" stop="20261211190000 +0100" channel="Primera Federación">
-    <title>Primera Federación T26/27 · Jornada 15: Zaragoza - Águilas</title>
+    <title>Primera Federación T26/27 · Jornada 15: Mérida - Zamora</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523382" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523378" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -57898,7 +59210,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211211500 +0100" stop="20261211232000 +0100" channel="Primera Federación">
+	<programme start="20261211211500 +0100" stop="20261211233500 +0100" channel="Primera Federación">
     <title>DIRECTO Jornada 16: Sant Andreu - Alcorcón T26/27 · Primera Federación</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
@@ -57912,7 +59224,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211232000 +0100" stop="20261212011500 +0100" channel="Primera Federación">
+	<programme start="20261211233500 +0100" stop="20261212011500 +0100" channel="Primera Federación">
     <title>Jornada 16: Rayo Majadahonda - Huesca T26/27 · Primera Federación</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
@@ -61990,7 +63302,7 @@
 	</programme>
 	<programme start="20261211210000 +0100" stop="20261211215000 +0100" channel="SkyShowtime">
     <title>Tierra de mafiosos T2 E10 · The Queen Is Dead</title>
-    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.8/10</sub-title>
     <desc>(Series,Drama) Una serie de redadas coordinadas ponen en jaque al imperio de los Harrigan; Frankie asume un riesgo enorme.
 · País: Estados Unidos
 · Dirección: Anthony Byrne.
@@ -62001,7 +63313,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.6/10</value>
+			<value>7.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211215000 +0100" stop="20261211235000 +0100" channel="SkyShowtime">
@@ -62397,7 +63709,7 @@
 	</programme>
 	<programme start="20261212235500 +0100" stop="20261213004500 +0100" channel="SkyShowtime">
     <title>Tierra de mafiosos T2 E10 · The Queen Is Dead</title>
-    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.8/10</sub-title>
     <desc>(Series,Drama) Una serie de redadas coordinadas ponen en jaque al imperio de los Harrigan; Frankie asume un riesgo enorme.
 · País: Estados Unidos
 · Dirección: Anthony Byrne.
@@ -62408,7 +63720,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>7.6/10</value>
+			<value>7.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213004500 +0100" stop="20261213013500 +0100" channel="SkyShowtime">
@@ -63996,7 +65308,7 @@
 	<programme start="20261211220000 +0100" stop="20261211225000 +0100" channel="STAR Channel">
     <title>Boston Blue T2 E5 · Diamantes de sangre</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
-    <desc>(Series,Policíaca) La visita de Jamie Reagan a Boston da un giro inesperado cuando él y Danny se ven envueltos en un robo de diamantes relacionado con una violenta disputa familiar, lo que obliga a los hermanos a enfrentarse a sus propias tensiones latentes. Mientras tant.
+    <desc>(Series,Policíaca) La visita de Jamie Reagan a Boston da un giro inesperado cuando él y Danny se ven envueltos en un robo de diamantes relacionado con una violenta disputa familiar, lo que obliga a los hermanos a enfrentarse a sus propias tensiones latentes.
 · País: Estados Unidos
 · Reparto: Donnie Wahlberg, Sonequa Martin-Green, Marcus Scribner, Maggie Lawson, Mika Amonsen, Gloria Reuben.
 · Productora: Jerry Bruckheimer Television, The Brandons, CBS Studios.</desc>
@@ -64858,9 +66170,9 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261209090000 +0100" stop="20261209120000 +0100" channel="Telecinco">
+	<programme start="20261209090000 +0100" stop="20261209120100 +0100" channel="Telecinco">
     <title>El programa de Ana Rosa T23 E72</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★10.0/10</sub-title>
     <desc>(Información,Informativo) Magacín matutino presentado por Ana Rosa Quintana, con colaboración de Joaquín Prat. Consta de diferentes secciones donde contertulianos hablan sobre temas de política, sociedad, corazón, y actualidad.
 · País: España</desc>
     <category>Información, Informativo</category>
@@ -64868,8 +66180,11 @@
 		<rating system="ES">
 			<value>16</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261209120000 +0100" stop="20261209134500 +0100" channel="Telecinco">
+	<programme start="20261209120100 +0100" stop="20261209134500 +0100" channel="Telecinco">
     <title>El tiempo justo T3 E32</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Magacín presentado por Joaquín Prat que desarrolla cada noticia en tres fases.
@@ -64880,7 +66195,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261209134500 +0100" stop="20261209150000 +0100" channel="Telecinco">
+	<programme start="20261209134500 +0100" stop="20261209145600 +0100" channel="Telecinco">
     <title>Vamos a ver T6 E71</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Patricia Pardo presenta 'Vamos a ver', un magazine de actualidad que centra su atención en los grandes temas de interés social y en la última hora del mundo del corazón, con entrevistas, reportajes de investigación y conexiones en directo.
@@ -64891,7 +66206,7 @@
 			<value>16</value>
 		</rating>
 	</programme>
-	<programme start="20261209150000 +0100" stop="20261209153500 +0100" channel="Telecinco">
+	<programme start="20261209145600 +0100" stop="20261209153500 +0100" channel="Telecinco">
     <title>Informativos Telecinco</title>
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Información,Informativo) Edición de mediodía de Informativos Telecinco que ofrece los acontecimientos más relevantes acaecidos durante la mañana. Las principales noticias de ámbito nacional e internacional son recogidas por Isabel Jiménez y Ángeles Blanco.
@@ -65011,7 +66326,7 @@
 	</programme>
 	<programme start="20261209215000 +0100" stop="20261209230000 +0100" channel="Telecinco">
     <title>First dates T15 E192</title>
-    <sub-title>2026 | ⑫ | ★9.0/10</sub-title>
+    <sub-title>2026 | ⑫ | ★8.0/10</sub-title>
     <desc>(Entretenimiento,Telerrealidad) Espacio que organiza citas entre solteros en un restaurante único y especial.
 · País: España</desc>
     <category>Entretenimiento, Telerrealidad</category>
@@ -65020,12 +66335,12 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>9.0/10</value>
+			<value>8.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261209230000 +0100" stop="20261210003500 +0100" channel="Telecinco">
     <title>Marusía. Vientos de honor T1 E2</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★4.0/10</sub-title>
     <desc>(Series,Thriller) El nuevo curso en la Escuela Naval de Marín está marcado por la muerte de un alumno. La nueva comandante Teresa Ibarra debe investigar el caso junto al Teniente Coronel Carvajal, enfrentando sus propios traumas del pasado.
 · País: España</desc>
     <category>Series, Thriller</category>
@@ -65034,12 +66349,12 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>4.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210003500 +0100" stop="20261210020000 +0100" channel="Telecinco">
     <title>Honesty House T1 E2</title>
-    <sub-title>2026 | ⑯ | ★10.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Telerrealidad) Raquel Sánchez Silva conduce este nuevo espacio, en el que seis mujeres y seis hombres conviven en una paradisíaca villa en pleno Caribe colombiano para tratar de encontrar el amor usando una única herramienta: la honestidad.
 · País: España</desc>
     <category>Entretenimiento, Telerrealidad</category>
@@ -65048,7 +66363,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>10.0/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210020000 +0100" stop="20261210022500 +0100" channel="Telecinco">
