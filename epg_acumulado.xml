@@ -4586,6 +4586,7 @@
 · Dirección: Merce Wynne.
 · Reparto: Kaya Scodelario.</desc>
     <category>Cine, Programa de cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4284677" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -4619,6 +4620,7 @@
     <desc>(Cine,Programa de cine) Actores y directores dan su visión de la película que han hecho.
 · País: Estados Unidos</desc>
     <category>Cine, Programa de cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4284679" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -8646,7 +8648,7 @@
 	</programme>
 	<programme start="20261210140500 +0100" stop="20261210143500 +0100" channel="Caza y Pesca">
     <title>Única oportunidad T2 · Cantábrico</title>
-    <sub-title>2025 | ⑫ | ★5.8/10</sub-title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Caza y pesca) Antonio Adán sube las escarpadas montañas cántabras en busca del rebeco cantábrico la subespecie mas pequeña pero igual de difícil y apasionante que sus hermanos mayores.
 · País: España</desc>
     <category>Ocio y Aficiones, Caza y pesca</category>
@@ -8655,7 +8657,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210143500 +0100" stop="20261210150500 +0100" channel="Caza y Pesca">
@@ -9370,7 +9372,7 @@
 	</programme>
 	<programme start="20261211150000 +0100" stop="20261211153000 +0100" channel="Caza y Pesca">
     <title>Única oportunidad T2 · Cantábrico</title>
-    <sub-title>2025 | ⑫ | ★5.8/10</sub-title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Caza y pesca) Antonio Adán sube las escarpadas montañas cántabras en busca del rebeco cantábrico la subespecie mas pequeña pero igual de difícil y apasionante que sus hermanos mayores.
 · País: España</desc>
     <category>Ocio y Aficiones, Caza y pesca</category>
@@ -9379,7 +9381,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211153000 +0100" stop="20261211160000 +0100" channel="Caza y Pesca">
@@ -13900,7 +13902,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261210130000 +0100" stop="20261210154300 +0100" channel="DAZN 1">
-    <title>NFL T26/27 · Jornada 13: Seattle Seahawks - Dallas Cowboys</title>
+    <title>NFL T26/27 · Jornada 13: Dallas Cowboys @ Seattle Seahawks</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Fútbol americano) Vive el cierre de la decimotercera semana de la temporada regular de la NFL con el Monday Night Football que enfrentará a los Cowboys y los Seahawks.
 · País: Estados Unidos</desc>
@@ -14494,7 +14496,7 @@
 	</programme>
 	<programme start="20261211021100 +0100" stop="20261211054500 +0100" channel="DAZN 2">
     <title>DIRECTO Jornada 14: Minnesota Vikings @ New England Patriots T26/27 · NFL</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Fútbol americano) Los Patriots reciben a los Vikings en el Thursday Night Football que abre la decimocuarta semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol americano</category>
@@ -14503,7 +14505,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211054500 +0100" stop="20261211094500 +0100" channel="DAZN 2">
@@ -14813,7 +14815,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261213190000 +0100" stop="20261213223000 +0100" channel="DAZN 3">
-    <title>NFL T26/27 · Cincinnati Bengals - Kansas City Chiefs</title>
+    <title>NFL T26/27 · Kansas City Chiefs @ Cincinnati Bengals</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Sin clasificar,SIN CLASIFICAR) Los Bengals reciben a los Chiefs en la decimocuarta semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
@@ -14968,7 +14970,7 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261213190000 +0100" stop="20261213223000 +0100" channel="DAZN 4">
-    <title>NFL T26/27 · Jornada 14: Detroit Lions - Tennessee Titans</title>
+    <title>DIRECTO Jornada 14: Tennessee Titans @ Detroit Lions T26/27 · NFL</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol americano) La pasión, la estrategia, la fuerza y la inteligencia se combinan en el deporte que paraliza Estados Unidos.
 · País: Estados Unidos</desc>
@@ -15622,16 +15624,13 @@
 	</programme>
 	<programme start="20261210100900 +0100" stop="20261210122000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Países Bajos T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4489019" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210122000 +0100" stop="20261210141700 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Japón T2025 · Carrera</title>
@@ -16415,7 +16414,7 @@
 	</programme>
 	<programme start="20261214153000 +0100" stop="20261214155500 +0100" channel="DAZN F1">
     <title>Código F1 T2026 · Azerbaiyán</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Descubrimos todos los detalles del Campeonato Mundial de Fórmula 1, conocemos con profundidad a sus protagonistas y repasamos los mejores momentos de la competición.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2669890V4220723" />
@@ -16423,7 +16422,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.6/10</value>
+			<value>5.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261214155500 +0100" stop="20261214182000 +0100" channel="DAZN F1">
@@ -16461,6 +16460,7 @@
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
     <category>Deportes, Fórmula 1</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2729751V4220783" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -16606,7 +16606,7 @@
 	</programme>
 	<programme start="20261213203000 +0100" stop="20261213210000 +0100" channel="DAZN LaLiga 2">
     <title>Real Sociedad - Getafe T26/27 · DAZN Post</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Tras la disputa de los encuentros, es tiempo para el análisis. Este espacio desmenuza los partidos ofrecidos por DAZN con las mejores imágenes, intenta esclarecer las polémicas y da la palabra a los que han sido los protagonistas sobre el césped.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -16614,6 +16614,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261213210000 +0100" stop="20261213213000 +0100" channel="DAZN LaLiga 2">
     <title>Trending - Lo mejor de la semana T26/27 · 7 - 11 diciembre</title>
@@ -17351,7 +17354,7 @@
 	</programme>
 	<programme start="20261213133000 +0100" stop="20261213140000 +0100" channel="DAZN LaLiga">
     <title>DIRECTO Atlético de Madrid - Valencia T26/27 · DAZN Previa</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Toda la información previa a los partidos que va a emitir DAZN. Las noticias, las estadísticas, el análisis y los datos necesarios para disfrutar más de los encuentros.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -17360,7 +17363,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>2.0/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213140000 +0100" stop="20261213160000 +0100" channel="DAZN LaLiga">
@@ -17747,18 +17750,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-	</programme>
-	<programme start="20261210120000 +0100" stop="20261211000000 +0100" channel="DAZN MotoGP">
-    <title>DAZN MotoGP</title>
-    <desc>Programa por determinar...</desc>
-	</programme>
-	<programme start="20261211000000 +0100" stop="20261211120000 +0100" channel="DAZN MotoGP">
-    <title>DAZN MotoGP</title>
-    <desc>Programa por determinar...</desc>
-	</programme>
-	<programme start="20261211120000 +0100" stop="20261212000000 +0100" channel="DAZN MotoGP">
-    <title>DAZN MotoGP</title>
-    <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261212000000 +0100" stop="20261212120000 +0100" channel="DAZN MotoGP">
     <title>DAZN MotoGP</title>
@@ -20480,8 +20471,8 @@
 		</rating>
 	</programme>
 	<programme start="20261210121500 +0100" stop="20261210140000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Campo a través - Día 1 T26/27 · Copa del mundo de esquí acrobático - Val Thorens</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de esquí acrobático - Val Thorens T26/27 · Campo a través - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La temporada de campo a través en la Copa del mundo de esquí acrobático se inicia en Val Thorens. La francesa es la estación de esquí más alta de Europa. La prueba cuenta con dos días de finales con carreras cuerpo a cuerpo.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
@@ -20489,13 +20480,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210140000 +0100" stop="20261210180000 +0100" channel="Eurosport 1">
     <title>DIRECTO Día 2 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Snooker) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -20504,7 +20492,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210180000 +0100" stop="20261210190000 +0100" channel="Eurosport 1">
@@ -20536,7 +20524,7 @@
 	</programme>
 	<programme start="20261210200000 +0100" stop="20261211000000 +0100" channel="Eurosport 1">
     <title>Día 2 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Snooker) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -20545,7 +20533,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211000000 +0100" stop="20261211004500 +0100" channel="Eurosport 1">
@@ -20572,7 +20560,7 @@
 	</programme>
 	<programme start="20261211013000 +0100" stop="20261211033000 +0100" channel="Eurosport 1">
     <title>Día 2 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Snooker) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -20581,7 +20569,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211033000 +0100" stop="20261211050000 +0100" channel="Eurosport 1">
@@ -20597,7 +20585,7 @@
 	</programme>
 	<programme start="20261211050000 +0100" stop="20261211070000 +0100" channel="Eurosport 1">
     <title>Día 2 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Snooker) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -20606,7 +20594,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211070000 +0100" stop="20261211075000 +0100" channel="Eurosport 1">
@@ -20663,8 +20651,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261211104500 +0100" stop="20261211111500 +0100" channel="Eurosport 1">
-    <title>Campo a través - Día 1 T26/27 · Copa del mundo de esquí acrobático - Val Thorens</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de esquí acrobático - Val Thorens T26/27 · Campo a través - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La temporada de campo a través en la Copa del mundo de esquí acrobático se inicia en Val Thorens. La francesa es la estación de esquí más alta de Europa. La prueba cuenta con dos días de finales con carreras cuerpo a cuerpo.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
@@ -20672,9 +20660,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261211111500 +0100" stop="20261211130000 +0100" channel="Eurosport 1">
     <title>DIRECTO Campo a través - Día 2 T26/27 · Copa del mundo de esquí acrobático - Val Thorens</title>
@@ -20692,7 +20677,7 @@
 	</programme>
 	<programme start="20261211130000 +0100" stop="20261211140000 +0100" channel="Eurosport 1">
     <title>Día 2 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Snooker) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -20701,7 +20686,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211140000 +0100" stop="20261211180000 +0100" channel="Eurosport 1">
@@ -20980,7 +20965,7 @@
 	</programme>
 	<programme start="20261212184500 +0100" stop="20261212203000 +0100" channel="Eurosport 1">
     <title>DIRECTO Descenso - Día 2 T26/27 · Copa del mundo de esquí alpino F - Beaver Creek</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí alpino) La parada femenina en Beaver Creek se disputa en Colorado del 11 al 13 de diciembre.
 · País: Estados Unidos</desc>
     <category>Deportes, Esquí alpino</category>
@@ -20989,7 +20974,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212203000 +0100" stop="20261212220000 +0100" channel="Eurosport 1">
@@ -21077,7 +21062,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213033000 +0100" stop="20261213040000 +0100" channel="Eurosport 1">
-    <title>Programa corto F T2026 · Final del Grand Prix ISU</title>
+    <title>Final del Grand Prix ISU T2026 · Programa corto F</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Patinaje artístico) La Final del Grand Prix reúne a la flor y nata de este deporte en China.
 · País: China</desc>
@@ -21297,29 +21282,23 @@
 	</programme>
 	<programme start="20261213214500 +0100" stop="20261213223000 +0100" channel="Eurosport 1">
     <title>Final del Grand Prix ISU</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Patinaje artístico) La Final del Grand Prix reúne a la flor y nata de este deporte en China.</desc>
     <category>Deportes, Patinaje artístico</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4469221" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213223000 +0100" stop="20261213231500 +0100" channel="Eurosport 1">
     <title>Final del Grand Prix ISU</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Patinaje artístico) La Final del Grand Prix reúne a la flor y nata de este deporte en China.</desc>
     <category>Deportes, Patinaje artístico</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4469221" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213231500 +0100" stop="20261214000000 +0100" channel="Eurosport 1">
     <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
@@ -21494,7 +21473,7 @@
 	</programme>
 	<programme start="20261214140000 +0100" stop="20261214180000 +0100" channel="Eurosport 1">
     <title>DIRECTO Día 1 - 1ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -21502,6 +21481,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261214180000 +0100" stop="20261214190000 +0100" channel="Eurosport 1">
     <title>T100 World Tour F - Doha T2026 · Carrera</title>
@@ -21528,7 +21510,7 @@
 	</programme>
 	<programme start="20261214200000 +0100" stop="20261215000000 +0100" channel="Eurosport 1">
     <title>Día 1 - 1ª ronda T26/27 · Abierto de Escocia de snooker</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -21536,6 +21518,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>10.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261210070000 +0100" stop="20261210083000 +0100" channel="Eurosport 2">
     <title>Shoot Out de snooker T26/27 · Día 1 - 1ª ronda</title>
@@ -21571,8 +21556,8 @@
 		</rating>
 	</programme>
 	<programme start="20261210105000 +0100" stop="20261210115500 +0100" channel="Eurosport 2">
-    <title>DIRECTO Programa corto M T2026 · Final del Grand Prix ISU</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Final del Grand Prix ISU T2026 · Programa corto M</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Patinaje artístico) La Final del Grand Prix reúne a la flor y nata de este deporte en China.
 · País: China</desc>
     <category>Deportes, Patinaje artístico</category>
@@ -21580,12 +21565,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210115500 +0100" stop="20261210130000 +0100" channel="Eurosport 2">
-    <title>DIRECTO Programa corto F T2026 · Final del Grand Prix ISU</title>
+    <title>Final del Grand Prix ISU T2026 · Programa corto F</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Patinaje artístico) La Final del Grand Prix reúne a la flor y nata de este deporte en China.
 · País: China</desc>
@@ -21624,8 +21606,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261210155000 +0100" stop="20261210163000 +0100" channel="Eurosport 2">
-    <title>Programa corto M T2026 · Final del Grand Prix ISU</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Final del Grand Prix ISU T2026 · Programa corto M</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Patinaje artístico) La Final del Grand Prix reúne a la flor y nata de este deporte en China.
 · País: China</desc>
     <category>Deportes, Patinaje artístico</category>
@@ -21633,9 +21615,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210163000 +0100" stop="20261210173000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de saltos de esquí M - Wisla T26/27 · Trampolín largo - Día 2</title>
@@ -21688,8 +21667,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261210210000 +0100" stop="20261210213000 +0100" channel="Eurosport 2">
-    <title>Programa corto M T2026 · Final del Grand Prix ISU</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Final del Grand Prix ISU T2026 · Programa corto M</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Patinaje artístico) La Final del Grand Prix reúne a la flor y nata de este deporte en China.
 · País: China</desc>
     <category>Deportes, Patinaje artístico</category>
@@ -21697,12 +21676,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210213000 +0100" stop="20261210220000 +0100" channel="Eurosport 2">
-    <title>Programa corto F T2026 · Final del Grand Prix ISU</title>
+    <title>Final del Grand Prix ISU T2026 · Programa corto F</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Patinaje artístico) La Final del Grand Prix reúne a la flor y nata de este deporte en China.
 · País: China</desc>
@@ -21743,8 +21719,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261211003000 +0100" stop="20261211013000 +0100" channel="Eurosport 2">
-    <title>Campo a través - Día 1 T26/27 · Copa del mundo de esquí acrobático - Val Thorens</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de esquí acrobático - Val Thorens T26/27 · Campo a través - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La temporada de campo a través en la Copa del mundo de esquí acrobático se inicia en Val Thorens. La francesa es la estación de esquí más alta de Europa. La prueba cuenta con dos días de finales con carreras cuerpo a cuerpo.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
@@ -21752,9 +21728,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261211013000 +0100" stop="20261211023000 +0100" channel="Eurosport 2">
     <title>Esprín (7,5km) T26/27 · Copa del mundo de biatlón F - Le Grand Bornand</title>
@@ -21786,7 +21759,7 @@
 	</programme>
 	<programme start="20261211033000 +0100" stop="20261211050000 +0100" channel="Eurosport 2">
     <title>Día 2 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Snooker) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -21795,12 +21768,12 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211050000 +0100" stop="20261211060000 +0100" channel="Eurosport 2">
-    <title>Campo a través - Día 1 T26/27 · Copa del mundo de esquí acrobático - Val Thorens</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de esquí acrobático - Val Thorens T26/27 · Campo a través - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La temporada de campo a través en la Copa del mundo de esquí acrobático se inicia en Val Thorens. La francesa es la estación de esquí más alta de Europa. La prueba cuenta con dos días de finales con carreras cuerpo a cuerpo.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
@@ -21808,9 +21781,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261211060000 +0100" stop="20261211070000 +0100" channel="Eurosport 2">
     <title>Esprín (7,5km) T26/27 · Copa del mundo de biatlón F - Le Grand Bornand</title>
@@ -21828,7 +21798,7 @@
 	</programme>
 	<programme start="20261211070000 +0100" stop="20261211085000 +0100" channel="Eurosport 2">
     <title>Día 2 - 1ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Snooker) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -21837,7 +21807,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211085000 +0100" stop="20261211095000 +0100" channel="Eurosport 2">
@@ -29041,7 +29011,7 @@
 	</programme>
 	<programme start="20261213133000 +0100" stop="20261213140000 +0100" channel="LaLiga TV Hypermotion">
     <title>DIRECTO Eibar - Sporting T26/27 · Previa LaLiga HyperMotion</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Previa del partido SD Eibar vs Real Sporting de la Jornada 18 de LALIGA HYPERMOTION 2026/2027.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -29050,7 +29020,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213140000 +0100" stop="20261213160000 +0100" channel="LaLiga TV Hypermotion">
@@ -30551,7 +30521,7 @@
 	<programme start="20261210203100 +0100" stop="20261210204500 +0100" channel="M+ Baloncesto">
     <title>DIRECTO Jornada 16: París - Real Madrid T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -30633,7 +30603,7 @@
 	<programme start="20261211202500 +0100" stop="20261211204500 +0100" channel="M+ Baloncesto">
     <title>DIRECTO Jornada 16: Partizan - FC Barcelona T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -30734,7 +30704,7 @@
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4505702" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524044" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -30755,8 +30725,10 @@
 	<programme start="20261213175500 +0100" stop="20261213195500 +0100" channel="M+ Baloncesto">
     <title>LF Endesa T26/27 · Jornada 12: Kutxabank Araski - Valencia Basket</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.</desc>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
     <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524052" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -30811,7 +30783,7 @@
 	<programme start="20261210184600 +0100" stop="20261210190000 +0100" channel="M+ Baloncesto 2">
     <title>DIRECTO Jornada 16: Zalgiris - Baskonia T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -30864,7 +30836,7 @@
 	<programme start="20261211200100 +0100" stop="20261211201500 +0100" channel="M+ Baloncesto 2">
     <title>DIRECTO Jornada 16: Panathinaikos - Olympiacos T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -30927,12 +30899,17 @@
 	</programme>
 	<programme start="20261213122500 +0100" stop="20261213142500 +0100" channel="M+ Baloncesto 2">
     <title>LF Endesa T26/27 · Jornada 12: Cadi de la Seu - Casademont Zaragoza</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.</desc>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
     <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522924" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261213142500 +0100" stop="20261213195500 +0100" channel="M+ Baloncesto 2">
     <title>M+ Baloncesto 2</title>
@@ -30949,8 +30926,10 @@
 	<programme start="20261213195500 +0100" stop="20261213215500 +0100" channel="M+ Baloncesto 2">
     <title>LF Endesa T26/27 · Jornada 12: Innova TSN Leganés - Movistar Estudiantes</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.</desc>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
     <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524056" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31003,7 +30982,7 @@
 	<programme start="20261210183100 +0100" stop="20261210184500 +0100" channel="M+ Baloncesto 3">
     <title>DIRECTO Jornada 16: Fenerbahce - Efes T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -31124,8 +31103,10 @@
 	<programme start="20261213122500 +0100" stop="20261213142500 +0100" channel="M+ Baloncesto 3">
     <title>LF Endesa T26/27 · Jornada 12: Celta Femxa Zorka - Spar Girona</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.</desc>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
     <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524050" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31145,8 +31126,10 @@
 	<programme start="20261213195500 +0100" stop="20261213215500 +0100" channel="M+ Baloncesto 3">
     <title>LF Endesa T26/27 · Jornada 12: Baxi Ferrol - Durán Maquinaria Ensino</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.</desc>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
     <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524054" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31212,7 +31195,7 @@
 	<programme start="20261210201600 +0100" stop="20261210203000 +0100" channel="M+ Baloncesto 4">
     <title>DIRECTO Jornada 16: Milan - Bayern Munich T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -31278,7 +31261,7 @@
 	<programme start="20261211201600 +0100" stop="20261211203000 +0100" channel="M+ Baloncesto 4">
     <title>DIRECTO Jornada 16: Virtus - Maccabi Tel Aviv T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -31343,8 +31326,10 @@
 	<programme start="20261213115500 +0100" stop="20261213135500 +0100" channel="M+ Baloncesto 4">
     <title>LF Endesa T26/27 · Jornada 12: Inversus Gernika Bizkaia - Impulso 360 Estepona</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.</desc>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
     <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524046" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31412,7 +31397,7 @@
 	<programme start="20261210193100 +0100" stop="20261210194500 +0100" channel="M+ Baloncesto 5">
     <title>DIRECTO Jornada 16: Hapoel Tel Aviv - ASVEL T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -35523,7 +35508,7 @@
 	</programme>
 	<programme start="20261210140500 +0100" stop="20261210154000 +0100" channel="M+ Deportes 2">
     <title>DIRECTO Round Robin: Sakamoto - Basile T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
@@ -35531,7 +35516,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210154000 +0100" stop="20261210171500 +0100" channel="M+ Deportes 2">
@@ -35666,7 +35651,7 @@
 	</programme>
 	<programme start="20261211211000 +0100" stop="20261211224500 +0100" channel="M+ Deportes 2">
     <title>DIRECTO Round Robin Evento 12 T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
@@ -35674,7 +35659,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211224500 +0100" stop="20261212080000 +0100" channel="M+ Deportes 2">
@@ -36216,29 +36201,23 @@
 	</programme>
 	<programme start="20261210094700 +0100" stop="20261210104600 +0100" channel="M+ Deportes">
     <title>Next Gen ATP Finals T2026 · Round Robin: Sakamoto - Kumstat</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210104600 +0100" stop="20261210120300 +0100" channel="M+ Deportes">
     <title>Next Gen ATP Finals T2026 · Round Robin: Landaluce - Schwaerzler</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210120300 +0100" stop="20261210130000 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · ATP Season Review</title>
@@ -36462,7 +36441,7 @@
 	</programme>
 	<programme start="20261211090000 +0100" stop="20261211104500 +0100" channel="M+ Deportes">
     <title>Round Robin: Sakamoto - Basile T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
@@ -36470,12 +36449,12 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211104500 +0100" stop="20261211123000 +0100" channel="M+ Deportes">
     <title>Round Robin: Landaluce - Blanch T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
@@ -36483,7 +36462,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.4/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211123000 +0100" stop="20261211130000 +0100" channel="M+ Deportes">
@@ -36584,7 +36563,8 @@
 	<programme start="20261211200000 +0100" stop="20261211210000 +0100" channel="M+ Deportes">
     <title>OXER Hípica T2026 · Highlights Longines FEI Jumping World Cup A Coruña</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.</desc>
+    <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.
+· País: España</desc>
     <category>Deportes, Hípica</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4107606" />
 		<rating system="ES">
@@ -36805,7 +36785,7 @@
 	</programme>
 	<programme start="20261212173000 +0100" stop="20261212193000 +0100" channel="M+ Deportes">
     <title>Round Robin Evento 12 T2026 · Next Gen ATP Finals</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513944" />
@@ -36813,7 +36793,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212193000 +0100" stop="20261212200000 +0100" channel="M+ Deportes">
@@ -36910,7 +36890,8 @@
 	<programme start="20261213052000 +0100" stop="20261213062000 +0100" channel="M+ Deportes">
     <title>OXER Hípica T2026 · Highlights Longines FEI Jumping World Cup A Coruña</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.</desc>
+    <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.
+· País: España</desc>
     <category>Deportes, Hípica</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4107606" />
 		<rating system="ES">
@@ -37277,7 +37258,8 @@
 	<programme start="20261214172000 +0100" stop="20261214182000 +0100" channel="M+ Deportes">
     <title>OXER Hípica T2026 · Highlights Longines FEI Jumping World Cup A Coruña</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.</desc>
+    <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.
+· País: España</desc>
     <category>Deportes, Hípica</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4107606" />
 		<rating system="ES">
@@ -40279,7 +40261,7 @@
 	</programme>
 	<programme start="20261210210000 +0100" stop="20261210222800 +0100" channel="M+ Estrenos">
     <title>El último mono</title>
-    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑫ | ★6.6/10</sub-title>
     <desc>(Cine,Comedia) Comedia de guerra de sexos, en la que Alejandro, un gurú de la seducción que triunfa en Internet, asume el reto ante sus seguidores de conquistar en tres días a Mariela, comediante feminista y su máxima rival en las redes.
 · País: España
 · Dirección: Joaquín Mazón.
@@ -40292,7 +40274,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.6/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210222800 +0100" stop="20261210224200 +0100" channel="M+ Estrenos">
@@ -41488,30 +41470,24 @@
 		</rating>
 	</programme>
 	<programme start="20261210093000 +0100" stop="20261210113000 +0100" channel="M+ Golf">
-    <title>DIRECTO AfrAsia Bank Mauritius Open. Jornada 1. Parte 1 (VO) T26/27 · DP World Tour</title>
-    <sub-title>2026 | TP | ★7.4/10</sub-title>
+    <title>DP World Tour T26/27 · AfrAsia Bank Mauritius Open. Jornada 1. Parte 1 (VO)</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Último torneo del año en el DP World Tour. Defiende título Jayden Schaper. 10 españoles lucharán por la victoria en el precioso recorrido Mont Choisy Le Golf.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523621" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>7.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210113000 +0100" stop="20261210143000 +0100" channel="M+ Golf">
-    <title>DIRECTO AfrAsia Bank Mauritius Open. Jornada 1. Parte 2 T26/27 · DP World Tour</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>DP World Tour T26/27 · AfrAsia Bank Mauritius Open. Jornada 1. Parte 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Último torneo del año en el DP World Tour. Defiende título Jayden Schaper. 10 españoles lucharán por la victoria en el precioso recorrido Mont Choisy Le Golf.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523621" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210143000 +0100" stop="20261210150000 +0100" channel="M+ Golf">
     <title>Locos por el golf T2026 E41</title>
@@ -41590,17 +41566,14 @@
 		</star-rating>
 	</programme>
 	<programme start="20261210203000 +0100" stop="20261210233000 +0100" channel="M+ Golf">
-    <title>AfrAsia Bank Mauritius Open. Jornada 1. Parte 2 T26/27 · DP World Tour</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>DP World Tour T26/27 · AfrAsia Bank Mauritius Open. Jornada 1. Parte 2</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Último torneo del año en el DP World Tour. Defiende título Jayden Schaper. 10 españoles lucharán por la victoria en el precioso recorrido Mont Choisy Le Golf.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523621" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261210233000 +0100" stop="20261211002000 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 · Season in review</title>
@@ -41749,7 +41722,7 @@
 	<programme start="20261211220000 +0100" stop="20261211230500 +0100" channel="M+ Golf">
     <title>PGA Championship. Película Oficial 2026 T2026</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Golf) Segundo Major del año y segunda vez que Aronimink Golf Club, en Pennsylvania, es la sede del torneo. En esta 108ª edición, Jon Rahm, David Puig y el debutante Ángel Ayora, buscarán la primera victoria española en este Grande.</desc>
+    <desc>(Deportes,Golf) Segundo Major del año y segunda vez que Aronimink Golf Club, en Pennsylvania, es la sede del torneo. Repasamos lo que dio de si la 108ª edición que contó con Jon Rahm, David Puig y el debutante Ángel Ayora.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4474128" />
 		<rating system="ES">
@@ -44874,10 +44847,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212160000 +0100" stop="20261212160900 +0100" channel="M+ LaLiga 2">
-    <title>La Casa del Fútbol Previa T26/27 · Villarreal CF - Rayo Vallecano</title>
+    <title>DIRECTO Villarreal CF - Rayo Vallecano T26/27 · La Casa del Fútbol Previa</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.</desc>
+    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4495671" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -44897,10 +44872,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212181500 +0100" stop="20261212184500 +0100" channel="M+ LaLiga 2">
-    <title>La Casa del Fútbol Post T26/27 · Villarreal CF - Rayo Vallecano</title>
+    <title>Villarreal CF - Rayo Vallecano T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Postpartido Liga.</desc>
+    <desc>(Deportes,Programa deportes) Postpartido Liga.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502856" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -45026,10 +45003,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212160000 +0100" stop="20261212160900 +0100" channel="M+ LaLiga 2 HDR">
-    <title>La Casa del Fútbol Previa T26/27 · Villarreal CF - Rayo Vallecano</title>
+    <title>DIRECTO Villarreal CF - Rayo Vallecano T26/27 · La Casa del Fútbol Previa</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.</desc>
+    <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4495671" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -45049,10 +45028,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212181500 +0100" stop="20261212184500 +0100" channel="M+ LaLiga 2 HDR">
-    <title>La Casa del Fútbol Post T26/27 · Villarreal CF - Rayo Vallecano</title>
+    <title>Villarreal CF - Rayo Vallecano T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Postpartido Liga.</desc>
+    <desc>(Deportes,Programa deportes) Postpartido Liga.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502856" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -46327,11 +46308,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213181500 +0100" stop="20261213184500 +0100" channel="M+ LaLiga">
-    <title>La Casa del Fútbol Post T26/27 · RC Deportivo - Athletic Club</title>
+    <title>RC Deportivo - Athletic Club T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502856" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -46653,6 +46635,7 @@
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Deportes,Deporte) M+ LALIGA HDR.</desc>
     <category>Deportes, Deporte</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2343972V4093482" />
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
@@ -46662,6 +46645,7 @@
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Deportes,Deporte) M+ LALIGA HDR.</desc>
     <category>Deportes, Deporte</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2343972V4093482" />
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
@@ -46707,6 +46691,7 @@
     <sub-title>2025 | ★6.0/10</sub-title>
     <desc>(Deportes,Deporte) M+ LALIGA HDR.</desc>
     <category>Deportes, Deporte</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2343972V4093482" />
 		<star-rating system="ES">
 			<value>6.0/10</value>
 		</star-rating>
@@ -46880,11 +46865,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213181500 +0100" stop="20261213184500 +0100" channel="M+ LaLiga HDR">
-    <title>La Casa del Fútbol Post T26/27 · RC Deportivo - Athletic Club</title>
+    <title>RC Deportivo - Athletic Club T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502856" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -48557,7 +48543,7 @@
 	</programme>
 	<programme start="20261210183800 +0100" stop="20261210204500 +0100" channel="M+ Liga de Campeones">
     <title>DIRECTO Jornada 6: Olympique de Marsella - Celta T26/27 · UEFA Europa League</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Fútbol) Es la segunda competición de la UEFA, pero siempre cuenta con equipos de primer nivel. Tras una fase liga de ocho jornadas, solo los mejores disputarán las eliminatorias por el título. La final de esta edición se disputará en el Besiktas Stadium.
 · País: Francia</desc>
     <category>Deportes, Fútbol</category>
@@ -48566,7 +48552,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210204500 +0100" stop="20261210205300 +0100" channel="M+ Liga de Campeones">
@@ -48683,7 +48669,7 @@
 	</programme>
 	<programme start="20261211102000 +0100" stop="20261211121500 +0100" channel="M+ Liga de Campeones">
     <title>Jornada 6: Olympique de Marsella - Celta T26/27 · UEFA Europa League</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Fútbol) Es la segunda competición de la UEFA, pero siempre cuenta con equipos de primer nivel. Tras una fase liga de ocho jornadas, solo los mejores disputarán las eliminatorias por el título. La final de esta edición se disputará en el Besiktas Stadium.
 · País: Francia</desc>
     <category>Deportes, Fútbol</category>
@@ -48692,7 +48678,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211121500 +0100" stop="20261211141000 +0100" channel="M+ Liga de Campeones">
@@ -53178,7 +53164,7 @@
 	<programme start="20261210201000 +0100" stop="20261210203000 +0100" channel="M+ Vamos">
     <title>DIRECTO Jornada 16: Valencia Basket - Estrella Roja T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -54352,7 +54338,7 @@
 	</programme>
 	<programme start="20261210183800 +0100" stop="20261210204500 +0100" channel="Movistar Plus">
     <title>DIRECTO Jornada 6: Olympique de Marsella - Celta T26/27 · UEFA Europa League</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Fútbol) Es la segunda competición de la UEFA, pero siempre cuenta con equipos de primer nivel. Tras una fase liga de ocho jornadas, solo los mejores disputarán las eliminatorias por el título. La final de esta edición se disputará en el Besiktas Stadium.
 · País: Francia</desc>
     <category>Deportes, Fútbol</category>
@@ -54361,12 +54347,12 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210204500 +0100" stop="20261210212900 +0100" channel="Movistar Plus">
     <title>Matar a un oso T1 E1 · Neus y el oso</title>
-    <sub-title>2026 | ⑦ | ★6.6/10</sub-title>
+    <sub-title>2026 | ⑦ | ★7.2/10</sub-title>
     <desc>(Series,Thriller) Durante el confinamiento, la muerte del oso Cachou en el Valle de Arán reabre el conflicto entre ganaderos, ecologistas e instituciones. Una investigación, impulsada por Neus Amat, revela que el animal fue envenenado y apunta a un conocido vecino.
 · País: España
 · Reparto: Eduard Fernández, María Rodríguez Soto, Miki Esparbé, Pol López, Nora Navas, Àlex Monner.
@@ -54378,7 +54364,7 @@
 			<value>7</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261210212900 +0100" stop="20261210221400 +0100" channel="Movistar Plus">
@@ -54398,7 +54384,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261210221400 +0100" stop="20261210225700 +0100" channel="Movistar Plus">
+	<programme start="20261210221400 +0100" stop="20261210225600 +0100" channel="Movistar Plus">
     <title>Matar a un oso T1 E3 · Cachou y Lorenzo</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Thriller) En 2017, Cachou sobrevivió a un conflicto entre una osa y un cazador. Convertido después en un problema para los ganaderos, su muerte lleva a los Mossos a descubrir una cámara oculta cerca del lugar de los hechos y a apartar a Lorenzo de la investigación.
@@ -54415,7 +54401,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261210225700 +0100" stop="20261210233300 +0100" channel="Movistar Plus">
+	<programme start="20261210225600 +0100" stop="20261210233300 +0100" channel="Movistar Plus">
     <title>Matar a un oso T1 E4 · Roig y el oso</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Thriller) Las escuchas revelan una compleja red de intereses y sospechas en el Valle. Mientras los Mossos investigan a varios implicados, descubren que los vecinos ocultan información, dificultan la investigación y planean salir a cazar otro oso.
@@ -54449,7 +54435,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211001900 +0100" stop="20261211011300 +0100" channel="Movistar Plus">
+	<programme start="20261211001900 +0100" stop="20261211011200 +0100" channel="Movistar Plus">
     <title>Matar a un oso T1 E6 · Pascual y el oso</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Thriller) Rescatado de un barranco tras enfrentarse al oso, Farga decide dimitir. Pascual es detenido y presionado para delatarlo mientras la jueza los imputa a ambos. Lejos de cerrarse, el caso Cachou mantiene al valle dividido y bajo presión mediática.
@@ -54466,108 +54452,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211011300 +0100" stop="20261211025400 +0100" channel="Movistar Plus">
-    <title>Extremoduro Gira 2002</title>
-    <sub-title>2004 | ⑫ | ★6.6/10</sub-title>
-    <desc>(Música,Concierto) Después de editar el disco “Yo minoría absoluta” en 2002, Extremoduro emprendió una de las giras más importantes de su carrera, con casi 50 conciertos, donde presentaron las nuevas canciones junto a sus grandes clásicos.
-· País: España</desc>
-    <category>Música, Concierto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4450657" />
-		<rating system="ES">
-			<value>12</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.6/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261211025400 +0100" stop="20261211034100 +0100" channel="Movistar Plus">
-    <title>Ummo: Extranjeros y extraterrestres</title>
-    <sub-title>2022 | ⑫ | ★5.4/10</sub-title>
-    <desc>(Documentales,Documental) A mediados del s. XX, extraterrestres procedentes del planeta Ummo adoptaron apariencia humana y se integraron entre los terrícolas para extraer todo tipo de información. A cambio, enviaron cartas con valiosa información científica.
-· País: España
-· Dirección: Pousa&amp;Olivera.</desc>
-    <category>Documentales, Documental</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4052710" />
-		<rating system="ES">
-			<value>12</value>
-		</rating>
-		<star-rating system="ES">
-			<value>5.4/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261211034100 +0100" stop="20261211042800 +0100" channel="Movistar Plus">
-    <title>Ummo: Fake</title>
-    <sub-title>2022 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Documentales,Documental) La credibilidad de Ummo empieza a hacer aguas y la comunidad ufológica se divide en defensores y detractores. ¿Fue obra de una sola persona? ¿Los servicios secretos tuvieron algo que ver? ¿Cómo una historia tan descabellada se convierte en verdad? .
-· País: España
-· Dirección: Pousa&amp;Olivera.</desc>
-    <category>Documentales, Documental</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4052712" />
-		<rating system="ES">
-			<value>12</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261211042800 +0100" stop="20261211052200 +0100" channel="Movistar Plus">
-    <title>Ummo: Desmontando a Jordán Peña</title>
-    <sub-title>2022 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Documentales,Documental) De la ufología al espiritismo. En los 80 la sociedad ha cambiado y en lugar de al cielo se mira al mundo de los muertos. Sectas, nazis, hipnotismo, abusos. El caso Ummo llega a su final y en él confluyen los peores aspectos del ser humano.
-· País: España
-· Dirección: Pousa&amp;Olivera.</desc>
-    <category>Documentales, Documental</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4052714" />
-		<rating system="ES">
-			<value>12</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261211052200 +0100" stop="20261211061700 +0100" channel="Movistar Plus">
-    <title>Documentales</title>
-    <desc>Programa por determinar...</desc>
-	</programme>
-	<programme start="20261211061700 +0100" stop="20261211071200 +0100" channel="Movistar Plus">
-    <title>Documentales</title>
-    <desc>Programa por determinar...</desc>
-	</programme>
-	<programme start="20261211071200 +0100" stop="20261211090000 +0100" channel="Movistar Plus">
-    <title>Documentales</title>
-    <desc>Programa por determinar...</desc>
-	</programme>
-	<programme start="20261211090000 +0100" stop="20261211094900 +0100" channel="Movistar Plus">
-    <title>Ni una menos: Argentina</title>
-    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
-    <desc>(Documentales,Sociedad) En Argentina, el 14 de enero de 2021 se aprobó la ley de interrupción voluntaria del embarazo, impulsada por la marea verde: una ola de jóvenes que continuó e intensificó las luchas de las mujeres del siglo XX.
-· País: Chile
-· Dirección: Paula Rodríguez.</desc>
-    <category>Documentales, Sociedad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4453742" />
-		<rating system="ES">
-			<value>12</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261211094900 +0100" stop="20261211104200 +0100" channel="Movistar Plus">
-    <title>Ni una menos: Chile</title>
-    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
-    <desc>(Documentales,Sociedad) Los movimientos feministas desafían la sociedad patriarcal, transformando el panorama político e integrando la disidencia. Este episodio explora cómo estas comunidades están redefiniendo la lucha por la igualdad en Chile.
-· País: Chile
-· Dirección: Paula Rodríguez.</desc>
-    <category>Documentales, Sociedad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4453748" />
-		<rating system="ES">
-			<value>12</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261211104200 +0100" stop="20261211115500 +0100" channel="Movistar Plus">
+	<programme start="20261211011200 +0100" stop="20261211022500 +0100" channel="Movistar Plus">
     <title>¿Quién mató a Cachou?</title>
     <sub-title>2024 | ⑦ | ★6.4/10</sub-title>
     <desc>(Documentales,True crime) El envenenamiento del oso Cachou, hallado muerto en el Valle de Arán en 2020, está a punto de llegar a juicio con dos encausados. El documental desvela las investigaciones policiales y las intervenciones telefónicas que los han llevado al banquillo.
@@ -54583,7 +54468,156 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211115500 +0100" stop="20261211140400 +0100" channel="Movistar Plus">
+	<programme start="20261211022500 +0100" stop="20261211040600 +0100" channel="Movistar Plus">
+    <title>Extremoduro Gira 2002</title>
+    <sub-title>2004 | ⑫ | ★6.6/10</sub-title>
+    <desc>(Música,Concierto) Después de editar el disco “Yo minoría absoluta” en 2002, Extremoduro emprendió una de las giras más importantes de su carrera, con casi 50 conciertos, donde presentaron las nuevas canciones junto a sus grandes clásicos.
+· País: España</desc>
+    <category>Música, Concierto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4450657" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211040600 +0100" stop="20261211045200 +0100" channel="Movistar Plus">
+    <title>Ummo: Extranjeros y extraterrestres</title>
+    <sub-title>2022 | ⑫ | ★5.4/10</sub-title>
+    <desc>(Documentales,Documental) A mediados del s. XX, extraterrestres procedentes del planeta Ummo adoptaron apariencia humana y se integraron entre los terrícolas para extraer todo tipo de información. A cambio, enviaron cartas con valiosa información científica.
+· País: España
+· Dirección: Pousa&amp;Olivera.</desc>
+    <category>Documentales, Documental</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4052710" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211045200 +0100" stop="20261211053900 +0100" channel="Movistar Plus">
+    <title>Ummo: Fake</title>
+    <sub-title>2022 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Documentales,Documental) La credibilidad de Ummo empieza a hacer aguas y la comunidad ufológica se divide en defensores y detractores. ¿Fue obra de una sola persona? ¿Los servicios secretos tuvieron algo que ver? ¿Cómo una historia tan descabellada se convierte en verdad? .
+· País: España
+· Dirección: Pousa&amp;Olivera.</desc>
+    <category>Documentales, Documental</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4052712" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211053900 +0100" stop="20261211063200 +0100" channel="Movistar Plus">
+    <title>Ummo: Desmontando a Jordán Peña</title>
+    <sub-title>2022 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Documentales,Documental) De la ufología al espiritismo. En los 80 la sociedad ha cambiado y en lugar de al cielo se mira al mundo de los muertos. Sectas, nazis, hipnotismo, abusos. El caso Ummo llega a su final y en él confluyen los peores aspectos del ser humano.
+· País: España
+· Dirección: Pousa&amp;Olivera.</desc>
+    <category>Documentales, Documental</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4052714" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.2/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211063200 +0100" stop="20261211073000 +0100" channel="Movistar Plus">
+    <title>Rave Culture</title>
+    <sub-title>2025 | ⑫ | ★6.8/10</sub-title>
+    <desc>(Documentales,Música) El documental se adentra en el apogeo del movimiento rave británico que se produjo a principios de los años noventa, impulsado por el desempleo masivo, el auge de las anfetaminas y una nueva ola de músicos, productores y artistas.
+· País: España
+· Dirección: Eduardo Cubillo.</desc>
+    <category>Documentales, Música</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4460951" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.8/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211073000 +0100" stop="20261211074000 +0100" channel="Movistar Plus">
+    <title>El ser querido (Extras) T1 · Los formatos</title>
+    <sub-title>2026 | ⑫ | ★5.6/10</sub-title>
+    <desc>(Cine,Making of) Rodrigo Sorogoyen, junto con el director de fotografía, Álex de Pablo, el productor, Nacho Lavilla, y el montador, Alberto del Campo nos cuentan cómo se construyó el lenguaje visual de "El ser querido".
+· País: España</desc>
+    <category>Cine, Making of</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522593" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>5.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211074000 +0100" stop="20261211090500 +0100" channel="Movistar Plus">
+    <title>Sucia. ¿Por qué no hiciste nada?</title>
+    <sub-title>2026 | ⑫ | ★7.6/10</sub-title>
+    <desc>(Documentales,Sociedad) En 2015, la actriz, dramaturga y escritora Bàrbara Mestanza sufre una agresión sexual durante una sesión de masaje. Un complejo proceso personal y judicial, y una gran reflexión sobre la tendencia a cuestionar la conducta de las víctimas.
+· País: España
+· Dirección: Bárbara Mestanza, Marc Pujolar.</desc>
+    <category>Documentales, Sociedad</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522716" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>7.6/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211090500 +0100" stop="20261211095500 +0100" channel="Movistar Plus">
+    <title>Ni una menos: Argentina</title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Documentales,Sociedad) En Argentina, el 14 de enero de 2021 se aprobó la ley de interrupción voluntaria del embarazo, impulsada por la marea verde: una ola de jóvenes que continuó e intensificó las luchas de las mujeres del siglo XX.
+· País: Chile
+· Dirección: Paula Rodríguez.</desc>
+    <category>Documentales, Sociedad</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4453742" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211095500 +0100" stop="20261211104800 +0100" channel="Movistar Plus">
+    <title>Ni una menos: Chile</title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Documentales,Sociedad) Los movimientos feministas desafían la sociedad patriarcal, transformando el panorama político e integrando la disidencia. Este episodio explora cómo estas comunidades están redefiniendo la lucha por la igualdad en Chile.
+· País: Chile
+· Dirección: Paula Rodríguez.</desc>
+    <category>Documentales, Sociedad</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4453748" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211104800 +0100" stop="20261211120100 +0100" channel="Movistar Plus">
+    <title>¿Quién mató a Cachou?</title>
+    <sub-title>2024 | ⑦ | ★6.4/10</sub-title>
+    <desc>(Documentales,True crime) El envenenamiento del oso Cachou, hallado muerto en el Valle de Arán en 2020, está a punto de llegar a juicio con dos encausados. El documental desvela las investigaciones policiales y las intervenciones telefónicas que los han llevado al banquillo.
+· País: España
+· Dirección: David Fontseca, David Fontseca Romanos.
+· Guion: Josep Maria Flores Travessa.</desc>
+    <category>Documentales, True crime</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4251926" />
+		<rating system="ES">
+			<value>7</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.4/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261211120100 +0100" stop="20261211141100 +0100" channel="Movistar Plus">
     <title>Alguien voló sobre el nido del cuco</title>
     <sub-title>1975 | ⑱ | ★7.0/10</sub-title>
     <desc>(Cine,Drama) Randle McMurphy, un violador, ingresa en un hospital psiquiátrico. La inflexible disciplina del centro acentúa sus manías y tendencias, contagiando al resto y desencadenando una guerra entre pacientes y trabajadores.
@@ -54603,7 +54637,7 @@
 			<value>7.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211140400 +0100" stop="20261211154000 +0100" channel="Movistar Plus">
+	<programme start="20261211141100 +0100" stop="20261211154000 +0100" channel="Movistar Plus">
     <title>10/12/2026 T26/27 · Noche de Europa League</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Revive los partidos de la UEFA Europa League, los goles de la jornada y todo tipo de informaciones relacionadas con esta competición.
@@ -54637,11 +54671,17 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211171500 +0100" stop="20261211191500 +0100" channel="Movistar Plus">
-    <title>deportes</title>
-    <desc>Programa por determinar...</desc>
+	<programme start="20261211171500 +0100" stop="20261211191200 +0100" channel="Movistar Plus">
+    <title>Sorteo del Mundial Femenino Brasil 2027</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol) Sorteo del Mundial Femenino Brasil 2027 -.</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2224" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
 	</programme>
-	<programme start="20261211191500 +0100" stop="20261211194500 +0100" channel="Movistar Plus">
+	<programme start="20261211191200 +0100" stop="20261211194200 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Los castigos</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Los músicos Eva Amaral y Juan Aguirre visitan el plató de Ilustres para hablar de “Castigos” ¿Qué castigo legalizarían por un día y por qué motivo: destierro por spoilers, azotes por no usar auriculares en el metro…? ¿Tienen algo “por castigo”?
@@ -54658,7 +54698,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211194500 +0100" stop="20261211201500 +0100" channel="Movistar Plus">
+	<programme start="20261211194200 +0100" stop="20261211201100 +0100" channel="Movistar Plus">
     <title>Leo Talks T7 · Expediente Harlem</title>
     <sub-title>2026 | ⑫ | ★7.2/10</sub-title>
     <desc>(Entretenimiento,Humor) Leo se adentra en lo paranormal: fantasmas, criaturas misteriosas, el monstruo del Lago Ness y brujas con escoba. Entre supersticiones, fotos borrosas y disparates históricos, demuestra que la credulidad humana sigue más viva que los propios fantasmas.
@@ -54673,7 +54713,7 @@
 			<value>7.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261211201500 +0100" stop="20261211202500 +0100" channel="Movistar Plus">
+	<programme start="20261211201100 +0100" stop="20261211202500 +0100" channel="Movistar Plus">
     <title>Lo mejor de Bakalá T26/27 E14</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -54691,7 +54731,7 @@
 	<programme start="20261211202500 +0100" stop="20261211204500 +0100" channel="Movistar Plus">
     <title>DIRECTO Jornada 16: Partizan - FC Barcelona T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) os 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
+    <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4492883" />
 		<rating system="ES">
@@ -54717,7 +54757,7 @@
 	</programme>
 	<programme start="20261211224500 +0100" stop="20261211232800 +0100" channel="Movistar Plus">
     <title>Matar a un oso T1 E1 · Neus y el oso</title>
-    <sub-title>2026 | ⑦ | ★6.6/10</sub-title>
+    <sub-title>2026 | ⑦ | ★7.2/10</sub-title>
     <desc>(Series,Thriller) Durante el confinamiento, la muerte del oso Cachou en el Valle de Arán reabre el conflicto entre ganaderos, ecologistas e instituciones. Una investigación, impulsada por Neus Amat, revela que el animal fue envenenado y apunta a un conocido vecino.
 · País: España
 · Reparto: Eduard Fernández, María Rodríguez Soto, Miki Esparbé, Pol López, Nora Navas, Àlex Monner.
@@ -54729,7 +54769,7 @@
 			<value>7</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>7.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261211232800 +0100" stop="20261212001200 +0100" channel="Movistar Plus">
@@ -54749,7 +54789,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212001200 +0100" stop="20261212005500 +0100" channel="Movistar Plus">
+	<programme start="20261212001200 +0100" stop="20261212005400 +0100" channel="Movistar Plus">
     <title>Matar a un oso T1 E3 · Cachou y Lorenzo</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Thriller) En 2017, Cachou sobrevivió a un conflicto entre una osa y un cazador. Convertido después en un problema para los ganaderos, su muerte lleva a los Mossos a descubrir una cámara oculta cerca del lugar de los hechos y a apartar a Lorenzo de la investigación.
@@ -54766,7 +54806,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212005500 +0100" stop="20261212013100 +0100" channel="Movistar Plus">
+	<programme start="20261212005400 +0100" stop="20261212013000 +0100" channel="Movistar Plus">
     <title>Matar a un oso T1 E4 · Roig y el oso</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Thriller) Las escuchas revelan una compleja red de intereses y sospechas en el Valle. Mientras los Mossos investigan a varios implicados, descubren que los vecinos ocultan información, dificultan la investigación y planean salir a cazar otro oso.
@@ -54783,7 +54823,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212013100 +0100" stop="20261212021700 +0100" channel="Movistar Plus">
+	<programme start="20261212013000 +0100" stop="20261212021500 +0100" channel="Movistar Plus">
     <title>Matar a un oso T1 E5 · Farga y el oso</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Thriller) Farga desafía las restricciones de la COVID con una feria ganadera mientras crece la presión por Cachou. Tras un nuevo ataque, engaña a los agentes con una pista falsa y sale a cazar al oso, enfrentándose en solitario a un desenlace inesperado.
@@ -54800,7 +54840,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212021700 +0100" stop="20261212031200 +0100" channel="Movistar Plus">
+	<programme start="20261212021500 +0100" stop="20261212030800 +0100" channel="Movistar Plus">
     <title>Matar a un oso T1 E6 · Pascual y el oso</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Thriller) Rescatado de un barranco tras enfrentarse al oso, Farga decide dimitir. Pascual es detenido y presionado para delatarlo mientras la jueza los imputa a ambos. Lejos de cerrarse, el caso Cachou mantiene al valle dividido y bajo presión mediática.
@@ -54817,7 +54857,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212031200 +0100" stop="20261212034200 +0100" channel="Movistar Plus">
+	<programme start="20261212030800 +0100" stop="20261212033700 +0100" channel="Movistar Plus">
     <title>T26/27 E12 · Eurofighters</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
@@ -54832,7 +54872,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212034200 +0100" stop="20261212050700 +0100" channel="Movistar Plus">
+	<programme start="20261212033700 +0100" stop="20261212045900 +0100" channel="Movistar Plus">
     <title>MadS</title>
     <sub-title>2024 | ⑱ | ★5.8/10</sub-title>
     <desc>(Cine,Terror) Tras probar una nueva droga, Romain sale de fiesta. De camino, recoge a una mujer herida de un lado de la carretera, la cual, al subir al coche, es presa del pánico y se golpea la cabeza hasta morir. ¿Qué acaba de ocurrir?
@@ -54852,7 +54892,7 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212050700 +0100" stop="20261212055800 +0100" channel="Movistar Plus">
+	<programme start="20261212045900 +0100" stop="20261212055200 +0100" channel="Movistar Plus">
     <title>Viktor Orbán: populismo y corrupción</title>
     <sub-title>2024 | ⑫ | ★5.8/10</sub-title>
     <desc>(Documentales,Sociedad) Viktor Orbán es el primer ministro de Hungría desde 2010. Desde entonces sus entrevistas y apariciones son escasas y perfectamente medidas. Este documental analiza su figura sin censura y recorre sus políticas a lo largo de sus años de gobierno.
@@ -54867,7 +54907,21 @@
 			<value>5.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212055800 +0100" stop="20261212072500 +0100" channel="Movistar Plus">
+	<programme start="20261212055200 +0100" stop="20261212055900 +0100" channel="Movistar Plus">
+    <title>El ser querido (Extras) T1 · El guion</title>
+    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Cine,Making of) Isabel Peña y Rodrigo Sorogoyen nos cuentan todo el proceso de creación del guion de la película: desde las primeras ideas y el origen de la historia hasta la construcción de sus personajes y el desarrollo de la trama narrativa.
+· País: España</desc>
+    <category>Cine, Making of</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522601" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212055900 +0100" stop="20261212072600 +0100" channel="Movistar Plus">
     <title>Informe Robinson T13 · Michael Robinson. Good, Better, Best</title>
     <sub-title>2020 | TP | ★8.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Good, better, best, unas palabras escritas en una pizarra por una maestra de escuela, quedaron grabadas en la mente de un niño que quería aprenderlo todo, pero también ser futbolista del Liverpool: Michael Robinson.
@@ -54885,7 +54939,7 @@
 			<value>8.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212072500 +0100" stop="20261212075000 +0100" channel="Movistar Plus">
+	<programme start="20261212072600 +0100" stop="20261212074800 +0100" channel="Movistar Plus">
     <title>Informe Robinson T5 · El Cambados de Sito Miñanco</title>
     <sub-title>2017 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) En pleno apogeo del narco gallego, Sito Miñanco se convirtió en presidente del Club Xuventude Cambados. Una historia de fútbol y narcotráfico en la Galicia de los años ochenta, que ha dejado heridas que todavía hoy siguen abiertas.
@@ -54900,9 +54954,23 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212075000 +0100" stop="20261212084100 +0100" channel="Movistar Plus">
+	<programme start="20261212074800 +0100" stop="20261212075500 +0100" channel="Movistar Plus">
+    <title>El ser querido (Extras) T1 · La música</title>
+    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Cine,Making of) La presencia de las canciones y las piezas musicales que aparecen en la película cumplen una función en la narración muy específica. Rodrigo Sorogoyen y el compositor Oliver Arson hablan sobre ello.
+· País: España</desc>
+    <category>Cine, Making of</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522599" />
+		<rating system="ES">
+			<value>12</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261212075500 +0100" stop="20261212084600 +0100" channel="Movistar Plus">
     <title>La isla de los tigres E1</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Naturaleza) En una remota isla fluvial del oeste de Nepal, un sorprendente éxito de conservación ha multiplicado por seis la población local de tigres. Varios adultos y madres con cachorros comparten apenas cuatro kilómetros cuadrados, un comportamiento nunca visto.
 · País: Reino Unido
 · Producción: Matthew Wright.
@@ -54913,10 +54981,10 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212084100 +0100" stop="20261212093600 +0100" channel="Movistar Plus">
+	<programme start="20261212084600 +0100" stop="20261212094100 +0100" channel="Movistar Plus">
     <title>La isla de los tigres E2</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) A medida que más tigres y comunidades humanas se acercan a la isla, la tensión entre ambas especies aumenta. Los conflictos emergen y las estrategias para gestionarlos, y la incertidumbre sobre el futuro de este ecosistema se manifiestan.
@@ -54932,7 +55000,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212093600 +0100" stop="20261212111600 +0100" channel="Movistar Plus">
+	<programme start="20261212094100 +0100" stop="20261212111900 +0100" channel="Movistar Plus">
     <title>Las aventuras de Tintín: El secreto del unicornio</title>
     <sub-title>2011 | TP | ★7.2/10</sub-title>
     <desc>(Cine,Animación) Arrastrado por un misterio centenario, Tintín se encuentra en el punto de mira de Sakharine, un villano que cree que ha robado el tesoro del pirata Rackham el Rojo.
@@ -54951,7 +55019,7 @@
 			<value>7.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212111600 +0100" stop="20261212114600 +0100" channel="Movistar Plus">
+	<programme start="20261212111900 +0100" stop="20261212114900 +0100" channel="Movistar Plus">
     <title>T26/27 E12 · Eurofighters</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
@@ -54966,7 +55034,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212114600 +0100" stop="20261212124500 +0100" channel="Movistar Plus">
+	<programme start="20261212114900 +0100" stop="20261212124400 +0100" channel="Movistar Plus">
     <title>Universo Valdano T10 · Mikel Merino</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
@@ -54982,9 +55050,9 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212124500 +0100" stop="20261212133600 +0100" channel="Movistar Plus">
+	<programme start="20261212124400 +0100" stop="20261212133500 +0100" channel="Movistar Plus">
     <title>Palacios al descubierto: Italia: el palacio Ducal de Venecia</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Sociedad) En el Palazzo Ducale, antiguo centro de poder de la República de Venecia, Lucy descubre los secretos ocultos tras una de las construcciones más bellas de Europa.
 · País: Reino Unido</desc>
     <category>Documentales, Sociedad</category>
@@ -54992,10 +55060,13 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261212133600 +0100" stop="20261212143100 +0100" channel="Movistar Plus">
+	<programme start="20261212133500 +0100" stop="20261212143000 +0100" channel="Movistar Plus">
     <title>Palacios al descubierto: Francia: el palacio de Versalles</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Sociedad) Lucy se adentra en el majestuoso Palacio de Versalles para descubrir la vida privada de María Antonieta, una de las reinas más controvertidas de la historia.
 · País: Reino Unido</desc>
     <category>Documentales, Sociedad</category>
@@ -55003,8 +55074,11 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261212143100 +0100" stop="20261212150000 +0100" channel="Movistar Plus">
+	<programme start="20261212143000 +0100" stop="20261212150000 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Los castigos</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Los músicos Eva Amaral y Juan Aguirre visitan el plató de Ilustres para hablar de “Castigos” ¿Qué castigo legalizarían por un día y por qué motivo: destierro por spoilers, azotes por no usar auriculares en el metro…? ¿Tienen algo “por castigo”?
@@ -55061,18 +55135,14 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212180000 +0100" stop="20261212182000 +0100" channel="Movistar Plus">
-    <title>DeportePlus Sábado</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Programa deportes) De la mano de Iñaki Aguirregabiria, el programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
-· País: España</desc>
+    <title>DIRECTO 12/12/2026 Tramo 1 T26/27 · DeportePlus Sábado</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Programa deportes) De la mano de Iñaki Aguirregabiria, el programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4488156" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212182000 +0100" stop="20261212203000 +0100" channel="Movistar Plus">
     <title>DIRECTO Jornada 15: Manchester City - Chelsea T26/27 · Premier League</title>
@@ -55089,18 +55159,14 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212203000 +0100" stop="20261212204500 +0100" channel="Movistar Plus">
-    <title>DeportePlus Sábado</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Programa deportes) De la mano de Iñaki Aguirregabiria, el programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
-· País: España</desc>
+    <title>DIRECTO 12/12/2026 Tramo 2 T26/27 · DeportePlus Sábado</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Programa deportes) De la mano de Iñaki Aguirregabiria, el programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4488156" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212204500 +0100" stop="20261212224000 +0100" channel="Movistar Plus">
     <title>Jornada 15: Como - Bolonia T26/27 · Serie A Calcio</title>
@@ -55366,18 +55432,14 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213182000 +0100" stop="20261213190000 +0100" channel="Movistar Plus">
-    <title>DeportePlus Domingo</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
-    <desc>(Deportes,Programa deportes) Un lugar donde cabe todo el deporte que se juega en el planeta de la mano de Juanma Castaño. La emoción y la pasión con las mejores imágenes, las previas, los resúmenes, los testimonios y el análisis de nuestros expertos.
-· País: España</desc>
+    <title>DIRECTO 13/12/2026 Tramo 1 T26/27 · DeportePlus Domingo</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Programa deportes) Un lugar donde cabe todo el deporte que se juega en el planeta de la mano de Juanma Castaño. La emoción y la pasión con las mejores imágenes, las previas, los resúmenes, los testimonios y el análisis de nuestros expertos.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4488160" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.8/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213190000 +0100" stop="20261213210000 +0100" channel="Movistar Plus">
     <title>Jornada 12: San Pablo Burgos - Barcelona T26/27 · Liga Endesa</title>
@@ -55613,11 +55675,16 @@
 			<value>6.6/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261214132100 +0100" stop="20261214134100 +0100" channel="Movistar Plus">
-    <title>BRANDED</title>
-    <desc>Programa por determinar...</desc>
+	<programme start="20261214132100 +0100" stop="20261214134400 +0100" channel="Movistar Plus">
+    <title>Mind Sessions: Mind Sessions 1</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Documentales,Salud y medicina) Cuatro personalidades se adentran en sesiones reales de terapia con Luis Muiño para explorar sus emociones, afrontar sus preocupaciones y descubrir nuevas formas de entenderse. Un viaje íntimo que acerca la terapia psicológica al espectador.</desc>
+    <category>Documentales, Salud y medicina</category>
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
 	</programme>
-	<programme start="20261214134100 +0100" stop="20261214151100 +0100" channel="Movistar Plus">
+	<programme start="20261214134400 +0100" stop="20261214151400 +0100" channel="Movistar Plus">
     <title>13/12/2026 T26/27 · DeportePlus con Juanma Castaño</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un lugar donde cabe todo el deporte que se juega en el planeta. La emoción y la pasión al completo de la mano de Juanma Castaño.
@@ -55629,9 +55696,9 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261214151100 +0100" stop="20261214154500 +0100" channel="Movistar Plus">
+	<programme start="20261214151400 +0100" stop="20261214154500 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Los castigos</title>
-    <sub-title>2026 | ⑯ | ★5.6/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Los músicos Eva Amaral y Juan Aguirre visitan el plató de Ilustres para hablar de “Castigos” ¿Qué castigo legalizarían por un día y por qué motivo: destierro por spoilers, azotes por no usar auriculares en el metro…? ¿Tienen algo “por castigo”?
 · País: España
 · Presenta: Javier Coronas.
@@ -55643,7 +55710,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.6/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261214154500 +0100" stop="20261214181200 +0100" channel="Movistar Plus">
@@ -66564,7 +66631,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261210080000 +0100" stop="20261210090000 +0100" channel="Telecinco">
+	<programme start="20261210075900 +0100" stop="20261210090000 +0100" channel="Telecinco">
     <title>La mirada crítica T7 E73</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Información,Informativo) Espacio de tertulia y opinión, presentado por Ana Terradillos, que cuenta con personajes del ámbito político, económico, social y cultural para analizar los acontecimientos que marcan la actualidad nacional e internacional.
@@ -67074,7 +67141,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212034500 +0100" stop="20261212072000 +0100" channel="Telecinco">
+	<programme start="20261212034500 +0100" stop="20261212064500 +0100" channel="Telecinco">
     <title>Miramimúsica</title>
     <sub-title>2016 | TP | ★6.2/10</sub-title>
     <desc>(Música,Programa de música) Programa musical que se emite de madrugada.
@@ -67088,7 +67155,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212072000 +0100" stop="20261212073500 +0100" channel="Telecinco">
+	<programme start="20261212064500 +0100" stop="20261212080000 +0100" channel="Telecinco">
     <title>Enphorma</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Salud y bienestar) Programa especializado en temas actuales de alimentación, psicología y ejercicio.
@@ -67102,7 +67169,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212073500 +0100" stop="20261212081000 +0100" channel="Telecinco">
+	<programme start="20261212080000 +0100" stop="20261212083000 +0100" channel="Telecinco">
     <title>Love Shopping TV</title>
     <sub-title>2024 | TP | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Televenta) Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.
@@ -67116,14 +67183,14 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212081000 +0100" stop="20261212110000 +0100" channel="Telecinco">
-    <title>Got Talent España. Momentazos</title>
-    <sub-title>2024 | ⑦ | ★6.0/10</sub-title>
-    <desc>(Entretenimiento,Concurso) La adaptación española del formato internacional "Got Talent" busca promesas en distintas disciplinas artísticas como el canto, el baile, la magia o el humor. Este espacio ofrece una selección de los mejores momentos del programa.
+	<programme start="20261212083000 +0100" stop="20261212110000 +0100" channel="Telecinco">
+    <title>Got Talent España T11 E15</title>
+    <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
+    <desc>(Entretenimiento,Concurso) Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.
 · País: España
 · Presenta: Santi Millán.</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P3481843" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P4300162" />
 		<rating system="ES">
 			<value>7</value>
 		</rating>
@@ -67131,30 +67198,23 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212110000 +0100" stop="20261212121000 +0100" channel="Telecinco">
-    <title>Más Que Coches</title>
-    <sub-title>1995 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Espacio informativo dedicado al mundo del motor que se adentra en todos los ámbitos relacionados con los automóviles, como el deporte o los nuevos modelos de coches. Incluye entrevistas en profundidad sobre el sector del motor.
-· País: España
-· Dirección: Gonzalo Serrano.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P249911" />
+	<programme start="20261212110000 +0100" stop="20261212123000 +0100" channel="Telecinco">
+    <title>Más Que Coches T31 Ep. 50 T31 E50</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Entretenimiento,Magacín) Espacio informativo dedicado al mundo del motor que se adentra en todos los ámbitos relacionados con los automóviles, como el deporte o los nuevos modelos de coches. Incluye entrevistas en profundidad sobre el sector del motor.</desc>
+    <category>Entretenimiento, Magacín</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P4326890" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
-	<programme start="20261212121000 +0100" stop="20261212134000 +0100" channel="Telecinco">
-    <title>El precio justo (diario)</title>
+	<programme start="20261212123000 +0100" stop="20261212134500 +0100" channel="Telecinco">
+    <title>El precio justo (diario) T3 E47</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Concurso) Carlos Sobera premia a quien más se aproxime al valor de un artículo.
-· País: España
-· Presenta: Carlos Sobera.
-· Productora: FremantleMedia España.</desc>
+· País: España</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P2026520" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P4433687" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -67162,21 +67222,15 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212134000 +0100" stop="20261212150000 +0100" channel="Telecinco">
-    <title>El precio justo (diario)</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Entretenimiento,Concurso) Carlos Sobera premia a quien más se aproxime al valor de un artículo.
-· País: España
-· Presenta: Carlos Sobera.
-· Productora: FremantleMedia España.</desc>
+	<programme start="20261212134500 +0100" stop="20261212150000 +0100" channel="Telecinco">
+    <title>El precio justo (diario) T3 Ep. 61 T3 E61</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Entretenimiento,Concurso) Carlos Sobera premia a quien más se aproxime al valor de un artículo.</desc>
     <category>Entretenimiento, Concurso</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P2026520" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P4344818" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212150000 +0100" stop="20261212153000 +0100" channel="Telecinco">
     <title>Informativos Telecinco Fin de Semana</title>
@@ -67216,20 +67270,14 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212160000 +0100" stop="20261212210000 +0100" channel="Telecinco">
-    <title>Fiesta</title>
-    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
-    <desc>(Entretenimiento,Magacín) Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón y el entretenimiento.
-· País: España
-· Presenta: Àlex Blanquer, César Muñoz.
-· Productora: Unicorn Content.</desc>
-    <category>Entretenimiento, Magacín</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P4207089" />
+    <title>Fiesta T7 Ep. 41 T7 E41</title>
+    <sub-title>2026 | ⑯</sub-title>
+    <desc>(Entretenimiento,Variedades) Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.</desc>
+    <category>Entretenimiento, Variedades</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P4369375" />
 		<rating system="ES">
 			<value>16</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212210000 +0100" stop="20261212213000 +0100" channel="Telecinco">
     <title>Informativos Telecinco Fin de Semana</title>
@@ -67244,7 +67292,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212213000 +0100" stop="20261212214000 +0100" channel="Telecinco">
+	<programme start="20261212213000 +0100" stop="20261212214500 +0100" channel="Telecinco">
     <title>ElDesmarque Telecinco Fin de Semana Noche</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.
@@ -67256,7 +67304,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212214000 +0100" stop="20261212220000 +0100" channel="Telecinco">
+	<programme start="20261212214500 +0100" stop="20261212220000 +0100" channel="Telecinco">
     <title>El tiempo</title>
     <sub-title>2017 | ★6.0/10</sub-title>
     <desc>(Información,Meteorología) Espacio informativo que ofrece la previsión meteorológica.
@@ -67268,15 +67316,19 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212220000 +0100" stop="20261213003000 +0100" channel="Telecinco">
-    <title>Cine</title>
-    <desc>Programa por determinar...</desc>
+	<programme start="20261212220000 +0100" stop="20261213020000 +0100" channel="Telecinco">
+    <title>Vengadores: Endgame</title>
+    <sub-title>2019 | ⑦ | ★8.6/10</sub-title>
+    <desc>(Cine,Acción) Tres semanas después de que Thanos hiciera desaparecer a la mitad de la población mundial, Iron Man y Nebula permanecen a la deriva en su nave. A punto de perecer en el espacio, una desconocida superheroína acude en su rescate.</desc>
+    <category>Cine, Acción</category>
+		<rating system="ES">
+			<value>7</value>
+		</rating>
+		<star-rating system="ES">
+			<value>8.6/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261213003000 +0100" stop="20261213023000 +0100" channel="Telecinco">
-    <title>Cine</title>
-    <desc>Programa por determinar...</desc>
-	</programme>
-	<programme start="20261213023000 +0100" stop="20261213025500 +0100" channel="Telecinco">
+	<programme start="20261213020000 +0100" stop="20261213022500 +0100" channel="Telecinco">
     <title>Gran Madrid Show</title>
     <sub-title>2025 | ⑱ | ★6.2/10</sub-title>
     <desc>(Entretenimiento) Programa nocturno para que los espectadores puedan conectarse al Casino Gran Madrid desde casa.
@@ -67290,7 +67342,7 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213025500 +0100" stop="20261213031500 +0100" channel="Telecinco">
+	<programme start="20261213022500 +0100" stop="20261213024500 +0100" channel="Telecinco">
     <title>El rey del mando</title>
     <sub-title>2025 | ⑯ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Zapping) Programa de zapping.
@@ -67299,6 +67351,20 @@
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MT5P3970442" />
 		<rating system="ES">
 			<value>16</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213024500 +0100" stop="20261213031500 +0100" channel="Telecinco">
+    <title>Love Shopping TV</title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <desc>(Ocio y Aficiones,Televenta) Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.
+· País: España</desc>
+    <category>Ocio y Aficiones, Televenta</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MBEMADP3341503" />
+		<rating system="ES">
+			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
 			<value>6.0/10</value>
@@ -67318,21 +67384,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213034500 +0100" stop="20261213041500 +0100" channel="Telecinco">
-    <title>Love Shopping TV</title>
-    <sub-title>2024 | TP | ★6.0/10</sub-title>
-    <desc>(Ocio y Aficiones,Televenta) Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.
-· País: España</desc>
-    <category>Ocio y Aficiones, Televenta</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MBEMADP3341503" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261213041500 +0100" stop="20261213074500 +0100" channel="Telecinco">
+	<programme start="20261213034500 +0100" stop="20261213074500 +0100" channel="Telecinco">
     <title>Miramimúsica</title>
     <sub-title>2016 | TP | ★6.2/10</sub-title>
     <desc>(Música,Programa de música) Programa musical que se emite de madrugada.
