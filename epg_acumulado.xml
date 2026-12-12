@@ -6214,7 +6214,7 @@
 	</programme>
 	<programme start="20261213181200 +0100" stop="20261213195900 +0100" channel="Canal FlixOlé 1">
     <title>A golpes</title>
-    <sub-title>2005 | ⑱ | ★6.2/10</sub-title>
+    <sub-title>2005 | ⑱ | ★6.0/10</sub-title>
     <desc>(Cine,Drama) Cinco chicas de un barrio madrileño, sin esperanza en el futuro, deciden dedicarse a los alunizajes enfrentándose a las bandas del negocio.
 · País: España
 · Dirección: Juan Vicente Córdoba.
@@ -6229,7 +6229,7 @@
 			<value>18</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213195900 +0100" stop="20261213214600 +0100" channel="Canal FlixOlé 1">
@@ -14164,8 +14164,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212155000 +0100" stop="20261212175500 +0100" channel="DAZN 1">
-    <title>DIRECTO Jornada 15: Liverpool - Leeds T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Premier League T26/27 · Jornada 15: Liverpool - Leeds</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -14173,9 +14173,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212175500 +0100" stop="20261212182000 +0100" channel="DAZN 1">
     <title>Premier Corner by Guiness 0,0: Pedrito T2026 · Pedro Rodríguez, la grandeza no entiende de escenarios</title>
@@ -15136,8 +15133,8 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261212162000 +0100" stop="20261212182400 +0100" channel="DAZN 2">
-    <title>DIRECTO Jornada 14: Valencia - Barcelona T26/27 · Liga F</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Liga F T26/27 · Jornada 14: Valencia - Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga F es la máxima categoría femenina de este deporte.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -15145,9 +15142,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212182400 +0100" stop="20261212183200 +0100" channel="DAZN 2">
     <title>DIRECTO George Liddard vs. Michel Soro T2026 · Boxeo: velada</title>
@@ -15360,8 +15354,8 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261212155000 +0100" stop="20261212175300 +0100" channel="DAZN 3">
-    <title>DIRECTO Jornada 15: Fulham - Brentford T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Premier League T26/27 · Jornada 15: Fulham - Brentford</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -15369,9 +15363,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212175300 +0100" stop="20261212215300 +0100" channel="DAZN 3">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -15519,8 +15510,8 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261212155000 +0100" stop="20261212180800 +0100" channel="DAZN 4">
-    <title>DIRECTO Jornada 15: Ipswich Town - Newcastle United T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Premier League T26/27 · Jornada 15: Ipswich Town - Newcastle United</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -15528,9 +15519,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212180800 +0100" stop="20261212220800 +0100" channel="DAZN 4">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -16195,20 +16183,17 @@
 	</programme>
 	<programme start="20261212130000 +0100" stop="20261212151000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Países Bajos T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4392497" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212151000 +0100" stop="20261212171500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Barcelona. Catalunya T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.
 · País: España</desc>
     <category>Deportes, Motor</category>
@@ -16216,9 +16201,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212171500 +0100" stop="20261212193000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Singapur: Carrera</title>
@@ -21337,7 +21319,7 @@
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471171" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471171" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21346,12 +21328,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212130000 +0100" stop="20261212140000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Val d'Isere</title>
+    <title>Copa del mundo de esquí alpino M - Val d'Isere T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí alpino) Las pruebas de Val d'Isère se disputan en la pista olímpica 'Face de Bellevarde'.
 · País: Francia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471177" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471177" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21360,8 +21342,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212140000 +0100" stop="20261212180000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Día 4 - 3ª ronda T26/27 · Shoot Out de snooker</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Shoot Out de snooker T26/27 · Día 4 - 3ª ronda</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El Blackpool Tower Circus acoge el Shoot Out de snooker del 9 al 12 de diciembre. Este torneo cuenta con un formato mucho más ágil, con partidos a un solo 'frame' y reloj de tiro de 15 segundos. Alfie Burden defiende el título.
 · País: Reino Unido</desc>
     <category>Deportes, Snooker</category>
@@ -21369,9 +21351,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212180000 +0100" stop="20261212184500 +0100" channel="Eurosport 1">
     <title>Final del Grand Prix ISU T2026 · Programa libre F</title>
@@ -21458,8 +21437,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213000000 +0100" stop="20261213013000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21467,9 +21446,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213013000 +0100" stop="20261213033000 +0100" channel="Eurosport 1">
     <title>Final T26/27 · Shoot Out de snooker</title>
@@ -21539,7 +21515,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213070000 +0100" stop="20261213074500 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí F - Titisee-Neustadt</title>
+    <title>Copa del mundo de saltos de esquí F - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí. El trampolín Hochfirstschanze, construido aprovechando la ladera natural de la montaña, permite vuelos muy largos. La competición femenina incluye dos citas puntuables.
 · País: Alemania</desc>
@@ -21550,8 +21526,8 @@
 		</rating>
 	</programme>
 	<programme start="20261213074500 +0100" stop="20261213083000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21559,17 +21535,14 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213083000 +0100" stop="20261213090500 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Val d'Isere</title>
+    <title>Copa del mundo de esquí alpino M - Val d'Isere T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí alpino) Las pruebas de Val d'Isère se disputan en la pista olímpica 'Face de Bellevarde'.
 · País: Francia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471177" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471177" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21605,7 +21578,7 @@
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471171" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471171" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21951,7 +21924,7 @@
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471171" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471171" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -21960,7 +21933,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261215004500 +0100" stop="20261215013000 +0100" channel="Eurosport 1">
-    <title>Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
+    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
@@ -22156,8 +22129,8 @@
 		</rating>
 	</programme>
 	<programme start="20261216000000 +0100" stop="20261216013000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22165,9 +22138,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216013000 +0100" stop="20261216030000 +0100" channel="Eurosport 1">
     <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
@@ -22197,7 +22167,7 @@
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471171" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471171" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22206,7 +22176,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261216053000 +0100" stop="20261216060000 +0100" channel="Eurosport 1">
-    <title>Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
+    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
@@ -22261,7 +22231,7 @@
 		</rating>
 	</programme>
 	<programme start="20261216100000 +0100" stop="20261216110000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí F - Titisee-Neustadt</title>
+    <title>Copa del mundo de saltos de esquí F - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí. El trampolín Hochfirstschanze, construido aprovechando la ladera natural de la montaña, permite vuelos muy largos. La competición femenina incluye dos citas puntuables.
 · País: Alemania</desc>
@@ -22272,8 +22242,8 @@
 		</rating>
 	</programme>
 	<programme start="20261216110000 +0100" stop="20261216120000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22281,9 +22251,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216120000 +0100" stop="20261216130000 +0100" channel="Eurosport 1">
     <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
@@ -22448,7 +22415,7 @@
 		</rating>
 	</programme>
 	<programme start="20261212124500 +0100" stop="20261212143000 +0100" channel="Eurosport 2">
-    <title>DIRECTO Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí F - Titisee-Neustadt</title>
+    <title>Copa del mundo de saltos de esquí F - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí. El trampolín Hochfirstschanze, construido aprovechando la ladera natural de la montaña, permite vuelos muy largos. La competición femenina incluye dos citas puntuables.
 · País: Alemania</desc>
@@ -22459,7 +22426,7 @@
 		</rating>
 	</programme>
 	<programme start="20261212143000 +0100" stop="20261212153000 +0100" channel="Eurosport 2">
-    <title>DIRECTO Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
+    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
@@ -22470,8 +22437,8 @@
 		</rating>
 	</programme>
 	<programme start="20261212153000 +0100" stop="20261212172500 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22479,9 +22446,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212172500 +0100" stop="20261212190000 +0100" channel="Eurosport 2">
     <title>DIRECTO Esprín estilo libre - Finales T26/27 · Copa del mundo de esquí de fondo M - Davos</title>
@@ -22495,8 +22459,8 @@
 		</rating>
 	</programme>
 	<programme start="20261212190000 +0100" stop="20261212195500 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22504,9 +22468,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212195500 +0100" stop="20261212214500 +0100" channel="Eurosport 2">
     <title>DIRECTO Jornada 13: La Rioja - Torrelavega T26/27 · ASOBAL</title>
@@ -22568,8 +22529,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213063000 +0100" stop="20261213070000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22577,9 +22538,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213070000 +0100" stop="20261213074500 +0100" channel="Eurosport 2">
     <title>Final T26/27 · Shoot Out de snooker</title>
@@ -22596,12 +22554,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213074500 +0100" stop="20261213081000 +0100" channel="Eurosport 2">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Val d'Isere</title>
+    <title>Copa del mundo de esquí alpino M - Val d'Isere T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Esquí alpino) Las pruebas de Val d'Isère se disputan en la pista olímpica 'Face de Bellevarde'.
 · País: Francia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471177" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471177" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -22679,8 +22637,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213130000 +0100" stop="20261213134500 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22688,9 +22646,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213134500 +0100" stop="20261213152000 +0100" channel="Eurosport 2">
     <title>Series salida en masa T26/27 · Copa del mundo de esquí de fondo F - Davos</title>
@@ -23111,7 +23066,7 @@
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471171" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471171" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23120,7 +23075,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261215033000 +0100" stop="20261215040000 +0100" channel="Eurosport 2">
-    <title>Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
+    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
@@ -23236,8 +23191,8 @@
 		</rating>
 	</programme>
 	<programme start="20261215150000 +0100" stop="20261215160000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -23245,9 +23200,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261215160000 +0100" stop="20261215170000 +0100" channel="Eurosport 2">
     <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
@@ -23266,7 +23218,7 @@
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471171" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471171" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23275,7 +23227,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261215174500 +0100" stop="20261215183000 +0100" channel="Eurosport 2">
-    <title>Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
+    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
@@ -23352,7 +23304,7 @@
 		</rating>
 	</programme>
 	<programme start="20261216000000 +0100" stop="20261216004500 +0100" channel="Eurosport 2">
-    <title>Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
+    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
@@ -23385,8 +23337,8 @@
 		</rating>
 	</programme>
 	<programme start="20261216030000 +0100" stop="20261216040000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -23394,9 +23346,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216040000 +0100" stop="20261216050000 +0100" channel="Eurosport 2">
     <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
@@ -23426,7 +23375,7 @@
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471171" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471171" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23435,7 +23384,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261216083000 +0100" stop="20261216090000 +0100" channel="Eurosport 2">
-    <title>Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
+    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
@@ -23506,7 +23455,7 @@
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4471171" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4471171" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -23515,7 +23464,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261216153000 +0100" stop="20261216160000 +0100" channel="Eurosport 2">
-    <title>Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
+    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
@@ -23526,7 +23475,7 @@
 		</rating>
 	</programme>
 	<programme start="20261216160000 +0100" stop="20261216170000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí F - Titisee-Neustadt</title>
+    <title>Copa del mundo de saltos de esquí F - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí. El trampolín Hochfirstschanze, construido aprovechando la ladera natural de la montaña, permite vuelos muy largos. La competición femenina incluye dos citas puntuables.
 · País: Alemania</desc>
@@ -23537,8 +23486,8 @@
 		</rating>
 	</programme>
 	<programme start="20261216170000 +0100" stop="20261216180000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Titisee-Neustadt T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Cita nocturna en la Copa del mundo de saltos de esquí.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -23546,9 +23495,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216180000 +0100" stop="20261216190000 +0100" channel="Eurosport 2">
     <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Titisee-Neustadt</title>
@@ -23573,7 +23519,7 @@
 		</rating>
 	</programme>
 	<programme start="20261216200000 +0100" stop="20261216203000 +0100" channel="Eurosport 2">
-    <title>Persecución (12,5km) T26/27 · Copa del mundo de biatlón M - Le Grand Bornand</title>
+    <title>Copa del mundo de biatlón M - Le Grand Bornand T26/27 · Persecución (12,5km)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Le Grand Bornand es la cita más bulliciosa de la Copa del mundo de biatlón.
 · País: Francia</desc>
@@ -29681,8 +29627,8 @@
 		</rating>
 	</programme>
 	<programme start="20261212140000 +0100" stop="20261212161500 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Jornada 18: CD Leganés - AD Ceuta FC T26/27 · LALIGA HYPERMOTION</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 18: CD Leganés - AD Ceuta FC</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El CD Leganés vuelve a Butarque con la necesidad de borrar la derrota ante la Real Sociedad B (2-0). El AD Ceuta FC, último con seis puntos, frenó ante el Albacete una serie de cuatro derrotas con un empate sin goles.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -29690,13 +29636,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212161500 +0100" stop="20261212183000 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Jornada 18: Cádiz CF - CE Sabadell T26/27 · LALIGA HYPERMOTION</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 18: Cádiz CF - CE Sabadell</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Cádiz CF recibe al Sabadell desde la zona de descenso: es vigésimo con 14 puntos, a dos de la permanencia. En El Plantío marcó tres goles, pero cayó 4-3 y encadenó su segunda derrota seguida. El CE Sabadell es el equipo de de los empates.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -29704,9 +29647,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212183000 +0100" stop="20261212203000 +0100" channel="LaLiga TV Hypermotion">
     <title>DIRECTO Jornada 18: Real Oviedo - Real Sociedad B T26/27 · LALIGA HYPERMOTION</title>
@@ -29787,8 +29727,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213093000 +0100" stop="20261213113000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Jornada 18: CD Leganés - AD Ceuta FC T26/27 · LALIGA HYPERMOTION</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 18: CD Leganés - AD Ceuta FC</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El CD Leganés vuelve a Butarque con la necesidad de borrar la derrota ante la Real Sociedad B (2-0). El AD Ceuta FC, último con seis puntos, frenó ante el Albacete una serie de cuatro derrotas con un empate sin goles.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -29796,13 +29736,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213113000 +0100" stop="20261213133000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Jornada 18: Cádiz CF - CE Sabadell T26/27 · LALIGA HYPERMOTION</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 18: Cádiz CF - CE Sabadell</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Cádiz CF recibe al Sabadell desde la zona de descenso: es vigésimo con 14 puntos, a dos de la permanencia. En El Plantío marcó tres goles, pero cayó 4-3 y encadenó su segunda derrota seguida. El CE Sabadell es el equipo de de los empates.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -29810,9 +29747,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213133000 +0100" stop="20261213140000 +0100" channel="LaLiga TV Hypermotion">
     <title>DIRECTO Eibar - Sporting T26/27 · Previa LaLiga HyperMotion</title>
@@ -30280,7 +30214,7 @@
 	</programme>
 	<programme start="20261213042500 +0100" stop="20261213061400 +0100" channel="M+ Acción">
     <title>LaRoy, Texas</title>
-    <sub-title>2023 | ⑯ | ★6.0/10</sub-title>
+    <sub-title>2023 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Thriller) Ray, confundido con un asesino a sueldo, recibe un sobre con dinero que lo involucra en un enredo peligroso. Junto a Skip, su amigo investigador, intentará sobrevivir mientras el verdadero criminal acecha en un entorno cargado de tensión.
 · País: Estados Unidos
 · Dirección: Shane Atkinson.
@@ -30293,7 +30227,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.0/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213061400 +0100" stop="20261213075500 +0100" channel="M+ Acción">
@@ -31314,7 +31248,7 @@
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2562138V4305140" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2686088V4305140" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31327,7 +31261,7 @@
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2562138V4305140" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2686088V4305140" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31344,7 +31278,7 @@
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2562138V4305140" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2686088V4305140" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31368,7 +31302,7 @@
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2562138V4305140" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2686088V4305140" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31392,7 +31326,7 @@
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2562138V4305140" />
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2686088V4305140" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
@@ -31623,11 +31557,44 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212172000 +0100" stop="20261213000000 +0100" channel="M+ Baloncesto 2">
-    <title>M+ Baloncesto 2</title>
-    <desc>Programa por determinar...</desc>
+	<programme start="20261212080000 +0100" stop="20261212195500 +0100" channel="M+ Baloncesto 2">
+    <title>M+ Baloncesto</title>
+    <sub-title>TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
+    <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2686088V4305140" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261213000000 +0100" stop="20261213080000 +0100" channel="M+ Baloncesto 2">
+	<programme start="20261212195500 +0100" stop="20261212215500 +0100" channel="M+ Baloncesto 2">
+    <title>LF Endesa T26/27 · Jornada 12: Innova TSN Leganés - Movistar Estudiantes</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
+    <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524056" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+	</programme>
+	<programme start="20261212215500 +0100" stop="20261213044500 +0100" channel="M+ Baloncesto 2">
+    <title>M+ Baloncesto</title>
+    <sub-title>TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
+    <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2686088V4305140" />
+		<rating system="ES">
+			<value>TP</value>
+		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
+	</programme>
+	<programme start="20261213044500 +0100" stop="20261213080000 +0100" channel="M+ Baloncesto 2">
     <title>M+ Baloncesto 2</title>
     <desc>Programa por determinar...</desc>
 	</programme>
@@ -31658,7 +31625,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213142500 +0100" stop="20261213195500 +0100" channel="M+ Baloncesto 2">
+	<programme start="20261213142500 +0100" stop="20261214000000 +0100" channel="M+ Baloncesto 2">
     <title>M+ Baloncesto 2</title>
     <sub-title>TP | ★6.2/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto 2.</desc>
@@ -31671,47 +31638,11 @@
 			<value>6.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213195500 +0100" stop="20261213215500 +0100" channel="M+ Baloncesto 2">
-    <title>DIRECTO Jornada 12: Innova TSN Leganés - Movistar Estudiantes T26/27 · LF Endesa</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
-· País: España</desc>
-    <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524056" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-	</programme>
-	<programme start="20261213215500 +0100" stop="20261214055500 +0100" channel="M+ Baloncesto 2">
-    <title>M+ Baloncesto 2</title>
-    <sub-title>TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Baloncesto) M+ Baloncesto 2.</desc>
-    <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2562415V4307180" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261214055500 +0100" stop="20261214080000 +0100" channel="M+ Baloncesto 2">
-    <title>M+ Baloncesto 2</title>
-    <sub-title>TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Baloncesto) M+ Baloncesto 2.</desc>
-    <category>Deportes, Baloncesto</category>
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.2/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261214080000 +0100" stop="20261214200000 +0100" channel="M+ Baloncesto 2">
+	<programme start="20261214000000 +0100" stop="20261214120000 +0100" channel="M+ Baloncesto 2">
     <title>M+ Baloncesto 2</title>
     <desc>Programa por determinar...</desc>
 	</programme>
-	<programme start="20261214200000 +0100" stop="20261215000000 +0100" channel="M+ Baloncesto 2">
+	<programme start="20261214120000 +0100" stop="20261215000000 +0100" channel="M+ Baloncesto 2">
     <title>M+ Baloncesto 2</title>
     <desc>Programa por determinar...</desc>
 	</programme>
@@ -33893,7 +33824,7 @@
 	</programme>
 	<programme start="20261212165000 +0100" stop="20261212183200 +0100" channel="M+ Clásicos">
     <title>Mothra</title>
-    <sub-title>1961 | ⑦ | ★6.6/10</sub-title>
+    <sub-title>1961 | ⑦ | ★6.8/10</sub-title>
     <desc>(Cine,Aventuras) El rapto de unas diminutas gemelas de una isla radiactiva provoca que una oruga gigantesca siembre el pánico entre los habitantes de una ciudad japonesa. Estamos en los años 60, en plena fiebre del universo Godzilla y la amenaza nuclear.
 · País: Japón
 · Dirección: Ishirô Honda.
@@ -33905,7 +33836,7 @@
 			<value>7</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>6.8/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212183200 +0100" stop="20261212203000 +0100" channel="M+ Clásicos">
@@ -35208,7 +35139,7 @@
 	</programme>
 	<programme start="20261212233100 +0100" stop="20261213011100 +0100" channel="M+ Comedia">
     <title>Hora Punta</title>
-    <sub-title>1998 | ⑯ | ★6.6/10</sub-title>
+    <sub-title>1998 | ⑯ | ★6.4/10</sub-title>
     <desc>(Cine,Acción) El detective inspector Lee, de la Royal Hong Kong Police, viaja a Estados Unidos para liberar a la hija de su amigo, el cónsul chino, que ha sido secuestrada. Allí tendrá que trabajar junto al arrogante e impulsivo detective James Carter.
 · País: Estados Unidos
 · Dirección: Brett Ratner.
@@ -35223,7 +35154,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.6/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213011100 +0100" stop="20261213022100 +0100" channel="M+ Comedia">
@@ -36480,16 +36411,13 @@
 	</programme>
 	<programme start="20261212155500 +0100" stop="20261212174000 +0100" channel="M+ Deportes 3">
     <title>Liga Iberdrola de Rugby T26/27 · Jornada 7: Turia - CR Sant Cugat</title>
-    <sub-title>2026 | TP | ★7.2/10</sub-title>
-    <desc>(Deportes,Rugby) La Liga Iberdrola es la máxima categoría del rugby femenino en España y reúne a los 8 mejores clubes de nuestro país, que se miden durante 14 jornadas de liga regular y unos playoffs.</desc>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Rugby) En la séptima jornada de la Liga Iberdrola de rugby femenino se enfrentan en el campo valenciano de Quatre Carreres Rugby Turia y Club de Rugby Sant Cugat. Las locales llegan séptimas y las visitantes, que no han ganado a domicilio, quintas.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524042" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>7.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212174000 +0100" stop="20261212182500 +0100" channel="M+ Deportes 3">
     <title>M+ Deportes 3</title>
@@ -36882,39 +36810,29 @@
 	</programme>
 	<programme start="20261212110000 +0100" stop="20261212130000 +0100" channel="M+ Deportes">
     <title>Premier Padel Finals. Barcelona T2026 · Semifinal Femenina: Josemaría/González - Araujo/Ortega</title>
-    <sub-title>TP</sub-title>
+    <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4521145" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261212130000 +0100" stop="20261212150000 +0100" channel="M+ Deportes">
-    <title>DIRECTO Semifinal: Tapia/Coello - Stupaczuk/Sanz T2026 · Premier Padel Finals. Barcelona</title>
-    <sub-title>TP | ★5.6/10</sub-title>
+	<programme start="20261212130000 +0100" stop="20261212155000 +0100" channel="M+ Deportes">
+    <title>Premier Padel Finals. Barcelona T2026 · Semifinal: Tapia/Coello - Stupaczuk/Sanz</title>
+    <sub-title>TP</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4521151" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.6/10</value>
-		</star-rating>
 	</programme>
-	<programme start="20261212150000 +0100" stop="20261212160000 +0100" channel="M+ Deportes">
-    <title>Highlights ATP T2026 · ATP Season Review</title>
-    <sub-title>2026 | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2726539V4229001" />
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261212160000 +0100" stop="20261212180000 +0100" channel="M+ Deportes">
-    <title>DIRECTO Semifinal Femenina: Calvo/Fernández - Icardo/Jensen T2026 · Premier Padel Finals. Barcelona</title>
+	<programme start="20261212155000 +0100" stop="20261212180000 +0100" channel="M+ Deportes">
+    <title>Premier Padel Finals. Barcelona T2026 · Semifinal Femenina: Calvo/Fernández - Icardo/Jensen</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
@@ -36979,7 +36897,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213000000 +0100" stop="20261213020000 +0100" channel="M+ Deportes">
-    <title>Semifinal Femenina: Calvo/Fernández - Icardo/Jensen T2026 · Premier Padel Finals. Barcelona</title>
+    <title>Premier Padel Finals. Barcelona T2026 · Semifinal Femenina: Calvo/Fernández - Icardo/Jensen</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
@@ -37067,7 +36985,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213083000 +0100" stop="20261213103000 +0100" channel="M+ Deportes">
+	<programme start="20261213083000 +0100" stop="20261213102800 +0100" channel="M+ Deportes">
     <title>Semifinales: Landaluce - Sakamoto T2026 · Next Gen ATP Finals</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
@@ -37080,7 +36998,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213103000 +0100" stop="20261213110000 +0100" channel="M+ Deportes">
+	<programme start="20261213102800 +0100" stop="20261213110000 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E48</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El apasionante mundo de los deportes al aire libre llega a nuestro canal para su repaso semanal.</desc>
@@ -37211,7 +37129,7 @@
 			<value>8.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261214023500 +0100" stop="20261214043500 +0100" channel="M+ Deportes">
+	<programme start="20261214023500 +0100" stop="20261214044500 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 16: París - Real Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
@@ -37222,7 +37140,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261214043500 +0100" stop="20261214063000 +0100" channel="M+ Deportes">
+	<programme start="20261214044500 +0100" stop="20261214063300 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 16: Partizan - FC Barcelona</title>
     <sub-title>2026 | TP | ★7.2/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
@@ -37236,7 +37154,7 @@
 			<value>7.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261214063000 +0100" stop="20261214070000 +0100" channel="M+ Deportes">
+	<programme start="20261214063300 +0100" stop="20261214070400 +0100" channel="M+ Deportes">
     <title>Eurofighters T26/27 E12</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
@@ -37251,7 +37169,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261214070000 +0100" stop="20261214080000 +0100" channel="M+ Deportes">
+	<programme start="20261214070400 +0100" stop="20261214080000 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · ATP Season Review</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
@@ -38354,7 +38272,7 @@
 	</programme>
 	<programme start="20261213145900 +0100" stop="20261213154800 +0100" channel="M+ Documentales">
     <title>Taylor E1</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Biografía) Taylor Swift empezó en la música country. Con diez años arrastraba a sus padres a festivales y concursos de karaoke. Y llegó a Nashville por primera vez a los once. Hoy en día, es la mayor estrella pop del planeta.
 · País: Reino Unido
 · Dirección: Guy King.
@@ -38365,7 +38283,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213154800 +0100" stop="20261213163800 +0100" channel="M+ Documentales">
@@ -39560,7 +39478,7 @@
 	</programme>
 	<programme start="20261212122100 +0100" stop="20261212142500 +0100" channel="M+ Drama">
     <title>Othello</title>
-    <sub-title>1995 | ⑯ | ★5.8/10</sub-title>
+    <sub-title>1995 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Drama) El maquiavélico Iago se venga del general moro Othello haciéndole creer que su amada Desdémona le ha sido infiel.
 · País: Reino Unido
 · Dirección: Oliver Parker.
@@ -39572,7 +39490,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.8/10</value>
+			<value>6.2/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212142500 +0100" stop="20261212162100 +0100" channel="M+ Drama">
@@ -39635,7 +39553,7 @@
 	</programme>
 	<programme start="20261212201600 +0100" stop="20261212220000 +0100" channel="M+ Drama">
     <title>Blue Moon</title>
-    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>2025 | ⑫ | ★6.4/10</sub-title>
     <desc>(Cine,Biopic) El 31 de marzo de 1943, meses antes de su muerte, el legendario letrista Lorenz Hart se enfrenta, con una dañada autoestima, a la noche inaugural del exitoso musical "¡Oklahoma!" de su antiguo compañero creativo Richard Rodgers.
 · País: Estados Unidos
 · Dirección: Richard Linklater.
@@ -39650,7 +39568,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.4/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212220000 +0100" stop="20261213000800 +0100" channel="M+ Drama">
@@ -40807,7 +40725,7 @@
 	</programme>
 	<programme start="20261212175100 +0100" stop="20261212191800 +0100" channel="M+ Estrenos">
     <title>El último mono</title>
-    <sub-title>2026 | ⑫ | ★5.2/10</sub-title>
+    <sub-title>2026 | ⑫ | ★5.0/10</sub-title>
     <desc>(Cine,Comedia) Comedia de guerra de sexos, en la que Alejandro, un gurú de la seducción que triunfa en Internet, asume el reto ante sus seguidores de conquistar en tres días a Mariela, comediante feminista y su máxima rival en las redes.
 · País: España
 · Dirección: Joaquín Mazón.
@@ -40820,7 +40738,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.2/10</value>
+			<value>5.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212191800 +0100" stop="20261212210000 +0100" channel="M+ Estrenos">
@@ -40841,7 +40759,7 @@
 	</programme>
 	<programme start="20261212210000 +0100" stop="20261212230000 +0100" channel="M+ Estrenos">
     <title>La luz</title>
-    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Cine,Drama) Manuel, un sacerdote muy apreciado en su parroquia, está a punto de colgar los hábitos y empezar una nueva vida. Sin embargo, cuando su pasado amenaza con salir a la luz, se verá obligado a afrontar el peso de sus propias acciones.
 · País: Bélgica y España
 · Dirección: Fernando Franco.
@@ -40855,7 +40773,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212230000 +0100" stop="20261212231200 +0100" channel="M+ Estrenos">
@@ -42075,7 +41993,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261212103000 +0100" stop="20261212143100 +0100" channel="M+ Golf">
+	<programme start="20261212103000 +0100" stop="20261212143500 +0100" channel="M+ Golf">
     <title>DP World Tour T26/27 · AfrAsia Bank Mauritius Open. Jornada 3. Parte 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Último torneo del año en el DP World Tour. Defiende título Jayden Schaper. 10 españoles lucharán por la victoria en el precioso recorrido Mont Choisy Le Golf.</desc>
@@ -42085,7 +42003,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261212143100 +0100" stop="20261212152400 +0100" channel="M+ Golf">
+	<programme start="20261212143500 +0100" stop="20261212152700 +0100" channel="M+ Golf">
     <title>PGA Tour Season in Review</title>
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
@@ -42098,7 +42016,7 @@
 			<value>7.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212152400 +0100" stop="20261212161000 +0100" channel="M+ Golf">
+	<programme start="20261212152700 +0100" stop="20261212161400 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 · Season in review</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Fin de temporada del PGA Tour Champions, así que es el momento perfecto para hacer un repaso a lo que ha dado de sí este 2027 con un claro dominio de Stewart Cink.</desc>
@@ -42111,7 +42029,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212161000 +0100" stop="20261212190900 +0100" channel="M+ Golf">
+	<programme start="20261212161400 +0100" stop="20261212191100 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Grant Thornton Invitational. Jornada 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) En este torneo que cierra la temporada en el PGA Tour, compiten 16 parejas mixtas (jugador del PGA Tour y jugadora del LPGA). Eugenio Chacarra se estrena en este evento.</desc>
@@ -42121,7 +42039,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261212190900 +0100" stop="20261212193500 +0100" channel="M+ Golf">
+	<programme start="20261212191100 +0100" stop="20261212193500 +0100" channel="M+ Golf">
     <title>Torneos Profesionales T2026 · Campeonato de España de Profesionales Masculino 2026</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Desde Catalunya hasta la Gomera, los Torneos Profesionales de golf recorren toda la geografía española. En Movistar Golf analizamos al detalle las diferentes competiciones profesionales que se celebran en España.</desc>
@@ -45276,7 +45194,7 @@
 			<value>6.8/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212080000 +0100" stop="20261212160000 +0100" channel="M+ LaLiga 2">
+	<programme start="20261212080000 +0100" stop="20261212154500 +0100" channel="M+ LaLiga 2">
     <title>M+ LALIGA 2</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) M+ LALIGA 2 -.</desc>
@@ -45289,8 +45207,8 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212160000 +0100" stop="20261212160900 +0100" channel="M+ LaLiga 2">
-    <title>DIRECTO Villarreal CF - Rayo Vallecano T26/27 · La Casa del Fútbol Previa</title>
+	<programme start="20261212154500 +0100" stop="20261212161500 +0100" channel="M+ LaLiga 2">
+    <title>La Casa del Fútbol Previa T26/27 · Villarreal CF - Rayo Vallecano</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
@@ -45300,9 +45218,9 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261212160900 +0100" stop="20261212181500 +0100" channel="M+ LaLiga 2">
-    <title>DIRECTO Jornada 16: Villarreal CF - Rayo Vallecano T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+	<programme start="20261212161500 +0100" stop="20261212182100 +0100" channel="M+ LaLiga 2">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Villarreal CF - Rayo Vallecano</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Semana cargada para los dos equipos después de jugar UCL los castellonenses y actualizar su calendario los madrileños. El Villarreal quiere sostener la racha en liga y. Beñat San José ha visto mejorar a los suyos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -45310,11 +45228,8 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
-	<programme start="20261212181500 +0100" stop="20261212184500 +0100" channel="M+ LaLiga 2">
+	<programme start="20261212182100 +0100" stop="20261212185100 +0100" channel="M+ LaLiga 2">
     <title>Villarreal CF - Rayo Vallecano T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
@@ -45325,7 +45240,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261212184500 +0100" stop="20261213014500 +0100" channel="M+ LaLiga 2">
+	<programme start="20261212185100 +0100" stop="20261213015100 +0100" channel="M+ LaLiga 2">
     <title>M+ LALIGA 2</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) M+ LALIGA 2 -.</desc>
@@ -45338,7 +45253,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213014500 +0100" stop="20261213080000 +0100" channel="M+ LaLiga 2">
+	<programme start="20261213015100 +0100" stop="20261213080000 +0100" channel="M+ LaLiga 2">
     <title>M+ LALIGA 2</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) M+ LALIGA 2 -.</desc>
@@ -45552,7 +45467,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212160000 +0100" stop="20261212160900 +0100" channel="M+ LaLiga 2 HDR">
-    <title>DIRECTO Villarreal CF - Rayo Vallecano T26/27 · La Casa del Fútbol Previa</title>
+    <title>La Casa del Fútbol Previa T26/27 · Villarreal CF - Rayo Vallecano</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
@@ -45563,8 +45478,8 @@
 		</rating>
 	</programme>
 	<programme start="20261212160900 +0100" stop="20261212181500 +0100" channel="M+ LaLiga 2 HDR">
-    <title>DIRECTO Jornada 16: Villarreal CF - Rayo Vallecano T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Villarreal CF - Rayo Vallecano</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Semana cargada para los dos equipos después de jugar UCL los castellonenses y actualizar su calendario los madrileños. El Villarreal quiere sostener la racha en liga y. Beñat San José ha visto mejorar a los suyos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -45572,12 +45487,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212181500 +0100" stop="20261212184500 +0100" channel="M+ LaLiga 2 HDR">
-    <title>Villarreal CF - Rayo Vallecano T26/27 · La Casa del Fútbol Post</title>
+    <title>DIRECTO Villarreal CF - Rayo Vallecano T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
@@ -45653,8 +45565,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212135400 +0100" stop="20261212160000 +0100" channel="M+ LaLiga 3">
-    <title>DIRECTO Jornada 16: Levante UD - Deportivo Alavés T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Levante UD - Deportivo Alavés</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -45662,9 +45574,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212160000 +0100" stop="20261212160900 +0100" channel="M+ LaLiga 3">
     <title>M+ LALIGA 3</title>
@@ -45680,8 +45589,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212160900 +0100" stop="20261212181500 +0100" channel="M+ LaLiga 3">
-    <title>DIRECTO Jornada 16: Villarreal CF - Rayo Vallecano T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Villarreal CF - Rayo Vallecano</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Semana cargada para los dos equipos después de jugar UCL los castellonenses y actualizar su calendario los madrileños. El Villarreal quiere sostener la racha en liga y. Beñat San José ha visto mejorar a los suyos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -45689,9 +45598,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212181500 +0100" stop="20261212182400 +0100" channel="M+ LaLiga 3">
     <title>M+ LALIGA 3</title>
@@ -45988,7 +45894,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212133000 +0100" stop="20261212135400 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Levante UD - Deportivo Alavés T26/27 · La Casa del Fútbol Previa</title>
+    <title>La Casa del Fútbol Previa T26/27 · Levante UD - Deportivo Alavés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
@@ -45999,8 +45905,8 @@
 		</rating>
 	</programme>
 	<programme start="20261212135400 +0100" stop="20261212155900 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Jornada 16: Levante UD - Deportivo Alavés T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Levante UD - Deportivo Alavés</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -46008,12 +45914,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212155900 +0100" stop="20261212163000 +0100" channel="M+ LaLiga">
-    <title>Levante UD - Deportivo Alavés T26/27 · La Casa del Fútbol Post</title>
+    <title>La Casa del Fútbol Post T26/27 · Levante UD - Deportivo Alavés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
@@ -46104,7 +46007,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212225500 +0100" stop="20261213001000 +0100" channel="M+ LaLiga">
-    <title>12/12/2026 T26/27 · DeportePlus</title>
+    <title>DIRECTO 12/12/2026 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -46207,8 +46110,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213091500 +0100" stop="20261213111000 +0100" channel="M+ LaLiga">
-    <title>Jornada 16: Levante UD - Deportivo Alavés T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Levante UD - Deportivo Alavés</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -46216,9 +46119,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213111000 +0100" stop="20261213123500 +0100" channel="M+ LaLiga">
     <title>El fútbol según Raúl T1 · El fútbol sin balón</title>
@@ -46389,8 +46289,8 @@
 		</rating>
 	</programme>
 	<programme start="20261214001000 +0100" stop="20261214020500 +0100" channel="M+ LaLiga">
-    <title>Jornada 16: Villarreal CF - Rayo Vallecano T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Villarreal CF - Rayo Vallecano</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Semana cargada para los dos equipos después de jugar UCL los castellonenses y actualizar su calendario los madrileños. El Villarreal quiere sostener la racha en liga y. Beñat San José ha visto mejorar a los suyos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -46398,9 +46298,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261214020500 +0100" stop="20261214030000 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T2 · Juan Mata</title>
@@ -46492,8 +46389,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261214120000 +0100" stop="20261214140000 +0100" channel="M+ LaLiga">
-    <title>Jornada 16: Villarreal CF - Rayo Vallecano T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Villarreal CF - Rayo Vallecano</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Semana cargada para los dos equipos después de jugar UCL los castellonenses y actualizar su calendario los madrileños. El Villarreal quiere sostener la racha en liga y. Beñat San José ha visto mejorar a los suyos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -46501,9 +46398,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261214140000 +0100" stop="20261214151500 +0100" channel="M+ LaLiga">
     <title>13/12/2026 T26/27 · DeportePlus con Juanma Castaño</title>
@@ -46532,8 +46426,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261214161000 +0100" stop="20261214181000 +0100" channel="M+ LaLiga">
-    <title>Jornada 16: Levante UD - Deportivo Alavés T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Levante UD - Deportivo Alavés</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -46541,9 +46435,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261214181000 +0100" stop="20261214185000 +0100" channel="M+ LaLiga">
     <title>Informe Robinson T5 · Realismo Mágico</title>
@@ -47152,8 +47043,8 @@
 		</rating>
 	</programme>
 	<programme start="20261216005500 +0100" stop="20261216025000 +0100" channel="M+ LaLiga">
-    <title>Jornada 16: Levante UD - Deportivo Alavés T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Levante UD - Deportivo Alavés</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47161,9 +47052,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216025000 +0100" stop="20261216034000 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T2 · Sergio Busquets</title>
@@ -47182,8 +47070,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261216034000 +0100" stop="20261216053500 +0100" channel="M+ LaLiga">
-    <title>Jornada 16: Villarreal CF - Rayo Vallecano T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Villarreal CF - Rayo Vallecano</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Semana cargada para los dos equipos después de jugar UCL los castellonenses y actualizar su calendario los madrileños. El Villarreal quiere sostener la racha en liga y. Beñat San José ha visto mejorar a los suyos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47191,9 +47079,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216053500 +0100" stop="20261216060500 +0100" channel="M+ LaLiga">
     <title>90 años de historias T2019 · Abel Resino</title>
@@ -47612,7 +47497,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212133000 +0100" stop="20261212135400 +0100" channel="M+ LaLiga HDR">
-    <title>DIRECTO Levante UD - Deportivo Alavés T26/27 · La Casa del Fútbol Previa</title>
+    <title>La Casa del Fútbol Previa T26/27 · Levante UD - Deportivo Alavés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
@@ -47623,8 +47508,8 @@
 		</rating>
 	</programme>
 	<programme start="20261212135400 +0100" stop="20261212160000 +0100" channel="M+ LaLiga HDR">
-    <title>DIRECTO Jornada 16: Levante UD - Deportivo Alavés T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 16: Levante UD - Deportivo Alavés</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47632,12 +47517,9 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212160000 +0100" stop="20261212163000 +0100" channel="M+ LaLiga HDR">
-    <title>Levante UD - Deportivo Alavés T26/27 · La Casa del Fútbol Post</title>
+    <title>La Casa del Fútbol Post T26/27 · Levante UD - Deportivo Alavés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
@@ -47704,7 +47586,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212225500 +0100" stop="20261213001000 +0100" channel="M+ LaLiga HDR">
-    <title>12/12/2026 T26/27 · DeportePlus</title>
+    <title>DIRECTO 12/12/2026 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -50296,7 +50178,7 @@
 	</programme>
 	<programme start="20261213141400 +0100" stop="20261213152700 +0100" channel="M+ Originales">
     <title>Elegí un mal día para ser cómico</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.0/10</sub-title>
     <desc>(Entretenimiento) Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
 · País: España
 · Presenta: Héctor de Miguel.</desc>
@@ -50306,7 +50188,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213152700 +0100" stop="20261213155600 +0100" channel="M+ Originales">
@@ -50877,7 +50759,6 @@
 · Reparto: Leticia Dolera, Celia Freijeiro, Míriam Iscla, Aixa Villagrán, Enric Auquer, Manuel Burque, Carmen Machi.
 · Guion: Leticia Dolera, Manuel Burque.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3962651" />
 		<rating system="ES">
 			<value>18</value>
 		</rating>
@@ -51171,7 +51052,6 @@
 · Reparto: Leticia Dolera, Celia Freijeiro, Míriam Iscla, Aixa Villagrán, Enric Auquer, Manuel Burque, Carmen Machi.
 · Guion: Leticia Dolera, Manuel Burque.</desc>
     <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3962651" />
 		<rating system="ES">
 			<value>18</value>
 		</rating>
@@ -52068,15 +51948,12 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212152000 +0100" stop="20261212173200 +0100" channel="M+ Vamos 2">
-    <title>DIRECTO Jornada 13: Borussia Dortmund- Augsburgo T26/27 · Bundesliga</title>
-    <sub-title>2026 | ★7.2/10</sub-title>
+    <title>Bundesliga T26/27 · Jornada 13: Borussia Dortmund- Augsburgo</title>
+    <sub-title>2026</sub-title>
     <desc>(Deportes,Fútbol) La Bundesliga pone un año más en juego la Ensaladera de Plata más famosa del fútbol continental. Sus 18 equipos despliegan un juego táctico e intenso en estadios siempre llenos y coloridos. El hegemónico Bayern defiende título.
 · País: Alemania</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4495913" />
-		<star-rating system="ES">
-			<value>7.2/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212173200 +0100" stop="20261212182700 +0100" channel="M+ Vamos 2">
     <title>Highlights ATP T2026 · Nitto Finals</title>
@@ -52609,8 +52486,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212162000 +0100" stop="20261212183000 +0100" channel="M+ Vamos 3">
-    <title>DIRECTO Jornada 14: Valencia - Barcelona T26/27 · Liga F</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <title>Liga F T26/27 · Jornada 14: Valencia - Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga F es la máxima categoría femenina de este deporte.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -52618,9 +52495,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.4/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212183000 +0100" stop="20261212200500 +0100" channel="M+ Vamos 3">
     <title>Derecho a boxear</title>
@@ -52682,13 +52556,16 @@
 	</programme>
 	<programme start="20261212231000 +0100" stop="20261213011000 +0100" channel="M+ Vamos 3">
     <title>Premier Padel Finals. Barcelona T2026 · Semifinal Femenina: Josemaría/González - Araujo/Ortega</title>
-    <sub-title>TP</sub-title>
+    <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4521145" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
 	<programme start="20261213011000 +0100" stop="20261213090000 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
@@ -52701,7 +52578,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261213090000 +0100" stop="20261213115500 +0100" channel="M+ Vamos 3">
-    <title>Semifinal Femenina: Calvo/Fernández - Icardo/Jensen T2026 · Premier Padel Finals. Barcelona</title>
+    <title>Premier Padel Finals. Barcelona T2026 · Semifinal Femenina: Calvo/Fernández - Icardo/Jensen</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
@@ -52713,7 +52590,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213115500 +0100" stop="20261213140000 +0100" channel="M+ Vamos 3">
+	<programme start="20261213115500 +0100" stop="20261213135600 +0100" channel="M+ Vamos 3">
     <title>DIRECTO Jornada 12: Euskotren - Hozono Global Jairis T26/27 · LF Endesa</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
@@ -52727,7 +52604,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213140000 +0100" stop="20261213150000 +0100" channel="M+ Vamos 3">
+	<programme start="20261213135600 +0100" stop="20261213145700 +0100" channel="M+ Vamos 3">
     <title>OXER Hípica T2026 · CSIW Casas Novas. Gran Premio Longines</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.
@@ -52741,7 +52618,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213150000 +0100" stop="20261213165000 +0100" channel="M+ Vamos 3">
+	<programme start="20261213145700 +0100" stop="20261213164900 +0100" channel="M+ Vamos 3">
     <title>Euroliga de baloncesto T26/27 · Jornada 16: Valencia Basket - Estrella Roja</title>
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Tras su victoria en el último segundo en la cancha del EFES, Valencia BAsket (11-4) busca defender su tercer puesto frente al Estrella Roja ( 8-7) de Ibón Navarro. Los taronjas han ganados 5 de los 6 últimos y tiene a toda su plantilla sana.
@@ -52755,7 +52632,7 @@
 			<value>7.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213165000 +0100" stop="20261213172000 +0100" channel="M+ Vamos 3">
+	<programme start="20261213164900 +0100" stop="20261213172000 +0100" channel="M+ Vamos 3">
     <title>Eurofighters T26/27 E12</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
@@ -52812,7 +52689,7 @@
 			<value>6.4/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213223500 +0100" stop="20261213230500 +0100" channel="M+ Vamos 3">
+	<programme start="20261213223500 +0100" stop="20261213231000 +0100" channel="M+ Vamos 3">
     <title>Eurofighters T26/27 E12</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
@@ -52827,7 +52704,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261213230500 +0100" stop="20261214010000 +0100" channel="M+ Vamos 3">
+	<programme start="20261213231000 +0100" stop="20261214010500 +0100" channel="M+ Vamos 3">
     <title>Jornada 12: Euskotren - Hozono Global Jairis T26/27 · LF Endesa</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
@@ -52841,21 +52718,21 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261214010000 +0100" stop="20261214080000 +0100" channel="M+ Vamos 3">
+	<programme start="20261214010500 +0100" stop="20261214080500 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
-    <sub-title>★6.2/10</sub-title>
+    <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) Vamos 3 tiene el objetivo de impulsar el deporte femenino y de hacer más accesibles las historias de nuestras deportistas.</desc>
     <category>Deportes, Deporte</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2497185V4246862" />
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261214080000 +0100" stop="20261214200000 +0100" channel="M+ Vamos 3">
+	<programme start="20261214080500 +0100" stop="20261214200500 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
     <desc>Programa por determinar...</desc>
 	</programme>
-	<programme start="20261214200000 +0100" stop="20261215000000 +0100" channel="M+ Vamos 3">
+	<programme start="20261214200500 +0100" stop="20261215000000 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
     <desc>Programa por determinar...</desc>
 	</programme>
@@ -52979,30 +52856,30 @@
 			<value>7.2/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212110000 +0100" stop="20261212130000 +0100" channel="M+ Vamos">
+	<programme start="20261212110000 +0100" stop="20261212130900 +0100" channel="M+ Vamos">
     <title>Premier Padel Finals. Barcelona T2026 · Semifinal Femenina: Josemaría/González - Araujo/Ortega</title>
-    <sub-title>TP</sub-title>
+    <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4521145" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
+		<star-rating system="ES">
+			<value>6.0/10</value>
+		</star-rating>
 	</programme>
-	<programme start="20261212130000 +0100" stop="20261212152300 +0100" channel="M+ Vamos">
-    <title>DIRECTO Semifinal: Tapia/Coello - Stupaczuk/Sanz T2026 · Premier Padel Finals. Barcelona</title>
-    <sub-title>TP | ★5.6/10</sub-title>
+	<programme start="20261212130900 +0100" stop="20261212160300 +0100" channel="M+ Vamos">
+    <title>Premier Padel Finals. Barcelona T2026 · Semifinal: Tapia/Coello - Stupaczuk/Sanz</title>
+    <sub-title>TP</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4521151" />
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>5.6/10</value>
-		</star-rating>
 	</programme>
-	<programme start="20261212152300 +0100" stop="20261212162400 +0100" channel="M+ Vamos">
+	<programme start="20261212160300 +0100" stop="20261212165500 +0100" channel="M+ Vamos">
     <title>El último duelo</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Documentales,Deportes) El Mundial de 2026 podría ser el último en el que coincidan Cristiano Ronaldo y Lionel Messi. Con este telón de fondo, este documental realiza un viaje al origen de la rivalidad que protagonizó el fútbol moderno y convirtió LaLiga en un fenómeno global.
@@ -53016,21 +52893,6 @@
 		</rating>
 		<star-rating system="ES">
 			<value>6.4/10</value>
-		</star-rating>
-	</programme>
-	<programme start="20261212162400 +0100" stop="20261212165500 +0100" channel="M+ Vamos">
-    <title>Bakalá T26/27 E11</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
-· País: España
-· Presenta: Raúl Pérez.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4414957" />
-		<rating system="ES">
-			<value>TP</value>
-		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212165500 +0100" stop="20261212190500 +0100" channel="M+ Vamos">
@@ -54135,7 +53997,7 @@
 	</programme>
 	<programme start="20261212075500 +0100" stop="20261212084600 +0100" channel="Movistar Plus">
     <title>La isla de los tigres E1</title>
-    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) En una remota isla fluvial del oeste de Nepal, un sorprendente éxito de conservación ha multiplicado por seis la población local de tigres. Varios adultos y madres con cachorros comparten apenas cuatro kilómetros cuadrados, un comportamiento nunca visto.
 · País: Reino Unido
 · Producción: Matthew Wright.
@@ -54146,7 +54008,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261212084600 +0100" stop="20261212094200 +0100" channel="Movistar Plus">
@@ -54384,7 +54246,7 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212225500 +0100" stop="20261213002400 +0100" channel="Movistar Plus">
-    <title>12/12/2026 T26/27 · DeportePlus</title>
+    <title>DIRECTO 12/12/2026 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -54399,7 +54261,7 @@
 	</programme>
 	<programme start="20261213002400 +0100" stop="20261213013600 +0100" channel="Movistar Plus">
     <title>Elegí un mal día para ser cómico</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.0/10</sub-title>
     <desc>(Entretenimiento) Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
 · País: España
 · Presenta: Héctor de Miguel.</desc>
@@ -54409,7 +54271,7 @@
 			<value>16</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.8/10</value>
+			<value>7.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213013600 +0100" stop="20261213032200 +0100" channel="Movistar Plus">
@@ -54575,7 +54437,7 @@
 	</programme>
 	<programme start="20261213140800 +0100" stop="20261213145300 +0100" channel="Movistar Plus">
     <title>Taylor E1</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Biografía) Taylor Swift empezó en la música country. Con diez años arrastraba a sus padres a festivales y concursos de karaoke. Y llegó a Nashville por primera vez a los once. Hoy en día, es la mayor estrella pop del planeta.
 · País: Reino Unido
 · Dirección: Guy King.
@@ -54586,7 +54448,7 @@
 			<value>TP</value>
 		</rating>
 		<star-rating system="ES">
-			<value>6.2/10</value>
+			<value>6.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213145300 +0100" stop="20261213154500 +0100" channel="Movistar Plus">
@@ -54677,7 +54539,7 @@
 	</programme>
 	<programme start="20261213213100 +0100" stop="20261213225500 +0100" channel="Movistar Plus">
     <title>El último mono</title>
-    <sub-title>2026 | ⑫ | ★5.2/10</sub-title>
+    <sub-title>2026 | ⑫ | ★5.0/10</sub-title>
     <desc>(Cine,Comedia) Comedia de guerra de sexos, en la que Alejandro, un gurú de la seducción que triunfa en Internet, asume el reto ante sus seguidores de conquistar en tres días a Mariela, comediante feminista y su máxima rival en las redes.
 · País: España
 · Dirección: Joaquín Mazón.
@@ -54690,7 +54552,7 @@
 			<value>12</value>
 		</rating>
 		<star-rating system="ES">
-			<value>5.2/10</value>
+			<value>5.0/10</value>
 		</star-rating>
 	</programme>
 	<programme start="20261213225500 +0100" stop="20261214002400 +0100" channel="Movistar Plus">
@@ -59518,8 +59380,8 @@
 		</rating>
 	</programme>
 	<programme start="20261212130000 +0100" stop="20261212151500 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 16: Cartagena - Atlético de Madrid B T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 16: Cartagena - Atlético de Madrid B</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59527,9 +59389,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212151500 +0100" stop="20261212163000 +0100" channel="Primera Federación">
     <title>Resúmenes Primera Federación T26/27 · Jornada 15</title>
@@ -59546,8 +59405,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212163000 +0100" stop="20261212184500 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 16: Lugo - Cultural T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 16: Lugo - Cultural</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59555,9 +59414,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261212184500 +0100" stop="20261212210000 +0100" channel="Primera Federación">
     <title>DIRECTO Jornada 16: Unionistas - Ponferradina T26/27 · Primera Federación</title>
@@ -59588,8 +59444,8 @@
 		</star-rating>
 	</programme>
 	<programme start="20261212232000 +0100" stop="20261213014000 +0100" channel="Primera Federación">
-    <title>Jornada 16: Cartagena - Atlético de Madrid B T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 16: Cartagena - Atlético de Madrid B</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59597,13 +59453,10 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213014000 +0100" stop="20261213040000 +0100" channel="Primera Federación">
-    <title>Jornada 16: Lugo - Cultural T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 16: Lugo - Cultural</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59611,9 +59464,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261213040000 +0100" stop="20261213060000 +0100" channel="Primera Federación">
     <title>Primera Federación</title>
@@ -59909,8 +59759,8 @@
 		</rating>
 	</programme>
 	<programme start="20261215210500 +0100" stop="20261215232500 +0100" channel="Primera Federación">
-    <title>Jornada 16: Cartagena - Atlético de Madrid B T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 16: Cartagena - Atlético de Madrid B</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59918,9 +59768,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261215232500 +0100" stop="20261216003000 +0100" channel="Primera Federación">
     <title>El fútbol de Primera T26/27 · Programa 16</title>
@@ -59942,8 +59789,8 @@
     <desc>Programa por determinar...</desc>
 	</programme>
 	<programme start="20261216083000 +0100" stop="20261216105500 +0100" channel="Primera Federación">
-    <title>Jornada 16: Lugo - Cultural T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 16: Lugo - Cultural</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59951,9 +59798,6 @@
 		<rating system="ES">
 			<value>TP</value>
 		</rating>
-		<star-rating system="ES">
-			<value>6.0/10</value>
-		</star-rating>
 	</programme>
 	<programme start="20261216105500 +0100" stop="20261216131500 +0100" channel="Primera Federación">
     <title>Jornada 16: Unionistas - Ponferradina T26/27 · Primera Federación</title>
@@ -67083,7 +66927,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212111500 +0100" stop="20261212121500 +0100" channel="Telecinco">
+	<programme start="20261212111500 +0100" stop="20261212121900 +0100" channel="Telecinco">
     <title>Más Que Coches T31 E50</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Magacín) Espacio informativo dedicado al mundo del motor que se adentra en todos los ámbitos relacionados con los automóviles, como el deporte o los nuevos modelos de coches. Incluye entrevistas en profundidad sobre el sector del motor.
@@ -67094,7 +66938,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261212121500 +0100" stop="20261212134000 +0100" channel="Telecinco">
+	<programme start="20261212121900 +0100" stop="20261212134300 +0100" channel="Telecinco">
     <title>El precio justo (diario) T3 E47</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Concurso) Carlos Sobera premia a quien más se aproxime al valor de un artículo.
@@ -67108,7 +66952,7 @@
 			<value>6.0/10</value>
 		</star-rating>
 	</programme>
-	<programme start="20261212134000 +0100" stop="20261212150000 +0100" channel="Telecinco">
+	<programme start="20261212134300 +0100" stop="20261212145900 +0100" channel="Telecinco">
     <title>El precio justo (diario) T3 E61</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Carlos Sobera premia a quien más se aproxime al valor de un artículo.
@@ -67119,7 +66963,7 @@
 			<value>TP</value>
 		</rating>
 	</programme>
-	<programme start="20261212150000 +0100" stop="20261212153500 +0100" channel="Telecinco">
+	<programme start="20261212145900 +0100" stop="20261212153500 +0100" channel="Telecinco">
     <title>Informativos Telecinco Fin de Semana</title>
     <sub-title>★6.2/10</sub-title>
     <desc>(Información,Informativo) Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.
