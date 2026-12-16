@@ -259,7 +259,7 @@ dias_futuros=${dias_futuros:-99}
 
 # 2. Calcular fechas de corte (Formato XMLTV)
 fecha_corte_pasado=$(TZ="$TARGET_TIMEZONE" date -d "$dias_pasados days ago 00:00" +"%Y%m%d%H%M%S")
-fecha_corte_futuro=$(TZ="$TARGET_TIMEZONE" date -d "$dias_futuros days 02:00" +"%Y%m%d%H%M%S")
+fecha_corte_futuro=$(TZ="$TARGET_TIMEZONE" date -d "$dias_futuros days 23:59" +"%Y%m%d%H%M%S")
 
 # 3. Incorporar histórico únicamente si dias-pasados es mayor que 0
 touch EPG_temp2.xml
