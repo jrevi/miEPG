@@ -14057,7 +14057,7 @@
   </programme>
   <programme start="20261218135600 +0100" stop="20261218145700 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Gran Bretaña T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Gran Bretaña de MotoGP es una icónica cita del mundial celebrada en el veloz circuito de Silverstone. Destaca por sus curvas rápidas, clima británico impredecible y una rica historia que desafía al límite la técnica de los pilotos.
 · País: Alemania y Reino Unido</desc>
     <category>Deportes, Motociclismo</category>
@@ -14066,7 +14066,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>5.6/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261218145700 +0100" stop="20261218160700 +0100" channel="DAZN 1">
@@ -14099,7 +14099,7 @@
     </star-rating>
   </programme>
   <programme start="20261218163300 +0100" stop="20261218193800 +0100" channel="DAZN 1">
-    <title>NFL T26/27 · Jornada 15: San Francisco 49ers @ Los Angeles Chargers</title>
+    <title>NFL T26/27 · Jornada 15: Los Angeles Chargers - San Francisco 49ers</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Fútbol americano) Los Chargers reciben a los 49ers abriendo la decimoquinta semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
@@ -15933,29 +15933,23 @@
   </programme>
   <programme start="20261218094600 +0100" stop="20261218114500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Baréin: Carrera</title>
-    <sub-title>2024 | TP | ★6.4/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Todos los pilotos y sus equipos han trabajado muy duro para brillar en la carrera, es el momento de ver quién se lleva la victoria del GP de Baréin.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4183193"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218114500 +0100" stop="20261218140000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Mónaco T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4372842"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218140000 +0100" stop="20261218155500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Japón T2026 · Carrera</title>
@@ -16266,13 +16260,16 @@
   </programme>
   <programme start="20261220023000 +0100" stop="20261220043500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Austria T2025 · Carrera</title>
-    <sub-title>2025 | TP</sub-title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4382073"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20261220043500 +0100" stop="20261220063500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Emilia Romagna: Carrera</title>
@@ -21150,7 +21147,7 @@
     </rating>
   </programme>
   <programme start="20261218101500 +0100" stop="20261218114500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Supergigante - Día 1 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21161,7 +21158,7 @@
     </rating>
   </programme>
   <programme start="20261218114500 +0100" stop="20261218140000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Supergigante T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -21183,7 +21180,7 @@
     </rating>
   </programme>
   <programme start="20261218173000 +0100" stop="20261218183000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -21247,7 +21244,7 @@
     </rating>
   </programme>
   <programme start="20261219013000 +0100" stop="20261219021500 +0100" channel="Eurosport 1">
-    <title>Supergigante - Día 1 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21258,7 +21255,7 @@
     </rating>
   </programme>
   <programme start="20261219021500 +0100" stop="20261219030000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -21280,7 +21277,7 @@
     </rating>
   </programme>
   <programme start="20261219050000 +0100" stop="20261219054500 +0100" channel="Eurosport 1">
-    <title>Supergigante - Día 1 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21291,7 +21288,7 @@
     </rating>
   </programme>
   <programme start="20261219054500 +0100" stop="20261219063000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -21334,7 +21331,7 @@
     </rating>
   </programme>
   <programme start="20261219094500 +0100" stop="20261219101500 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -21367,7 +21364,7 @@
     </rating>
   </programme>
   <programme start="20261219140000 +0100" stop="20261219173000 +0100" channel="Eurosport 1">
-    <title>Semifinales T26/27 · Abierto de Escocia de snooker</title>
+    <title>DIRECTO Semifinales T26/27 · Abierto de Escocia de snooker</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -22254,7 +22251,7 @@
     </rating>
   </programme>
   <programme start="20261218141500 +0100" stop="20261218151000 +0100" channel="Eurosport 2">
-    <title>Supergigante - Día 1 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -22331,7 +22328,7 @@
     </rating>
   </programme>
   <programme start="20261218204500 +0100" stop="20261218213000 +0100" channel="Eurosport 2">
-    <title>Supergigante - Día 1 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -22342,7 +22339,7 @@
     </rating>
   </programme>
   <programme start="20261218213000 +0100" stop="20261218223000 +0100" channel="Eurosport 2">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -38301,7 +38298,7 @@
     <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Arranca la NCAA, la competición que nos hace disfrutar del mejor baloncesto universitario del mundo. 68 equipos luchan por llegar a la gran final de esta 80ª edición, donde North Carolina defiende título.</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M271668V4442936"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2736087V4442936"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -43027,16 +43024,13 @@
   </programme>
   <programme start="20261218090600 +0100" stop="20261218100600 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Presidents Cup. Película Oficial 2026</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Con Medinah como testigo de excepción, el equipo Internacional estuvo cerca de conseguir hacer historia. Pero el orgullo estadounidense salió a relucir en la última jornada.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218100600 +0100" stop="20261218113600 +0100" channel="M+ Golf">
     <title>PGA Tour Champions T2026 · Skechers World Champions Cup. Jornada 2</title>
@@ -43384,16 +43378,13 @@
   </programme>
   <programme start="20261219163000 +0100" stop="20261219172500 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Presidents Cup. Película Oficial 2026</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Con Medinah como testigo de excepción, el equipo Internacional estuvo cerca de conseguir hacer historia. Pero el orgullo estadounidense salió a relucir en la última jornada.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219172500 +0100" stop="20261219175200 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Fitz 26</title>
@@ -49457,7 +49448,6 @@
     <sub-title>TP | ★6.2/10</sub-title>
     <desc>(Deportes,Fútbol) M+ Liga de Campeones 3 -.</desc>
     <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M1853707V3152678"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -49510,7 +49500,6 @@
     <sub-title>★6.2/10</sub-title>
     <desc>(Deportes,Fútbol) M+ Liga de Campeones 4 -.</desc>
     <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M1853709V3152679"/>
     <star-rating system="ES">
       <value>6.2/10</value>
     </star-rating>
@@ -49768,7 +49757,6 @@
     <sub-title>2019 | ★6.2/10</sub-title>
     <desc>(Deportes,Otros deportes) En Movistar Liga de Campeones destaca la programación de la UEFA Champions League y la UEFA Europa League, las dos mejores competiciones del continente europeo a nivel de clubes. Cada jornada habrá programación especial en plató. l.</desc>
     <category>Deportes, Otros deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M1856113V1569358"/>
     <star-rating system="ES">
       <value>6.2/10</value>
     </star-rating>
@@ -50463,8 +50451,8 @@
     </star-rating>
   </programme>
   <programme start="20261221154000 +0100" stop="20261221180000 +0100" channel="M+ Liga de Campeones">
-    <title>Liga Saudí T26/27 · Jornada 9: Al Riyadh - Al Hilal</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>DIRECTO Jornada 9: Al Riyadh - Al Hilal T26/27 · Liga Saudí</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -50472,6 +50460,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261221180000 +0100" stop="20261221183000 +0100" channel="M+ Liga de Campeones">
     <title>Magazine Champions League T26/27 E15</title>
@@ -55146,8 +55137,8 @@
     </rating>
   </programme>
   <programme start="20261221154000 +0100" stop="20261221174500 +0100" channel="M+ Vamos">
-    <title>Liga Saudí T26/27 · Jornada 9: Al Riyadh - Al Hilal</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>DIRECTO Jornada 9: Al Riyadh - Al Hilal T26/27 · Liga Saudí</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -55155,6 +55146,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261221174500 +0100" stop="20261221183000 +0100" channel="M+ Vamos">
     <title>Antoine Griezmann. Enamorado del Atleti</title>
@@ -55306,8 +55300,8 @@
     </star-rating>
   </programme>
   <programme start="20261222082000 +0100" stop="20261222101000 +0100" channel="M+ Vamos">
-    <title>Liga Saudí T26/27 · Jornada 9: Al Riyadh - Al Hilal</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Jornada 9: Al Riyadh - Al Hilal T26/27 · Liga Saudí</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -55315,6 +55309,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261222101000 +0100" stop="20261222111000 +0100" channel="M+ Vamos">
     <title>T26/27 E15 · El día después</title>
@@ -62914,7 +62911,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219054100 +0100" stop="20261219060000 +0100" channel="SkyShowtime">
+  <programme start="20261219054100 +0100" stop="20261219060400 +0100" channel="SkyShowtime">
     <title>The Good Place T4 E11 · Estos lunes, ¿verdad?</title>
     <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Michael realiza algunas pruebas; Chidi recibe un buen consejo de Jason.
@@ -62928,7 +62925,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219060000 +0100" stop="20261219073500 +0100" channel="SkyShowtime">
+  <programme start="20261219060400 +0100" stop="20261219074200 +0100" channel="SkyShowtime">
     <title>La aventura navideña de Beethoven</title>
     <sub-title>2011 | TP | ★6.4/10</sub-title>
     <desc>(Cine,Cine familiar) Beethoven, un perro encantador, debe rescatar a un elfo navideño y recuperar el saco mágico de juguetes de Papá Noel de las manos de unos delincuentes.
@@ -62945,7 +62942,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219073500 +0100" stop="20261219082000 +0100" channel="SkyShowtime">
+  <programme start="20261219074200 +0100" stop="20261219084000 +0100" channel="SkyShowtime">
     <title>Albert</title>
     <sub-title>2015 | ⑦ | ★6.0/10</sub-title>
     <desc>(Cine,Animación) Albert es la historia de un abeto al que le encanta la navidad más que a nadie, pero debido a su pequeño tamaño, ha estado durante años en un invernadero.
@@ -62963,7 +62960,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219082000 +0100" stop="20261219090500 +0100" channel="SkyShowtime">
+  <programme start="20261219084000 +0100" stop="20261219094000 +0100" channel="SkyShowtime">
     <title>Blaze y los Monster Machines T9 · Poder navideño</title>
     <sub-title>2024 | TP | ★6.0/10</sub-title>
     <desc>(Infantil,Preescolar) Blaze y AJ rescatan a los renos de Papá Noel durante una tormenta de nieve usando un gorro mágico.
@@ -62981,7 +62978,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219090500 +0100" stop="20261219105000 +0100" channel="SkyShowtime">
+  <programme start="20261219094000 +0100" stop="20261219113300 +0100" channel="SkyShowtime">
     <title>El Grinch</title>
     <sub-title>2000 | TP | ★7.2/10</sub-title>
     <desc>(Cine,Fantástico) Al gruñón Grinch no le gusta nada la Navidad y está decidido a arruinarle las fiestas a los vecinos de Whoville cuando se encuentra con Cindy Lou Whou, una joven que quiere ser su amiga.
@@ -63001,7 +62998,7 @@
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219105000 +0100" stop="20261219120000 +0100" channel="SkyShowtime">
+  <programme start="20261219113300 +0100" stop="20261219124300 +0100" channel="SkyShowtime">
     <title>Una Navidad de Locos</title>
     <sub-title>2021 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Cine familiar) Lincoln hace todo lo posible para asegurarse de que los Loud celebren la Navidad juntos.
@@ -63020,7 +63017,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219120000 +0100" stop="20261219135500 +0100" channel="SkyShowtime">
+  <programme start="20261219124300 +0100" stop="20261219143800 +0100" channel="SkyShowtime">
     <title>Casi Navidad</title>
     <sub-title>2016 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Drama) Cuando una familia disfuncional se reúne por Navidad, el querido patriarca que lleva un año de luto por su esposa, solo pide que haya paz y armonía.
@@ -63038,7 +63035,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219135500 +0100" stop="20261219153500 +0100" channel="SkyShowtime">
+  <programme start="20261219143800 +0100" stop="20261219153700 +0100" channel="SkyShowtime">
     <title>Boyzone: One for the Road</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Música) Tras décadas de tensiones y con cuentas aún pendientes entre sus miembros, la boy band irlandesa se prepara para su tan esperado reencuentro, que culminará con dos conciertos en estadios.
@@ -63052,7 +63049,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219153500 +0100" stop="20261219172000 +0100" channel="SkyShowtime">
+  <programme start="20261219153700 +0100" stop="20261219172300 +0100" channel="SkyShowtime">
     <title>La boda de mi madre</title>
     <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Comedia dramática) Cuando tres hermanas regresan a la casa de su infancia para celebrar la tercera boda de su madre, se ven obligadas a revivir el pasado y a enfrentarse al futuro.
@@ -63070,7 +63067,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219172000 +0100" stop="20261219193000 +0100" channel="SkyShowtime">
+  <programme start="20261219172300 +0100" stop="20261219193400 +0100" channel="SkyShowtime">
     <title>Cómo entrenar a tu dragón</title>
     <sub-title>2025 | ⑫ | ★6.8/10</sub-title>
     <desc>(Cine,Animación) La amistad de un niño vikingo y un dragón será la clave para vencer una amenaza ancestral.
@@ -63090,7 +63087,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219193000 +0100" stop="20261219200000 +0100" channel="SkyShowtime">
+  <programme start="20261219193400 +0100" stop="20261219200400 +0100" channel="SkyShowtime">
     <title>Dice T2 E5 · El viejo</title>
     <sub-title>2017 | ⑯ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Dice entabla una insólita amistad cuando su familia le deja solo el fin de semana.
@@ -63110,7 +63107,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219200000 +0100" stop="20261219203000 +0100" channel="SkyShowtime">
+  <programme start="20261219200400 +0100" stop="20261219203100 +0100" channel="SkyShowtime">
     <title>Dice T2 E6 · Sin dedos</title>
     <sub-title>2017 | ⑯ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Tras participar en el casting de una película, Dice aprende una lección. Una amistad del pasado vuelve a visitarlo.
@@ -63130,7 +63127,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219203000 +0100" stop="20261219210000 +0100" channel="SkyShowtime">
+  <programme start="20261219203100 +0100" stop="20261219210100 +0100" channel="SkyShowtime">
     <title>Dice T2 E7 · El juicio</title>
     <sub-title>2017 | ⑯ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Tras perder a Carmen, a Milkshake, su trabajo y su identidad, Dice toca fondo como nunca antes.
@@ -63150,7 +63147,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219210000 +0100" stop="20261219224500 +0100" channel="SkyShowtime">
+  <programme start="20261219210100 +0100" stop="20261219224800 +0100" channel="SkyShowtime">
     <title>Scary Movie</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Cine,Comedia) Un año después de haber matado accidentalmente a un hombre, un grupo de adolescentes se ve acosado por un conocido loco enmascarado de las películas.
@@ -63170,7 +63167,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219224500 +0100" stop="20261219233000 +0100" channel="SkyShowtime">
+  <programme start="20261219224800 +0100" stop="20261219233500 +0100" channel="SkyShowtime">
     <title>Marshals: Una historia de Yellowstone T1 E1 · Piya Wiconi</title>
     <sub-title>2026 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Oeste) Kayce ayuda a una unidad de élite de los Marshals a dar con un peligroso terrorista que atenta contra antiguos aliados.
@@ -63188,7 +63185,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219233000 +0100" stop="20261220001500 +0100" channel="SkyShowtime">
+  <programme start="20261219233500 +0100" stop="20261220001800 +0100" channel="SkyShowtime">
     <title>Marshals: Una historia de Yellowstone T1 E2 · Zona letal</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Oeste) Al emprender su nueva vida, Kayce aprende a ganarse el afecto de sus nuevos compañeros de equipo.
@@ -63206,7 +63203,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220001500 +0100" stop="20261220010500 +0100" channel="SkyShowtime">
+  <programme start="20261220001800 +0100" stop="20261220010600 +0100" channel="SkyShowtime">
     <title>Tulsa King T4 E8 · Se avecina la tormenta</title>
     <sub-title>2026 | ⑯ | ★6.6/10</sub-title>
     <desc>(Series,Drama) Dwight se prepara para una tormenta mientras lucha por mantener en marcha su negocio.
@@ -63222,7 +63219,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220010500 +0100" stop="20261220013500 +0100" channel="SkyShowtime">
+  <programme start="20261220010600 +0100" stop="20261220013700 +0100" channel="SkyShowtime">
     <title>Dice T2 E5 · El viejo</title>
     <sub-title>2017 | ⑯ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Dice entabla una insólita amistad cuando su familia le deja solo el fin de semana.
@@ -63242,7 +63239,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220013500 +0100" stop="20261220020500 +0100" channel="SkyShowtime">
+  <programme start="20261220013700 +0100" stop="20261220020900 +0100" channel="SkyShowtime">
     <title>Dice T2 E6 · Sin dedos</title>
     <sub-title>2017 | ⑯ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Tras participar en el casting de una película, Dice aprende una lección. Una amistad del pasado vuelve a visitarlo.
@@ -63262,7 +63259,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220020500 +0100" stop="20261220023500 +0100" channel="SkyShowtime">
+  <programme start="20261220020900 +0100" stop="20261220024000 +0100" channel="SkyShowtime">
     <title>Dice T2 E7 · El juicio</title>
     <sub-title>2017 | ⑯ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Tras perder a Carmen, a Milkshake, su trabajo y su identidad, Dice toca fondo como nunca antes.
@@ -63282,7 +63279,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220023500 +0100" stop="20261220032000 +0100" channel="SkyShowtime">
+  <programme start="20261220024000 +0100" stop="20261220032200 +0100" channel="SkyShowtime">
     <title>SkyMed T1 E1 · Pilotos, enfermeras y osos, ¡Dios mío!</title>
     <sub-title>2022 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Drama) La enfermera Hayley se une a un vertiginoso equipo de enfermeras y pilotos para salvar vidas en Manitoba.
@@ -63301,7 +63298,7 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220032000 +0100" stop="20261220034000 +0100" channel="SkyShowtime">
+  <programme start="20261220032200 +0100" stop="20261220034200 +0100" channel="SkyShowtime">
     <title>Behind the glass T1 E8 · Stolpman</title>
     <sub-title>2021 | TP | ★6.2/10</sub-title>
     <desc>(Series,Drama) Un padre y un hijo de Santa Bárbara cambian etiquetas de vino local por uvas de Europa.
@@ -63317,9 +63314,9 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220034000 +0100" stop="20261220051000 +0100" channel="SkyShowtime">
+  <programme start="20261220034200 +0100" stop="20261220051200 +0100" channel="SkyShowtime">
     <title>Agárralo como puedas</title>
-    <sub-title>2025 | ⑫ | ★5.8/10</sub-title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
     <desc>(Cine,Acción) Un teniente con unas habilidades únicas debe liderar el Escuadrón de Policía y salvar el mundo.
 · País: Canadá y Estados Unidos
 · Dirección: Akiva Schaffer.
@@ -63334,10 +63331,10 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>5.8/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220051000 +0100" stop="20261220060000 +0100" channel="SkyShowtime">
+  <programme start="20261220051200 +0100" stop="20261220060000 +0100" channel="SkyShowtime">
     <title>One Love T1 E2</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) El renacer del amor entre Anna y Ale siembra dudas sobre su matrimonio y la estancia de él en Bolonia.
@@ -63373,7 +63370,7 @@
   </programme>
   <programme start="20261220074500 +0100" stop="20261220084500 +0100" channel="SkyShowtime">
     <title>One Love T1 E1</title>
-    <sub-title>2024 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Dos décadas después de su encuentro casual en el tren, Anna y Ale se reencuentran en Bolonia, Italia.
 · País: Italia
 · Reparto: Ottavia Piccolo, Stefano Accorsi, Micaela Ramazzotti, Alessandro Tedeschi, Luca Santoro, Andrea Roncato, Ivan Zerbinati, Beatrice Fiorentini, Margaux Billard.
@@ -63384,7 +63381,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261220084500 +0100" stop="20261220094500 +0100" channel="SkyShowtime">
@@ -64559,7 +64556,7 @@
   </programme>
   <programme start="20261222104500 +0100" stop="20261222111000 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T3 E1 · A prueba de esposa</title>
-    <sub-title>2019 | TP | ★6.2/10</sub-title>
+    <sub-title>2019 | TP | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Adam intenta que la oficina se sienta más acogedora cuando Andi empieza a trabajar con él.
 · País: Estados Unidos
 · Dirección: Pamela Fryman, Terry Hughes, James Burrows, Víctor González, Gail Mancuso, Andy Cadiff.
@@ -64573,7 +64570,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261222111000 +0100" stop="20261222113500 +0100" channel="SkyShowtime">
@@ -64721,7 +64718,7 @@
   </programme>
   <programme start="20261222145000 +0100" stop="20261222151500 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T3 E1 · A prueba de esposa</title>
-    <sub-title>2019 | TP | ★6.2/10</sub-title>
+    <sub-title>2019 | TP | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Adam intenta que la oficina se sienta más acogedora cuando Andi empieza a trabajar con él.
 · País: Estados Unidos
 · Dirección: Pamela Fryman, Terry Hughes, James Burrows, Víctor González, Gail Mancuso, Andy Cadiff.
@@ -64735,7 +64732,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261222151500 +0100" stop="20261222174500 +0100" channel="SkyShowtime">
