@@ -4270,7 +4270,7 @@
   </programme>
   <programme start="20261218130800 +0100" stop="20261218145900 +0100" channel="AXN Movies">
     <title>El Presidente y Miss Wade · El presidente y Miss Wade</title>
-    <sub-title>1995 | TP | ★6.4/10</sub-title>
+    <sub-title>1995 | TP | ★6.6/10</sub-title>
     <desc>(Cine,Comedia) En plena campaña electoral, el presidente norteamericano se enamora de la representante de una organización ecologista.
 · País: Estados Unidos
 · Dirección: Rob Reiner.
@@ -4285,7 +4285,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.4/10</value>
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261218145900 +0100" stop="20261218171000 +0100" channel="AXN Movies">
@@ -14043,7 +14043,7 @@
   </programme>
   <programme start="20261218130000 +0100" stop="20261218135600 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Gran Bretaña T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Gran Bretaña de MotoGP es una icónica cita del mundial celebrada en el veloz circuito de Silverstone. Destaca por sus curvas rápidas, clima británico impredecible y una rica historia que desafía al límite la técnica de los pilotos.
 · País: Alemania y Reino Unido</desc>
     <category>Deportes, Motociclismo</category>
@@ -14051,13 +14051,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218135600 +0100" stop="20261218145700 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Gran Bretaña T2026 · Carrera</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Gran Bretaña de MotoGP es una icónica cita del mundial celebrada en el veloz circuito de Silverstone. Destaca por sus curvas rápidas, clima británico impredecible y una rica historia que desafía al límite la técnica de los pilotos.
 · País: Alemania y Reino Unido</desc>
     <category>Deportes, Motociclismo</category>
@@ -14065,13 +14062,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218145700 +0100" stop="20261218160700 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Gran Bretaña T2026 · Carrera MotoGP</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Gran Bretaña de MotoGP es una icónica cita del mundial celebrada en el veloz circuito de Silverstone. Destaca por sus curvas rápidas, clima británico impredecible y una rica historia que desafía al límite la técnica de los pilotos.
 · País: Alemania y Reino Unido</desc>
     <category>Deportes, Motociclismo</category>
@@ -14079,9 +14073,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218160700 +0100" stop="20261218163300 +0100" channel="DAZN 1">
     <title>Código MotoGP T2026 · Gran Bretaña</title>
@@ -14100,7 +14091,7 @@
   </programme>
   <programme start="20261218163300 +0100" stop="20261218193800 +0100" channel="DAZN 1">
     <title>NFL T26/27 · Jornada 15: Los Angeles Chargers - San Francisco 49ers</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol americano) Los Chargers reciben a los 49ers abriendo la decimoquinta semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol americano</category>
@@ -14108,9 +14099,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218193800 +0100" stop="20261218214100 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 15: Arsenal - Bournemouth</title>
@@ -15439,7 +15427,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261218155300 +0100" stop="20261218182600 +0100" channel="DAZN Baloncesto">
-    <title>DIRECTO Jornada 14: Barcelona Atlètic - Basket Zaragoza T26/27 · Liga U</title>
+    <title>Liga U T26/27 · Jornada 14: Barcelona Atlètic - Basket Zaragoza</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Tras el éxito de su año de debut, la segunda temporada de la Liga U pretende consolidarse.
 · País: España</desc>
@@ -15976,16 +15964,13 @@
   </programme>
   <programme start="20261218161000 +0100" stop="20261218170000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Miami T2026 · Sprint</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4472237"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218170000 +0100" stop="20261218191500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Miami T2026 · Carrera</title>
@@ -17009,7 +16994,7 @@
     </star-rating>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218163000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Programa 57 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 57</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -17056,7 +17041,7 @@
     </rating>
   </programme>
   <programme start="20261218210000 +0100" stop="20261218223000 +0100" channel="DAZN LaLiga">
-    <title>Programa 57 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 57</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -17291,7 +17276,7 @@
     </star-rating>
   </programme>
   <programme start="20261219223000 +0100" stop="20261220000000 +0100" channel="DAZN LaLiga">
-    <title>Programa 57 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 57</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -21152,7 +21137,7 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474273"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474273"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21163,13 +21148,13 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474275"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474275"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261218140000 +0100" stop="20261218173000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Cuartos de final T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Cuartos de final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -21185,7 +21170,7 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474275"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474275"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21211,7 +21196,7 @@
     </rating>
   </programme>
   <programme start="20261218200000 +0100" stop="20261218233000 +0100" channel="Eurosport 1">
-    <title>Cuartos de final T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Cuartos de final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -21249,7 +21234,7 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474273"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474273"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21260,13 +21245,13 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474275"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474275"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261219030000 +0100" stop="20261219050000 +0100" channel="Eurosport 1">
-    <title>Cuartos de final T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Cuartos de final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -21282,7 +21267,7 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474273"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474273"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21293,13 +21278,13 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474275"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474275"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261219063000 +0100" stop="20261219073000 +0100" channel="Eurosport 1">
-    <title>Trampolín normal - Día 1 T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -21336,7 +21321,7 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474275"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474275"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22215,7 +22200,7 @@
     </rating>
   </programme>
   <programme start="20261218125000 +0100" stop="20261218132000 +0100" channel="Eurosport 2">
-    <title>DIRECTO 5km Salida en masa T26/27 · Copa del mundo de combinada nórdica F - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica F - Ramsau T26/27 · 5km Salida en masa</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22240,7 +22225,7 @@
     </star-rating>
   </programme>
   <programme start="20261218133500 +0100" stop="20261218141500 +0100" channel="Eurosport 2">
-    <title>DIRECTO 10km Salida en masa T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Salida en masa</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22256,13 +22241,13 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474273"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474273"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261218151000 +0100" stop="20261218160000 +0100" channel="Eurosport 2">
-    <title>DIRECTO Trampolín normal - Día 1 T26/27 · Copa del mundo de combinada nórdica F - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica F - Ramsau T26/27 · Trampolín normal - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22273,7 +22258,7 @@
     </rating>
   </programme>
   <programme start="20261218160000 +0100" stop="20261218170000 +0100" channel="Eurosport 2">
-    <title>Trampolín normal - Día 1 T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22333,7 +22318,7 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474273"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474273"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22344,7 +22329,7 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4474275"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474275"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22375,7 +22360,7 @@
     </rating>
   </programme>
   <programme start="20261219013000 +0100" stop="20261219030000 +0100" channel="Eurosport 2">
-    <title>Cuartos de final T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Cuartos de final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -22386,7 +22371,7 @@
     </rating>
   </programme>
   <programme start="20261219030000 +0100" stop="20261219040000 +0100" channel="Eurosport 2">
-    <title>Trampolín normal - Día 1 T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22408,7 +22393,7 @@
     </rating>
   </programme>
   <programme start="20261219050000 +0100" stop="20261219080000 +0100" channel="Eurosport 2">
-    <title>Cuartos de final T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Cuartos de final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -22419,7 +22404,7 @@
     </rating>
   </programme>
   <programme start="20261219080000 +0100" stop="20261219085000 +0100" channel="Eurosport 2">
-    <title>Trampolín normal - Día 1 T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -30844,7 +30829,7 @@
   </programme>
   <programme start="20261218173000 +0100" stop="20261218193000 +0100" channel="M+ Baloncesto">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -30853,7 +30838,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261218193000 +0100" stop="20261218202500 +0100" channel="M+ Baloncesto">
@@ -37201,7 +37186,7 @@
   </programme>
   <programme start="20261218160700 +0100" stop="20261218182800 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -37210,7 +37195,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261218182800 +0100" stop="20261218192300 +0100" channel="M+ Deportes">
@@ -37459,7 +37444,7 @@
   </programme>
   <programme start="20261219150000 +0100" stop="20261219170500 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -37468,7 +37453,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261219170500 +0100" stop="20261219180000 +0100" channel="M+ Deportes">
@@ -37730,7 +37715,7 @@
   </programme>
   <programme start="20261220153000 +0100" stop="20261220173000 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -37739,7 +37724,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261220173000 +0100" stop="20261220193000 +0100" channel="M+ Deportes">
@@ -38058,7 +38043,7 @@
   </programme>
   <programme start="20261221203300 +0100" stop="20261221223300 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -38067,7 +38052,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261221223300 +0100" stop="20261222011800 +0100" channel="M+ Deportes">
@@ -43042,7 +43027,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261218113600 +0100" stop="20261218130600 +0100" channel="M+ Golf">
+  <programme start="20261218113600 +0100" stop="20261218130500 +0100" channel="M+ Golf">
     <title>PGA Tour Champions T2026 · Skechers World Champions Cup. Jornada 3</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Penúltimo torneo del año. 3 equipos (Internacional, Europa y Estados Unidos) lucharán por la victoria en el lSkechers World Champions Cup. Defiende título Europa.</desc>
@@ -43052,7 +43037,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261218130600 +0100" stop="20261218133500 +0100" channel="M+ Golf">
+  <programme start="20261218130500 +0100" stop="20261218133500 +0100" channel="M+ Golf">
     <title>Locos por el golf T2026 E42</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) En el último programa de la temporada, nuestros especialistas hacen balance de un año muy exitoso y vibrante para el golf español.
@@ -43067,7 +43052,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261218133500 +0100" stop="20261218143900 +0100" channel="M+ Golf">
+  <programme start="20261218133500 +0100" stop="20261218143800 +0100" channel="M+ Golf">
     <title>Película Oficial Masters de Augusta 2026 T2026 · Especiales:</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Especiales: Película Oficial Masters de Augusta 2026 -.</desc>
@@ -43077,7 +43062,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261218143900 +0100" stop="20261218171400 +0100" channel="M+ Golf">
+  <programme start="20261218143800 +0100" stop="20261218171300 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Optum Golf Channel Games</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) El equipo de Scottie Scheffler defenderá su título ante el conjunto de Rory McIlroy en el Trump National Golf Club de Florida.</desc>
@@ -43087,7 +43072,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261218171400 +0100" stop="20261218173700 +0100" channel="M+ Golf">
+  <programme start="20261218171300 +0100" stop="20261218173600 +0100" channel="M+ Golf">
     <title>Torneos Profesionales T2026 · Campeonato de España de Profesionales Masculino 2026</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Desde Catalunya hasta la Gomera, los Torneos Profesionales de golf recorren toda la geografía española. En Movistar Golf analizamos al detalle las diferentes competiciones profesionales que se celebran en España.</desc>
@@ -43097,7 +43082,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261218173700 +0100" stop="20261218180100 +0100" channel="M+ Golf">
+  <programme start="20261218173600 +0100" stop="20261218180000 +0100" channel="M+ Golf">
     <title>Campus M+ Golf T2026 · Clase de Drive</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Golf) ¿Tienes problemas con el drive? Tranquilo, en este episodio de Campus M+ Golf te damos las claves para manejar este palo. Postura, grip, material... Y con ejercicios prácticos para sacar el máximo provecho a tus salidas desde el tee.
@@ -43111,7 +43096,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261218180100 +0100" stop="20261218203100 +0100" channel="M+ Golf">
+  <programme start="20261218180000 +0100" stop="20261218203000 +0100" channel="M+ Golf">
     <title>DIRECTO PNC Championship. Jornada 1 T2026 · PGA Tour Champions</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Último torneo del año donde disfrutaremos de las leyendas del golf jugando con sus familiares bajo la modalidad de juego scramble.</desc>
@@ -43124,7 +43109,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261218203100 +0100" stop="20261218212100 +0100" channel="M+ Golf">
+  <programme start="20261218203000 +0100" stop="20261218212100 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 · Season in review</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Fin de temporada del PGA Tour Champions, así que es el momento perfecto para hacer un repaso a lo que ha dado de sí este 2027 con un claro dominio de Stewart Cink.</desc>
@@ -43349,7 +43334,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219150000 +0100" stop="20261219153000 +0100" channel="M+ Golf">
+  <programme start="20261219150000 +0100" stop="20261219152800 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · El ascenso de Ereño</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Pablo Ereño es el nuevo miembro de la Armada Española. A sus 22 años, se incorpora al DP World Tour tras la final de Hotelplanner Tour. Un torneo en el que Joseba Torres fue otro de los grandes protagonistas.
@@ -43363,7 +43348,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219153000 +0100" stop="20261219163000 +0100" channel="M+ Golf">
+  <programme start="20261219152800 +0100" stop="20261219162200 +0100" channel="M+ Golf">
     <title>The Legends Tour T2026 · Cambodia Legends Champ</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) El Legends Tour se traslada hasta Camboya para los dos últimos torneos de la temporada. Repasamos lo que dio de sí el Cambodia Legends Championship con mucho en juego.</desc>
@@ -43376,7 +43361,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219163000 +0100" stop="20261219172500 +0100" channel="M+ Golf">
+  <programme start="20261219162200 +0100" stop="20261219171700 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Presidents Cup. Película Oficial 2026</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Con Medinah como testigo de excepción, el equipo Internacional estuvo cerca de conseguir hacer historia. Pero el orgullo estadounidense salió a relucir en la última jornada.</desc>
@@ -43386,7 +43371,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219172500 +0100" stop="20261219175200 +0100" channel="M+ Golf">
+  <programme start="20261219171700 +0100" stop="20261219174400 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Fitz 26</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Los mejores jugadores del mundo afrontan una jornada más en el PGA TOUR rumbo a los playoffs de la FedEx Cup, donde espera un bonus de 10 millones de dólares para el profesional más regular de la temporada.</desc>
@@ -43396,7 +43381,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219175200 +0100" stop="20261219185000 +0100" channel="M+ Golf">
+  <programme start="20261219174400 +0100" stop="20261219183900 +0100" channel="M+ Golf">
     <title>LPGA Tour T2026 · Película Oficial AIG Women's Open</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Por cuarta vez en 50 años de historia, el AIG Womens Open se decidió en el playoff. Royal Lytham fue el escenario de uno de los torneos más emocionantes de los últimos años.
@@ -43410,115 +43395,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219185000 +0100" stop="20261219191500 +0100" channel="M+ Golf">
-    <title>Campus M+ Golf T2026 · US Open</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Golf) Aprovechando la visita del US Open a Shinnecock Hills, Campus M+ Golf te da las claves necesarias para perderle el miedo a los golpes desde el rough. Y un par de trucos extra para que salgas airoso en los campos más difíciles.
-· País: España</desc>
-    <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4476530"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219191500 +0100" stop="20261219201500 +0100" channel="M+ Golf">
-    <title>PGA Tour Season in Review</title>
-    <sub-title>2026 | TP | ★7.0/10</sub-title>
-    <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
-    <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2725321V4467367"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>7.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219201500 +0100" stop="20261219210000 +0100" channel="M+ Golf">
-    <title>Sueños de Golf T2026 · Camino Real, la batalla por la Ryder Cup 2031</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) El camino entre la Ryder Cup de Valderrama en 1997 y la de Camiral en 2031 ha sido largo y plagado de obstáculos. Este reportaje trata de ir un poco más allá de la historia conocida y analiza los retos que tiene por delante el equipo de Camiral.
-· País: España</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4482066"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219210000 +0100" stop="20261219220500 +0100" channel="M+ Golf">
-    <title>DIRECTO PNC Championship. Jornada 2 T2026 · PGA Tour Champions</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Golf) Último torneo del año donde disfrutaremos de las leyendas del golf jugando con sus familiares bajo la modalidad de juego scramble.</desc>
-    <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525609"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219220500 +0100" stop="20261219223000 +0100" channel="M+ Golf">
-    <title>Sueños de Golf T2026 · 108 hoyos al límite</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Es la maratón golfística más tensa: la Final de la Escuela de clasificación del DPWT. 108 hoyos sin margen de error con los que tuvieron que lidiar Larrazábal, Repetto, Ballester y Cantero.
-· País: España</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4456586"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261219223000 +0100" stop="20261220000000 +0100" channel="M+ Golf">
-    <title>PGA Tour T2026 · Q-School Finals. Jornada 3</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Golf) Última oportunidad para conseguir la tarjeta del Pga Tour. Los 5 mejores de la escuela tendrán contrato de trabajo asegurado la próxima temporada.</desc>
-    <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261220000000 +0100" stop="20261220012500 +0100" channel="M+ Golf">
-    <title>PGA Tour T2026 · Q-School Finals. Jornada 4</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Golf) Última oportunidad para conseguir la tarjeta del Pga Tour. Los 5 mejores de la escuela tendrán contrato de trabajo asegurado la próxima temporada.</desc>
-    <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261220012500 +0100" stop="20261220021600 +0100" channel="M+ Golf">
-    <title>The Legends Tour T2026 · Cambodia Tour Champ</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Golf) El Staysure Tour Legends Tour cierra la temporada con el último torneo del año en Camboya. En este resumen conoceremos al ganador del la Órden de Mérito del 2026.</desc>
-    <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3932509"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261220021600 +0100" stop="20261220031600 +0100" channel="M+ Golf">
-    <title>The 154th Open Championship T2026 · Película Oficial The Open 2026</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Golf) Royal Birkdale acoge la edición 154 del Open en la que Ryan Fox acabará haciendo historia para su país a los 39 años.</desc>
-    <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4486970"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261220031600 +0100" stop="20261220034600 +0100" channel="M+ Golf">
+  <programme start="20261219183900 +0100" stop="20261219190400 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 E27</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) El segundo playoff de la FedEx Cup nos dejó uno de los finales más emocionantes de la temporada. Un mano a mano entre Darren Fichardt y Zach Johnson.</desc>
@@ -43531,7 +43408,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220034600 +0100" stop="20261220041100 +0100" channel="M+ Golf">
+  <programme start="20261219190400 +0100" stop="20261219192900 +0100" channel="M+ Golf">
     <title>Campus M+ Golf T2026 · Clase de Drive</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Golf) ¿Tienes problemas con el drive? Tranquilo, en este episodio de Campus M+ Golf te damos las claves para manejar este palo. Postura, grip, material... Y con ejercicios prácticos para sacar el máximo provecho a tus salidas desde el tee.
@@ -43545,7 +43422,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220041100 +0100" stop="20261220051600 +0100" channel="M+ Golf">
+  <programme start="20261219192900 +0100" stop="20261219203400 +0100" channel="M+ Golf">
     <title>Película Oficial Masters de Augusta 2026 T2026 · Especiales:</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Especiales: Película Oficial Masters de Augusta 2026 -.</desc>
@@ -43555,7 +43432,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261220051600 +0100" stop="20261220080000 +0100" channel="M+ Golf">
+  <programme start="20261219203400 +0100" stop="20261219210000 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · Ángel Ayora, construyendo una leyenda</title>
     <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) En poco más de dos años, Ángel Ayora ha pasado de la segunda división del DPWT a codearse con la élite del golf europeo. ¿Cuál es el secreto de este rápido crecimiento? El propio Ángel, Juan Ochoa y Juan Carlos Ferrero nos ayudan a descubrirlo.
@@ -43568,6 +43445,120 @@
     <star-rating system="ES">
       <value>5.8/10</value>
     </star-rating>
+  </programme>
+  <programme start="20261219210000 +0100" stop="20261220000000 +0100" channel="M+ Golf">
+    <title>DIRECTO PNC Championship. Jornada 2 T2026 · PGA Tour Champions</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Golf) Último torneo del año donde disfrutaremos de las leyendas del golf jugando con sus familiares bajo la modalidad de juego scramble.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525609"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220000000 +0100" stop="20261220002500 +0100" channel="M+ Golf">
+    <title>Sueños de Golf T2026 · 108 hoyos al límite</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Programa deportes) Es la maratón golfística más tensa: la Final de la Escuela de clasificación del DPWT. 108 hoyos sin margen de error con los que tuvieron que lidiar Larrazábal, Repetto, Ballester y Cantero.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4456586"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261220002500 +0100" stop="20261220015500 +0100" channel="M+ Golf">
+    <title>PGA Tour T2026 · Q-School Finals. Jornada 3</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Última oportunidad para conseguir la tarjeta del Pga Tour. Los 5 mejores de la escuela tendrán contrato de trabajo asegurado la próxima temporada.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261220015500 +0100" stop="20261220032000 +0100" channel="M+ Golf">
+    <title>PGA Tour T2026 · Q-School Finals. Jornada 4</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Última oportunidad para conseguir la tarjeta del Pga Tour. Los 5 mejores de la escuela tendrán contrato de trabajo asegurado la próxima temporada.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261220032000 +0100" stop="20261220041100 +0100" channel="M+ Golf">
+    <title>The Legends Tour T2026 · Cambodia Tour Champ</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Golf) El Staysure Tour Legends Tour cierra la temporada con el último torneo del año en Camboya. En este resumen conoceremos al ganador del la Órden de Mérito del 2026.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3932509"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220041100 +0100" stop="20261220051100 +0100" channel="M+ Golf">
+    <title>The 154th Open Championship T2026 · Película Oficial The Open 2026</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Royal Birkdale acoge la edición 154 del Open en la que Ryan Fox acabará haciendo historia para su país a los 39 años.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4486970"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261220051100 +0100" stop="20261220060600 +0100" channel="M+ Golf">
+    <title>PGA Tour T2026 · Presidents Cup. Película Oficial 2026</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Con Medinah como testigo de excepción, el equipo Internacional estuvo cerca de conseguir hacer historia. Pero el orgullo estadounidense salió a relucir en la última jornada.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261220060600 +0100" stop="20261220070100 +0100" channel="M+ Golf">
+    <title>LPGA Tour T2026 · Película Oficial AIG Women's Open</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Golf) Por cuarta vez en 50 años de historia, el AIG Womens Open se decidió en el playoff. Royal Lytham fue el escenario de uno de los torneos más emocionantes de los últimos años.
+· País: Estados Unidos</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4457759"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220070100 +0100" stop="20261220073100 +0100" channel="M+ Golf">
+    <title>PGA Tour Champions Learning Center T2026 E27</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Golf) El segundo playoff de la FedEx Cup nos dejó uno de los finales más emocionantes de la temporada. Un mano a mano entre Darren Fichardt y Zach Johnson.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2701021V4400787"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220073100 +0100" stop="20261220080000 +0100" channel="M+ Golf">
+    <title>PGA Tour T2026 · Fitz 26</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Los mejores jugadores del mundo afrontan una jornada más en el PGA TOUR rumbo a los playoffs de la FedEx Cup, donde espera un bonus de 10 millones de dólares para el profesional más regular de la temporada.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
   </programme>
   <programme start="20261220080000 +0100" stop="20261220093000 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Q-School Finals. Jornada 3</title>
@@ -43589,7 +43580,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261220105500 +0100" stop="20261220114500 +0100" channel="M+ Golf">
+  <programme start="20261220105500 +0100" stop="20261220115000 +0100" channel="M+ Golf">
     <title>PGA Tour Season in Review</title>
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
@@ -43602,7 +43593,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220114500 +0100" stop="20261220123600 +0100" channel="M+ Golf">
+  <programme start="20261220115000 +0100" stop="20261220124500 +0100" channel="M+ Golf">
     <title>The Legends Tour T2026 · Cambodia Tour Champ</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) El Staysure Tour Legends Tour cierra la temporada con el último torneo del año en Camboya. En este resumen conoceremos al ganador del la Órden de Mérito del 2026.</desc>
@@ -43615,7 +43606,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220123600 +0100" stop="20261220132600 +0100" channel="M+ Golf">
+  <programme start="20261220124500 +0100" stop="20261220133500 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 · Season in review</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Fin de temporada del PGA Tour Champions, así que es el momento perfecto para hacer un repaso a lo que ha dado de sí este 2027 con un claro dominio de Stewart Cink.</desc>
@@ -43628,7 +43619,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220132600 +0100" stop="20261220135200 +0100" channel="M+ Golf">
+  <programme start="20261220133500 +0100" stop="20261220140500 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · El ascenso de Ereño</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Pablo Ereño es el nuevo miembro de la Armada Española. A sus 22 años, se incorpora al DP World Tour tras la final de Hotelplanner Tour. Un torneo en el que Joseba Torres fue otro de los grandes protagonistas.
@@ -43642,7 +43633,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220135200 +0100" stop="20261220145700 +0100" channel="M+ Golf">
+  <programme start="20261220140500 +0100" stop="20261220151000 +0100" channel="M+ Golf">
     <title>Película Oficial Masters de Augusta 2026 T2026 · Especiales:</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Especiales: Película Oficial Masters de Augusta 2026 -.</desc>
@@ -43652,7 +43643,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261220145700 +0100" stop="20261220160200 +0100" channel="M+ Golf">
+  <programme start="20261220151000 +0100" stop="20261220161000 +0100" channel="M+ Golf">
     <title>PNC Championship. Jornada 2 T2026 · PGA Tour Champions</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Último torneo del año donde disfrutaremos de las leyendas del golf jugando con sus familiares bajo la modalidad de juego scramble.</desc>
@@ -43665,7 +43656,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220160200 +0100" stop="20261220163200 +0100" channel="M+ Golf">
+  <programme start="20261220161000 +0100" stop="20261220164000 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 E28</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Los mejores jugadores senior ofrecen consejos para mejorar el juego, la mentalidad y la forma física en el campo de golf.</desc>
@@ -43678,7 +43669,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220163200 +0100" stop="20261220193000 +0100" channel="M+ Golf">
+  <programme start="20261220164000 +0100" stop="20261220171000 +0100" channel="M+ Golf">
     <title>Ruta 21 T2026 · Golf Santa Marina</title>
     <sub-title>2016 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) El profesional de golf Javier Varela, visita en cada programa un campo de golf y hace un análisis pormenorizado del recorrido, las instalaciones conjuntas o la gastronomía.</desc>
@@ -43691,12 +43682,22 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220193000 +0100" stop="20261220203500 +0100" channel="M+ Golf">
-    <title>DIRECTO PNC Championship. Jornada 3 T2026 · PGA Tour Champions</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Golf) Último torneo del año donde disfrutaremos de las leyendas del golf jugando con sus familiares bajo la modalidad de juego scramble.</desc>
+  <programme start="20261220171000 +0100" stop="20261220174000 +0100" channel="M+ Golf">
+    <title>PGA Tour T2026 · Fitz 26</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Los mejores jugadores del mundo afrontan una jornada más en el PGA TOUR rumbo a los playoffs de la FedEx Cup, donde espera un bonus de 10 millones de dólares para el profesional más regular de la temporada.</desc>
     <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525609"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261220174000 +0100" stop="20261220183500 +0100" channel="M+ Golf">
+    <title>The Legends Tour T2026 · Cambodia Tour Champ</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Golf) El Staysure Tour Legends Tour cierra la temporada con el último torneo del año en Camboya. En este resumen conoceremos al ganador del la Órden de Mérito del 2026.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3932509"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -43704,18 +43705,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220203500 +0100" stop="20261220210000 +0100" channel="M+ Golf">
-    <title>Sueños de Golf T2026 · 108 hoyos al límite</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Es la maratón golfística más tensa: la Final de la Escuela de clasificación del DPWT. 108 hoyos sin margen de error con los que tuvieron que lidiar Larrazábal, Repetto, Ballester y Cantero.
-· País: España</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4456586"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261220210000 +0100" stop="20261220215000 +0100" channel="M+ Golf">
+  <programme start="20261220183500 +0100" stop="20261220193000 +0100" channel="M+ Golf">
     <title>PGA Tour Season in Review</title>
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
@@ -43728,7 +43718,44 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220215000 +0100" stop="20261220222000 +0100" channel="M+ Golf">
+  <programme start="20261220193000 +0100" stop="20261220223000 +0100" channel="M+ Golf">
+    <title>DIRECTO PNC Championship. Jornada 3 T2026 · PGA Tour Champions</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Golf) Último torneo del año donde disfrutaremos de las leyendas del golf jugando con sus familiares bajo la modalidad de juego scramble.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525609"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220223000 +0100" stop="20261220225500 +0100" channel="M+ Golf">
+    <title>Sueños de Golf T2026 · 108 hoyos al límite</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Programa deportes) Es la maratón golfística más tensa: la Final de la Escuela de clasificación del DPWT. 108 hoyos sin margen de error con los que tuvieron que lidiar Larrazábal, Repetto, Ballester y Cantero.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4456586"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261220225500 +0100" stop="20261220234500 +0100" channel="M+ Golf">
+    <title>PGA Tour Season in Review</title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
+    <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2725321V4467367"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220234500 +0100" stop="20261221001500 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Fitz 26</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Los mejores jugadores del mundo afrontan una jornada más en el PGA TOUR rumbo a los playoffs de la FedEx Cup, donde espera un bonus de 10 millones de dólares para el profesional más regular de la temporada.</desc>
@@ -43738,7 +43765,20 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261220222000 +0100" stop="20261221080000 +0100" channel="M+ Golf">
+  <programme start="20261221001500 +0100" stop="20261221010600 +0100" channel="M+ Golf">
+    <title>The Legends Tour T2026 · Cambodia Tour Champ</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Golf) El Staysure Tour Legends Tour cierra la temporada con el último torneo del año en Camboya. En este resumen conoceremos al ganador del la Órden de Mérito del 2026.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3932509"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221010600 +0100" stop="20261221080000 +0100" channel="M+ Golf">
     <title>M+ Golf</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Sin clasificar,SIN CLASIFICAR) M+ Golf.</desc>
@@ -43908,7 +43948,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221173800 +0100" stop="20261221184300 +0100" channel="M+ Golf">
+  <programme start="20261221173800 +0100" stop="20261221213800 +0100" channel="M+ Golf">
     <title>PNC Championship. Jornada 3 T2026 · PGA Tour Champions</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Último torneo del año donde disfrutaremos de las leyendas del golf jugando con sus familiares bajo la modalidad de juego scramble.</desc>
@@ -43921,7 +43961,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221184300 +0100" stop="20261221190800 +0100" channel="M+ Golf">
+  <programme start="20261221213800 +0100" stop="20261221220000 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · Cambo</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un neozelandés de la etnia maorí que desafía a su propio destino. Escoge el golf por encima del rugby y no sólo triunfa en el circuito europeo, sino que llega a ganar a Tiger Woods en un US Open inolvidable en 2005. Es Michael Campbell, CAMBO.
@@ -43935,17 +43975,49 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221190800 +0100" stop="20261222070800 +0100" channel="M+ Golf">
-    <title>M+ Golf</title>
-    <sub-title>★6.0/10</sub-title>
-    <desc>(Sin clasificar,SIN CLASIFICAR) M+ Golf.</desc>
-    <category>Sin clasificar, SIN CLASIFICAR</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M1857850V3157130"/>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
+  <programme start="20261221220000 +0100" stop="20261221223000 +0100" channel="M+ Golf">
+    <title>Campus M+ Golf T2026 · Putt</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Campus M+ Golf (2026): Putt -.
+· País: España</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4476530"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
   </programme>
-  <programme start="20261222070800 +0100" stop="20261222080000 +0100" channel="M+ Golf">
+  <programme start="20261221223000 +0100" stop="20261221235000 +0100" channel="M+ Golf">
+    <title>PGA Tour T2026 · Q-School Finals. Jornada 4</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Última oportunidad para conseguir la tarjeta del Pga Tour. Los 5 mejores de la escuela tendrán contrato de trabajo asegurado la próxima temporada.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525608"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261221235000 +0100" stop="20261222001200 +0100" channel="M+ Golf">
+    <title>Sueños de Golf T2026 · 108 hoyos al límite</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Programa deportes) Es la maratón golfística más tensa: la Final de la Escuela de clasificación del DPWT. 108 hoyos sin margen de error con los que tuvieron que lidiar Larrazábal, Repetto, Ballester y Cantero.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4456586"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261222001200 +0100" stop="20261222011700 +0100" channel="M+ Golf">
+    <title>Película Oficial Masters de Augusta 2026 T2026 · Especiales:</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Especiales: Película Oficial Masters de Augusta 2026 -.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4468045"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261222011700 +0100" stop="20261222080000 +0100" channel="M+ Golf">
     <title>M+ Golf</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Sin clasificar,SIN CLASIFICAR) M+ Golf.</desc>
@@ -43970,18 +44042,15 @@
     </star-rating>
   </programme>
   <programme start="20261222120000 +0100" stop="20261222122500 +0100" channel="M+ Golf">
-    <title>Campus M+ Golf T2026 · Especial Jon Rahm en el Masters</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Golf) Nuestro coaches Alejandro Ramos y Pati Sanz analizan y recrean algunos de los golpes que pegó Jon Rahm para ganar su primer Masters de Augusta en 2023.
+    <title>Campus M+ Golf T2026 · Putt</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Golf) Campus M+ Golf (2026): Putt -.
 · País: España</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4476530"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222122500 +0100" stop="20261222131500 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 · Season in review</title>
@@ -47566,7 +47635,7 @@
   </programme>
   <programme start="20261218092600 +0100" stop="20261218111100 +0100" channel="M+ LaLiga">
     <title>Copa del Rey Mapfre T26/27 · Dieciseisavos: Real Ávila - Real Madrid</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★7.8/10</sub-title>
     <desc>(Deportes,Fútbol) La Copa del Rey es el torneo con más historia del fútbol español.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47574,6 +47643,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>7.8/10</value>
+    </star-rating>
   </programme>
   <programme start="20261218111100 +0100" stop="20261218114400 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E17</title>
@@ -47616,7 +47688,7 @@
     </star-rating>
   </programme>
   <programme start="20261218125700 +0100" stop="20261218135200 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Sorteos: Sorteo Octavos de Final T26/27 · Copa del Rey Mapfre</title>
+    <title>Copa del Rey Mapfre T26/27 · Sorteos: Sorteo Octavos de Final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Copa del Rey es el torneo con más historia del fútbol español.
 · País: España</desc>
@@ -47639,7 +47711,7 @@
   </programme>
   <programme start="20261218155700 +0100" stop="20261218174300 +0100" channel="M+ LaLiga">
     <title>Copa del Rey Mapfre T26/27 · Dieciseisavos: Granada - Athletic</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Granada de Pacheta no va a ser un rival cómodo para el Athletic. Los nazaríes aspiran a volver a primera y ya han superado a Cieza y Almería en Copa. Terzic distribuirá esfuerzos para seguir adelante en una competición muy afín al conjunto vizcaíno.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47647,9 +47719,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218174300 +0100" stop="20261218181400 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E17</title>
@@ -49995,7 +50064,7 @@
   </programme>
   <programme start="20261219100000 +0100" stop="20261219120000 +0100" channel="M+ Liga de Campeones">
     <title>Liga Saudí T26/27 · Jornada 16: Al Fayha - Al Nasser</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -50003,9 +50072,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219120000 +0100" stop="20261219140000 +0100" channel="M+ Liga de Campeones">
     <title>Liga Saudí T26/27 · Jornada 16: Al Hilal - Abha</title>
@@ -53235,7 +53301,7 @@
   </programme>
   <programme start="20261218140900 +0100" stop="20261218155900 +0100" channel="M+ Vamos 2">
     <title>Liga Saudí T26/27 · Jornada 16: Al Fayha - Al Nasser</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -53243,9 +53309,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218155900 +0100" stop="20261218170400 +0100" channel="M+ Vamos 2">
     <title>Noche de Europa League T26/27 · 17/12/2026</title>
@@ -53282,7 +53345,7 @@
   </programme>
   <programme start="20261218195400 +0100" stop="20261218220900 +0100" channel="M+ Vamos 2">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -53291,7 +53354,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261218220900 +0100" stop="20261218232500 +0100" channel="M+ Vamos 2">
@@ -53397,7 +53460,7 @@
   </programme>
   <programme start="20261219133000 +0100" stop="20261219152000 +0100" channel="M+ Vamos 2">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -53406,7 +53469,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261219152000 +0100" stop="20261219155000 +0100" channel="M+ Vamos 2">
@@ -54202,7 +54265,7 @@
   </programme>
   <programme start="20261220184000 +0100" stop="20261220203000 +0100" channel="M+ Vamos 3">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -54211,7 +54274,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261220203000 +0100" stop="20261220210000 +0100" channel="M+ Vamos 3">
@@ -54384,7 +54447,7 @@
   </programme>
   <programme start="20261218062500 +0100" stop="20261218081500 +0100" channel="M+ Vamos">
     <title>Liga Saudí T26/27 · Jornada 16: Al Fayha - Al Nasser</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -54392,9 +54455,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261218081500 +0100" stop="20261218095800 +0100" channel="M+ Vamos">
     <title>Liga Saudí T26/27 · Jornada 16: Al Hilal - Abha</title>
@@ -54441,7 +54501,7 @@
   </programme>
   <programme start="20261218124200 +0100" stop="20261218150000 +0100" channel="M+ Vamos">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -54450,7 +54510,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261218150000 +0100" stop="20261218162800 +0100" channel="M+ Vamos">
@@ -54592,7 +54652,7 @@
   </programme>
   <programme start="20261219035100 +0100" stop="20261219060600 +0100" channel="M+ Vamos">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -54601,7 +54661,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261219060600 +0100" stop="20261219084500 +0100" channel="M+ Vamos">
@@ -54819,7 +54879,7 @@
   </programme>
   <programme start="20261220031500 +0100" stop="20261220050500 +0100" channel="M+ Vamos">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -54828,7 +54888,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.6/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261220050500 +0100" stop="20261220053500 +0100" channel="M+ Vamos">
@@ -55574,8 +55634,8 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261218125700 +0100" stop="20261218134900 +0100" channel="Movistar Plus">
-    <title>DIRECTO Sorteos: Sorteo Octavos de Final T26/27 · Copa del Rey Mapfre</title>
+  <programme start="20261218125700 +0100" stop="20261218134000 +0100" channel="Movistar Plus">
+    <title>Copa del Rey Mapfre T26/27 · Sorteos: Sorteo Octavos de Final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Copa del Rey es el torneo con más historia del fútbol español.
 · País: España</desc>
@@ -55585,7 +55645,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261218134900 +0100" stop="20261218152500 +0100" channel="Movistar Plus">
+  <programme start="20261218134000 +0100" stop="20261218151300 +0100" channel="Movistar Plus">
     <title>Juan Tamariz: amor y magia</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Documentales,Biografía) Un retrato íntimo y un homenaje a un mago legendario. A través de imágenes de archivo y testimonios de grandes ilusionistas y prestidigitadores, la película explora la visión única de JuanTamariz sobre la vida y el arte de la magia.
@@ -55600,8 +55660,8 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261218152500 +0100" stop="20261218153600 +0100" channel="Movistar Plus">
-    <title>Lo mejor de Bakalá T26/27 E15</title>
+  <programme start="20261218151300 +0100" stop="20261218153600 +0100" channel="Movistar Plus">
+    <title>Bakalá T26/27 E15</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
 · País: España
@@ -55719,7 +55779,7 @@
   </programme>
   <programme start="20261218224500 +0100" stop="20261219002500 +0100" channel="Movistar Plus">
     <title>En mar abierto</title>
-    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑫ | ★7.6/10</sub-title>
     <desc>(Cine,Terror) Tras un accidente aéreo en un vuelo de Los Ángeles a Shanghái, los supervivientes luchan por sobrevivir en una isla remota. Rodeados de peligros mortales, las tensiones entre líderes y aliados desatan conflictos que desafían su capacidad de colaboración.
 · País: China, Estados Unidos, España y Nueva Zelanda
 · Dirección: Renny Harlin.
@@ -55733,7 +55793,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>7.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261219002500 +0100" stop="20261219005800 +0100" channel="Movistar Plus">
