@@ -4165,66 +4165,6 @@
     <title>Tras la línea enemiga</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261219001900 +0100" stop="20261219025800 +0100" channel="AXN Movies">
-    <title>Salvar al soldado Ryan</title>
-    <sub-title>1998 | ⑯ | ★7.4/10</sub-title>
-    <desc>(Cine,Bélico) En la Francia de 1944, poco después de la invasión de Normandía, un escuadrón de soldados del ejército de Estados Unidos se aventura en una peligrosa misión arriesgando sus vidas para salvar a un hombre, el paracaidista James Ryan.
-· País: Estados Unidos
-· Dirección: Steven Spielberg.
-· Reparto: Tom Hanks, Edward Burns, Matt Damon, Tom Sizemore, Jeremy Davies, Vin Diesel, Adam Goldberg, Barry Pepper, Giovanni Ribisi, Dennis Farina, Ted Danson.
-· Guion: Robert Rodat.
-· Música: John Williams.
-· Producción: Steven Spielberg, Ian Bryce, Mark Gordon, Gary Levinsohn.
-· Productora: Amblin Entertainment, Mutual Film Company, Paramount Pictures, Dreamworks Pictures, DreamWorks SKG.</desc>
-    <category>Cine, Bélico</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4328662"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>7.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219025800 +0100" stop="20261219045400 +0100" channel="AXN Movies">
-    <title>Las seductoras</title>
-    <sub-title>2001 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Cine,Comedia) Max y su hija Page forman un brillante equipo cuando se trata de conquistar al sexo opuesto. En busca de fortuna, la pareja se une para seducir y quitarle el dinero a los hombres que caen en su trampa.
-· País: Estados Unidos
-· Dirección: David Mirkin.
-· Reparto: Sigourney Weaver, Jennifer Love Hewitt, Gene Hackman, Ray Liotta, Gonzo Raymond, Anne Bancroft.
-· Guion: Robert Dunn, Paul Guay, Stephen Mazur.
-· Música: John Debney, Danny Elfman.
-· Producción: John Davis, Irving Ong.
-· Productora: John Davis, Irving Ong, Hadeel Reda, Gary Smith, Clayton Townsend, Davis Entertainment.</desc>
-    <category>Cine, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4467281"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219045400 +0100" stop="20261219063700 +0100" channel="AXN Movies">
-    <title>La joya del Nilo</title>
-    <sub-title>1985 | TP | ★6.2/10</sub-title>
-    <desc>(Cine,Aventuras) La escritora Joan Wilder y el intrépido Jack Colton se enfrentan a los peligros del desierto para salvar a una misteriosa joya.
-· País: Estados Unidos
-· Dirección: Robert Zemeckis, Lewis Teague.
-· Reparto: Rick Moranis, Patricia Davidson, Akasby Mohamed, Zaouia Abdelmajid, Ted Buffington, Flora Alberti.
-· Guion: Lawrence Konner, Mark Rosenthal.
-· Música: Jack Nitzsche.
-· Producción: Michael Douglas.
-· Productora: Kathleen Turner, Michael Douglas, Jeremy Irvine, Stone Group Pictures, Twentieth Century-Fox Film Corporation, SLM Production Group.</desc>
-    <category>Cine, Aventuras</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3358667"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
   <programme start="20261219063700 +0100" stop="20261219080000 +0100" channel="AXN Movies">
     <title>En el ojo del huracán</title>
     <sub-title>1998 | ⑱ | ★6.0/10</sub-title>
@@ -4465,7 +4405,7 @@
     </star-rating>
   </programme>
   <programme start="20261220030800 +0100" stop="20261220033600 +0100" channel="AXN Movies">
-    <title>Close Up · George Clooney</title>
+    <title>Close Up: George Clooney</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
 · País: Estados Unidos
@@ -4502,7 +4442,7 @@
     </star-rating>
   </programme>
   <programme start="20261220051200 +0100" stop="20261220053900 +0100" channel="AXN Movies">
-    <title>Close Up · Jim Carrey</title>
+    <title>Close Up: Jim Carrey</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
 · País: Estados Unidos
@@ -5106,7 +5046,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222053700 +0100" stop="20261222074000 +0100" channel="AXN Movies">
+  <programme start="20261222053700 +0100" stop="20261222073100 +0100" channel="AXN Movies">
     <title>Mujercitas</title>
     <sub-title>1994 | TP | ★6.8/10</sub-title>
     <desc>(Cine,Drama) Con su marido en la Guerra Civil estadounidense, Marmee se queda sola con sus cuatro hijas: la espiritual Jo, un torbellino de energía con vocación literaria; la conservadora Meg, la más formal; la frágil Beth y la romántica Amy.
@@ -5126,7 +5066,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222074000 +0100" stop="20261222102400 +0100" channel="AXN Movies">
+  <programme start="20261222073100 +0100" stop="20261222101500 +0100" channel="AXN Movies">
     <title>Salvar al soldado Ryan</title>
     <sub-title>1998 | ⑯ | ★7.4/10</sub-title>
     <desc>(Cine,Bélico) En la Francia de 1944, poco después de la invasión de Normandía, un escuadrón de soldados del ejército de Estados Unidos se aventura en una peligrosa misión arriesgando sus vidas para salvar a un hombre, el paracaidista James Ryan.
@@ -5146,7 +5086,7 @@
       <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222102400 +0100" stop="20261222125900 +0100" channel="AXN Movies">
+  <programme start="20261222101500 +0100" stop="20261222125000 +0100" channel="AXN Movies">
     <title>Troya</title>
     <sub-title>2004 | ⑯ | ★7.4/10</sub-title>
     <desc>(Cine,Acción) Mil años antes de Cristo, el príncipe troyano Paris secuestra a la legendaria belleza griega Helena, reina de Esparta. Así empezará una guerra encabezada por los héroes Aquiles y Héctor que destruirá la civilización antigua.
@@ -5166,7 +5106,7 @@
       <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222125900 +0100" stop="20261222151000 +0100" channel="AXN Movies">
+  <programme start="20261222125000 +0100" stop="20261222150000 +0100" channel="AXN Movies">
     <title>Leyendas de Pasión</title>
     <sub-title>1994 | ⑫ | ★7.6/10</sub-title>
     <desc>(Cine,Drama) El coronel Ludlow, un antiguo oficial de caballería que abandonó el ejército por el trato que su Gobierno daba a los indios, vive con sus tres hijos en un rancho de Montana. La Primera Guerra Mundial y la aparición de una mujer cambiarán sus vidas.
@@ -5186,7 +5126,7 @@
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222151000 +0100" stop="20261222170200 +0100" channel="AXN Movies">
+  <programme start="20261222150000 +0100" stop="20261222165300 +0100" channel="AXN Movies">
     <title>Cámara Sellada · Cámara sellada</title>
     <sub-title>1996 | ⑱ | ★6.4/10</sub-title>
     <desc>(Cine,Drama) Un abogado se hace cargo del caso de su abuelo, condenado a muerte por un atentado con bomba que mató a dos niños judíos.
@@ -5206,7 +5146,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222170200 +0100" stop="20261222184900 +0100" channel="AXN Movies">
+  <programme start="20261222165300 +0100" stop="20261222184000 +0100" channel="AXN Movies">
     <title>La sombra de la sospecha</title>
     <sub-title>2006 | ⑯ | ★6.4/10</sub-title>
     <desc>(Cine,Thriller) Pete Garrison es un agente de los servicios secretos que 20 años atrás salvó la vida del presidente. Pese a su excelente currículo, se ve salpicado por una conspiración para asesinar al mandatario.
@@ -5226,7 +5166,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222184900 +0100" stop="20261222203400 +0100" channel="AXN Movies">
+  <programme start="20261222184000 +0100" stop="20261222202900 +0100" channel="AXN Movies">
     <title>Sucedió en Manhattan</title>
     <sub-title>2002 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Comedia romántica) Marisa es una madre soltera trabajadora, inteligente y decidida que sueña con tener una vida mejor. Mientras trabaja como limpiadora en un hotel de lujo, conoce a Christopher Marshall, aspirante a senador y uno de los solteros de oro de Manhattan.
@@ -5246,9 +5186,9 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222203400 +0100" stop="20261222220000 +0100" channel="AXN Movies">
+  <programme start="20261222202900 +0100" stop="20261222220000 +0100" channel="AXN Movies">
     <title>Padres adoptivos</title>
-    <sub-title>2019 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2019 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) Coline y André se llevan muy bien con su hija, Garance, y con su yerno, Harold. Pero Garance decide romper con Harold y prohíbe a sus padres que lo vuelvan a ver. Los suegros no se hacen a la idea.
 · País: Francia
 · Dirección: Héctor Cabello Reyes.
@@ -5261,10 +5201,10 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222220000 +0100" stop="20261222234600 +0100" channel="AXN Movies">
+  <programme start="20261222220000 +0100" stop="20261222234900 +0100" channel="AXN Movies">
     <title>Vaya par de polis</title>
     <sub-title>2010 | ⑫ | ★6.4/10</sub-title>
     <desc>(Cine,Acción) Dos compañeros del Departamento de Policía de Nueva York siguen el rastro de un carísimo cromo de béisbol de 1952 que ha sido robado.
@@ -5284,7 +5224,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222234600 +0100" stop="20261223015900 +0100" channel="AXN Movies">
+  <programme start="20261222234900 +0100" stop="20261223015700 +0100" channel="AXN Movies">
     <title>La máscara del Zorro</title>
     <sub-title>1998 | TP | ★7.2/10</sub-title>
     <desc>(Cine,Aventuras) Un bandido espadachín y engreído se transforma en un hombre de honor gracias a un hombre con increíble pasado. A partir de ese momento pondrá su espada al servicio de los demás bajo la máscara de El Zorro.
@@ -5304,7 +5244,7 @@
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223015900 +0100" stop="20261223035000 +0100" channel="AXN Movies">
+  <programme start="20261223015700 +0100" stop="20261223034700 +0100" channel="AXN Movies">
     <title>El silencio de los corderos</title>
     <sub-title>1991 | ⑱ | ★7.8/10</sub-title>
     <desc>(Cine,Thriller) Clarice Starling, una aventajada alumna de la academia del FBI, recibe el encargo de investigar una serie de crueles asesinatos cometidos por un psicópata apodado Búfalo Bill.
@@ -5324,7 +5264,24 @@
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223035000 +0100" stop="20261223052000 +0100" channel="AXN Movies">
+  <programme start="20261223034700 +0100" stop="20261223041400 +0100" channel="AXN Movies">
+    <title>Close Up: Michelle Pfeiffer</title>
+    <sub-title>2023 | TP | ★6.0/10</sub-title>
+    <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
+· País: Estados Unidos
+· Dirección: Martin Saint Charles.
+· Reparto: Daniel Day-Lewis, Michelle Pfeiffer.
+· Productora: David Freydt.</desc>
+    <category>Documentales, Documental cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4379452"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223041400 +0100" stop="20261223054400 +0100" channel="AXN Movies">
     <title>Mercenarios de élite</title>
     <sub-title>2020 | ⑯ | ★6.0/10</sub-title>
     <desc>(Cine,Acción) Donovan Chalmers, un ejecutivo multimillonario de Nueva York, contrata a un equipo de mercenarios para combatir a 'El Bulero', un peligroso terrorista que le está chantajeando.
@@ -5344,7 +5301,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223052000 +0100" stop="20261223072700 +0100" channel="AXN Movies">
+  <programme start="20261223054400 +0100" stop="20261223072300 +0100" channel="AXN Movies">
     <title>Point Break (Sin límites)</title>
     <sub-title>2015 | ⑫ | ★6.6/10</sub-title>
     <desc>(Cine,Acción) Un joven agente del FBI se infiltra en un equipo de atletas de élite sospechoso de llevar a cabo una serie de inusuales y sofisticados crímenes.
@@ -5364,7 +5321,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223072700 +0100" stop="20261223091200 +0100" channel="AXN Movies">
+  <programme start="20261223072300 +0100" stop="20261223090700 +0100" channel="AXN Movies">
     <title>Asalto al tren Pelham 1 2 3</title>
     <sub-title>2009 | ⑯ | ★6.6/10</sub-title>
     <desc>(Cine,Acción) Una banda armada secuestra un vagón del metro de Nueva York y ejecutará a los pasajeros si no les pagan un cuantioso rescate. Mientras, un controlador intenta salvar a los rehenes.
@@ -5384,7 +5341,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223091200 +0100" stop="20261223111500 +0100" channel="AXN Movies">
+  <programme start="20261223090700 +0100" stop="20261223110900 +0100" channel="AXN Movies">
     <title>Las seductoras</title>
     <sub-title>2001 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) Max y su hija Page forman un brillante equipo cuando se trata de conquistar al sexo opuesto. En busca de fortuna, la pareja se une para seducir y quitarle el dinero a los hombres que caen en su trampa.
@@ -5404,7 +5361,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223111500 +0100" stop="20261223130500 +0100" channel="AXN Movies">
+  <programme start="20261223110900 +0100" stop="20261223125800 +0100" channel="AXN Movies">
     <title>La joya del Nilo</title>
     <sub-title>1985 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Aventuras) La escritora Joan Wilder y el intrépido Jack Colton se enfrentan a los peligros del desierto para salvar a una misteriosa joya.
@@ -5424,7 +5381,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223130500 +0100" stop="20261223145700 +0100" channel="AXN Movies">
+  <programme start="20261223125800 +0100" stop="20261223145000 +0100" channel="AXN Movies">
     <title>Infiltrado en Miami</title>
     <sub-title>2018 | ⑫ | ★6.4/10</sub-title>
     <desc>(Cine,Comedia) Cuando un amigo suyo de la infancia es asesinado en Miami, Baaba, policía en el barrio de Belleville, en París, se muda a Florida y forma equipo con un policía local para intentar atrapar a los criminales responsables de la muerte de su amigo.
@@ -5444,7 +5401,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223145700 +0100" stop="20261223165300 +0100" channel="AXN Movies">
+  <programme start="20261223145000 +0100" stop="20261223164500 +0100" channel="AXN Movies">
     <title>9 días</title>
     <sub-title>2002 | ⑯ | ★6.4/10</sub-title>
     <desc>(Cine,Acción) Tras la muerte de uno de sus agente en vísperas de una operación, la CIA decide entrenar en tiempo récord a su hermano gemelo.
@@ -5464,7 +5421,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223165300 +0100" stop="20261223183000 +0100" channel="AXN Movies">
+  <programme start="20261223164500 +0100" stop="20261223182100 +0100" channel="AXN Movies">
     <title>Matilda</title>
     <sub-title>1996 | ⑦ | ★7.6/10</sub-title>
     <desc>(Cine,Comedia) Matilda no es una niña corriente, es especialmente inteligente y tiene muchas ganas de aprender. Su única esperanza: su profesora.
@@ -5484,7 +5441,7 @@
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223183000 +0100" stop="20261223201400 +0100" channel="AXN Movies">
+  <programme start="20261223182100 +0100" stop="20261223201000 +0100" channel="AXN Movies">
     <title>Sin reservas</title>
     <sub-title>2007 | TP | ★7.0/10</sub-title>
     <desc>(Cine,Comedia romántica) La vida de Kate, una brillante pero reservada cocinera de Nueva York, cambia cuando tiene que hacerse cargo de su sobrina Zoe y de un nuevo chef.
@@ -5504,7 +5461,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223201400 +0100" stop="20261223220000 +0100" channel="AXN Movies">
+  <programme start="20261223201000 +0100" stop="20261223220000 +0100" channel="AXN Movies">
     <title>Astérix y Obélix: Misión Cleopatra</title>
     <sub-title>2002 | TP | ★7.0/10</sub-title>
     <desc>(Cine,Aventuras) Cleopatra quiere construir un palacio para César en tres meses, y así demostrar que el pueblo egipcio es el más grande de todos.
@@ -5524,7 +5481,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223220000 +0100" stop="20261223235000 +0100" channel="AXN Movies">
+  <programme start="20261223220000 +0100" stop="20261223235300 +0100" channel="AXN Movies">
     <title>Astérix y Obélix contra César</title>
     <sub-title>1999 | TP | ★7.0/10</sub-title>
     <desc>(Cine,Comedia) La aldea gala continúa sin ser sometida por los romanos gracias a su pócima mágica. Ahora, recibirá la visita de Julio César.
@@ -5544,7 +5501,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223235000 +0100" stop="20261224015700 +0100" channel="AXN Movies">
+  <programme start="20261223235300 +0100" stop="20261224015500 +0100" channel="AXN Movies">
     <title>La leyenda del Zorro</title>
     <sub-title>2005 | ⑦ | ★6.4/10</sub-title>
     <desc>(Cine,Aventuras) Han pasado varios años desde el final de la anterior aventura. Alejandro y Elena están casados y tienen un hijo de diez años, Joaquín. Tras heredar la máscara de El Zorro, Alejandro continúa protegiendo a los vecinos pobres y oprimidos de California.
@@ -14158,6 +14115,7 @@
     <desc>(Entretenimiento,Entrevista) La leyenda del Mánchester City, David Silva, repasa su época dorada en la Premier League: estilo de juego, momentos decisivos, sus relaciones en los vestuarios.
 · País: España</desc>
     <category>Entretenimiento, Entrevista</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4361498"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -14220,10 +14178,17 @@
   </programme>
   <programme start="20261219222100 +0100" stop="20261220015100 +0100" channel="DAZN 1">
     <title>MotoGP Test T26/27 · Valencia - Sesión 1</title>
-    <sub-title>2026</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Motociclismo) El próximo 5 de marzo arranca en Tailandia el Mundial de motociclismo. Los pilotos ultiman los ajustes en sus monturas para hacerlas lo más competitivas posible con una serie de test oficiales en circuitos seleccionados.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.4/10</value>
+    </star-rating>
   </programme>
   <programme start="20261220015100 +0100" stop="20261220030000 +0100" channel="DAZN 1">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -15955,7 +15920,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261219115300 +0100" stop="20261219142600 +0100" channel="DAZN Baloncesto 3">
-    <title>DIRECTO Jornada 14: Valencia Basket - Fundación CB Canarias T26/27 · Liga U</title>
+    <title>Liga U T26/27 · Jornada 14: Valencia Basket - Fundación CB Canarias</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Tras el éxito de su año de debut, la segunda temporada de la Liga U pretende consolidarse.
 · País: España</desc>
@@ -16120,29 +16085,23 @@
   </programme>
   <programme start="20261219101000 +0100" stop="20261219121500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Canadá T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4378297"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219121500 +0100" stop="20261219142000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Miami: Carrera</title>
-    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4203916"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219142000 +0100" stop="20261219163500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Brasil T2026 · Carrera</title>
@@ -21199,7 +21158,7 @@
     </rating>
   </programme>
   <programme start="20261219101500 +0100" stop="20261219114500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Supergigante - Día 2 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21210,7 +21169,7 @@
     </rating>
   </programme>
   <programme start="20261219114500 +0100" stop="20261219140000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Descenso - Día 2 T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -21232,7 +21191,7 @@
     </rating>
   </programme>
   <programme start="20261219173000 +0100" stop="20261219181000 +0100" channel="Eurosport 1">
-    <title>Supergigante - Día 2 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21276,7 +21235,7 @@
     </rating>
   </programme>
   <programme start="20261220001500 +0100" stop="20261220010000 +0100" channel="Eurosport 1">
-    <title>Descenso - Día 2 T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -21287,7 +21246,7 @@
     </rating>
   </programme>
   <programme start="20261220010000 +0100" stop="20261220013000 +0100" channel="Eurosport 1">
-    <title>Supergigante - Día 2 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21323,7 +21282,7 @@
     </rating>
   </programme>
   <programme start="20261220050000 +0100" stop="20261220060000 +0100" channel="Eurosport 1">
-    <title>Supergigante - Día 2 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21334,7 +21293,7 @@
     </rating>
   </programme>
   <programme start="20261220060000 +0100" stop="20261220070000 +0100" channel="Eurosport 1">
-    <title>Descenso - Día 2 T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -21359,7 +21318,7 @@
     </star-rating>
   </programme>
   <programme start="20261220083000 +0100" stop="20261220091500 +0100" channel="Eurosport 1">
-    <title>Supergigante - Día 2 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21701,7 +21660,7 @@
     </rating>
   </programme>
   <programme start="20261221191500 +0100" stop="20261221200000 +0100" channel="Eurosport 1">
-    <title>Descenso - Día 2 T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -21776,7 +21735,7 @@
     </rating>
   </programme>
   <programme start="20261222013000 +0100" stop="20261222021500 +0100" channel="Eurosport 1">
-    <title>Supergigante - Día 2 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21865,7 +21824,7 @@
     </star-rating>
   </programme>
   <programme start="20261222100000 +0100" stop="20261222110000 +0100" channel="Eurosport 1">
-    <title>Supergigante - Día 2 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -22183,7 +22142,7 @@
     </rating>
   </programme>
   <programme start="20261223110000 +0100" stop="20261223120000 +0100" channel="Eurosport 1">
-    <title>Descenso - Día 2 T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -22364,7 +22323,7 @@
     </rating>
   </programme>
   <programme start="20261219085000 +0100" stop="20261219095000 +0100" channel="Eurosport 2">
-    <title>DIRECTO Trampolín normal - Día 2 T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22375,7 +22334,7 @@
     </rating>
   </programme>
   <programme start="20261219095000 +0100" stop="20261219104500 +0100" channel="Eurosport 2">
-    <title>Trampolín normal - Día 2 T26/27 · Copa del mundo de combinada nórdica F - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica F - Ramsau T26/27 · Trampolín normal - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22400,7 +22359,7 @@
     </star-rating>
   </programme>
   <programme start="20261219110000 +0100" stop="20261219115000 +0100" channel="Eurosport 2">
-    <title>DIRECTO Individual - 2ª manga T26/27 · Copa del mundo de luge F - Yanqing</title>
+    <title>Copa del mundo de luge F - Yanqing T26/27 · Individual - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Luge) La de Yanqing, en China, es la tercera parada de la temporada en la Copa del mundo de luge. Los descensos vertiginosos por el circuito asiático pondrán a prueba a los favoritos al título en las diferentes disciplinas.
 · País: China</desc>
@@ -22411,7 +22370,7 @@
     </rating>
   </programme>
   <programme start="20261219115000 +0100" stop="20261219121500 +0100" channel="Eurosport 2">
-    <title>Trampolín normal - Día 2 T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22514,33 +22473,24 @@
   </programme>
   <programme start="20261219220000 +0100" stop="20261219223000 +0100" channel="Eurosport 2">
     <title>European Champions League de tiro</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026</sub-title>
     <desc>(Deportes,Tiro) El torneo de clausura de la temporada europea de tiro. Reúne a los mejores especialistas y equipos del continente en duelos eliminatorios para coronar a los campeones de campeones. Malta alberga la edición inaugaral.</desc>
     <category>Deportes, Tiro</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475671"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
   </programme>
   <programme start="20261219223000 +0100" stop="20261219230000 +0100" channel="Eurosport 2">
     <title>European Champions League de tiro</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026</sub-title>
     <desc>(Deportes,Tiro) El torneo de clausura de la temporada europea de tiro. Reúne a los mejores especialistas y equipos del continente en duelos eliminatorios para coronar a los campeones de campeones. Malta alberga la edición inaugaral.</desc>
     <category>Deportes, Tiro</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475671"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
   </programme>
   <programme start="20261219230000 +0100" stop="20261220000000 +0100" channel="Eurosport 2">
     <title>European Champions League de tiro</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026</sub-title>
     <desc>(Deportes,Tiro) El torneo de clausura de la temporada europea de tiro. Reúne a los mejores especialistas y equipos del continente en duelos eliminatorios para coronar a los campeones de campeones. Malta alberga la edición inaugaral.</desc>
     <category>Deportes, Tiro</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475671"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
   </programme>
   <programme start="20261220000000 +0100" stop="20261220013000 +0100" channel="Eurosport 2">
     <title>Eslalon paralelo T26/27 · Copa del mundo de snowboard - Davos</title>
@@ -22565,7 +22515,7 @@
     </rating>
   </programme>
   <programme start="20261220030000 +0100" stop="20261220040000 +0100" channel="Eurosport 2">
-    <title>Descenso - Día 2 T26/27 · Copa del mundo de esquí alpino M - Val Gardena</title>
+    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
@@ -22576,7 +22526,7 @@
     </rating>
   </programme>
   <programme start="20261220040000 +0100" stop="20261220050000 +0100" channel="Eurosport 2">
-    <title>Supergigante - Día 2 T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -22622,7 +22572,7 @@
     </star-rating>
   </programme>
   <programme start="20261220093500 +0100" stop="20261220102500 +0100" channel="Eurosport 2">
-    <title>Individual - 2ª manga T26/27 · Copa del mundo de luge M - Yanqing</title>
+    <title>DIRECTO Individual - 2ª manga T26/27 · Copa del mundo de luge M - Yanqing</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Luge) 2ª manga.
 · País: China</desc>
@@ -22882,7 +22832,7 @@
     </rating>
   </programme>
   <programme start="20261221084500 +0100" stop="20261221093500 +0100" channel="Eurosport 2">
-    <title>Trampolín normal - Día 2 T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -23172,7 +23122,7 @@
     </rating>
   </programme>
   <programme start="20261222150000 +0100" stop="20261222153500 +0100" channel="Eurosport 2">
-    <title>Trampolín normal - Día 2 T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -37604,7 +37554,7 @@
     </star-rating>
   </programme>
   <programme start="20261222130000 +0100" stop="20261222140000 +0100" channel="M+ Deportes">
-    <title>Carreras de Caballos- Turf T2026 · 20/12/2026 Hipódromo de Dos Hermanas</title>
+    <title>20/12/2026 Hipódromo de Dos Hermanas T2026 · Carreras de Caballos- Turf</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
     <category>Deportes, Programa deportes</category>
@@ -47030,7 +46980,7 @@
     </star-rating>
   </programme>
   <programme start="20261219160900 +0100" stop="20261219181500 +0100" channel="M+ LaLiga 3">
-    <title>DIRECTO Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
+    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -47057,7 +47007,7 @@
     </star-rating>
   </programme>
   <programme start="20261219205400 +0100" stop="20261219230000 +0100" channel="M+ LaLiga 3">
-    <title>DIRECTO Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
+    <title>Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -47248,7 +47198,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219080000 +0100" stop="20261219082900 +0100" channel="M+ LaLiga">
+  <programme start="20261219080000 +0100" stop="20261219083000 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E17</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -47259,7 +47209,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219082900 +0100" stop="20261219102100 +0100" channel="M+ LaLiga">
+  <programme start="20261219083000 +0100" stop="20261219102400 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 16: Elche CF - Sevilla FC</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -47270,7 +47220,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219102100 +0100" stop="20261219112000 +0100" channel="M+ LaLiga">
+  <programme start="20261219102400 +0100" stop="20261219111600 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. Mourinho en el Barça</title>
     <sub-title>2022 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) José Mourinho, en primera persona, se abre ante las cámaras de Informe+ para desentrañar una etapa que le perseguirá siempre; la de traductor y asistente en el Fútbol Club Barcelona junto a Bobby Robson y Louis van Gaal.
@@ -47284,7 +47234,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219112000 +0100" stop="20261219131000 +0100" channel="M+ LaLiga">
+  <programme start="20261219111600 +0100" stop="20261219130700 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 16: Villarreal CF - Rayo Vallecano</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Semana cargada para los dos equipos después de jugar UCL los castellonenses y actualizar su calendario los madrileños. El Villarreal quiere sostener la racha en liga y. Beñat San José ha visto mejorar a los suyos.
@@ -47295,7 +47245,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219131000 +0100" stop="20261219134000 +0100" channel="M+ LaLiga">
+  <programme start="20261219130700 +0100" stop="20261219133900 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E17</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -47306,7 +47256,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219134000 +0100" stop="20261219154500 +0100" channel="M+ LaLiga">
+  <programme start="20261219133900 +0100" stop="20261219154500 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 16: Levante UD - Deportivo Alavés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -47317,7 +47267,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219154500 +0100" stop="20261219160900 +0100" channel="M+ LaLiga">
+  <programme start="20261219154500 +0100" stop="20261219160500 +0100" channel="M+ LaLiga">
     <title>DIRECTO Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Previa</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
@@ -47328,7 +47278,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219160900 +0100" stop="20261219181500 +0100" channel="M+ LaLiga">
+  <programme start="20261219160500 +0100" stop="20261219181400 +0100" channel="M+ LaLiga">
     <title>DIRECTO Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -47342,7 +47292,7 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219181500 +0100" stop="20261219185000 +0100" channel="M+ LaLiga">
+  <programme start="20261219181400 +0100" stop="20261219185100 +0100" channel="M+ LaLiga">
     <title>Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
@@ -47353,7 +47303,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219185000 +0100" stop="20261219194800 +0100" channel="M+ LaLiga">
+  <programme start="20261219185100 +0100" stop="20261219194900 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T10 · Mikel Merino</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
@@ -47369,7 +47319,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219194800 +0100" stop="20261219200000 +0100" channel="M+ LaLiga">
+  <programme start="20261219194900 +0100" stop="20261219200000 +0100" channel="M+ LaLiga">
     <title>42 Legados T1 · Nuestro Norte: Racing</title>
     <sub-title>TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) 42 Legados.</desc>
@@ -47382,7 +47332,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219200000 +0100" stop="20261219205400 +0100" channel="M+ LaLiga">
+  <programme start="20261219200000 +0100" stop="20261219205000 +0100" channel="M+ LaLiga">
     <title>DIRECTO FC Barcelona - Real Sociedad T26/27 · La Casa del Fútbol Previa</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
@@ -47393,7 +47343,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219205400 +0100" stop="20261219230000 +0100" channel="M+ LaLiga">
+  <programme start="20261219205000 +0100" stop="20261219230000 +0100" channel="M+ LaLiga">
     <title>DIRECTO Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -48924,7 +48874,7 @@
     </rating>
   </programme>
   <programme start="20261219160900 +0100" stop="20261219181500 +0100" channel="M+ LaLiga HDR">
-    <title>DIRECTO Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
+    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -48970,7 +48920,7 @@
     </rating>
   </programme>
   <programme start="20261219205400 +0100" stop="20261219230000 +0100" channel="M+ LaLiga HDR">
-    <title>DIRECTO Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
+    <title>Jornada 17: FC Barcelona - Real Sociedad T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -53751,8 +53701,8 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220133000 +0100" stop="20261220144900 +0100" channel="M+ Vamos 3">
-    <title>Carreras de Caballos- Turf T2026 · 13/12/2026 Hipódromo de Dos Hermanas</title>
+  <programme start="20261220133000 +0100" stop="20261220144000 +0100" channel="M+ Vamos 3">
+    <title>DIRECTO 20/12/2026 Hipódromo de Dos Hermanas T2026 · Carreras de Caballos- Turf</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
     <category>Deportes, Programa deportes</category>
@@ -53761,7 +53711,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261220144900 +0100" stop="20261220154900 +0100" channel="M+ Vamos 3">
+  <programme start="20261220144000 +0100" stop="20261220154000 +0100" channel="M+ Vamos 3">
     <title>Álex Palou, a fondo</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Antes del inicio de la temporada 2026 del IndyCar Noemí de Miguel entrevista al piloto español Álex Palou, cuatro veces campeón del IndyCar y único español que ha conseguido la victoria en las 500 millas de Indianápolis.
@@ -53775,7 +53725,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220154900 +0100" stop="20261220173900 +0100" channel="M+ Vamos 3">
+  <programme start="20261220154000 +0100" stop="20261220173000 +0100" channel="M+ Vamos 3">
     <title>Jornada 13: Impulso 360 Estepona - Mirai Euskotren T26/27 · LF Endesa</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
@@ -53786,7 +53736,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261220173900 +0100" stop="20261220181000 +0100" channel="M+ Vamos 3">
+  <programme start="20261220173000 +0100" stop="20261220180100 +0100" channel="M+ Vamos 3">
     <title>Verdeliss. Más allá del miedo E1</title>
     <sub-title>2026 | TP | ★8.2/10</sub-title>
     <desc>(Documentales,Deportes) Verdeliss se prepara para dar el salto a atleta profesional real. Va a competir en A Coruña en el Campeonato del Mundo de 100 km (IAU). Mientras entrena, tiene que seguir con su día a día como influencer y el cuidado de sus ocho hijos.
@@ -53801,7 +53751,7 @@
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220181000 +0100" stop="20261220184900 +0100" channel="M+ Vamos 3">
+  <programme start="20261220180100 +0100" stop="20261220184000 +0100" channel="M+ Vamos 3">
     <title>Verdeliss. Más allá del miedo E2</title>
     <sub-title>2026 | TP | ★7.6/10</sub-title>
     <desc>(Documentales,Deportes) Su selección con España para el campeonato mundial de los 100 kilómetros no es un reto más. Aquí Verdeliss compite con las mejores atletas del mundo, en igualdad de condiciones, en un entorno donde nadie regala nada.
@@ -53816,7 +53766,7 @@
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220184900 +0100" stop="20261220210000 +0100" channel="M+ Vamos 3">
+  <programme start="20261220184000 +0100" stop="20261220205100 +0100" channel="M+ Vamos 3">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
@@ -53827,7 +53777,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261220210000 +0100" stop="20261220213500 +0100" channel="M+ Vamos 3">
+  <programme start="20261220205100 +0100" stop="20261220212600 +0100" channel="M+ Vamos 3">
     <title>Eurofighters T26/27 E13</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
@@ -53842,7 +53792,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220213500 +0100" stop="20261220224400 +0100" channel="M+ Vamos 3">
+  <programme start="20261220212600 +0100" stop="20261220223500 +0100" channel="M+ Vamos 3">
     <title>Carreras de Caballos- Turf T2026 · 13/12/2026 Hipódromo de Dos Hermanas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
@@ -53852,7 +53802,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261220224400 +0100" stop="20261221000400 +0100" channel="M+ Vamos 3">
+  <programme start="20261220223500 +0100" stop="20261221000000 +0100" channel="M+ Vamos 3">
     <title>Hermanos y Enemigos (Petrovic y Divac)</title>
     <sub-title>2010 | TP | ★7.6/10</sub-title>
     <desc>(Documentales,Deportes) Vlade Divac, de origen serbio, y Drazen Petrovic, croata, fueron grandes amigos mientras jugaron juntos en la selección de Yugoslavia, pero dejaron de hablarse cuando se vieron en bandos distintos durante la guerra civil que asoló su país.
@@ -53870,7 +53820,7 @@
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221000400 +0100" stop="20261221010500 +0100" channel="M+ Vamos 3">
+  <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="M+ Vamos 3">
     <title>OXER Hípica T2026 · Highlights Liga RFHE. Resumen de temporada Liga Nacional</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.
@@ -53881,7 +53831,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221010500 +0100" stop="20261221020000 +0100" channel="M+ Vamos 3">
+  <programme start="20261221010000 +0100" stop="20261221080000 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) Vamos 3 tiene el objetivo de impulsar el deporte femenino y de hacer más accesibles las historias de nuestras deportistas.</desc>
@@ -53891,11 +53841,11 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221020000 +0100" stop="20261221140000 +0100" channel="M+ Vamos 3">
+  <programme start="20261221080000 +0100" stop="20261221200000 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261221140000 +0100" stop="20261222000000 +0100" channel="M+ Vamos 3">
+  <programme start="20261221200000 +0100" stop="20261222000000 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
     <desc>Programa por determinar...</desc>
   </programme>
@@ -62043,135 +61993,6 @@
       <value>5.3/10</value>
     </star-rating>
   </programme>
-  <programme start="20261219000300 +0100" stop="20261219005700 +0100" channel="SkyShowtime">
-    <title>Dexter T2 E1 · ¡Está vivo!</title>
-    <sub-title>2006 | ⑯ | ★6.4/10</sub-title>
-    <desc>(Series,Drama) Dexter es incapaz de volver a matar y se aleja de su código personal. Debra vuelve al trabajo.
-· País: Estados Unidos
-· Dirección: John Dahl, Steve Shill.
-· Reparto: Michael C. Hall, Jennifer Carpenter, James Remar, David Zayas, C.S. Lee, Luna Lauren Velez, Desmond Harrington.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4154478"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219005700 +0100" stop="20261219015400 +0100" channel="SkyShowtime">
-    <title>Dexter T2 E2 · Esperando exhalar</title>
-    <sub-title>2006 | ⑯ | ★6.2/10</sub-title>
-    <desc>(Series,Drama) Dexter vigila a una víctima, Debra pierde el control y un agente del FBI abre un caso nuevo.
-· País: Estados Unidos
-· Dirección: John Dahl, Steve Shill.
-· Reparto: Michael C. Hall, Jennifer Carpenter, James Remar, David Zayas, C.S. Lee, Luna Lauren Velez, Desmond Harrington.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4154478"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219015400 +0100" stop="20261219024700 +0100" channel="SkyShowtime">
-    <title>Suits T7 E16 · Adiós</title>
-    <sub-title>2018 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Series,Drama) Louis, Donna y Alex tienen que defender al bufete. Harvey ayuda a Jessica en un caso.
-· País: Estados Unidos
-· Reparto: Patrick J. Adams, Rick Hoffman, Meghan Markle, Sarah Rafferty, Gabriel Macht, Dulé Hill.
-· Productora: Dutch Oven.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4386585"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219024700 +0100" stop="20261219034300 +0100" channel="SkyShowtime">
-    <title>Amadeus T1 E5</title>
-    <sub-title>2025 | ⑯ | ★6.0/10</sub-title>
-    <desc>(Series,Drama) Constanze conmemora a Mozart y Salieri, aunque con legados diferentes.
-· País: Reino Unido
-· Dirección: Julian Farino, Alice Seabright.
-· Reparto: Will Sharpe, Paul Bettany, Gabrielle Creevy, Olivia-Mai Barrett, Orsolya Heletya.
-· Guion: Joe Barton.
-· Productora: SKY Studios.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4448593"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219034300 +0100" stop="20261219042800 +0100" channel="SkyShowtime">
-    <title>Allegiance T2 E6 · Brilla una luz</title>
-    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
-    <desc>(Series,Acción) Un violento allanamiento de morada revela la compleja situación de una familia de inmigrantes.
-· País: Canadá y Estados Unidos
-· Dirección: Sharon Lewis.
-· Reparto: Supinder Wraich, Adrian Persad, Nikita Inniss-Boston, Sacha Joseph, Chelsea Howey, Nutan Thakur.</desc>
-    <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4372176"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219042800 +0100" stop="20261219051300 +0100" channel="SkyShowtime">
-    <title>SkyMed T1 E1 · Pilotos, enfermeras y osos, ¡Dios mío!</title>
-    <sub-title>2022 | ⑫ | ★5.8/10</sub-title>
-    <desc>(Series,Drama) La enfermera Hayley se une a un vertiginoso equipo de enfermeras y pilotos para salvar vidas en Manitoba.
-· País: Canadá
-· Dirección: Ron Murphy.
-· Reparto: Natasha Calis, Morgan Holmstrom, Praneet Akilla, Mercedes Morris, Thomas Elms, Kheon Clarke, Aaron Ashmore, Braeden Clarke, Emilia McCarthy, Aason Nadjiwon.
-· Guion: Julie Puckrin.
-· Música: Robert Carli.
-· Productora: Canadian Broadcasting Corporation, Eagle Vision, CBS Studios.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4155335"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219051300 +0100" stop="20261219054100 +0100" channel="SkyShowtime">
-    <title>The Good Place T4 E10 · Has cambiado, tío</title>
-    <sub-title>2020 | ⑫ | ★6.0/10</sub-title>
-    <desc>(Series,Comedia) El grupo se dedica a negociar un plan para la vida después de la muerte con Shawn y el juez.
-· País: Estados Unidos</desc>
-    <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504198"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261219054100 +0100" stop="20261219060400 +0100" channel="SkyShowtime">
-    <title>The Good Place T4 E11 · Estos lunes, ¿verdad?</title>
-    <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Series,Comedia) Michael realiza algunas pruebas; Chidi recibe un buen consejo de Jason.
-· País: Estados Unidos</desc>
-    <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504216"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
   <programme start="20261219060400 +0100" stop="20261219074200 +0100" channel="SkyShowtime">
     <title>La aventura navideña de Beethoven</title>
     <sub-title>2011 | TP | ★6.4/10</sub-title>
@@ -62251,10 +62072,10 @@
     <desc>(Cine,Cine familiar) Lincoln hace todo lo posible para asegurarse de que los Loud celebren la Navidad juntos.
 · País: Estados Unidos
 · Dirección: Jonathan Judge.
-· Reparto: Jahzir Bruno, Wolfgang Schaeffer, Dora Dolphin, Lexi DiBenedetto, Sophia Woodward.
+· Reparto: Jahzir Bruno, Wolfgang Schaeffer, Matt Van Smith, Dora Dolphin, Sharon Frank, Lexi DiBenedetto, Kathleen Shugrue, John Mullins, Sophia Woodward, Courtney Mason, Jeff Bennett, Garrett Hammond, Zoë DuVall.
 · Guion: Chris Savino, Liz Maccie.
 · Música: Nick Urata.
-· Productora: Nickelodeon Productions.</desc>
+· Productora: Nickelodeon Productions, Nickelodeon Network.</desc>
     <category>Cine, Cine familiar</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4156663"/>
     <rating system="ES">
@@ -62581,7 +62402,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220051200 +0100" stop="20261220060000 +0100" channel="SkyShowtime">
+  <programme start="20261220051200 +0100" stop="20261220060400 +0100" channel="SkyShowtime">
     <title>One Love T1 E2</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) El renacer del amor entre Anna y Ale siembra dudas sobre su matrimonio y la estancia de él en Bolonia.
@@ -62597,9 +62418,9 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220060000 +0100" stop="20261220074500 +0100" channel="SkyShowtime">
+  <programme start="20261220060400 +0100" stop="20261220080100 +0100" channel="SkyShowtime">
     <title>El último hombre negro en San Francisco</title>
-    <sub-title>2019 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>2019 | ⑫ | ★6.0/10</sub-title>
     <desc>(Cine,Drama) Un joven intenta recuperar la casa que su abuelo construyó en el corazón de San Francisco.
 · País: Argentina y Estados Unidos
 · Dirección: Joe Talbot.
@@ -62612,10 +62433,10 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220074500 +0100" stop="20261220084500 +0100" channel="SkyShowtime">
+  <programme start="20261220080100 +0100" stop="20261220090700 +0100" channel="SkyShowtime">
     <title>One Love T1 E1</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Dos décadas después de su encuentro casual en el tren, Anna y Ale se reencuentran en Bolonia, Italia.
@@ -62631,7 +62452,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220084500 +0100" stop="20261220094500 +0100" channel="SkyShowtime">
+  <programme start="20261220090700 +0100" stop="20261220100700 +0100" channel="SkyShowtime">
     <title>One Love T1 E2</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) El renacer del amor entre Anna y Ale siembra dudas sobre su matrimonio y la estancia de él en Bolonia.
@@ -62647,7 +62468,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220094500 +0100" stop="20261220102000 +0100" channel="SkyShowtime">
+  <programme start="20261220100700 +0100" stop="20261220104700 +0100" channel="SkyShowtime">
     <title>Where the Sun Always Shines T2 E1 · Sí, tenemos mucho de qué hablar</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) El matrimonio de Tom y Petra cae en la monotonía; Timmy y Maja reciben una multa de 90 000 €.
@@ -62663,7 +62484,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220102000 +0100" stop="20261220105500 +0100" channel="SkyShowtime">
+  <programme start="20261220104700 +0100" stop="20261220112500 +0100" channel="SkyShowtime">
     <title>Where the Sun Always Shines T2 E2 · El secreto queda al descubierto</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) La situación económica de Maja y su familia se desmorona; Tom se ve arrastrado por la visión del mundo de Anker.
@@ -62679,7 +62500,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220105500 +0100" stop="20261220112500 +0100" channel="SkyShowtime">
+  <programme start="20261220112500 +0100" stop="20261220121000 +0100" channel="SkyShowtime">
     <title>Foodie Love T1 E1 · Solo un Café</title>
     <sub-title>2019 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Dos amantes de la gastronomía (foodies) tratan de romper el hielo en su primera cita.
@@ -62693,7 +62514,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220112500 +0100" stop="20261220133500 +0100" channel="SkyShowtime">
+  <programme start="20261220121000 +0100" stop="20261220142300 +0100" channel="SkyShowtime">
     <title>Cómo entrenar a tu dragón</title>
     <sub-title>2025 | ⑫ | ★6.8/10</sub-title>
     <desc>(Cine,Animación) La amistad de un niño vikingo y un dragón será la clave para vencer una amenaza ancestral.
@@ -62713,7 +62534,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220133500 +0100" stop="20261220153000 +0100" channel="SkyShowtime">
+  <programme start="20261220142300 +0100" stop="20261220161100 +0100" channel="SkyShowtime">
     <title>Cómo ser John Malkovich</title>
     <sub-title>1999 | TP | ★6.6/10</sub-title>
     <desc>(Cine,Comedia) Mientras realiza un trabajo temporal para un excéntrico, un titiritero descubre un portal que le conduce directamente a la mente del aclamado actor John Malkovich.
@@ -62733,7 +62554,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220153000 +0100" stop="20261220171500 +0100" channel="SkyShowtime">
+  <programme start="20261220161100 +0100" stop="20261220180700 +0100" channel="SkyShowtime">
     <title>El Grinch</title>
     <sub-title>2000 | TP | ★7.2/10</sub-title>
     <desc>(Cine,Fantástico) Al gruñón Grinch no le gusta nada la Navidad y está decidido a arruinarle las fiestas a los vecinos de Whoville cuando se encuentra con Cindy Lou Whou, una joven que quiere ser su amiga.
@@ -62753,7 +62574,7 @@
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220171500 +0100" stop="20261220190000 +0100" channel="SkyShowtime">
+  <programme start="20261220180700 +0100" stop="20261220190300 +0100" channel="SkyShowtime">
     <title>Boyzone: One for the Road</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Música) Tras décadas de tensiones y con cuentas aún pendientes entre sus miembros, la boy band irlandesa se prepara para su tan esperado reencuentro, que culminará con dos conciertos en estadios.
@@ -62767,7 +62588,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220190000 +0100" stop="20261220200000 +0100" channel="SkyShowtime">
+  <programme start="20261220190300 +0100" stop="20261220200400 +0100" channel="SkyShowtime">
     <title>One Love T1 E3</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Ale y Anna se ven en secreto, pero mientras Ale se muestra comprometido, Anna sigue reacia.
@@ -62783,7 +62604,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220200000 +0100" stop="20261220210000 +0100" channel="SkyShowtime">
+  <programme start="20261220200400 +0100" stop="20261220210100 +0100" channel="SkyShowtime">
     <title>One Love T1 E4</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) La escapada romántica de Ale y Anna no sale según lo previsto.
@@ -62799,7 +62620,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220210000 +0100" stop="20261220234000 +0100" channel="SkyShowtime">
+  <programme start="20261220210100 +0100" stop="20261220224600 +0100" channel="SkyShowtime">
     <title>Savage Mountain</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Viajes) La alpinista Kristin Harila lo arriesga todo para coronar las 14 cimas más altas del mundo a una velocidad récord, pero cuando su último ascenso desata una oleada de críticas, su logro recibe tanto reconocimiento como reconsideración.
@@ -62816,7 +62637,23 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220234000 +0100" stop="20261221012000 +0100" channel="SkyShowtime">
+  <programme start="20261220224600 +0100" stop="20261220234500 +0100" channel="SkyShowtime">
+    <title>Dexter: Resurrection T2 E1 · Apuesta arriesgada</title>
+    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
+    <desc>(Series,Policíaca) Dexter busca un nuevo propósito mientras un asesino nuevo siembra el miedo en la ciudad.
+· País: Estados Unidos
+· Reparto: Michael C. Hall, Peter Dinklage, Jack Alcott, Uma Thurman.
+· Productora: Counterpart Studios.</desc>
+    <category>Series, Policíaca</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4513497"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261220234500 +0100" stop="20261221003900 +0100" channel="SkyShowtime">
     <title>Dexter T2 E2 · Esperando exhalar</title>
     <sub-title>2006 | ⑯ | ★6.2/10</sub-title>
     <desc>(Series,Drama) Dexter vigila a una víctima, Debra pierde el control y un agente del FBI abre un caso nuevo.
@@ -62832,7 +62669,26 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221012000 +0100" stop="20261221015500 +0100" channel="SkyShowtime">
+  <programme start="20261221003900 +0100" stop="20261221012300 +0100" channel="SkyShowtime">
+    <title>Sweetpea T2 E3 · ¿Siempre fui rara?</title>
+    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
+    <desc>(Series,Comedia) Rhiannon se encuentra en una situación complicada que la enreda aún más con el asesino imitador.
+· País: Reino Unido
+· Dirección: Ella Jones.
+· Reparto: Calam Lynch, Ella Purnell, Jon Pointing, Lorraine Burroughs, Jeremy Swift, Leah Harvey, Nitin Ganatra, Dustin Demri-Burns.
+· Guion: Krissie Ducker.
+· Música: Isobel Waller-Bridge.
+· Productora: See-Saw Films.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4519872"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261221012300 +0100" stop="20261221020300 +0100" channel="SkyShowtime">
     <title>Where the Sun Always Shines T2 E1 · Sí, tenemos mucho de qué hablar</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) El matrimonio de Tom y Petra cae en la monotonía; Timmy y Maja reciben una multa de 90 000 €.
@@ -62848,7 +62704,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221015500 +0100" stop="20261221022500 +0100" channel="SkyShowtime">
+  <programme start="20261221020300 +0100" stop="20261221024100 +0100" channel="SkyShowtime">
     <title>Where the Sun Always Shines T2 E2 · El secreto queda al descubierto</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) La situación económica de Maja y su familia se desmorona; Tom se ve arrastrado por la visión del mundo de Anker.
@@ -62864,7 +62720,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221022500 +0100" stop="20261221040000 +0100" channel="SkyShowtime">
+  <programme start="20261221024100 +0100" stop="20261221040700 +0100" channel="SkyShowtime">
     <title>! · Honey Don't</title>
     <sub-title>2025 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) Una investigadora privada indaga en varias muertes extrañas vinculadas a una misteriosa iglesia.
@@ -62884,7 +62740,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221040000 +0100" stop="20261221050000 +0100" channel="SkyShowtime">
+  <programme start="20261221040700 +0100" stop="20261221050400 +0100" channel="SkyShowtime">
     <title>One Love T1 E3</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Ale y Anna se ven en secreto, pero mientras Ale se muestra comprometido, Anna sigue reacia.
@@ -62900,7 +62756,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221050000 +0100" stop="20261221060000 +0100" channel="SkyShowtime">
+  <programme start="20261221050400 +0100" stop="20261221060200 +0100" channel="SkyShowtime">
     <title>One Love T1 E4</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) La escapada romántica de Ale y Anna no sale según lo previsto.
@@ -62916,7 +62772,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221060000 +0100" stop="20261221062000 +0100" channel="SkyShowtime">
+  <programme start="20261221060200 +0100" stop="20261221062500 +0100" channel="SkyShowtime">
     <title>La Patrulla Canina T3 E8 · La Patrulla salva a Dani, el Cañero X; Los Arreglos de la Patrulla</title>
     <sub-title>2016 | TP | ★6.0/10</sub-title>
     <desc>(Infantil,Dibujos animados) Dani X intenta saltar sobre el cañón Rattle Snake. Perrobot se vuelve loco por las reparaciones.
@@ -62934,7 +62790,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221062000 +0100" stop="20261221064000 +0100" channel="SkyShowtime">
+  <programme start="20261221062500 +0100" stop="20261221064700 +0100" channel="SkyShowtime">
     <title>La Patrulla Canina T3 E9 · La Patrulla salva un Dragón; La Patrulla salva los Tres Cerditos</title>
     <sub-title>2016 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Un dragón que escupe fuego cobra vida. La Patrulla Canina ayuda a tres cerditos a construir sus nuevas casas.
@@ -62952,7 +62808,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221064000 +0100" stop="20261221070500 +0100" channel="SkyShowtime">
+  <programme start="20261221064700 +0100" stop="20261221071000 +0100" channel="SkyShowtime">
     <title>Bubble Guppies T2 E10 · Feliz Navida, Sr. Pez Gruñón!</title>
     <sub-title>2012 | TP | ★6.4/10</sub-title>
     <desc>(Infantil,Dibujos animados) Sandy necesita ayuda para terminar su trabajo a tiempo y asistir a un gran baile en la playa.
@@ -62970,7 +62826,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221070500 +0100" stop="20261221073000 +0100" channel="SkyShowtime">
+  <programme start="20261221071000 +0100" stop="20261221073200 +0100" channel="SkyShowtime">
     <title>Bubble Guppies T2 E17 · Bubble-patitos</title>
     <sub-title>2012 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) Los Bubble Guppies observan el vuelo de las aves en el espectáculo aéreo Alas sobre Bubbletucky.
@@ -62988,7 +62844,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221073000 +0100" stop="20261221075500 +0100" channel="SkyShowtime">
+  <programme start="20261221073200 +0100" stop="20261221075800 +0100" channel="SkyShowtime">
     <title>Dora, la exploradora T8 E9 · Dora y Sparky cabalgan juntos</title>
     <sub-title>2013 | TP | ★6.0/10</sub-title>
     <desc>(Infantil,Dibujos animados) Después de ayudar al caballo Sparky a curarse, Dora da un último paseo con él.
@@ -63004,7 +62860,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221075500 +0100" stop="20261221082000 +0100" channel="SkyShowtime">
+  <programme start="20261221075800 +0100" stop="20261221082300 +0100" channel="SkyShowtime">
     <title>Brooklyn Nine-Nine T8 E5 · P.B. y J</title>
     <sub-title>2020 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Cuando detienen a Doug y le trasladan a la cárcel, Jake le lleva a dar una última vuelta.
@@ -63020,9 +62876,9 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221082000 +0100" stop="20261221084500 +0100" channel="SkyShowtime">
+  <programme start="20261221082300 +0100" stop="20261221084600 +0100" channel="SkyShowtime">
     <title>Brooklyn Nine-Nine T8 E6 · La trampa</title>
-    <sub-title>2020 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Cuando el FBI se hace cargo de un caso de gran notoriedad, Jake sigue investigando por su cuenta.
 · País: Estados Unidos
 · Dirección: Linda Mendoza, Michael McDonald, Claire Scanlon, Cortney Carrillo.
@@ -63033,10 +62889,10 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221084500 +0100" stop="20261221091000 +0100" channel="SkyShowtime">
+  <programme start="20261221084600 +0100" stop="20261221091500 +0100" channel="SkyShowtime">
     <title>Brooklyn Nine-Nine T8 E7 · La caza de Boyles</title>
     <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Terry, Jake y Charles visitan la granja de la familia Boyle. Amy y Rosa echan una mano al capitán Holt.
@@ -63052,7 +62908,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221091000 +0100" stop="20261221093500 +0100" channel="SkyShowtime">
+  <programme start="20261221091500 +0100" stop="20261221093800 +0100" channel="SkyShowtime">
     <title>The Office T2 E13 · El secreto</title>
     <sub-title>2006 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Desesperado por evitar que Michael se vaya de la lengua sobre Pam, Jim acepta una visita a Hooters.
@@ -63068,7 +62924,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221093500 +0100" stop="20261221100000 +0100" channel="SkyShowtime">
+  <programme start="20261221093800 +0100" stop="20261221100200 +0100" channel="SkyShowtime">
     <title>The Office T2 E14 · La moqueta</title>
     <sub-title>2006 | ⑦ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Michael cuestiona su popularidad cuando encuentra una desagradable sorpresa en el suelo de la oficina.
@@ -63084,7 +62940,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221100000 +0100" stop="20261221102500 +0100" channel="SkyShowtime">
+  <programme start="20261221100200 +0100" stop="20261221102700 +0100" channel="SkyShowtime">
     <title>The Office T2 E15 · Chicos y chicas</title>
     <sub-title>2006 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) El seminario de Jan sobre "Mujeres en el lugar de trabajo" incita a Michael a montar su propio foro con los chicos.
@@ -63100,7 +62956,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221102500 +0100" stop="20261221104500 +0100" channel="SkyShowtime">
+  <programme start="20261221102700 +0100" stop="20261221104700 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T2 E19 · Odiamos el dinero</title>
     <sub-title>2018 | TP | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Cuando Adam y Don se dan cuenta de que necesitan atraer más clientes, graban un comercial.
@@ -63119,7 +62975,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221104500 +0100" stop="20261221110500 +0100" channel="SkyShowtime">
+  <programme start="20261221104700 +0100" stop="20261221110800 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T2 E20 · Tenemos una chica</title>
     <sub-title>2018 | TP | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Adam y Andi le organizan una cita a la jefa de Adam para animarla.
@@ -63138,7 +62994,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221110500 +0100" stop="20261221113000 +0100" channel="SkyShowtime">
+  <programme start="20261221110800 +0100" stop="20261221113300 +0100" channel="SkyShowtime">
     <title>The Good Place T4 E10 · Has cambiado, tío</title>
     <sub-title>2020 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) El grupo se dedica a negociar un plan para la vida después de la muerte con Shawn y el juez.
@@ -63152,7 +63008,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221113000 +0100" stop="20261221115500 +0100" channel="SkyShowtime">
+  <programme start="20261221113300 +0100" stop="20261221115800 +0100" channel="SkyShowtime">
     <title>The Good Place T4 E11 · Estos lunes, ¿verdad?</title>
     <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Michael realiza algunas pruebas; Chidi recibe un buen consejo de Jason.
@@ -63166,7 +63022,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221115500 +0100" stop="20261221122000 +0100" channel="SkyShowtime">
+  <programme start="20261221115800 +0100" stop="20261221122200 +0100" channel="SkyShowtime">
     <title>Brooklyn Nine-Nine T8 E5 · P.B. y J</title>
     <sub-title>2020 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Cuando detienen a Doug y le trasladan a la cárcel, Jake le lleva a dar una última vuelta.
@@ -63182,9 +63038,9 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221122000 +0100" stop="20261221124500 +0100" channel="SkyShowtime">
+  <programme start="20261221122200 +0100" stop="20261221124800 +0100" channel="SkyShowtime">
     <title>Brooklyn Nine-Nine T8 E6 · La trampa</title>
-    <sub-title>2020 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Cuando el FBI se hace cargo de un caso de gran notoriedad, Jake sigue investigando por su cuenta.
 · País: Estados Unidos
 · Dirección: Linda Mendoza, Michael McDonald, Claire Scanlon, Cortney Carrillo.
@@ -63195,10 +63051,10 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221124500 +0100" stop="20261221131000 +0100" channel="SkyShowtime">
+  <programme start="20261221124800 +0100" stop="20261221131200 +0100" channel="SkyShowtime">
     <title>Brooklyn Nine-Nine T8 E7 · La caza de Boyles</title>
     <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Terry, Jake y Charles visitan la granja de la familia Boyle. Amy y Rosa echan una mano al capitán Holt.
@@ -63214,7 +63070,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221131000 +0100" stop="20261221133500 +0100" channel="SkyShowtime">
+  <programme start="20261221131200 +0100" stop="20261221133700 +0100" channel="SkyShowtime">
     <title>The Office T2 E13 · El secreto</title>
     <sub-title>2006 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Desesperado por evitar que Michael se vaya de la lengua sobre Pam, Jim acepta una visita a Hooters.
@@ -63230,7 +63086,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221133500 +0100" stop="20261221140000 +0100" channel="SkyShowtime">
+  <programme start="20261221133700 +0100" stop="20261221140200 +0100" channel="SkyShowtime">
     <title>The Office T2 E14 · La moqueta</title>
     <sub-title>2006 | ⑦ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Michael cuestiona su popularidad cuando encuentra una desagradable sorpresa en el suelo de la oficina.
@@ -63246,7 +63102,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221140000 +0100" stop="20261221142500 +0100" channel="SkyShowtime">
+  <programme start="20261221140200 +0100" stop="20261221142600 +0100" channel="SkyShowtime">
     <title>The Office T2 E15 · Chicos y chicas</title>
     <sub-title>2006 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) El seminario de Jan sobre "Mujeres en el lugar de trabajo" incita a Michael a montar su propio foro con los chicos.
@@ -63262,7 +63118,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221142500 +0100" stop="20261221144500 +0100" channel="SkyShowtime">
+  <programme start="20261221142600 +0100" stop="20261221144700 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T2 E19 · Odiamos el dinero</title>
     <sub-title>2018 | TP | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Cuando Adam y Don se dan cuenta de que necesitan atraer más clientes, graban un comercial.
@@ -63281,7 +63137,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221144500 +0100" stop="20261221150500 +0100" channel="SkyShowtime">
+  <programme start="20261221144700 +0100" stop="20261221150700 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T2 E20 · Tenemos una chica</title>
     <sub-title>2018 | TP | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Adam y Andi le organizan una cita a la jefa de Adam para animarla.
@@ -63300,7 +63156,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221150500 +0100" stop="20261221171500 +0100" channel="SkyShowtime">
+  <programme start="20261221150700 +0100" stop="20261221171600 +0100" channel="SkyShowtime">
     <title>Cómo entrenar a tu dragón</title>
     <sub-title>2025 | ⑫ | ★6.8/10</sub-title>
     <desc>(Cine,Animación) La amistad de un niño vikingo y un dragón será la clave para vencer una amenaza ancestral.
@@ -63320,7 +63176,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221171500 +0100" stop="20261221173000 +0100" channel="SkyShowtime">
+  <programme start="20261221171600 +0100" stop="20261221173300 +0100" channel="SkyShowtime">
     <title>Blind Tasting Sessions T4 E5 · Lisa Dahl y Claire Coppi</title>
     <sub-title>2022 | TP | ★6.0/10</sub-title>
     <desc>(Series,Drama) Vino y alimentos maridan en esta sesión de cata a ciegas con Lisa Dahl y Claire Coppi.
@@ -63334,7 +63190,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221173000 +0100" stop="20261221175500 +0100" channel="SkyShowtime">
+  <programme start="20261221173300 +0100" stop="20261221175700 +0100" channel="SkyShowtime">
     <title>The Good Place T4 E11 · Estos lunes, ¿verdad?</title>
     <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Michael realiza algunas pruebas; Chidi recibe un buen consejo de Jason.
@@ -63348,7 +63204,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221175500 +0100" stop="20261221182000 +0100" channel="SkyShowtime">
+  <programme start="20261221175700 +0100" stop="20261221182200 +0100" channel="SkyShowtime">
     <title>The Good Place T4 E12 · Patty</title>
     <sub-title>2020 | ⑫ | ★6.4/10</sub-title>
     <desc>(Series,Comedia) Michael recibe un homenaje inesperado; el resto del grupo descubre una verdad impactante.
@@ -63362,7 +63218,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221182000 +0100" stop="20261221190500 +0100" channel="SkyShowtime">
+  <programme start="20261221182200 +0100" stop="20261221190600 +0100" channel="SkyShowtime">
     <title>Suits T8 E1 · Su mano derecha</title>
     <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Harvey y Zane se debaten sobre quién debe liderar la transición de la empresa.
@@ -63379,7 +63235,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221190500 +0100" stop="20261221201500 +0100" channel="SkyShowtime">
+  <programme start="20261221190600 +0100" stop="20261221201800 +0100" channel="SkyShowtime">
     <title>The Madison T1 E1 · Piloto</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Los Clyburn abandonan su vida privilegiada y se trasladan a las tierras salvajes de Montana.
@@ -63395,7 +63251,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221201500 +0100" stop="20261221210000 +0100" channel="SkyShowtime">
+  <programme start="20261221201800 +0100" stop="20261221210200 +0100" channel="SkyShowtime">
     <title>Allegiance T2 E7 · Refugiarse de la tormenta</title>
     <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Acción) Sabrina y Zak se adentran en el mundo de los desahuciados cuando un hombre es asesinado misteriosamente.
@@ -63409,7 +63265,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221210000 +0100" stop="20261221213500 +0100" channel="SkyShowtime">
+  <programme start="20261221210200 +0100" stop="20261221214300 +0100" channel="SkyShowtime">
     <title>Where the Sun Always Shines T2 E3 · ¿Cómo está tu polla, Tom?</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) El plan de los padres divide a los hermanos; el intento secreto de Maja por impedir la actuación del coro fracasa.
@@ -63425,7 +63281,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221213500 +0100" stop="20261221221000 +0100" channel="SkyShowtime">
+  <programme start="20261221214300 +0100" stop="20261221222200 +0100" channel="SkyShowtime">
     <title>Where the Sun Always Shines T2 E4 · Todos pueden ver lo que haces</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Timmy exige a Magnus que se mantenga alejado de Maja; las ideas empresariales de Edvin se convierten en un problema.
@@ -63441,7 +63297,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221221000 +0100" stop="20261221235500 +0100" channel="SkyShowtime">
+  <programme start="20261221222200 +0100" stop="20261222000100 +0100" channel="SkyShowtime">
     <title>Last Christmas</title>
     <sub-title>2019 | ⑫ | ★6.8/10</sub-title>
     <desc>(Cine,Comedia) Kate, una elfa en una tienda navideña que funciona todo el año, es conocida por su interminable racha de mala suerte, pero las cosas parecen dar un giro cuando conoce a Tom, un desconocido bondadoso que no podría ser más opuesto a ella.
@@ -63460,7 +63316,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221235500 +0100" stop="20261222004000 +0100" channel="SkyShowtime">
+  <programme start="20261222000100 +0100" stop="20261222004300 +0100" channel="SkyShowtime">
     <title>Marshals: Una historia de Yellowstone T1 E1 · Piya Wiconi</title>
     <sub-title>2026 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Oeste) Kayce ayuda a una unidad de élite de los Marshals a dar con un peligroso terrorista que atenta contra antiguos aliados.
@@ -63478,7 +63334,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222004000 +0100" stop="20261222012500 +0100" channel="SkyShowtime">
+  <programme start="20261222004300 +0100" stop="20261222012900 +0100" channel="SkyShowtime">
     <title>Marshals: Una historia de Yellowstone T1 E2 · Zona letal</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Oeste) Al emprender su nueva vida, Kayce aprende a ganarse el afecto de sus nuevos compañeros de equipo.
@@ -63496,7 +63352,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222012500 +0100" stop="20261222021000 +0100" channel="SkyShowtime">
+  <programme start="20261222012900 +0100" stop="20261222021300 +0100" channel="SkyShowtime">
     <title>Suits T8 E1 · Su mano derecha</title>
     <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Harvey y Zane se debaten sobre quién debe liderar la transición de la empresa.
@@ -63513,7 +63369,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222021000 +0100" stop="20261222032000 +0100" channel="SkyShowtime">
+  <programme start="20261222021300 +0100" stop="20261222032100 +0100" channel="SkyShowtime">
     <title>The Madison T1 E1 · Piloto</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Los Clyburn abandonan su vida privilegiada y se trasladan a las tierras salvajes de Montana.
@@ -63529,7 +63385,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222032000 +0100" stop="20261222040500 +0100" channel="SkyShowtime">
+  <programme start="20261222032100 +0100" stop="20261222040300 +0100" channel="SkyShowtime">
     <title>Allegiance T2 E7 · Refugiarse de la tormenta</title>
     <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Acción) Sabrina y Zak se adentran en el mundo de los desahuciados cuando un hombre es asesinado misteriosamente.
@@ -63543,7 +63399,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222040500 +0100" stop="20261222045000 +0100" channel="SkyShowtime">
+  <programme start="20261222040300 +0100" stop="20261222050300 +0100" channel="SkyShowtime">
     <title>One Love T1 E5</title>
     <sub-title>2024 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Drama) Cuando Guido descubre la verdad, Anna trata de salvar su matrimonio. Mientras, Ale se plantea abandonar Bolonia.
@@ -63559,7 +63415,7 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222045000 +0100" stop="20261222051000 +0100" channel="SkyShowtime">
+  <programme start="20261222050300 +0100" stop="20261222052400 +0100" channel="SkyShowtime">
     <title>The Good Place T4 E10 · Has cambiado, tío</title>
     <sub-title>2020 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) El grupo se dedica a negociar un plan para la vida después de la muerte con Shawn y el juez.
@@ -63573,7 +63429,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222051000 +0100" stop="20261222053500 +0100" channel="SkyShowtime">
+  <programme start="20261222052400 +0100" stop="20261222054500 +0100" channel="SkyShowtime">
     <title>The Good Place T4 E11 · Estos lunes, ¿verdad?</title>
     <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Michael realiza algunas pruebas; Chidi recibe un buen consejo de Jason.
@@ -63587,7 +63443,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222053500 +0100" stop="20261222060000 +0100" channel="SkyShowtime">
+  <programme start="20261222054500 +0100" stop="20261222060000 +0100" channel="SkyShowtime">
     <title>The Good Place T4 E12 · Patty</title>
     <sub-title>2020 | ⑫ | ★6.4/10</sub-title>
     <desc>(Series,Comedia) Michael recibe un homenaje inesperado; el resto del grupo descubre una verdad impactante.
@@ -64064,7 +63920,7 @@
   </programme>
   <programme start="20261222210000 +0100" stop="20261222215000 +0100" channel="SkyShowtime">
     <title>Tulsa King T4 E9 · Armado de valor</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.0/10</sub-title>
     <desc>(Series,Drama) Dwight acorrala al gobernador Clark antes de plantarle cara a Quiet Ray en Nueva York.
 · País: Estados Unidos
 · Reparto: Sylvester Stallone, Andrea Savage, Martin Starr, Leon Jay Williams, Max Casella, Domenick Lombardozzi.
@@ -64075,7 +63931,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261222215000 +0100" stop="20261222233500 +0100" channel="SkyShowtime">
@@ -64695,7 +64551,7 @@
   </programme>
   <programme start="20261223233500 +0100" stop="20261224002500 +0100" channel="SkyShowtime">
     <title>Tulsa King T4 E9 · Armado de valor</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.0/10</sub-title>
     <desc>(Series,Drama) Dwight acorrala al gobernador Clark antes de plantarle cara a Quiet Ray en Nueva York.
 · País: Estados Unidos
 · Reparto: Sylvester Stallone, Andrea Savage, Martin Starr, Leon Jay Williams, Max Casella, Domenick Lombardozzi.
@@ -64706,7 +64562,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261219005500 +0100" stop="20261219014000 +0100" channel="STAR Channel">
