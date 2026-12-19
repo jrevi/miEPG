@@ -14099,7 +14099,7 @@
     </star-rating>
   </programme>
   <programme start="20261219132000 +0100" stop="20261219152500 +0100" channel="DAZN 1">
-    <title>DIRECTO Jornada 16: Brentford - Newcastle T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 16: Brentford - Newcastle</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -14124,7 +14124,7 @@
     </star-rating>
   </programme>
   <programme start="20261219155000 +0100" stop="20261219175500 +0100" channel="DAZN 1">
-    <title>DIRECTO Jornada 16: Manchester City - Hull City T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 16: Manchester City - Hull City</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -14740,7 +14740,7 @@
     </star-rating>
   </programme>
   <programme start="20261223163000 +0100" stop="20261223183000 +0100" channel="DAZN 1">
-    <title>Jornada 16: Leeds United - Fulham T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 16: Leeds United - Fulham</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -14790,7 +14790,7 @@
     </star-rating>
   </programme>
   <programme start="20261223213000 +0100" stop="20261223233000 +0100" channel="DAZN 1">
-    <title>Jornada 16: Manchester City - Hull City T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 16: Manchester City - Hull City</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -15133,7 +15133,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261219155000 +0100" stop="20261219180000 +0100" channel="DAZN 2">
-    <title>DIRECTO Jornada 16: Leeds United - Fulham T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 16: Leeds United - Fulham</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -15320,7 +15320,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261219155000 +0100" stop="20261219180000 +0100" channel="DAZN 3">
-    <title>DIRECTO Jornada 16: Bournemouth - Coventry City T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 16: Bournemouth - Coventry City</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -15731,7 +15731,7 @@
   </programme>
   <programme start="20261223043000 +0100" stop="20261223080000 +0100" channel="DAZN Baloncesto">
     <title>DIRECTO Diciembre: Dallas Mavericks @ Golden State Warriors T26/27 · NBA</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
@@ -15739,6 +15739,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261223080000 +0100" stop="20261223120000 +0100" channel="DAZN Baloncesto">
     <title>DAZN Baloncesto</title>
@@ -17135,7 +17138,7 @@
     </rating>
   </programme>
   <programme start="20261219134500 +0100" stop="20261219140000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Sevilla - Racing T26/27 · DAZN Previa</title>
+    <title>DAZN Previa T26/27 · Sevilla - Racing</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Toda la información previa a los partidos que va a emitir DAZN. Las noticias, las estadísticas, el análisis y los datos necesarios para disfrutar más de los encuentros.
 · País: España</desc>
@@ -17146,8 +17149,8 @@
     </rating>
   </programme>
   <programme start="20261219140000 +0100" stop="20261219160000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Jornada 17: Sevilla - Racing T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: Sevilla - Racing</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -17155,12 +17158,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219160000 +0100" stop="20261219163000 +0100" channel="DAZN LaLiga">
-    <title>Sevilla - Racing T26/27 · DAZN Post</title>
+    <title>DAZN Post T26/27 · Sevilla - Racing</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Tras la disputa de los encuentros, es tiempo para el análisis. Este espacio desmenuza los partidos ofrecidos por DAZN con las mejores imágenes, intenta esclarecer las polémicas y da la palabra a los que han sido los protagonistas sobre el césped.
 · País: España</desc>
@@ -21163,7 +21163,7 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475696"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21174,13 +21174,13 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475698"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261219140000 +0100" stop="20261219173000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Semifinales T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -21196,7 +21196,7 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475696"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21213,7 +21213,7 @@
     </rating>
   </programme>
   <programme start="20261219200000 +0100" stop="20261219233000 +0100" channel="Eurosport 1">
-    <title>Semifinales T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -21240,7 +21240,7 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475698"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21251,14 +21251,14 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475696"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261220013000 +0100" stop="20261220030000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21266,12 +21266,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220030000 +0100" stop="20261220050000 +0100" channel="Eurosport 1">
-    <title>Semifinales T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -21287,7 +21284,7 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475696"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21298,14 +21295,14 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475698"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261220070000 +0100" stop="20261220083000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21313,9 +21310,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220083000 +0100" stop="20261220091500 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
@@ -21323,7 +21317,7 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475696"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21475,7 +21469,7 @@
     </rating>
   </programme>
   <programme start="20261221013000 +0100" stop="20261221015500 +0100" channel="Eurosport 1">
-    <title>10km Gundersen T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Gundersen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -21602,7 +21596,7 @@
     </rating>
   </programme>
   <programme start="20261221140000 +0100" stop="20261221142500 +0100" channel="Eurosport 1">
-    <title>10km Gundersen T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Gundersen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -21665,7 +21659,7 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475698"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21740,14 +21734,14 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475696"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261222021500 +0100" stop="20261222030000 +0100" channel="Eurosport 1">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -21755,9 +21749,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222030000 +0100" stop="20261222050000 +0100" channel="Eurosport 1">
     <title>Mundial de snooker T25/26 · Final: Shaun Murphy - Wu Yize</title>
@@ -21829,7 +21820,7 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475696"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22147,7 +22138,7 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475698"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22392,7 +22383,7 @@
     </rating>
   </programme>
   <programme start="20261219130000 +0100" stop="20261219144500 +0100" channel="Eurosport 2">
-    <title>DIRECTO Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí F - Engelberg</title>
+    <title>Copa del mundo de saltos de esquí F - Engelberg T26/27 · Trampolín largo - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
@@ -22403,7 +22394,7 @@
     </rating>
   </programme>
   <programme start="20261219144500 +0100" stop="20261219151500 +0100" channel="Eurosport 2">
-    <title>DIRECTO 10km Gundersen T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Gundersen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22414,7 +22405,7 @@
     </rating>
   </programme>
   <programme start="20261219151500 +0100" stop="20261219155000 +0100" channel="Eurosport 2">
-    <title>DIRECTO 5km Gundersen T26/27 · Copa del mundo de combinada nórdica F - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica F - Ramsau T26/27 · 5km Gundersen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22425,8 +22416,8 @@
     </rating>
   </programme>
   <programme start="20261219155000 +0100" stop="20261219174500 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22434,9 +22425,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219174500 +0100" stop="20261219190500 +0100" channel="Eurosport 2">
     <title>DIRECTO Eslalon paralelo T26/27 · Copa del mundo de snowboard - Davos</title>
@@ -22450,7 +22438,7 @@
     </rating>
   </programme>
   <programme start="20261219190500 +0100" stop="20261219195000 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí F - Engelberg</title>
+    <title>Copa del mundo de saltos de esquí F - Engelberg T26/27 · Trampolín largo - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
@@ -22504,7 +22492,7 @@
     </rating>
   </programme>
   <programme start="20261220013000 +0100" stop="20261220030000 +0100" channel="Eurosport 2">
-    <title>Semifinales T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -22520,7 +22508,7 @@
     <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475698"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22531,13 +22519,13 @@
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475696"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261220050000 +0100" stop="20261220080000 +0100" channel="Eurosport 2">
-    <title>Semifinales T26/27 · Abierto de Escocia de snooker</title>
+    <title>Abierto de Escocia de snooker T26/27 · Semifinales</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
 · País: Reino Unido</desc>
@@ -22558,8 +22546,8 @@
     </rating>
   </programme>
   <programme start="20261220090000 +0100" stop="20261220093500 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22567,9 +22555,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220093500 +0100" stop="20261220102500 +0100" channel="Eurosport 2">
     <title>DIRECTO Individual - 2ª manga T26/27 · Copa del mundo de luge M - Yanqing</title>
@@ -22583,7 +22568,7 @@
     </rating>
   </programme>
   <programme start="20261220102500 +0100" stop="20261220110500 +0100" channel="Eurosport 2">
-    <title>10km Gundersen T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Gundersen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -22630,7 +22615,7 @@
     </rating>
   </programme>
   <programme start="20261220124500 +0100" stop="20261220131500 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí F - Engelberg</title>
+    <title>Copa del mundo de saltos de esquí F - Engelberg T26/27 · Trampolín largo - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
@@ -22652,8 +22637,8 @@
     </rating>
   </programme>
   <programme start="20261220150000 +0100" stop="20261220154500 +0100" channel="Eurosport 2">
-    <title>Trampolín largo - Día 1 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 1</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
     <category>Deportes, Saltos de esquí</category>
@@ -22661,9 +22646,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220154500 +0100" stop="20261220180000 +0100" channel="Eurosport 2">
     <title>Trampolín largo - Día 2 T26/27 · Copa del mundo de saltos de esquí M - Engelberg</title>
@@ -22843,7 +22825,7 @@
     </rating>
   </programme>
   <programme start="20261221093500 +0100" stop="20261221100000 +0100" channel="Eurosport 2">
-    <title>10km Gundersen T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Gundersen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -23133,7 +23115,7 @@
     </rating>
   </programme>
   <programme start="20261222153500 +0100" stop="20261222160000 +0100" channel="Eurosport 2">
-    <title>10km Gundersen T26/27 · Copa del mundo de combinada nórdica M - Ramsau</title>
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Gundersen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
 · País: Austria</desc>
@@ -28690,7 +28672,7 @@
     </rating>
   </programme>
   <programme start="20261219140000 +0100" stop="20261219161500 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Jornada 19: CE Sabadell - UD Las Palmas T26/27 · LALIGA HYPERMOTION</title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 19: CE Sabadell - UD Las Palmas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El CE Sabadell es el equipo que más empata de la categoría, con diez igualadas, y encadena cuatro seguidas tras el 2-2 de Cádiz. La UD Las Palmas viaja con la intención de reengancharse a la pelea por la promoción de ascenso.
 · País: España</desc>
@@ -28701,7 +28683,7 @@
     </rating>
   </programme>
   <programme start="20261219161500 +0100" stop="20261219183000 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Jornada 19: Ceuta FC - SD Eibar T26/27 · LALIGA HYPERMOTION</title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 19: Ceuta FC - SD Eibar</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El AD Ceuta FC despide el año en el Alfonso Murube como colista con siete puntos y a once de la permanenciaLa SD Eibar, séptima con 29 puntos, está a uno solo de la promoción de ascenso.
 · País: España</desc>
@@ -28775,7 +28757,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261220073000 +0100" stop="20261220093000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Jornada 19: CE Sabadell - UD Las Palmas T26/27 · LALIGA HYPERMOTION</title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 19: CE Sabadell - UD Las Palmas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El CE Sabadell es el equipo que más empata de la categoría, con diez igualadas, y encadena cuatro seguidas tras el 2-2 de Cádiz. La UD Las Palmas viaja con la intención de reengancharse a la pelea por la promoción de ascenso.
 · País: España</desc>
@@ -28945,7 +28927,7 @@
     </rating>
   </programme>
   <programme start="20261221160000 +0100" stop="20261221180000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Jornada 19: Ceuta FC - SD Eibar T26/27 · LALIGA HYPERMOTION</title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 19: Ceuta FC - SD Eibar</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El AD Ceuta FC despide el año en el Alfonso Murube como colista con siete puntos y a once de la permanenciaLa SD Eibar, séptima con 29 puntos, está a uno solo de la promoción de ascenso.
 · País: España</desc>
@@ -30754,7 +30736,7 @@
     </star-rating>
   </programme>
   <programme start="20261219162500 +0100" stop="20261219183000 +0100" channel="M+ Baloncesto 2">
-    <title>DIRECTO Jornada 13: Durán Maquinaria Ensino - Movistar Estudiantes T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 13: Durán Maquinaria Ensino - Movistar Estudiantes</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -36318,17 +36300,14 @@
     </star-rating>
   </programme>
   <programme start="20261219160000 +0100" stop="20261219174500 +0100" channel="M+ Deportes 2">
-    <title>DIRECTO T. Regular: Leicester Tigers - Sale Sharks T26/27 · The Gallagher PREM Rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522944"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219174500 +0100" stop="20261220004500 +0100" channel="M+ Deportes 2">
     <title>M+ Deportes 2</title>
@@ -36933,17 +36912,14 @@
     </rating>
   </programme>
   <programme start="20261220030500 +0100" stop="20261220045000 +0100" channel="M+ Deportes">
-    <title>T. Regular: Leicester Tigers - Sale Sharks T26/27 · The Gallagher PREM Rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522944"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220045000 +0100" stop="20261220052000 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E49</title>
@@ -37154,17 +37130,14 @@
     </rating>
   </programme>
   <programme start="20261220234300 +0100" stop="20261221012500 +0100" channel="M+ Deportes">
-    <title>T. Regular: Leicester Tigers - Sale Sharks T26/27 · The Gallagher PREM Rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522944"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261221012500 +0100" stop="20261221030500 +0100" channel="M+ Deportes">
     <title>Jornada 8: Unió Esportiva Santboiana - Ampo Ordizia T26/27 · División de Honor de rugby</title>
@@ -37456,17 +37429,14 @@
     </star-rating>
   </programme>
   <programme start="20261222052700 +0100" stop="20261222071200 +0100" channel="M+ Deportes">
-    <title>T. Regular: Leicester Tigers - Sale Sharks T26/27 · The Gallagher PREM Rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522944"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222071200 +0100" stop="20261222074500 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E49</title>
@@ -37489,17 +37459,14 @@
     </rating>
   </programme>
   <programme start="20261222080000 +0100" stop="20261222094500 +0100" channel="M+ Deportes">
-    <title>T. Regular: Leicester Tigers - Sale Sharks T26/27 · The Gallagher PREM Rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522944"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222094500 +0100" stop="20261222101500 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E49</title>
@@ -46980,8 +46947,8 @@
     </star-rating>
   </programme>
   <programme start="20261219160900 +0100" stop="20261219181500 +0100" channel="M+ LaLiga 3">
-    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -46989,9 +46956,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219181500 +0100" stop="20261219205400 +0100" channel="M+ LaLiga 3">
     <title>M+ LALIGA 3</title>
@@ -47267,8 +47231,8 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219154500 +0100" stop="20261219160500 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Previa</title>
+  <programme start="20261219154500 +0100" stop="20261219160900 +0100" channel="M+ LaLiga">
+    <title>La Casa del Fútbol Previa T26/27 · Valencia CF - RCD Espanyol de Barcelona</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
@@ -47278,9 +47242,9 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261219160500 +0100" stop="20261219181400 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+  <programme start="20261219160900 +0100" stop="20261219181400 +0100" channel="M+ LaLiga">
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47288,12 +47252,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219181400 +0100" stop="20261219185100 +0100" channel="M+ LaLiga">
-    <title>Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Post</title>
+    <title>DIRECTO Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Post</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Postpartido Liga.
 · País: España</desc>
@@ -47358,7 +47319,7 @@
     </star-rating>
   </programme>
   <programme start="20261219230000 +0100" stop="20261220001500 +0100" channel="M+ LaLiga">
-    <title>19/12/2026 T26/27 · DeportePlus</title>
+    <title>DIRECTO 19/12/2026 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -47400,8 +47361,8 @@
     </star-rating>
   </programme>
   <programme start="20261220022000 +0100" stop="20261220042000 +0100" channel="M+ LaLiga">
-    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47409,9 +47370,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220042000 +0100" stop="20261220052500 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. Pepe Reina: La última parada</title>
@@ -47468,8 +47426,8 @@
     </rating>
   </programme>
   <programme start="20261220092000 +0100" stop="20261220111500 +0100" channel="M+ LaLiga">
-    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47477,9 +47435,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220111500 +0100" stop="20261220121100 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T4 · Mikel Oyarzabal</title>
@@ -47793,8 +47748,8 @@
     </star-rating>
   </programme>
   <programme start="20261221164500 +0100" stop="20261221184000 +0100" channel="M+ LaLiga">
-    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47802,9 +47757,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261221184000 +0100" stop="20261221191000 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. Habla Setién</title>
@@ -47918,8 +47870,8 @@
     </star-rating>
   </programme>
   <programme start="20261222041500 +0100" stop="20261222061500 +0100" channel="M+ LaLiga">
-    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -47927,9 +47879,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222061500 +0100" stop="20261222073000 +0100" channel="M+ LaLiga">
     <title>El fútbol según Raúl T2 · Astures por Europa</title>
@@ -48094,8 +48043,8 @@
     </rating>
   </programme>
   <programme start="20261222132500 +0100" stop="20261222152000 +0100" channel="M+ LaLiga">
-    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -48103,9 +48052,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222152000 +0100" stop="20261222161500 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T10 · Mikel Merino</title>
@@ -48863,7 +48809,7 @@
     </star-rating>
   </programme>
   <programme start="20261219154500 +0100" stop="20261219160900 +0100" channel="M+ LaLiga HDR">
-    <title>DIRECTO Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Previa</title>
+    <title>La Casa del Fútbol Previa T26/27 · Valencia CF - RCD Espanyol de Barcelona</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
 · País: España</desc>
@@ -48874,8 +48820,8 @@
     </rating>
   </programme>
   <programme start="20261219160900 +0100" stop="20261219181500 +0100" channel="M+ LaLiga HDR">
-    <title>Jornada 17: Valencia CF - RCD Espanyol de Barcelona T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -48883,9 +48829,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219181500 +0100" stop="20261219184500 +0100" channel="M+ LaLiga HDR">
     <title>Valencia CF - RCD Espanyol de Barcelona T26/27 · La Casa del Fútbol Post</title>
@@ -48934,7 +48877,7 @@
     </star-rating>
   </programme>
   <programme start="20261219230000 +0100" stop="20261220001500 +0100" channel="M+ LaLiga HDR">
-    <title>19/12/2026 T26/27 · DeportePlus</title>
+    <title>DIRECTO 19/12/2026 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -53279,7 +53222,7 @@
   </programme>
   <programme start="20261220224500 +0100" stop="20261220234500 +0100" channel="M+ Vamos 2">
     <title>Informe Plus+. Moda y Deporte</title>
-    <sub-title>2022 | TP | ★6.4/10</sub-title>
+    <sub-title>2022 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Las medias de Di Stefano en el anuncio de Berkshire, el peinado de Cruyff o el pantalón pirata de Nadal son algunas de las historias que configuran este reportaje que hilvana, a partir del una lectura apócrifa del deporte español.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -53288,7 +53231,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.4/10</value>
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261220234500 +0100" stop="20261221013500 +0100" channel="M+ Vamos 2">
@@ -55303,7 +55246,7 @@
     </star-rating>
   </programme>
   <programme start="20261219230000 +0100" stop="20261220002900 +0100" channel="Movistar Plus">
-    <title>19/12/2026 T26/27 · DeportePlus</title>
+    <title>DIRECTO 19/12/2026 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -59287,7 +59230,7 @@
     </rating>
   </programme>
   <programme start="20261219130000 +0100" stop="20261219151500 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 17: Ponferradina - Bilbao Athletic T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Ponferradina - Bilbao Athletic</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -59309,8 +59252,8 @@
     </rating>
   </programme>
   <programme start="20261219163000 +0100" stop="20261219184500 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 17: Zaragoza - Hércules T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 17: Zaragoza - Hércules</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59318,9 +59261,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261219184500 +0100" stop="20261219210000 +0100" channel="Primera Federación">
     <title>DIRECTO Jornada 17: Cultural - Avilés T26/27 · Primera Federación</title>
@@ -59345,7 +59285,7 @@
     </rating>
   </programme>
   <programme start="20261219232000 +0100" stop="20261220014000 +0100" channel="Primera Federación">
-    <title>Jornada 17: Ponferradina - Bilbao Athletic T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Ponferradina - Bilbao Athletic</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -59356,8 +59296,8 @@
     </rating>
   </programme>
   <programme start="20261220014000 +0100" stop="20261220040000 +0100" channel="Primera Federación">
-    <title>Jornada 17: Zaragoza - Hércules T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 17: Zaragoza - Hércules</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59365,9 +59305,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220040000 +0100" stop="20261220092000 +0100" channel="Primera Federación">
     <title>Primera Federación</title>
@@ -59621,7 +59558,7 @@
     </rating>
   </programme>
   <programme start="20261222210500 +0100" stop="20261222232500 +0100" channel="Primera Federación">
-    <title>Jornada 17: Ponferradina - Bilbao Athletic T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Ponferradina - Bilbao Athletic</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -59651,8 +59588,8 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261223083000 +0100" stop="20261223105500 +0100" channel="Primera Federación">
-    <title>Jornada 17: Zaragoza - Hércules T26/27 · Primera Federación</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Primera Federación T26/27 · Jornada 17: Zaragoza - Hércules</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59660,9 +59597,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261223105500 +0100" stop="20261223131500 +0100" channel="Primera Federación">
     <title>Jornada 17: Cultural - Avilés T26/27 · Primera Federación</title>
@@ -62878,7 +62812,7 @@
   </programme>
   <programme start="20261221082300 +0100" stop="20261221084600 +0100" channel="SkyShowtime">
     <title>Brooklyn Nine-Nine T8 E6 · La trampa</title>
-    <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>2020 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Cuando el FBI se hace cargo de un caso de gran notoriedad, Jake sigue investigando por su cuenta.
 · País: Estados Unidos
 · Dirección: Linda Mendoza, Michael McDonald, Claire Scanlon, Cortney Carrillo.
@@ -62889,7 +62823,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261221084600 +0100" stop="20261221091500 +0100" channel="SkyShowtime">
@@ -63040,7 +62974,7 @@
   </programme>
   <programme start="20261221122200 +0100" stop="20261221124800 +0100" channel="SkyShowtime">
     <title>Brooklyn Nine-Nine T8 E6 · La trampa</title>
-    <sub-title>2020 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>2020 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Cuando el FBI se hace cargo de un caso de gran notoriedad, Jake sigue investigando por su cuenta.
 · País: Estados Unidos
 · Dirección: Linda Mendoza, Michael McDonald, Claire Scanlon, Cortney Carrillo.
@@ -63051,7 +62985,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261221124800 +0100" stop="20261221131200 +0100" channel="SkyShowtime">
