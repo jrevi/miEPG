@@ -14266,8 +14266,8 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261220122100 +0100" stop="20261220145400 +0100" channel="DAZN Baloncesto">
-    <title>DIRECTO Jornada 13: Valencia Basket - La Laguna Tenerife T26/27 · Liga Endesa</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Liga Endesa T26/27 · Jornada 13: Valencia Basket - La Laguna Tenerife</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -14275,9 +14275,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220145400 +0100" stop="20261220183000 +0100" channel="DAZN Baloncesto">
     <title>DAZN Baloncesto</title>
@@ -14420,7 +14417,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261220115100 +0100" stop="20261220142400 +0100" channel="DAZN Baloncesto 2">
-    <title>DIRECTO Jornada 13: Monbus Obradoiro - Leyma Coruña T26/27 · Liga Endesa</title>
+    <title>Liga Endesa T26/27 · Jornada 13: Monbus Obradoiro - Leyma Coruña</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
@@ -14561,7 +14558,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261220115100 +0100" stop="20261220142400 +0100" channel="DAZN Baloncesto 3">
-    <title>DIRECTO Jornada 13: Kids&amp;Us Manresa - FIATC Girona T26/27 · Liga Endesa</title>
+    <title>Liga Endesa T26/27 · Jornada 13: Kids&amp;Us Manresa - FIATC Girona</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
@@ -14724,16 +14721,13 @@
   </programme>
   <programme start="20261220103100 +0100" stop="20261220133000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Mónaco: Carrera</title>
-    <sub-title>2024 | TP | ★6.2/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4209241"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220133000 +0100" stop="20261220154500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de México: Carrera</title>
@@ -19796,7 +19790,7 @@
     </rating>
   </programme>
   <programme start="20261220091500 +0100" stop="20261220103000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -19807,7 +19801,7 @@
     </rating>
   </programme>
   <programme start="20261220103000 +0100" stop="20261220120000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -19832,7 +19826,7 @@
     </star-rating>
   </programme>
   <programme start="20261220121500 +0100" stop="20261220133000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -19843,7 +19837,7 @@
     </rating>
   </programme>
   <programme start="20261220133000 +0100" stop="20261220143000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>DIRECTO Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -19865,7 +19859,7 @@
     </rating>
   </programme>
   <programme start="20261220170000 +0100" stop="20261220180000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -19920,7 +19914,7 @@
     </rating>
   </programme>
   <programme start="20261221000000 +0100" stop="20261221010000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -20025,7 +20019,7 @@
     </rating>
   </programme>
   <programme start="20261221100000 +0100" stop="20261221110000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -20094,7 +20088,7 @@
     </star-rating>
   </programme>
   <programme start="20261221153000 +0100" stop="20261221163000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21059,7 +21053,7 @@
     </rating>
   </programme>
   <programme start="20261220093500 +0100" stop="20261220102500 +0100" channel="Eurosport 2">
-    <title>DIRECTO Individual - 2ª manga T26/27 · Copa del mundo de luge M - Yanqing</title>
+    <title>Copa del mundo de luge M - Yanqing T26/27 · Individual - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Luge) 2ª manga.
 · País: China</desc>
@@ -21081,7 +21075,7 @@
     </rating>
   </programme>
   <programme start="20261220110500 +0100" stop="20261220114000 +0100" channel="Eurosport 2">
-    <title>DIRECTO Doble mixto T26/27 · Copa del mundo de luge - Yanqing</title>
+    <title>Copa del mundo de luge - Yanqing T26/27 · Doble mixto</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La de Yanqing, en China, es la tercera parada de la temporada en la Copa del mundo de luge. Los descensos vertiginosos por el circuito asiático pondrán a prueba a los favoritos al título en las diferentes disciplinas.
 · País: China</desc>
@@ -21106,7 +21100,7 @@
     </star-rating>
   </programme>
   <programme start="20261220115000 +0100" stop="20261220124500 +0100" channel="Eurosport 2">
-    <title>DIRECTO Individual mixto T26/27 · Copa del mundo de luge - Yanqing</title>
+    <title>Copa del mundo de luge - Yanqing T26/27 · Individual mixto</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Luge) La de Yanqing, en China, es la tercera parada de la temporada en la Copa del mundo de luge. Los descensos vertiginosos por el circuito asiático pondrán a prueba a los favoritos al título en las diferentes disciplinas.
 · País: China</desc>
@@ -21164,7 +21158,7 @@
     </star-rating>
   </programme>
   <programme start="20261220180000 +0100" stop="20261220183000 +0100" channel="Eurosport 2">
-    <title>Individual - 2ª manga T26/27 · Copa del mundo de luge M - Yanqing</title>
+    <title>Copa del mundo de luge M - Yanqing T26/27 · Individual - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Luge) 2ª manga.
 · País: China</desc>
@@ -21175,7 +21169,7 @@
     </rating>
   </programme>
   <programme start="20261220183000 +0100" stop="20261220190000 +0100" channel="Eurosport 2">
-    <title>Individual mixto T26/27 · Copa del mundo de luge - Yanqing</title>
+    <title>Copa del mundo de luge - Yanqing T26/27 · Individual mixto</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Luge) La de Yanqing, en China, es la tercera parada de la temporada en la Copa del mundo de luge. Los descensos vertiginosos por el circuito asiático pondrán a prueba a los favoritos al título en las diferentes disciplinas.
 · País: China</desc>
@@ -21294,7 +21288,7 @@
     </rating>
   </programme>
   <programme start="20261221070000 +0100" stop="20261221080000 +0100" channel="Eurosport 2">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -21451,7 +21445,7 @@
     </rating>
   </programme>
   <programme start="20261221230000 +0100" stop="20261222000000 +0100" channel="Eurosport 2">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Saint Moritz</title>
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
@@ -33527,7 +33521,7 @@
     </star-rating>
   </programme>
   <programme start="20261220114500 +0100" stop="20261220144100 +0100" channel="M+ Deportes">
-    <title>DIRECTO Hipódromo Dos Hermanas 20/12/2026 T2026 · Las Carreras</title>
+    <title>Las Carreras T2026 · Hipódromo Dos Hermanas 20/12/2026</title>
     <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Hípica) Las mejores carreras de caballos del Circuito Profesional donde están presentes los mejores jinetes y caballos de nuestro país desde los hipódromos más prestigiosos y famosos.</desc>
     <category>Deportes, Hípica</category>
@@ -33569,7 +33563,7 @@
   </programme>
   <programme start="20261220175200 +0100" stop="20261220195200 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: FC Barcelona - Virtus</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -33577,9 +33571,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220195200 +0100" stop="20261220202800 +0100" channel="M+ Deportes">
     <title>Eurofighters T26/27 E13</title>
@@ -33642,17 +33633,14 @@
     </rating>
   </programme>
   <programme start="20261221013500 +0100" stop="20261221030600 +0100" channel="M+ Deportes">
-    <title>Jornada 8: Unió Esportiva Santboiana - Ampo Ordizia T26/27 · División de Honor de rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>División de Honor de rugby T26/27 · Jornada 8: Unió Esportiva Santboiana - Ampo Ordizia</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) UE Santboiana y Ampo Ordizia chocan en el Baldiri Aleu por la 8ª jornada de la DH con objetivos dispares.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524321"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261221030600 +0100" stop="20261221045000 +0100" channel="M+ Deportes">
     <title>Jornada 12: Bordeaux-Bègles - Section Paloise T26/27 · Top 14 Rugby</title>
@@ -33918,7 +33906,7 @@
   </programme>
   <programme start="20261222033300 +0100" stop="20261222052700 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: FC Barcelona - Virtus</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -33926,9 +33914,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222052700 +0100" stop="20261222071200 +0100" channel="M+ Deportes">
     <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
@@ -33995,17 +33980,14 @@
     </star-rating>
   </programme>
   <programme start="20261222104500 +0100" stop="20261222123000 +0100" channel="M+ Deportes">
-    <title>Jornada 8: Unió Esportiva Santboiana - Ampo Ordizia T26/27 · División de Honor de rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>División de Honor de rugby T26/27 · Jornada 8: Unió Esportiva Santboiana - Ampo Ordizia</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) UE Santboiana y Ampo Ordizia chocan en el Baldiri Aleu por la 8ª jornada de la DH con objetivos dispares.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524321"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222123000 +0100" stop="20261222130000 +0100" channel="M+ Deportes">
     <title>Eurofighters T26/27 E13</title>
@@ -42094,7 +42076,7 @@
   </programme>
   <programme start="20261220160900 +0100" stop="20261220181500 +0100" channel="M+ LaLiga 2">
     <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -42103,7 +42085,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261220181500 +0100" stop="20261220182400 +0100" channel="M+ LaLiga 2">
@@ -42444,7 +42426,7 @@
   </programme>
   <programme start="20261220160900 +0100" stop="20261220181500 +0100" channel="M+ LaLiga">
     <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -42453,7 +42435,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261220181500 +0100" stop="20261220182100 +0100" channel="M+ LaLiga">
@@ -42566,7 +42548,7 @@
   </programme>
   <programme start="20261221041600 +0100" stop="20261221061500 +0100" channel="M+ LaLiga">
     <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -42575,7 +42557,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261221061500 +0100" stop="20261221071000 +0100" channel="M+ LaLiga">
@@ -42646,7 +42628,7 @@
   </programme>
   <programme start="20261221123500 +0100" stop="20261221143000 +0100" channel="M+ LaLiga">
     <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -42655,7 +42637,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261221143000 +0100" stop="20261221154800 +0100" channel="M+ LaLiga">
@@ -42764,7 +42746,7 @@
   </programme>
   <programme start="20261222011000 +0100" stop="20261222030500 +0100" channel="M+ LaLiga">
     <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -42773,7 +42755,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261222030500 +0100" stop="20261222031500 +0100" channel="M+ LaLiga">
@@ -43354,7 +43336,7 @@
   </programme>
   <programme start="20261223060000 +0100" stop="20261223080000 +0100" channel="M+ LaLiga">
     <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -43363,7 +43345,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261223080000 +0100" stop="20261223100000 +0100" channel="M+ LaLiga">
@@ -43688,7 +43670,7 @@
   </programme>
   <programme start="20261223200000 +0100" stop="20261223215500 +0100" channel="M+ LaLiga">
     <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -43697,7 +43679,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261223215500 +0100" stop="20261223224800 +0100" channel="M+ LaLiga">
@@ -44327,7 +44309,7 @@
   </programme>
   <programme start="20261224234500 +0100" stop="20261225014000 +0100" channel="M+ LaLiga">
     <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -44336,7 +44318,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261220080000 +0100" stop="20261220154500 +0100" channel="M+ LaLiga HDR">
@@ -44362,7 +44344,7 @@
   </programme>
   <programme start="20261220160900 +0100" stop="20261220181500 +0100" channel="M+ LaLiga HDR">
     <title>Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -44371,7 +44353,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261220181500 +0100" stop="20261220182400 +0100" channel="M+ LaLiga HDR">
@@ -47940,17 +47922,14 @@
     </star-rating>
   </programme>
   <programme start="20261220115500 +0100" stop="20261220140000 +0100" channel="M+ Vamos 2">
-    <title>DIRECTO Jornada 8: Rialta Crat Coruña - Getxo Rugby T26/27 · Liga Iberdrola de Rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Liga Iberdrola de Rugby T26/27 · Jornada 8: Rialta Crat Coruña - Getxo Rugby</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Rialta CRAT Coruña y Getxo Rugby cierran el año 2026 con el duelo de la jornada 8 de la Liga Iberdrola de Rugby femenino. Las locales son cuartas, con 3 victorias y 4 partidos perdidos, y las visitantes son segundas con solo un partido perdido.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524253"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220140000 +0100" stop="20261220150000 +0100" channel="M+ Vamos 2">
     <title>Informe Plus. La fe de Vicky</title>
@@ -48271,7 +48250,7 @@
   </programme>
   <programme start="20261220113100 +0100" stop="20261220133000 +0100" channel="M+ Vamos 3">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: FC Barcelona - Virtus</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -48279,9 +48258,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220133000 +0100" stop="20261220144400 +0100" channel="M+ Vamos 3">
     <title>DIRECTO 20/12/2026 Hipódromo de Dos Hermanas T2026 · Carreras de Caballos- Turf</title>
@@ -48537,7 +48513,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261220091600 +0100" stop="20261220104300 +0100" channel="M+ Vamos">
+  <programme start="20261220091600 +0100" stop="20261220104500 +0100" channel="M+ Vamos">
     <title>DeportePlus T26/27 · 19/12/2026</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
@@ -48551,7 +48527,7 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261220104300 +0100" stop="20261220115500 +0100" channel="M+ Vamos">
+  <programme start="20261220104500 +0100" stop="20261220115500 +0100" channel="M+ Vamos">
     <title>Vamos al Frontón T2026 E51</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Todos los amantes de este deporte tienen una cita en ¡Vamos al frontón!</desc>
@@ -48562,17 +48538,14 @@
     </rating>
   </programme>
   <programme start="20261220115500 +0100" stop="20261220140400 +0100" channel="M+ Vamos">
-    <title>DIRECTO Jornada 8: Unió Esportiva Santboiana - Ampo Ordizia T26/27 · División de Honor de rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>División de Honor de rugby T26/27 · Jornada 8: Unió Esportiva Santboiana - Ampo Ordizia</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) UE Santboiana y Ampo Ordizia chocan en el Baldiri Aleu por la 8ª jornada de la DH con objetivos dispares.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524321"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220140400 +0100" stop="20261220153000 +0100" channel="M+ Vamos">
     <title>DeportePlus T26/27 · 19/12/2026</title>
@@ -48687,7 +48660,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221023500 +0100" stop="20261221043100 +0100" channel="M+ Vamos">
+  <programme start="20261221023500 +0100" stop="20261221043000 +0100" channel="M+ Vamos">
     <title>Premier League T26/27 · Jornada 16: Liverpool - Tottenham</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Cuatro puntos de los últimos doce y una derrota en UCL ante el Oporto. El Liverpool de Iraola se ha desajustado y se encomienda a Anfield. Los Spurs siguen su lenta escalada. Al equipo de De Zerbi le sigue costando ganar pero muestra más solidez.
@@ -48698,7 +48671,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221043100 +0100" stop="20261221052100 +0100" channel="M+ Vamos">
+  <programme start="20261221043000 +0100" stop="20261221052000 +0100" channel="M+ Vamos">
     <title>Los Rebeldes: Los Rebeldes del Snooker</title>
     <sub-title>2020 | TP | ★6.4/10</sub-title>
     <desc>(Documentales,Deportes) Con el serio peligro de convertirse en un pasatiempo caduco, el snooker tuvo una segunda oportunidad de la mano del joven irlandés Alex Higgins y su arrolladora personalidad.
@@ -48713,7 +48686,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221052100 +0100" stop="20261221070500 +0100" channel="M+ Vamos">
+  <programme start="20261221052000 +0100" stop="20261221070500 +0100" channel="M+ Vamos">
     <title>Supercopa de Arabia Saudí T2026 · Semifinales: Al Qadisiya - Al Ahli</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
@@ -49761,8 +49734,8 @@
     </star-rating>
   </programme>
   <programme start="20261220122100 +0100" stop="20261220143400 +0100" channel="Movistar Plus">
-    <title>DIRECTO Jornada 13: Valencia Basket - La Laguna Tenerife T26/27 · Liga Endesa</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Liga Endesa T26/27 · Jornada 13: Valencia Basket - La Laguna Tenerife</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -49770,9 +49743,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261220143400 +0100" stop="20261220153200 +0100" channel="Movistar Plus">
     <title>Gremlins: la historia de la saga</title>
@@ -49814,7 +49784,7 @@
   </programme>
   <programme start="20261220160700 +0100" stop="20261220182000 +0100" channel="Movistar Plus">
     <title>DIRECTO Jornada 17: RC Celta - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -49823,7 +49793,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261220182000 +0100" stop="20261220185800 +0100" channel="Movistar Plus">
@@ -49881,7 +49851,7 @@
   </programme>
   <programme start="20261220210700 +0100" stop="20261220214700 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Bilbao</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
     <desc>(Entretenimiento,Humor) Fito Cabrales y el Dr. Cabrera (Raúl Pérez) son los invitados de este “Ilustres Ignorantes Viajeros”. Desde el teatro Campos Elíseos hablan de “Bilbao”. Si fueran alcaldes de Bilbao por un día, ¿qué norma, reforma o medida pondrían en marcha?
 · País: España
 · Presenta: Javier Coronas.
@@ -49893,7 +49863,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>7.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261220214700 +0100" stop="20261220230000 +0100" channel="Movistar Plus">
@@ -50120,7 +50090,7 @@
   </programme>
   <programme start="20261221150000 +0100" stop="20261221153700 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Bilbao</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
     <desc>(Entretenimiento,Humor) Fito Cabrales y el Dr. Cabrera (Raúl Pérez) son los invitados de este “Ilustres Ignorantes Viajeros”. Desde el teatro Campos Elíseos hablan de “Bilbao”. Si fueran alcaldes de Bilbao por un día, ¿qué norma, reforma o medida pondrían en marcha?
 · País: España
 · Presenta: Javier Coronas.
@@ -50132,7 +50102,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>7.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261221153700 +0100" stop="20261221172300 +0100" channel="Movistar Plus">
@@ -54095,7 +54065,7 @@
     </rating>
   </programme>
   <programme start="20261220120000 +0100" stop="20261220141500 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 17: Racing Ferrol - Zamora T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Racing Ferrol - Zamora</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -54150,7 +54120,7 @@
     </rating>
   </programme>
   <programme start="20261220223500 +0100" stop="20261221011500 +0100" channel="Primera Federación">
-    <title>Jornada 17: Racing Ferrol - Zamora T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Racing Ferrol - Zamora</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -54268,7 +54238,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261222083000 +0100" stop="20261222104500 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 17: Teruel - Cartagena T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Teruel - Cartagena</title>
     <sub-title>2026</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -54394,7 +54364,7 @@
     </rating>
   </programme>
   <programme start="20261223153500 +0100" stop="20261223175500 +0100" channel="Primera Federación">
-    <title>Jornada 17: Racing Ferrol - Zamora T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 17: Racing Ferrol - Zamora</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
