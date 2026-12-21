@@ -11793,7 +11793,7 @@
   </programme>
   <programme start="20261224145000 +0100" stop="20261224160000 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Japón T2026 · Carrera MotoGP</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Motociclismo) El Mundial de MotoGP llega a Motegi con el GP de Japón. Jorge Martín y Marc Márquez trasladan su feroz cara a cara por el liderato a territorio asiático.
 · País: Japón</desc>
     <category>Deportes, Motociclismo</category>
@@ -11802,7 +11802,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.4/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261224160000 +0100" stop="20261224163000 +0100" channel="DAZN 1">
@@ -12596,7 +12596,7 @@
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261225223000 +0100" stop="20261226023000 +0100" channel="DAZN 3">
+  <programme start="20261225223000 +0100" stop="20261226103000 +0100" channel="DAZN 3">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
@@ -13288,7 +13288,7 @@
   </programme>
   <programme start="20261222070500 +0100" stop="20261222073500 +0100" channel="DAZN F1">
     <title>Gearbox T2025 E20</title>
-    <sub-title>TP | ★6.2/10</sub-title>
+    <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
     <category>Deportes, Fórmula 1</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2442282V4188550"/>
@@ -13296,7 +13296,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261222073500 +0100" stop="20261222093000 +0100" channel="DAZN F1">
@@ -13553,13 +13553,16 @@
   </programme>
   <programme start="20261223140500 +0100" stop="20261223162000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Azerbaiyán T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4501860"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261223162000 +0100" stop="20261223170000 +0100" channel="DAZN F1">
     <title>Gearbox T2026 E25</title>
@@ -13576,13 +13579,16 @@
   </programme>
   <programme start="20261223170000 +0100" stop="20261223192500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Baréin T2026 · Carrera</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4467148"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.4/10</value>
+    </star-rating>
   </programme>
   <programme start="20261223192500 +0100" stop="20261223195000 +0100" channel="DAZN F1">
     <title>Código F1 T2026 · Baréin</title>
@@ -14245,7 +14251,7 @@
     </rating>
   </programme>
   <programme start="20261221170000 +0100" stop="20261221183000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Programa 19 T2 · La Dazoneta</title>
+    <title>La Dazoneta T2 · Programa 19</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un vistazo a la actualidad futbolística del fin de semana desde un tono desenfadado, cercano a los aficionados y donde el humor está muy presente.
 · País: España</desc>
@@ -14502,7 +14508,7 @@
     </rating>
   </programme>
   <programme start="20261222190000 +0100" stop="20261222203000 +0100" channel="DAZN LaLiga">
-    <title>Programa 19 T2 · La Dazoneta</title>
+    <title>La Dazoneta T2 · Programa 19</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un vistazo a la actualidad futbolística del fin de semana desde un tono desenfadado, cercano a los aficionados y donde el humor está muy presente.
 · País: España</desc>
@@ -14597,7 +14603,7 @@
     </rating>
   </programme>
   <programme start="20261223134500 +0100" stop="20261223151500 +0100" channel="DAZN LaLiga">
-    <title>Programa 19 T2 · La Dazoneta</title>
+    <title>La Dazoneta T2 · Programa 19</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un vistazo a la actualidad futbolística del fin de semana desde un tono desenfadado, cercano a los aficionados y donde el humor está muy presente.
 · País: España</desc>
@@ -14608,59 +14614,59 @@
     </rating>
   </programme>
   <programme start="20261223151500 +0100" stop="20261223160000 +0100" channel="DAZN LaLiga">
-    <title>LaLiga FC Futures - Torneo Internacional Orlando T2025 · Semifinales: Atlético del Madrid - Valencia</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fútbol 7) Por cuarto año consecutivo se disputa el IX Torneo Internacional LALIGA FC FUTURES. Los días 10, 11 y 12 de octubre, 8 clubes de LALIGA y 6 internacionales disputan el prestigioso torneo de categoría sub-13 que tantos años lleva mostrando un gran nivel.
+    <title>LaLiga FC Futures Torneo Internacional Orlando T2026 · Semifinales: Flamengo - River Plate</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Fútbol 7) LaLiga FC Futures se ha convertido en el torneo formativo más importante del mundo. Su edición internacional de otoño Sub-13, se disputa en Orlando del 2 al 4 de octubre.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4371802"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261223160000 +0100" stop="20261223164500 +0100" channel="DAZN LaLiga">
-    <title>LaLiga FC Futures - Torneo Internacional Orlando T2025 · Fase de grupos: Flamengo - Palmeiras</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fútbol 7) Por cuarto año consecutivo se disputa el IX Torneo Internacional LALIGA FC FUTURES. Los días 10, 11 y 12 de octubre, 8 clubes de LALIGA y 6 internacionales disputan el prestigioso torneo de categoría sub-13 que tantos años lleva mostrando un gran nivel.
+    <title>LaLiga FC Futures Torneo Internacional Orlando T2026 · Semifinales: Atlético de Madrid - Betis</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Fútbol 7) LaLiga FC Futures se ha convertido en el torneo formativo más importante del mundo. Su edición internacional de otoño Sub-13, se disputa en Orlando del 2 al 4 de octubre.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4371802"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261223164500 +0100" stop="20261223171500 +0100" channel="DAZN LaLiga">
-    <title>LaLiga FC Futures - Torneo Internacional Orlando T2025 · Final: Valencia - Flamengo</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fútbol 7) Por cuarto año consecutivo se disputa el IX Torneo Internacional LALIGA FC FUTURES. Los días 10, 11 y 12 de octubre, 8 clubes de LALIGA y 6 internacionales disputan el prestigioso torneo de categoría sub-13 que tantos años lleva mostrando un gran nivel.
+    <title>LaLiga FC Futures Torneo Internacional Orlando T2026 · Tercer y Cuarto Puesto: Final de consolación</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Deportes,Fútbol 7) LaLiga FC Futures se ha convertido en el torneo formativo más importante del mundo. Su edición internacional de otoño Sub-13, se disputa en Orlando del 2 al 4 de octubre.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4371802"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>5.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223171500 +0100" stop="20261223181500 +0100" channel="DAZN LaLiga">
+    <title>LaLiga FC Futures Torneo Internacional Orlando T2026 · Final</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Fútbol 7) LaLiga FC Futures se ha convertido en el torneo formativo más importante del mundo. Su edición internacional de otoño Sub-13, se disputa en Orlando del 2 al 4 de octubre.
+· País: Estados Unidos</desc>
+    <category>Deportes, Fútbol 7</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
     <star-rating system="ES">
       <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223171500 +0100" stop="20261223181500 +0100" channel="DAZN LaLiga">
-    <title>LaLiga FC Futures - Torneo Internacional Orlando T2025 · Final: Atletico Madrid - Palmeiras</title>
-    <sub-title>2025 | TP | ★5.4/10</sub-title>
-    <desc>(Deportes,Fútbol 7) Por cuarto año consecutivo se disputa el IX Torneo Internacional LALIGA FC FUTURES. Los días 10, 11 y 12 de octubre, 8 clubes de LALIGA y 6 internacionales disputan el prestigioso torneo de categoría sub-13 que tantos años lleva mostrando un gran nivel.
-· País: Estados Unidos</desc>
-    <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4371802"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261223181500 +0100" stop="20261223183000 +0100" channel="DAZN LaLiga">
@@ -14983,59 +14989,59 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261225120000 +0100" stop="20261225124500 +0100" channel="DAZN LaLiga">
-    <title>LaLiga FC Futures - Torneo Internacional Orlando T2025 · Semifinales: Atlético del Madrid - Valencia</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fútbol 7) Por cuarto año consecutivo se disputa el IX Torneo Internacional LALIGA FC FUTURES. Los días 10, 11 y 12 de octubre, 8 clubes de LALIGA y 6 internacionales disputan el prestigioso torneo de categoría sub-13 que tantos años lleva mostrando un gran nivel.
+    <title>LaLiga FC Futures Torneo Internacional Orlando T2026 · Semifinales: Flamengo - River Plate</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Fútbol 7) LaLiga FC Futures se ha convertido en el torneo formativo más importante del mundo. Su edición internacional de otoño Sub-13, se disputa en Orlando del 2 al 4 de octubre.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4371802"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261225124500 +0100" stop="20261225133000 +0100" channel="DAZN LaLiga">
-    <title>LaLiga FC Futures - Torneo Internacional Orlando T2025 · Fase de grupos: Flamengo - Palmeiras</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fútbol 7) Por cuarto año consecutivo se disputa el IX Torneo Internacional LALIGA FC FUTURES. Los días 10, 11 y 12 de octubre, 8 clubes de LALIGA y 6 internacionales disputan el prestigioso torneo de categoría sub-13 que tantos años lleva mostrando un gran nivel.
+    <title>LaLiga FC Futures Torneo Internacional Orlando T2026 · Semifinales: Atlético de Madrid - Betis</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Fútbol 7) LaLiga FC Futures se ha convertido en el torneo formativo más importante del mundo. Su edición internacional de otoño Sub-13, se disputa en Orlando del 2 al 4 de octubre.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4371802"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261225133000 +0100" stop="20261225140000 +0100" channel="DAZN LaLiga">
-    <title>LaLiga FC Futures - Torneo Internacional Orlando T2025 · Final: Valencia - Flamengo</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Fútbol 7) Por cuarto año consecutivo se disputa el IX Torneo Internacional LALIGA FC FUTURES. Los días 10, 11 y 12 de octubre, 8 clubes de LALIGA y 6 internacionales disputan el prestigioso torneo de categoría sub-13 que tantos años lleva mostrando un gran nivel.
+    <title>LaLiga FC Futures Torneo Internacional Orlando T2026 · Tercer y Cuarto Puesto: Final de consolación</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Deportes,Fútbol 7) LaLiga FC Futures se ha convertido en el torneo formativo más importante del mundo. Su edición internacional de otoño Sub-13, se disputa en Orlando del 2 al 4 de octubre.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4371802"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>5.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261225140000 +0100" stop="20261225150000 +0100" channel="DAZN LaLiga">
+    <title>LaLiga FC Futures Torneo Internacional Orlando T2026 · Final</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Fútbol 7) LaLiga FC Futures se ha convertido en el torneo formativo más importante del mundo. Su edición internacional de otoño Sub-13, se disputa en Orlando del 2 al 4 de octubre.
+· País: Estados Unidos</desc>
+    <category>Deportes, Fútbol 7</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
     <star-rating system="ES">
       <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261225140000 +0100" stop="20261225150000 +0100" channel="DAZN LaLiga">
-    <title>LaLiga FC Futures - Torneo Internacional Orlando T2025 · Final: Atletico Madrid - Palmeiras</title>
-    <sub-title>2025 | TP | ★5.4/10</sub-title>
-    <desc>(Deportes,Fútbol 7) Por cuarto año consecutivo se disputa el IX Torneo Internacional LALIGA FC FUTURES. Los días 10, 11 y 12 de octubre, 8 clubes de LALIGA y 6 internacionales disputan el prestigioso torneo de categoría sub-13 que tantos años lleva mostrando un gran nivel.
-· País: Estados Unidos</desc>
-    <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4371802"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261225150000 +0100" stop="20261225163000 +0100" channel="DAZN LaLiga">
@@ -15072,7 +15078,7 @@
     </rating>
   </programme>
   <programme start="20261225170000 +0100" stop="20261225183000 +0100" channel="DAZN LaLiga">
-    <title>Programa 19 T2 · La Dazoneta</title>
+    <title>La Dazoneta T2 · Programa 19</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un vistazo a la actualidad futbolística del fin de semana desde un tono desenfadado, cercano a los aficionados y donde el humor está muy presente.
 · País: España</desc>
@@ -18239,7 +18245,18 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261221070000 +0100" stop="20261221083000 +0100" channel="Eurosport 1">
+  <programme start="20261221060100 +0100" stop="20261221065800 +0100" channel="Eurosport 1">
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 2ª manga</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
+· País: Italia</desc>
+    <category>Deportes, Esquí alpino</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475706"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261221065800 +0100" stop="20261221083300 +0100" channel="Eurosport 1">
     <title>Resumen de la temporada ciclista M</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a los mejores momentos de la temporada ciclista masculina. El trabajo hace especial hincapié a las grandes rondas por etapas y a las clásicas del UCI World Tour.
@@ -18253,7 +18270,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221083000 +0100" stop="20261221100000 +0100" channel="Eurosport 1">
+  <programme start="20261221083300 +0100" stop="20261221100000 +0100" channel="Eurosport 1">
     <title>Abierto de Escocia de snooker T26/27 · Final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
@@ -18264,18 +18281,18 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221100000 +0100" stop="20261221110000 +0100" channel="Eurosport 1">
-    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
+  <programme start="20261221100000 +0100" stop="20261221110100 +0100" channel="Eurosport 1">
+    <title>Copa del mundo de saltos de esquí F - Engelberg T26/27 · Trampolín largo - Día 2</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
+    <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
 · País: Suiza</desc>
-    <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475704"/>
+    <category>Deportes, Saltos de esquí</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475786"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221110000 +0100" stop="20261221120000 +0100" channel="Eurosport 1">
+  <programme start="20261221110100 +0100" stop="20261221115900 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
@@ -18286,7 +18303,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221120000 +0100" stop="20261221130000 +0100" channel="Eurosport 1">
+  <programme start="20261221115900 +0100" stop="20261221125800 +0100" channel="Eurosport 1">
     <title>Abierto de Escocia de snooker T26/27 · Final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
@@ -18297,7 +18314,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221130000 +0100" stop="20261221140000 +0100" channel="Eurosport 1">
+  <programme start="20261221125800 +0100" stop="20261221135700 +0100" channel="Eurosport 1">
     <title>Grand Slam de salto ecuestre - Ginebra T2026 · Rolex Grand Prix</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Hípica) El circuito de salto ecuestre más prestigioso del planeta hace parada en Ginebra.
@@ -18308,7 +18325,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221140000 +0100" stop="20261221142500 +0100" channel="Eurosport 1">
+  <programme start="20261221135700 +0100" stop="20261221142700 +0100" channel="Eurosport 1">
     <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Gundersen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
@@ -18319,7 +18336,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221142500 +0100" stop="20261221153000 +0100" channel="Eurosport 1">
+  <programme start="20261221142700 +0100" stop="20261221152900 +0100" channel="Eurosport 1">
     <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
@@ -18330,18 +18347,18 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221153000 +0100" stop="20261221163000 +0100" channel="Eurosport 1">
-    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
+  <programme start="20261221152900 +0100" stop="20261221163200 +0100" channel="Eurosport 1">
+    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
 · País: Suiza</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475704"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474273"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221163000 +0100" stop="20261221173000 +0100" channel="Eurosport 1">
+  <programme start="20261221163200 +0100" stop="20261221173000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
@@ -18352,29 +18369,29 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221173000 +0100" stop="20261221191500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+  <programme start="20261221173000 +0100" stop="20261221191400 +0100" channel="Eurosport 1">
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475708"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475708"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221191500 +0100" stop="20261221200000 +0100" channel="Eurosport 1">
-    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Descenso - Día 2</title>
+  <programme start="20261221191400 +0100" stop="20261221200100 +0100" channel="Eurosport 1">
+    <title>Copa del mundo de saltos de esquí M - Engelberg T26/27 · Trampolín largo - Día 2</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
-· País: Italia</desc>
-    <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475698"/>
+    <desc>(Deportes,Saltos de esquí) El ensayo general definitivo antes del mítico Torneo de los Cuatro Trampolines.
+· País: Suiza</desc>
+    <category>Deportes, Saltos de esquí</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475726"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221200000 +0100" stop="20261221203000 +0100" channel="Eurosport 1">
+  <programme start="20261221200100 +0100" stop="20261221203100 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
@@ -18385,8 +18402,8 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221203000 +0100" stop="20261221221500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+  <programme start="20261221203100 +0100" stop="20261221221600 +0100" channel="Eurosport 1">
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -18396,7 +18413,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221221500 +0100" stop="20261221231500 +0100" channel="Eurosport 1">
+  <programme start="20261221221600 +0100" stop="20261221231600 +0100" channel="Eurosport 1">
     <title>Global Champions League - Resumen de la temporada</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a lo mejor del año en la Global Champions League ecuestre.</desc>
@@ -18406,7 +18423,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221231500 +0100" stop="20261222001500 +0100" channel="Eurosport 1">
+  <programme start="20261221231600 +0100" stop="20261222001600 +0100" channel="Eurosport 1">
     <title>Global Champions Tour - Resumen de la temporada</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El Champions Tour es el circuito individual de salto ecuestre más prestigioso del mundo.</desc>
@@ -18416,7 +18433,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222001500 +0100" stop="20261222010000 +0100" channel="Eurosport 1">
+  <programme start="20261222001600 +0100" stop="20261222010200 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
@@ -18427,24 +18444,24 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222010000 +0100" stop="20261222013000 +0100" channel="Eurosport 1">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+  <programme start="20261222010200 +0100" stop="20261222013500 +0100" channel="Eurosport 1">
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 1ª manga</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
+· País: Italia</desc>
+    <category>Deportes, Esquí alpino</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475708"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261222013500 +0100" stop="20261222021500 +0100" channel="Eurosport 1">
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475710"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261222013000 +0100" stop="20261222021500 +0100" channel="Eurosport 1">
-    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
-· País: Suiza</desc>
-    <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -18486,7 +18503,7 @@
     </rating>
   </programme>
   <programme start="20261222061500 +0100" stop="20261222071500 +0100" channel="Eurosport 1">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -18525,18 +18542,18 @@
     </star-rating>
   </programme>
   <programme start="20261222100000 +0100" stop="20261222110000 +0100" channel="Eurosport 1">
-    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Supergigante - Día 2</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
-· País: Suiza</desc>
+    <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
+· País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475696"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475706"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261222110000 +0100" stop="20261222120000 +0100" channel="Eurosport 1">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -18636,7 +18653,7 @@
     </star-rating>
   </programme>
   <programme start="20261222173000 +0100" stop="20261222191500 +0100" channel="Eurosport 1">
-    <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Courchevel</title>
+    <title>DIRECTO Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Courchevel</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas técnicas más espectaculares del calendario en la Copa del mundo.
 · País: Francia</desc>
@@ -18658,7 +18675,7 @@
     </rating>
   </programme>
   <programme start="20261222200000 +0100" stop="20261222203000 +0100" channel="Eurosport 1">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -18669,7 +18686,7 @@
     </rating>
   </programme>
   <programme start="20261222203000 +0100" stop="20261222220000 +0100" channel="Eurosport 1">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Courchevel</title>
+    <title>DIRECTO Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Courchevel</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas técnicas más espectaculares del calendario en la Copa del mundo.
 · País: Francia</desc>
@@ -18726,7 +18743,7 @@
     </rating>
   </programme>
   <programme start="20261223013000 +0100" stop="20261223020000 +0100" channel="Eurosport 1">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -18902,7 +18919,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223145500 +0100" stop="20261223161500 +0100" channel="Eurosport 1">
+  <programme start="20261223145500 +0100" stop="20261223170000 +0100" channel="Eurosport 1">
     <title>DIRECTO Loenhout - Carrera M T2026 · Trofeo X²O</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Trofeo X²O Badkamers es uno de los grandes campeonatos de ciclocrós del calendario.
@@ -18913,19 +18930,8 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223161500 +0100" stop="20261223170000 +0100" channel="Eurosport 1">
-    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 2ª manga</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
-· País: Italia</desc>
-    <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475706"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
   <programme start="20261223170000 +0100" stop="20261223173000 +0100" channel="Eurosport 1">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -19357,12 +19363,12 @@
     </star-rating>
   </programme>
   <programme start="20261225074500 +0100" stop="20261225083000 +0100" channel="Eurosport 1">
-    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Supergigante</title>
+    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Madonna di Campiglio</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
+    <desc>(Deportes,Esquí alpino) La parada de la Copa del Mundo en Madonna di Campiglio (Italia) es la legendaria 3Tre, el eslalon nocturno más icónico del circuito masculino, que se disputa en el trazado de Canalone Miramonti. Se trata de una de las catedrales del eslalon mundial.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474275"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4481901"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -19509,12 +19515,12 @@
     </rating>
   </programme>
   <programme start="20261225190000 +0100" stop="20261225200000 +0100" channel="Eurosport 1">
-    <title>Copa del mundo de esquí alpino M - Val Gardena T26/27 · Supergigante</title>
+    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Courchevel</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) La de Val Gardena es una de las pruebas más rápidas y tradicionales de la Copa del mundo de esquí alpino. La cita de los Dolomitas se celebra del 17 al 19 de diciembre y cuenta con dos jornadas de descenso y una de supergigante.
-· País: Italia</desc>
+    <desc>(Deportes,Esquí alpino) Una de las citas técnicas más espectaculares del calendario en la Copa del mundo.
+· País: Francia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4474275"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4481897"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -19558,62 +19564,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221070000 +0100" stop="20261221080000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
-· País: Suiza</desc>
-    <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475704"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261221080000 +0100" stop="20261221084500 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 2ª manga</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
-· País: Italia</desc>
-    <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475706"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261221084500 +0100" stop="20261221093500 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 2</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
-· País: Austria</desc>
-    <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475772"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261221093500 +0100" stop="20261221100000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Gundersen</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
-· País: Austria</desc>
-    <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475728"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261221100000 +0100" stop="20261221120000 +0100" channel="Eurosport 2">
-    <title>Abierto de Escocia de snooker T26/27 · Final</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
-· País: Reino Unido</desc>
-    <category>Deportes, Snooker</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475714"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261221120000 +0100" stop="20261221130000 +0100" channel="Eurosport 2">
+  <programme start="20261221070100 +0100" stop="20261221075900 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí acrobático - Copper T26/27 · Halfpipe</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Del 18 al 20 de diciembre, Copper Mountain alberga una nueva parada de la Copa del mundo de esquí acrobático. La estación de Colorado es referencia mundial para la disciplina Halfpipe, con muros de casi siete metros de altura.
@@ -19624,7 +19575,62 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221130000 +0100" stop="20261221140000 +0100" channel="Eurosport 2">
+  <programme start="20261221075900 +0100" stop="20261221084400 +0100" channel="Eurosport 2">
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon gigante - 2ª manga</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
+· País: Italia</desc>
+    <category>Deportes, Esquí alpino</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475706"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261221084400 +0100" stop="20261221093500 +0100" channel="Eurosport 2">
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 2</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
+· País: Austria</desc>
+    <category>Deportes, Deporte invierno</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475772"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261221093500 +0100" stop="20261221095900 +0100" channel="Eurosport 2">
+    <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · 10km Gundersen</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Deporte invierno) La parada de Ramsau (Austria) es uno de los templos clásicos de la Copa del Mundo.
+· País: Austria</desc>
+    <category>Deportes, Deporte invierno</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475728"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261221095900 +0100" stop="20261221115900 +0100" channel="Eurosport 2">
+    <title>Abierto de Escocia de snooker T26/27 · Final</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
+· País: Reino Unido</desc>
+    <category>Deportes, Snooker</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475714"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261221115900 +0100" stop="20261221130100 +0100" channel="Eurosport 2">
+    <title>Copa del mundo de esquí acrobático - Copper T26/27 · Halfpipe</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Deporte invierno) Del 18 al 20 de diciembre, Copper Mountain alberga una nueva parada de la Copa del mundo de esquí acrobático. La estación de Colorado es referencia mundial para la disciplina Halfpipe, con muros de casi siete metros de altura.
+· País: Estados Unidos</desc>
+    <category>Deportes, Deporte invierno</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475730"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261221130100 +0100" stop="20261221140100 +0100" channel="Eurosport 2">
     <title>Powerboat Racing World Championship Magazine T2026 · GP de Sarja</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Los conductores de lanchas abordan canales estrechos a una velocidad vertiginosa en este campeonato. Una prueba acuática que es considerada la Fórmula 1 del mar.
@@ -19635,7 +19641,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221140000 +0100" stop="20261221151500 +0100" channel="Eurosport 2">
+  <programme start="20261221140100 +0100" stop="20261221151600 +0100" channel="Eurosport 2">
     <title>Resumen de la temporada ciclista F</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a los mejores momentos de la temporada ciclista femenina. El trabajo hace especial hincapié a las grandes rondas por etapas y a las clásicas del UCI World Tour.
@@ -19649,7 +19655,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221151500 +0100" stop="20261221161500 +0100" channel="Eurosport 2">
+  <programme start="20261221151600 +0100" stop="20261221161600 +0100" channel="Eurosport 2">
     <title>Copa del mundo de bicicleta de montaña - Resumen T2026 · Resumen de la temporada de campo a través olímpico</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a los mejores momentos de la Copa del mundo de bicicleta de montaña.
@@ -19663,7 +19669,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221161500 +0100" stop="20261221183000 +0100" channel="Eurosport 2">
+  <programme start="20261221161600 +0100" stop="20261221183100 +0100" channel="Eurosport 2">
     <title>Abierto de Escocia de snooker T26/27 · Final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
@@ -19674,7 +19680,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221183000 +0100" stop="20261221200000 +0100" channel="Eurosport 2">
+  <programme start="20261221183100 +0100" stop="20261221200200 +0100" channel="Eurosport 2">
     <title>Resumen de la temporada ciclista M</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a los mejores momentos de la temporada ciclista masculina. El trabajo hace especial hincapié a las grandes rondas por etapas y a las clásicas del UCI World Tour.
@@ -19688,7 +19694,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221200000 +0100" stop="20261221210000 +0100" channel="Eurosport 2">
+  <programme start="20261221200200 +0100" stop="20261221210200 +0100" channel="Eurosport 2">
     <title>Anatomía del G.O.A.T.</title>
     <sub-title>2026 | ⑫ | ★6.2/10</sub-title>
     <desc>(Documentales,Deportes) Este documental explora el talento, la mentalidad y la ciencia detrás del extraordinario dominio de Tadej Pogacar en el ciclismo.
@@ -19704,7 +19710,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221210000 +0100" stop="20261221230000 +0100" channel="Eurosport 2">
+  <programme start="20261221210200 +0100" stop="20261221225900 +0100" channel="Eurosport 2">
     <title>Abierto de Escocia de snooker T26/27 · Final</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
@@ -19715,18 +19721,18 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221230000 +0100" stop="20261222000000 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de esquí alpino F - Saint Moritz T26/27 · Eslalon gigante - 2ª manga</title>
+  <programme start="20261221225900 +0100" stop="20261222000100 +0100" channel="Eurosport 2">
+    <title>Copa del mundo de esquí acrobático - Copper T26/27 · Halfpipe</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Esquí alpino) Uno de los eventos más prestigiosos y glamurosos de la Copa del mundo femenina.
-· País: Suiza</desc>
-    <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475704"/>
+    <desc>(Deportes,Deporte invierno) Del 18 al 20 de diciembre, Copper Mountain alberga una nueva parada de la Copa del mundo de esquí acrobático. La estación de Colorado es referencia mundial para la disciplina Halfpipe, con muros de casi siete metros de altura.
+· País: Estados Unidos</desc>
+    <category>Deportes, Deporte invierno</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475730"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222000000 +0100" stop="20261222020000 +0100" channel="Eurosport 2">
+  <programme start="20261222000100 +0100" stop="20261222020000 +0100" channel="Eurosport 2">
     <title>Mundial de snooker T25/26 · Final: Shaun Murphy - Wu Yize</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Snooker) El Mundial, el torneo profesional más importante en términos de puntos y de ranking, pone el colofón a la temporada de snooker. Desde 1977, se celebra en el Crucible Theatre de la localidad inglesa de Sheffield. En 2025, el vencedor fue Zhao Xintong.
@@ -19802,18 +19808,18 @@
     </rating>
   </programme>
   <programme start="20261222083000 +0100" stop="20261222091500 +0100" channel="Eurosport 2">
-    <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4475708"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4475708"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261222091500 +0100" stop="20261222100000 +0100" channel="Eurosport 2">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -19860,7 +19866,7 @@
     </rating>
   </programme>
   <programme start="20261222140000 +0100" stop="20261222150000 +0100" channel="Eurosport 2">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -19907,12 +19913,12 @@
     </star-rating>
   </programme>
   <programme start="20261222175500 +0100" stop="20261222185500 +0100" channel="Eurosport 2">
-    <title>Copa del mundo de bicicleta de montaña - Resumen T2026 · Resumen de la temporada de campo a través olímpico</title>
+    <title>Copa del mundo de bicicleta de montaña - Resumen T2026 · Resumen de la temporada de descenso</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a los mejores momentos de la Copa del mundo de bicicleta de montaña.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4438214"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4438233"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -19966,7 +19972,7 @@
     </rating>
   </programme>
   <programme start="20261222230000 +0100" stop="20261223000000 +0100" channel="Eurosport 2">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -20016,7 +20022,7 @@
     </rating>
   </programme>
   <programme start="20261223040000 +0100" stop="20261223050000 +0100" channel="Eurosport 2">
-    <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Alta Badía</title>
+    <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
@@ -24905,8 +24911,8 @@
     </rating>
   </programme>
   <programme start="20261221203000 +0100" stop="20261221223000 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Jornada 19: RC Celta B - CD Eldense T26/27 · LALIGA HYPERMOTION</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 19: RC Celta B - CD Eldense</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Celta Fortuna cierra la jornada y el año en Balaídos con la necesidad de reencontrarse con la victoria. El CD Eldense, llega tras perder en casa ante el FC Andorra y con un problema evidente lejos del Nuevo Pepico Amat.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -24914,9 +24920,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261221223000 +0100" stop="20261221230000 +0100" channel="LaLiga TV Hypermotion">
     <title>Un día como comentarista de LaLiga</title>
@@ -25958,7 +25961,7 @@
   </programme>
   <programme start="20261222203000 +0100" stop="20261222223000 +0100" channel="M+ Baloncesto">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -25967,7 +25970,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261222223000 +0100" stop="20261223063000 +0100" channel="M+ Baloncesto">
@@ -26046,7 +26049,7 @@
   </programme>
   <programme start="20261223170000 +0100" stop="20261223190000 +0100" channel="M+ Baloncesto">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -26055,7 +26058,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261223190000 +0100" stop="20261223194600 +0100" channel="M+ Baloncesto">
@@ -26083,7 +26086,7 @@
   <programme start="20261223200000 +0100" stop="20261223220000 +0100" channel="M+ Baloncesto">
     <title>Jornada 19: Estrella Roja - Baskonia T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga y Kosner Baskonia quiere acabar a lo grande el año. Ganando en Belgrado al Estrella Roja y lograr su sexta victoria seguida.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504830"/>
@@ -30326,7 +30329,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221162300 +0100" stop="20261221180700 +0100" channel="M+ Deportes">
+  <programme start="20261221162300 +0100" stop="20261221182200 +0100" channel="M+ Deportes">
     <title>NHL T26/27 · Temporada Regular: Edmonton Oilers - Anaheim Ducks</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Hockey hielo) La NHL (National Hockey League), regresa con su calendario oficial de 82 partidos, que disputan sus 32 equipos, empezando en octubre, finalizando en abril la temporada.</desc>
@@ -30336,7 +30339,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221180700 +0100" stop="20261221183800 +0100" channel="M+ Deportes">
+  <programme start="20261221182200 +0100" stop="20261221185300 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E49</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El apasionante mundo de los deportes al aire libre llega a nuestro canal para su repaso semanal.</desc>
@@ -30346,7 +30349,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221183800 +0100" stop="20261221201800 +0100" channel="M+ Deportes">
+  <programme start="20261221185300 +0100" stop="20261221204900 +0100" channel="M+ Deportes">
     <title>NCAA T26/27 · Temporada Regular: Illinois - Missouri</title>
     <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Arranca la NCAA, la competición que nos hace disfrutar del mejor baloncesto universitario del mundo. 68 equipos luchan por llegar a la gran final de esta 80ª edición, donde North Carolina defiende título.</desc>
@@ -30356,7 +30359,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221201800 +0100" stop="20261221223700 +0100" channel="M+ Deportes">
+  <programme start="20261221204900 +0100" stop="20261221230900 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: Real Madrid - Valencia Basket</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) El Movistar Arena será testigo del reencuentro entre Pedro Martínez y Valencia Basket. EL entrenador fichó en verano por el Real Madrid tras ganar la liga con los taronjas. Los Blancos son novenos con 9 victorias y 8 derrotas y los valencianos terceros.
@@ -30367,7 +30370,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221223700 +0100" stop="20261222004200 +0100" channel="M+ Deportes">
+  <programme start="20261221230900 +0100" stop="20261222011400 +0100" channel="M+ Deportes">
     <title>Professional Fighters League T2026 · Main Card Lyon</title>
     <sub-title>2026 | ⑱</sub-title>
     <desc>(Deportes,Artes marciales) Las World Series of Fighting son una promotora de artes marciales mixtas.
@@ -30378,7 +30381,7 @@
       <value>18</value>
     </rating>
   </programme>
-  <programme start="20261222004200 +0100" stop="20261222011800 +0100" channel="M+ Deportes">
+  <programme start="20261222011400 +0100" stop="20261222014900 +0100" channel="M+ Deportes">
     <title>Eurofighters T26/27 E13</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
@@ -30393,7 +30396,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222011800 +0100" stop="20261222030300 +0100" channel="M+ Deportes">
+  <programme start="20261222014900 +0100" stop="20261222035100 +0100" channel="M+ Deportes">
     <title>NHL T26/27 · Temporada Regular: Edmonton Oilers - Anaheim Ducks</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Hockey hielo) La NHL (National Hockey League), regresa con su calendario oficial de 82 partidos, que disputan sus 32 equipos, empezando en octubre, finalizando en abril la temporada.</desc>
@@ -30403,7 +30406,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222030300 +0100" stop="20261222050000 +0100" channel="M+ Deportes">
+  <programme start="20261222035100 +0100" stop="20261222054800 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 18: FC Barcelona - Virtus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
@@ -30414,7 +30417,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222050000 +0100" stop="20261222065100 +0100" channel="M+ Deportes">
+  <programme start="20261222054800 +0100" stop="20261222073900 +0100" channel="M+ Deportes">
     <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Seis jornadas de Gallagher PREM han confirmado el sólido liderato de Leicester Tigers, que recibe a Sale Sharks en Welford Road por la 7ª jornada de la liga inglesa.</desc>
@@ -30424,17 +30427,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222065100 +0100" stop="20261222072300 +0100" channel="M+ Deportes">
-    <title>World of free sports T2026 E49</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) El apasionante mundo de los deportes al aire libre llega a nuestro canal para su repaso semanal.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4022933"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
-  <programme start="20261222072300 +0100" stop="20261222073700 +0100" channel="M+ Deportes">
+  <programme start="20261222073900 +0100" stop="20261222080000 +0100" channel="M+ Deportes">
     <title>VKS T2026 E270</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las mejores imágenes de los eventos deportivos nacionales e internacionales, entrevistas y seguimientos a los atletas del momento. Actualidad, dinamismo, fuerza y sobre todo, deportividad.</desc>
@@ -30443,19 +30436,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-  </programme>
-  <programme start="20261222073700 +0100" stop="20261222080000 +0100" channel="M+ Deportes">
-    <title>Vuelta a Ibiza en Mountain Bike</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Ciclismo) Vuelta a Ibiza en Mountain Bike.</desc>
-    <category>Deportes, Ciclismo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2531768V4279649"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222080000 +0100" stop="20261222095000 +0100" channel="M+ Deportes">
     <title>The Gallagher PREM Rugby T26/27 · T. Regular: Leicester Tigers - Sale Sharks</title>
@@ -30639,7 +30619,7 @@
   </programme>
   <programme start="20261223022500 +0100" stop="20261223042500 +0100" channel="M+ Deportes">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -30648,7 +30628,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261223042500 +0100" stop="20261223045500 +0100" channel="M+ Deportes">
@@ -30744,7 +30724,7 @@
   </programme>
   <programme start="20261223151900 +0100" stop="20261223171900 +0100" channel="M+ Deportes">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -30753,7 +30733,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261223171900 +0100" stop="20261223192500 +0100" channel="M+ Deportes">
@@ -30811,7 +30791,7 @@
   <programme start="20261224013000 +0100" stop="20261224032500 +0100" channel="M+ Deportes">
     <title>Jornada 19: Estrella Roja - Baskonia T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga y Kosner Baskonia quiere acabar a lo grande el año. Ganando en Belgrado al Estrella Roja y lograr su sexta victoria seguida.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504830"/>
@@ -30952,7 +30932,7 @@
   <programme start="20261224151000 +0100" stop="20261224171000 +0100" channel="M+ Deportes">
     <title>Jornada 19: Estrella Roja - Baskonia T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga y Kosner Baskonia quiere acabar a lo grande el año. Ganando en Belgrado al Estrella Roja y lograr su sexta victoria seguida.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504830"/>
@@ -40090,7 +40070,7 @@
     </rating>
   </programme>
   <programme start="20261221183000 +0100" stop="20261221200000 +0100" channel="M+ Liga de Campeones">
-    <title>DIRECTO T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40127,7 +40107,7 @@
     </rating>
   </programme>
   <programme start="20261222000000 +0100" stop="20261222013000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40208,7 +40188,7 @@
     </rating>
   </programme>
   <programme start="20261222090000 +0100" stop="20261222103000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40256,7 +40236,7 @@
     </rating>
   </programme>
   <programme start="20261222140000 +0100" stop="20261222153000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40293,7 +40273,7 @@
     </rating>
   </programme>
   <programme start="20261222170000 +0100" stop="20261222183000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40363,7 +40343,7 @@
     </rating>
   </programme>
   <programme start="20261223010000 +0100" stop="20261223023000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40438,7 +40418,7 @@
     </star-rating>
   </programme>
   <programme start="20261223103000 +0100" stop="20261223120000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40508,7 +40488,7 @@
     </rating>
   </programme>
   <programme start="20261223200000 +0100" stop="20261223213000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40583,7 +40563,7 @@
     </rating>
   </programme>
   <programme start="20261224040000 +0100" stop="20261224053000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40762,7 +40742,7 @@
     </rating>
   </programme>
   <programme start="20261225020000 +0100" stop="20261225033000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40815,7 +40795,7 @@
     </rating>
   </programme>
   <programme start="20261225083000 +0100" stop="20261225100000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -40863,7 +40843,7 @@
     </rating>
   </programme>
   <programme start="20261225150000 +0100" stop="20261225163000 +0100" channel="M+ Liga de Campeones">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -42541,7 +42521,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221080000 +0100" stop="20261221120000 +0100" channel="M+ Vamos 2">
+  <programme start="20261221080000 +0100" stop="20261221160000 +0100" channel="M+ Vamos 2">
     <title>M+ Vamos 2</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) M+ Vamos 2 -.</desc>
@@ -42551,7 +42531,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221120000 +0100" stop="20261221175500 +0100" channel="M+ Vamos 2">
+  <programme start="20261221160000 +0100" stop="20261221175500 +0100" channel="M+ Vamos 2">
     <title>M+ Vamos 2</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) M+ Vamos 2 -.</desc>
@@ -42562,8 +42542,8 @@
     </star-rating>
   </programme>
   <programme start="20261221175500 +0100" stop="20261221200500 +0100" channel="M+ Vamos 2">
-    <title>DIRECTO Jornada 9: Al Ittihad - Al Shabab T26/27 · Liga Saudí</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <title>Liga Saudí T26/27 · Jornada 9: Al Ittihad - Al Shabab</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -42571,11 +42551,8 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.6/10</value>
-    </star-rating>
   </programme>
-  <programme start="20261221200500 +0100" stop="20261222045500 +0100" channel="M+ Vamos 2">
+  <programme start="20261221200500 +0100" stop="20261222040500 +0100" channel="M+ Vamos 2">
     <title>M+ Vamos 2</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) M+ Vamos 2 -.</desc>
@@ -42585,7 +42562,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222045500 +0100" stop="20261222080000 +0100" channel="M+ Vamos 2">
+  <programme start="20261222040500 +0100" stop="20261222080000 +0100" channel="M+ Vamos 2">
     <title>M+ Vamos 2</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) M+ Vamos 2 -.</desc>
@@ -43246,7 +43223,7 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261221154000 +0100" stop="20261221174400 +0100" channel="M+ Vamos">
+  <programme start="20261221154000 +0100" stop="20261221174600 +0100" channel="M+ Vamos">
     <title>Liga Saudí T26/27 · Jornada 9: Al Riyadh - Al Hilal</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
@@ -43257,7 +43234,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221174400 +0100" stop="20261221183000 +0100" channel="M+ Vamos">
+  <programme start="20261221174600 +0100" stop="20261221183000 +0100" channel="M+ Vamos">
     <title>Antoine Griezmann. Enamorado del Atleti</title>
     <sub-title>2026 | TP | ★7.2/10</sub-title>
     <desc>(Documentales,Deportes) Vivimos junto a Antoine Griezmann el día que se despide ante su afición. Un documental íntimo que repasa sus sensaciones y reflexiones tras convertirse en una de las leyendas del club.
@@ -43274,7 +43251,7 @@
     </star-rating>
   </programme>
   <programme start="20261221183000 +0100" stop="20261221200500 +0100" channel="M+ Vamos">
-    <title>DIRECTO T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -43447,7 +43424,7 @@
     </star-rating>
   </programme>
   <programme start="20261222123500 +0100" stop="20261222140500 +0100" channel="M+ Vamos">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -43592,7 +43569,7 @@
   </programme>
   <programme start="20261223010000 +0100" stop="20261223025000 +0100" channel="M+ Vamos">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -43601,7 +43578,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261223025000 +0100" stop="20261223030000 +0100" channel="M+ Vamos">
@@ -43710,7 +43687,7 @@
   </programme>
   <programme start="20261223134300 +0100" stop="20261223153300 +0100" channel="M+ Vamos">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -43719,7 +43696,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261223153300 +0100" stop="20261223170300 +0100" channel="M+ Vamos">
@@ -43791,7 +43768,7 @@
   <programme start="20261223200000 +0100" stop="20261223220000 +0100" channel="M+ Vamos">
     <title>Jornada 19: Estrella Roja - Baskonia T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga y Kosner Baskonia quiere acabar a lo grande el año. Ganando en Belgrado al Estrella Roja y lograr su sexta victoria seguida.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504830"/>
@@ -43879,7 +43856,7 @@
   </programme>
   <programme start="20261224043000 +0100" stop="20261224061500 +0100" channel="M+ Vamos">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -43888,7 +43865,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261224061500 +0100" stop="20261224080000 +0100" channel="M+ Vamos">
@@ -43931,7 +43908,7 @@
   <programme start="20261224101500 +0100" stop="20261224120500 +0100" channel="M+ Vamos">
     <title>Jornada 19: Estrella Roja - Baskonia T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga y Kosner Baskonia quiere acabar a lo grande el año. Ganando en Belgrado al Estrella Roja y lograr su sexta victoria seguida.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504830"/>
@@ -44570,7 +44547,7 @@
     </rating>
   </programme>
   <programme start="20261221210000 +0100" stop="20261221220600 +0100" channel="Movistar Plus">
-    <title>T26/27 E15 · El día después</title>
+    <title>DIRECTO T26/27 E15 · El día después</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) 'El Día Después', uno de nuestros grandes clásicos, que una temporada más ofrece la visión más entretenida y original de la jornada liguera, y donde no va a faltar 'Lo que el ojo no ve'.
 · País: España
@@ -44649,7 +44626,7 @@
     </star-rating>
   </programme>
   <programme start="20261222022800 +0100" stop="20261222035800 +0100" channel="Movistar Plus">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -44727,7 +44704,7 @@
     </star-rating>
   </programme>
   <programme start="20261222075000 +0100" stop="20261222092400 +0100" channel="Movistar Plus">
-    <title>T26/27 E16 · El tercer tiempo</title>
+    <title>El tercer tiempo T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
@@ -44890,7 +44867,7 @@
   </programme>
   <programme start="20261222203000 +0100" stop="20261222223000 +0100" channel="Movistar Plus">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -44899,7 +44876,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261222223000 +0100" stop="20261222231500 +0100" channel="Movistar Plus">
@@ -54494,7 +54471,7 @@
   </programme>
   <programme start="20261225100000 +0100" stop="20261225102500 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T3 E6 · Proposición semi-indecente</title>
-    <sub-title>2019 | TP | ★6.0/10</sub-title>
+    <sub-title>2019 | TP | ★5.8/10</sub-title>
     <desc>(Series,Comedia) Adam y Andi hacen de todo para conseguir un préstamo para su proyecto de remodelación.
 · País: Estados Unidos
 · Dirección: Pamela Fryman, Terry Hughes, James Burrows, Víctor González, Gail Mancuso, Andy Cadiff.
@@ -54508,7 +54485,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261225102500 +0100" stop="20261225105000 +0100" channel="SkyShowtime">
@@ -54644,7 +54621,7 @@
   </programme>
   <programme start="20261225141000 +0100" stop="20261225143500 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T3 E6 · Proposición semi-indecente</title>
-    <sub-title>2019 | TP | ★6.0/10</sub-title>
+    <sub-title>2019 | TP | ★5.8/10</sub-title>
     <desc>(Series,Comedia) Adam y Andi hacen de todo para conseguir un préstamo para su proyecto de remodelación.
 · País: Estados Unidos
 · Dirección: Pamela Fryman, Terry Hughes, James Burrows, Víctor González, Gail Mancuso, Andy Cadiff.
@@ -54658,7 +54635,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261225143500 +0100" stop="20261225150000 +0100" channel="SkyShowtime">
