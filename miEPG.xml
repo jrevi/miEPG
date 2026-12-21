@@ -11315,7 +11315,7 @@
   </programme>
   <programme start="20261221130000 +0100" stop="20261221135900 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Aragón T2026 · GP de Aragón - Carrera</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Aragón de MotoGP se corre en el técnico circuito de MotorLand, Alcañiz. Destaca por sus fuertes desniveles, curvas ciegas como el sacacorchos inverso y una larguísima recta. Es un trazado muy físico, rápido.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -11323,13 +11323,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261221135900 +0100" stop="20261221145900 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Aragón T2026 · Carrera Moto2</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Aragón de MotoGP se corre en el técnico circuito de MotorLand, Alcañiz. Destaca por sus fuertes desniveles, curvas ciegas como el sacacorchos inverso y una larguísima recta. Es un trazado muy físico, rápido.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -11337,13 +11334,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261221145900 +0100" stop="20261221160800 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Aragón T2026 · Aragon Grand Prix - Race</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Aragón de MotoGP se corre en el técnico circuito de MotorLand, Alcañiz. Destaca por sus fuertes desniveles, curvas ciegas como el sacacorchos inverso y una larguísima recta. Es un trazado muy físico, rápido.
 · País: España</desc>
     <category>Deportes, Motociclismo</category>
@@ -11351,9 +11345,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261221160800 +0100" stop="20261221163900 +0100" channel="DAZN 1">
     <title>Código MotoGP T2026 · GP Aragón</title>
@@ -12856,7 +12847,7 @@
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2736117V4483546"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526692"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -12982,7 +12973,7 @@
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2736795V4483659"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526702"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -13112,7 +13103,7 @@
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2736108V4483678"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526710"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -14027,115 +14018,115 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261221090000 +0100" stop="20261221130000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261221093000 +0100" stop="20261221133000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261221130000 +0100" stop="20261221170000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261221133000 +0100" stop="20261221173000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261221170000 +0100" stop="20261221210000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261221173000 +0100" stop="20261221213000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261221210000 +0100" stop="20261222010000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261221213000 +0100" stop="20261222013000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261222010000 +0100" stop="20261222050000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261222013000 +0100" stop="20261222053000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261222050000 +0100" stop="20261222090000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261222053000 +0100" stop="20261222093000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261222090000 +0100" stop="20261222130000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261222093000 +0100" stop="20261222133000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261222130000 +0100" stop="20261222170000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261222133000 +0100" stop="20261222173000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261222170000 +0100" stop="20261222210000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261222173000 +0100" stop="20261222213000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261222210000 +0100" stop="20261223010000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261222213000 +0100" stop="20261223013000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261223010000 +0100" stop="20261223050000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261223013000 +0100" stop="20261223053000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261223050000 +0100" stop="20261223090000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261223053000 +0100" stop="20261223093000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261223090000 +0100" stop="20261223130000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261223093000 +0100" stop="20261223133000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261223130000 +0100" stop="20261223170000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261223133000 +0100" stop="20261223173000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261223170000 +0100" stop="20261223210000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261223173000 +0100" stop="20261223213000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261223210000 +0100" stop="20261224010000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261223213000 +0100" stop="20261224013000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261224010000 +0100" stop="20261224050000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261224013000 +0100" stop="20261224053000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261224050000 +0100" stop="20261224090000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261224053000 +0100" stop="20261224093000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261224090000 +0100" stop="20261224130000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261224093000 +0100" stop="20261224133000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261224130000 +0100" stop="20261224170000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261224133000 +0100" stop="20261224173000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261224170000 +0100" stop="20261224210000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261224173000 +0100" stop="20261224213000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261224210000 +0100" stop="20261225010000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261224213000 +0100" stop="20261225013000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261225010000 +0100" stop="20261225050000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261225013000 +0100" stop="20261225053000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261225050000 +0100" stop="20261225090000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261225053000 +0100" stop="20261225093000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261225090000 +0100" stop="20261225130000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261225093000 +0100" stop="20261225133000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261225130000 +0100" stop="20261225170000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261225133000 +0100" stop="20261225173000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261225170000 +0100" stop="20261225210000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261225173000 +0100" stop="20261225213000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20261225210000 +0100" stop="20261226010000 +0100" channel="DAZN LaLiga 2">
+  <programme start="20261225213000 +0100" stop="20261226013000 +0100" channel="DAZN LaLiga 2">
     <title>DAZN LaLiga 2</title>
     <desc>Programa por determinar...</desc>
   </programme>
@@ -14199,7 +14190,7 @@
     </rating>
   </programme>
   <programme start="20261221150000 +0100" stop="20261221160000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Programa 58 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 58</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -14356,7 +14347,7 @@
     </rating>
   </programme>
   <programme start="20261221233000 +0100" stop="20261222003000 +0100" channel="DAZN LaLiga">
-    <title>Programa 58 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 58</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -25968,7 +25959,7 @@
   <programme start="20261222203000 +0100" stop="20261222223000 +0100" channel="M+ Baloncesto">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504828"/>
@@ -26005,7 +25996,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223080000 +0100" stop="20261223160000 +0100" channel="M+ Baloncesto">
+  <programme start="20261223080000 +0100" stop="20261223120000 +0100" channel="M+ Baloncesto">
     <title>M+ Baloncesto</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
@@ -26018,7 +26009,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223160000 +0100" stop="20261223190000 +0100" channel="M+ Baloncesto">
+  <programme start="20261223120000 +0100" stop="20261223130000 +0100" channel="M+ Baloncesto">
     <title>M+ Baloncesto</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
@@ -26029,6 +26020,42 @@
     </rating>
     <star-rating system="ES">
       <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223130000 +0100" stop="20261223150000 +0100" channel="M+ Baloncesto">
+    <title>Jornada 14: Inversus Gernika Bizkaia - Mirai Euskotren T26/27 · LF Endesa</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
+    <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524910"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261223150000 +0100" stop="20261223170000 +0100" channel="M+ Baloncesto">
+    <title>Jornada 14: Baxi Ferrol - Celta Femxa Zorka T26/27 · LF Endesa</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
+    <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524912"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261223170000 +0100" stop="20261223190000 +0100" channel="M+ Baloncesto">
+    <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
+· País: España</desc>
+    <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504828"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261223190000 +0100" stop="20261223194600 +0100" channel="M+ Baloncesto">
@@ -26082,20 +26109,29 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223223000 +0100" stop="20261224063000 +0100" channel="M+ Baloncesto">
-    <title>M+ Baloncesto</title>
-    <sub-title>TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
+  <programme start="20261223223000 +0100" stop="20261224003000 +0100" channel="M+ Baloncesto">
+    <title>Jornada 14: Valencia Basket - Hozono Global Jairis T26/27 · LF Endesa</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2562138V4305140"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524048"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
-  <programme start="20261224063000 +0100" stop="20261224080000 +0100" channel="M+ Baloncesto">
+  <programme start="20261224003000 +0100" stop="20261224023000 +0100" channel="M+ Baloncesto">
+    <title>Jornada 14: Innova TSN Leganés - Impulso 360 Estepona T26/27 · LF Endesa</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
+· País: España</desc>
+    <category>Deportes, Baloncesto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524904"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261224023000 +0100" stop="20261224080000 +0100" channel="M+ Baloncesto">
     <title>M+ Baloncesto</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
@@ -26171,7 +26207,7 @@
   <programme start="20261222200000 +0100" stop="20261222215500 +0100" channel="M+ Baloncesto 2">
     <title>Jornada 19: ASVEL - FC Barcelona T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga. El Barcelona, en crisis de resultados con siete derrotas seguidas, visita al último clasificado, el ASVEL Villeurbanne.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504785"/>
@@ -30593,7 +30629,7 @@
   <programme start="20261223002500 +0100" stop="20261223022500 +0100" channel="M+ Deportes">
     <title>Jornada 19: ASVEL - FC Barcelona T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga. El Barcelona, en crisis de resultados con siete derrotas seguidas, visita al último clasificado, el ASVEL Villeurbanne.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504785"/>
@@ -30604,7 +30640,7 @@
   <programme start="20261223022500 +0100" stop="20261223042500 +0100" channel="M+ Deportes">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504828"/>
@@ -30709,7 +30745,7 @@
   <programme start="20261223151900 +0100" stop="20261223171900 +0100" channel="M+ Deportes">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504828"/>
@@ -30723,7 +30759,7 @@
   <programme start="20261223171900 +0100" stop="20261223192500 +0100" channel="M+ Deportes">
     <title>Jornada 19: ASVEL - FC Barcelona T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga. El Barcelona, en crisis de resultados con siete derrotas seguidas, visita al último clasificado, el ASVEL Villeurbanne.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504785"/>
@@ -34688,7 +34724,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222080000 +0100" stop="20261222100000 +0100" channel="M+ Golf">
+  <programme start="20261222080000 +0100" stop="20261222095500 +0100" channel="M+ Golf">
     <title>Masters de Augusta T2026 · (World Feed) Jornada 4. Parte 1</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Golf) Primer Major de la temporada. Augusta National recibirá a Jon Rahm, Sergio García y José María Olazabal. Rory McIlroy defenderá Chaqueta Verde ante Scottie Scheffler, nº1 del mundo, Bryson Dechambeau o Justin Rose.</desc>
@@ -34701,7 +34737,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222100000 +0100" stop="20261222102500 +0100" channel="M+ Golf">
+  <programme start="20261222095500 +0100" stop="20261222102500 +0100" channel="M+ Golf">
     <title>Campus M+ Golf T2026 · Putt</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Campus M+ Golf (2026): Putt -.
@@ -34767,7 +34803,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222171000 +0100" stop="20261222191000 +0100" channel="M+ Golf">
+  <programme start="20261222171000 +0100" stop="20261222190400 +0100" channel="M+ Golf">
     <title>Masters de Augusta T2026 · (World Feed) Jornada 4. Parte 1</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Golf) Primer Major de la temporada. Augusta National recibirá a Jon Rahm, Sergio García y José María Olazabal. Rory McIlroy defenderá Chaqueta Verde ante Scottie Scheffler, nº1 del mundo, Bryson Dechambeau o Justin Rose.</desc>
@@ -34780,7 +34816,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222191000 +0100" stop="20261222201500 +0100" channel="M+ Golf">
+  <programme start="20261222190400 +0100" stop="20261222201500 +0100" channel="M+ Golf">
     <title>Película Oficial Masters de Augusta 2026 T2026 · Especiales:</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Especiales: Película Oficial Masters de Augusta 2026 -.</desc>
@@ -35084,7 +35120,20 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261224204800 +0100" stop="20261224211600 +0100" channel="M+ Golf">
+  <programme start="20261224204800 +0100" stop="20261224214300 +0100" channel="M+ Golf">
+    <title>PGA Tour Season in Review</title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
+    <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
+    <category>Deportes, Golf</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2725321V4467367"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>7.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261224214300 +0100" stop="20261224221100 +0100" channel="M+ Golf">
     <title>Campus M+ Golf T2026 · Putt</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Campus M+ Golf (2026): Putt -.
@@ -35095,7 +35144,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261224211600 +0100" stop="20261225012600 +0100" channel="M+ Golf">
+  <programme start="20261224221100 +0100" stop="20261225022100 +0100" channel="M+ Golf">
     <title>U.S. Open Championship T2026 · World Feed. Jornada 4. Parte 2</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Llega el major más duro, el más exigente. La 126ª edición del US Open se celebra en el temido Shinnecock Hills de Nueva York. Jon Rahm, David Puig y los debutantes Angel Hidalgo y Rocco Repetto serán nuestros represantes.</desc>
@@ -35108,7 +35157,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225012600 +0100" stop="20261225021600 +0100" channel="M+ Golf">
+  <programme start="20261225022100 +0100" stop="20261225031100 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 · Season in review</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Fin de temporada del PGA Tour Champions, así que es el momento perfecto para hacer un repaso a lo que ha dado de sí este 2027 con un claro dominio de Stewart Cink.</desc>
@@ -35121,7 +35170,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225021600 +0100" stop="20261225080000 +0100" channel="M+ Golf">
+  <programme start="20261225031100 +0100" stop="20261225080000 +0100" channel="M+ Golf">
     <title>M+ Golf</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Sin clasificar,SIN CLASIFICAR) M+ Golf.</desc>
@@ -40019,8 +40068,8 @@
     </rating>
   </programme>
   <programme start="20261221154000 +0100" stop="20261221180000 +0100" channel="M+ Liga de Campeones">
-    <title>DIRECTO Jornada 9: Al Riyadh - Al Hilal T26/27 · Liga Saudí</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Liga Saudí T26/27 · Jornada 9: Al Riyadh - Al Hilal</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -40028,9 +40077,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261221180000 +0100" stop="20261221183000 +0100" channel="M+ Liga de Campeones">
     <title>Magazine Champions League T26/27 E15</title>
@@ -40440,7 +40486,7 @@
     </rating>
   </programme>
   <programme start="20261223165500 +0100" stop="20261223190000 +0100" channel="M+ Liga de Campeones">
-    <title>DIRECTO Final T2026 · Supercopa de Arabia Saudí</title>
+    <title>DIRECTO Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -40477,7 +40523,7 @@
     </star-rating>
   </programme>
   <programme start="20261223213000 +0100" stop="20261223233000 +0100" channel="M+ Liga de Campeones">
-    <title>Final T2026 · Supercopa de Arabia Saudí</title>
+    <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -40526,7 +40572,7 @@
     </rating>
   </programme>
   <programme start="20261224020000 +0100" stop="20261224040000 +0100" channel="M+ Liga de Campeones">
-    <title>Final T2026 · Supercopa de Arabia Saudí</title>
+    <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -40661,7 +40707,7 @@
     </rating>
   </programme>
   <programme start="20261224191000 +0100" stop="20261224211000 +0100" channel="M+ Liga de Campeones">
-    <title>Final T2026 · Supercopa de Arabia Saudí</title>
+    <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -40694,7 +40740,7 @@
     </rating>
   </programme>
   <programme start="20261224233000 +0100" stop="20261225013000 +0100" channel="M+ Liga de Campeones">
-    <title>Final T2026 · Supercopa de Arabia Saudí</title>
+    <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -42611,7 +42657,7 @@
     </star-rating>
   </programme>
   <programme start="20261223165500 +0100" stop="20261223191000 +0100" channel="M+ Vamos 2">
-    <title>DIRECTO Final T2026 · Supercopa de Arabia Saudí</title>
+    <title>DIRECTO Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -43201,8 +43247,8 @@
     </star-rating>
   </programme>
   <programme start="20261221154000 +0100" stop="20261221174400 +0100" channel="M+ Vamos">
-    <title>DIRECTO Jornada 9: Al Riyadh - Al Hilal T26/27 · Liga Saudí</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Liga Saudí T26/27 · Jornada 9: Al Riyadh - Al Hilal</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -43210,9 +43256,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261221174400 +0100" stop="20261221183000 +0100" channel="M+ Vamos">
     <title>Antoine Griezmann. Enamorado del Atleti</title>
@@ -43364,8 +43407,8 @@
     </rating>
   </programme>
   <programme start="20261222082000 +0100" stop="20261222101000 +0100" channel="M+ Vamos">
-    <title>Jornada 9: Al Riyadh - Al Hilal T26/27 · Liga Saudí</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Liga Saudí T26/27 · Jornada 9: Al Riyadh - Al Hilal</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -43373,9 +43416,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222101000 +0100" stop="20261222111000 +0100" channel="M+ Vamos">
     <title>T26/27 E15 · El día después</title>
@@ -43553,7 +43593,7 @@
   <programme start="20261223010000 +0100" stop="20261223025000 +0100" channel="M+ Vamos">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504828"/>
@@ -43638,7 +43678,7 @@
   <programme start="20261223100000 +0100" stop="20261223115000 +0100" channel="M+ Vamos">
     <title>Jornada 19: ASVEL - FC Barcelona T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga. El Barcelona, en crisis de resultados con siete derrotas seguidas, visita al último clasificado, el ASVEL Villeurbanne.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504785"/>
@@ -43671,7 +43711,7 @@
   <programme start="20261223134300 +0100" stop="20261223153300 +0100" channel="M+ Vamos">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504828"/>
@@ -43750,7 +43790,7 @@
   </programme>
   <programme start="20261223200000 +0100" stop="20261223220000 +0100" channel="M+ Vamos">
     <title>Jornada 19: Estrella Roja - Baskonia T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -43759,7 +43799,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.4/10</value>
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261223220000 +0100" stop="20261223223000 +0100" channel="M+ Vamos">
@@ -43793,7 +43833,7 @@
     </star-rating>
   </programme>
   <programme start="20261223230000 +0100" stop="20261224005000 +0100" channel="M+ Vamos">
-    <title>Final T2026 · Supercopa de Arabia Saudí</title>
+    <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -43840,7 +43880,7 @@
   <programme start="20261224043000 +0100" stop="20261224061500 +0100" channel="M+ Vamos">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504828"/>
@@ -43890,7 +43930,7 @@
   </programme>
   <programme start="20261224101500 +0100" stop="20261224120500 +0100" channel="M+ Vamos">
     <title>Jornada 19: Estrella Roja - Baskonia T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -43899,7 +43939,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.4/10</value>
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261224120500 +0100" stop="20261224130500 +0100" channel="M+ Vamos">
@@ -43943,7 +43983,7 @@
     </star-rating>
   </programme>
   <programme start="20261224152500 +0100" stop="20261224171500 +0100" channel="M+ Vamos">
-    <title>Final T2026 · Supercopa de Arabia Saudí</title>
+    <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -44098,7 +44138,7 @@
     </star-rating>
   </programme>
   <programme start="20261225053500 +0100" stop="20261225073000 +0100" channel="M+ Vamos">
-    <title>Final T2026 · Supercopa de Arabia Saudí</title>
+    <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
@@ -44300,7 +44340,7 @@
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2736795V4483659"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526702"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -44314,7 +44354,7 @@
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2736108V4483678"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526710"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -44397,7 +44437,7 @@
 · País: España
 · Dirección: Paula Palacios.</desc>
     <category>Documentales, Actualidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527157"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527416"/>
     <rating system="ES">
       <value>7</value>
     </rating>
@@ -44412,7 +44452,7 @@
 · País: España
 · Dirección: Paula Palacios.</desc>
     <category>Documentales, Actualidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527159"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527417"/>
     <rating system="ES">
       <value>7</value>
     </rating>
@@ -44424,7 +44464,7 @@
 · País: España
 · Dirección: Paula Palacios.</desc>
     <category>Documentales, Actualidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527158"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527418"/>
     <rating system="ES">
       <value>7</value>
     </rating>
@@ -44851,7 +44891,7 @@
   <programme start="20261222203000 +0100" stop="20261222223000 +0100" channel="Movistar Plus">
     <title>Jornada 19: Virtus - Real Madrid T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
-    <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
+    <desc>(Deportes,Baloncesto) El Unipol Hall de Bolonia se viste de gala en su tercer encuentro de Euroliga en el que la Virtus (9-9) recibe al Real Madrid (10-8). Los de Mumbrú han ganado sus dos partidos en su nuevo pabellón y en total han ganados 3 consecutivos, el último al Barça.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504828"/>
@@ -44869,7 +44909,7 @@
 · País: España
 · Dirección: Paula Palacios.</desc>
     <category>Documentales, Actualidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527157"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527416"/>
     <rating system="ES">
       <value>7</value>
     </rating>
@@ -44884,7 +44924,7 @@
 · País: España
 · Dirección: Paula Palacios.</desc>
     <category>Documentales, Actualidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527159"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527417"/>
     <rating system="ES">
       <value>7</value>
     </rating>
@@ -44896,7 +44936,7 @@
 · País: España
 · Dirección: Paula Palacios.</desc>
     <category>Documentales, Actualidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527158"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527418"/>
     <rating system="ES">
       <value>7</value>
     </rating>
@@ -44938,7 +44978,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223030500 +0100" stop="20261223053300 +0100" channel="Movistar Plus">
+  <programme start="20261223030500 +0100" stop="20261223053600 +0100" channel="Movistar Plus">
     <title>Patton</title>
     <sub-title>1970 | TP | ★6.6/10</sub-title>
     <desc>(Cine,Biopic) Biografía del general George S. Patton, quien tras vencer a Rommel en el norte de África, condujo a sus tropas de manera imparable a través de Europa hasta llegar al corazón de Alemania.
@@ -44958,15 +44998,64 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223053300 +0100" stop="20261223063300 +0100" channel="Movistar Plus">
-    <title>Documentales</title>
-    <desc>Programa por determinar...</desc>
+  <programme start="20261223053600 +0100" stop="20261223062300 +0100" channel="Movistar Plus">
+    <title>Unidad 731: el Auschwitz japonés · En tiempo de monstruos</title>
+    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Documentales,Sociedad) Los testimonios de supervivientes y de Hideo Shimizu, exmiembro vivo de la Unidad 731, revelan el funcionamiento interno del programa secreto japonés. Los experimentos médicos realizados con prisioneros demuestran que Japón usó armas biológicas masivas.
+· País: Singapur</desc>
+    <category>Documentales, Sociedad</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4512693"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261223063300 +0100" stop="20261223081500 +0100" channel="Movistar Plus">
-    <title>Documentales</title>
-    <desc>Programa por determinar...</desc>
+  <programme start="20261223062300 +0100" stop="20261223071200 +0100" channel="Movistar Plus">
+    <title>Unidad 731: el Auschwitz japonés · La sombra alargada</title>
+    <sub-title>2026 | ⑫ | ★6.4/10</sub-title>
+    <desc>(Documentales,Sociedad) Muchos científicos y responsables de la Unidad 731 evitaron ser juzgados, amparados por un supuesto acuerdo secreto con Estados Unidos: dicha potencia obtuvo los datos de la investigación a cambio de inmunidad a miembros de la unidad.
+· País: Singapur</desc>
+    <category>Documentales, Sociedad</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4512693"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.4/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261223081500 +0100" stop="20261223093800 +0100" channel="Movistar Plus">
+  <programme start="20261223071200 +0100" stop="20261223073500 +0100" channel="Movistar Plus">
+    <title>Informe Robinson T7 · La nostalgia de Pamich</title>
+    <sub-title>2019 | TP | ★6.4/10</sub-title>
+    <desc>(Deportes,Programa deportes) Un lugar y un deporte han marcado la vida de Abdon Pamich. Leyenda de los 50 kilómetros marcha, lo ganó todo en esa distancia. Su historia arranca en Fiume, la ciudad donde nació, en 1933. Una tierra de la que tuvo que huir con 14 años.
+· País: España
+· Presenta: Michael Robinson.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3813990"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223073500 +0100" stop="20261223080500 +0100" channel="Movistar Plus">
+    <title>Pequeños hábitos, grandes beneficios: Tomar el sol · Pequeños hábitos: Tomar el sol</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Documentales,Ciencia tecnología) Tomar el sol con moderación activa la producción de vitamina C, que ayuda a absorver calcio y mantener los huesos fuertes.
+· País: Reino Unido</desc>
+    <category>Documentales, Ciencia tecnología</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4489753"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223080500 +0100" stop="20261223092800 +0100" channel="Movistar Plus">
     <title>La leyenda de Cocodrilo Dundee</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Documental cine) "Cocodrilo Dundee" fue un éxito mundial. Este documental revisita su historia, los desafíos de su producción y el fenómeno cultural en el que se convirtió la mítica película australiana.
@@ -44981,7 +45070,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223093800 +0100" stop="20261223110800 +0100" channel="Movistar Plus">
+  <programme start="20261223092800 +0100" stop="20261223110000 +0100" channel="Movistar Plus">
     <title>Crocodile Dundee: The Encore Cut</title>
     <sub-title>2025 | ⑫ | ★6.4/10</sub-title>
     <desc>(Cine,Comedia) Michael Dundee es un amigable y rudo cazador de cocodrilos del salvaje interior australiano, que por su original filosofía de la vida, es considerado como un héroe entre los suyos. Su fama llega a oídos de Sue Charlton, una reportera de Nueva York.
@@ -45000,7 +45089,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223110800 +0100" stop="20261223131100 +0100" channel="Movistar Plus">
+  <programme start="20261223110000 +0100" stop="20261223130600 +0100" channel="Movistar Plus">
     <title>Conan, el bárbaro</title>
     <sub-title>1982 | ⑯ | ★7.0/10</sub-title>
     <desc>(Cine,Fantástico) Conan es un corpulento guerrero que no cesará en su empeño de vengar la muerte de su familia, asesinada por una tribu enemiga.
@@ -45020,7 +45109,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223131100 +0100" stop="20261223135900 +0100" channel="Movistar Plus">
+  <programme start="20261223130600 +0100" stop="20261223135500 +0100" channel="Movistar Plus">
     <title>Dulce Navidad</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Sociedad) Este documental viaja a Nueva York, Reino Unido y Suecia para visitar tres de las tiendas de caramelos más grandes del mundo durante una de las épocas más especiales del año. Un viaje navideño a través de algunos de los destinos más dulces del planeta.
@@ -45036,7 +45125,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223135900 +0100" stop="20261223143400 +0100" channel="Movistar Plus">
+  <programme start="20261223135500 +0100" stop="20261223143100 +0100" channel="Movistar Plus">
     <title>Informe Plus. Atypical Spanish</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) El patinaje sobre hielo español vive una etapa de transformación, frescura y vanguardia. La británica Olivia Smart y el alemán Tim Dieck conforman una alianza tan singular como brillante que compite con orgullo y entusiasmo representando a España.
@@ -45051,7 +45140,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223143400 +0100" stop="20261223153000 +0100" channel="Movistar Plus">
+  <programme start="20261223143100 +0100" stop="20261223153000 +0100" channel="Movistar Plus">
     <title>Informe Plus. Ba-lon-ces-to. 2006. Más allá del oro</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Los doce campeones del mundo de Japón 2006, con Pau Gasol, Juan Carlos Navarro y Jorge Garbajosa a la cabeza, se reúnen en esta nueva entrega de Informe Plus para recordar el campeonato que cambió el deporte español.
@@ -45065,7 +45154,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223153000 +0100" stop="20261223172000 +0100" channel="Movistar Plus">
+  <programme start="20261223153000 +0100" stop="20261223171900 +0100" channel="Movistar Plus">
     <title>Arma letal 2</title>
     <sub-title>1989 | ⑱ | ★6.8/10</sub-title>
     <desc>(Cine,Acción) Relegados a vigilar a un testigo protegido, los detectives Riggs y Murtaugh deciden investigar por su cuenta.
@@ -45085,7 +45174,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223172000 +0100" stop="20261223184000 +0100" channel="Movistar Plus">
+  <programme start="20261223171900 +0100" stop="20261223184000 +0100" channel="Movistar Plus">
     <title>Un verano en Ibiza</title>
     <sub-title>2019 | ⑦ | ★6.6/10</sub-title>
     <desc>(Cine,Comedia) Philippe, un veterano podólogo, trata de llevarse bien con los hijos adolescentes de su nueva y joven pareja.
@@ -45105,7 +45194,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223184000 +0100" stop="20261223191700 +0100" channel="Movistar Plus">
+  <programme start="20261223184000 +0100" stop="20261223191500 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · El karma</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Humor) Valeria Ros y Andoni Agirregomezkorta son los invitados de este "Ilustres Ignorantes Viajeros" desde Bilbao en el que debaten sobre "El karma" ¿Qué les ha devuelto la vida en forma de karma, para bien o para mal?
@@ -45119,7 +45208,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261223191700 +0100" stop="20261223194600 +0100" channel="Movistar Plus">
+  <programme start="20261223191500 +0100" stop="20261223194400 +0100" channel="Movistar Plus">
     <title>Leo Talks T6 · Bendita pereza</title>
     <sub-title>2026 | ⑫ | ★6.6/10</sub-title>
     <desc>(Entretenimiento,Humor) Leo reivindica la pereza como motor del progreso. El cómico repasa en clave de humor los inventos, costumbres y absurdos de la vida moderna para demostrar que los grandes avances nacen de querer esforzarse lo menos posible. La risa está asegurada.
@@ -45134,9 +45223,9 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223194600 +0100" stop="20261223211200 +0100" channel="Movistar Plus">
+  <programme start="20261223194400 +0100" stop="20261223211000 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -45145,10 +45234,10 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>2.0/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223211200 +0100" stop="20261223220700 +0100" channel="Movistar Plus">
+  <programme start="20261223211000 +0100" stop="20261223220700 +0100" channel="Movistar Plus">
     <title>Planeta azul III: Costas tropicales</title>
     <sub-title>2025 | TP</sub-title>
     <desc>(Documentales,Naturaleza) Las aguas cálidas y soleadas de los trópicos albergan algunos de los ecosistemas más ricos del planeta: desde arrecifes de coral hasta lagunas y manglares.Los peces, tortugas, tiburones y otras especies intentan prosperar en un entorno competitivo.
@@ -45160,7 +45249,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223220700 +0100" stop="20261224003900 +0100" channel="Movistar Plus">
+  <programme start="20261223220700 +0100" stop="20261224004000 +0100" channel="Movistar Plus">
     <title>Misión: Imposible. Sentencia mortal. Parte uno</title>
     <sub-title>2023 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Acción) En su vuelta a casa bajo el hielo del mar de Bering, el submarino más avanzado de la Federación Rusa, el supuestamente indetectable K599 Sebastopol, es localizado y atacado por un submarino estadounidense que inmediatamente desaparece como un fantasma.
@@ -45180,7 +45269,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224003900 +0100" stop="20261224010900 +0100" channel="Movistar Plus">
+  <programme start="20261224004000 +0100" stop="20261224010900 +0100" channel="Movistar Plus">
     <title>Bakalá T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -45195,9 +45284,9 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224010900 +0100" stop="20261224014800 +0100" channel="Movistar Plus">
+  <programme start="20261224010900 +0100" stop="20261224014900 +0100" channel="Movistar Plus">
     <title>Crímenes: Muerte en el taxi (parte 1)</title>
-    <sub-title>2026 | ⑯ | ★6.6/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.4/10</sub-title>
     <desc>(Documentales,True crime) Todo apunta a un robo que no lo es. Pistas falsas, mensajes anónimos y relaciones que parecen irrelevantes construyen un laberinto donde nada es lo que parece.
 · País: España
 · Dirección: Carles Porta.</desc>
@@ -45207,10 +45296,10 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224014800 +0100" stop="20261224023200 +0100" channel="Movistar Plus">
+  <programme start="20261224014900 +0100" stop="20261224023300 +0100" channel="Movistar Plus">
     <title>Crímenes: Muerte en el taxi (parte 2)</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Documentales,True crime) Todo apunta a un robo que no lo es. Pistas falsas, mensajes anónimos y relaciones que parecen irrelevantes construyen un laberinto donde nada es lo que parece.
@@ -45225,7 +45314,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224023200 +0100" stop="20261224031500 +0100" channel="Movistar Plus">
+  <programme start="20261224023300 +0100" stop="20261224031600 +0100" channel="Movistar Plus">
     <title>La historia de Michael Jackson · Fama</title>
     <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Biografía) Michael Jackson pasa de ser un artista infantil a convertirse en una superestrella. Jackson tuvo una infancia estricta junto a sus diez hermanos, dedicada a actuar en clubes de striptease y bares de mala reputación.
@@ -45240,7 +45329,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224031500 +0100" stop="20261224035700 +0100" channel="Movistar Plus">
+  <programme start="20261224031600 +0100" stop="20261224035700 +0100" channel="Movistar Plus">
     <title>La historia de Michael Jackson · Repercusiones</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Documentales,Biografía) A principios de los años 90, Michael Jackson parece intocable. Encadena éxitos mundiales y mientras la prensa sensacionalista lo presenta como un excéntrico inofensivo, las primeras acusaciones de abuso infantil sacuden su imagen.
@@ -45255,7 +45344,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224035700 +0100" stop="20261224043900 +0100" channel="Movistar Plus">
+  <programme start="20261224035700 +0100" stop="20261224044000 +0100" channel="Movistar Plus">
     <title>La historia de Michael Jackson · Contraataque</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Documentales,Biografía) El caso judicial contra Michael es archivado y el artista intenta reconstruir su imagen pública formando una familia y presentándose como un padre ejemplar.
@@ -45270,9 +45359,9 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224043900 +0100" stop="20261224052900 +0100" channel="Movistar Plus">
+  <programme start="20261224044000 +0100" stop="20261224052700 +0100" channel="Movistar Plus">
     <title>La historia de Michael Jackson · Resurrección</title>
-    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Documentales,Biografía) Problemas financieros, polémicas y episodios cada vez más desconcertantes marcan los últimos años de Michael. En 2009 anuncia su esperado regreso a los escenarios con una serie de conciertos en Londres, pero el 25 de junio fallece inesperadamente.
 · País: Reino Unido
 · Dirección: Sophie Fuller.</desc>
@@ -45282,14 +45371,25 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224052900 +0100" stop="20261224065000 +0100" channel="Movistar Plus">
-    <title>Documentales</title>
-    <desc>Programa por determinar...</desc>
+  <programme start="20261224052700 +0100" stop="20261224064500 +0100" channel="Movistar Plus">
+    <title>Mitski en concierto</title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <desc>(Música,Concierto) En septiembre de 2024, Mitski se presentó en el Fox Theatre de Atlanta con una banda de siete músicos. La cantautora indie mezcló temas de su aclamado séptimo álbum, “The land is inhospitable and so are we”, con nuevas versiones de su repertorio.
+· País: Estados Unidos
+· Dirección: Grant James.</desc>
+    <category>Música, Concierto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522712"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261224065000 +0100" stop="20261224091300 +0100" channel="Movistar Plus">
+  <programme start="20261224064500 +0100" stop="20261224090800 +0100" channel="Movistar Plus">
     <title>Stray Kids: The dominATE Experience</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Documentales,Música) Un asiento en primera fila para ver a la sensación mundial, el grupo sur coreano de K-pop "Stray Kids" en su histórica gira DominATE World Tour, que recorrió 34 ciudades batiendo récords.
@@ -45305,49 +45405,49 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224091300 +0100" stop="20261224095800 +0100" channel="Movistar Plus">
+  <programme start="20261224090800 +0100" stop="20261224095300 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El premio gordo</title>
-    <sub-title>2026 | ⑦ | ★10.0/10</sub-title>
+    <sub-title>2026 | ⑦ | ★9.0/10</sub-title>
     <desc>(Documentales,Actualidad) El 22 de diciembre de 2025 cae el Gordo de la Lotería en Villamanín, León. La comisión de fiestas del pueblo ha vendido el número premiado. Pero la alegría dura poco, han vendido 50 papeletas de más y ahora tienen que explicárselo a todo el mundo.
 · País: España
 · Dirección: Paula Palacios.</desc>
     <category>Documentales, Actualidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523938"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527416"/>
     <rating system="ES">
       <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>10.0/10</value>
+      <value>9.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224095800 +0100" stop="20261224103800 +0100" channel="Movistar Plus">
+  <programme start="20261224095300 +0100" stop="20261224103300 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El lío gordo</title>
     <sub-title>2026 | ⑦</sub-title>
     <desc>(Documentales,Actualidad) Comienza el registro de papeletas y la tensión se apodera de Villamanín, que tiene que decidir si acepta la solución propuesta por la comisión. Además, se añade la tentación de la compra-venta de papeletas, que es considerada un delito.
 · País: España
 · Dirección: Paula Palacios.</desc>
     <category>Documentales, Actualidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523938"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527417"/>
     <rating system="ES">
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261224103800 +0100" stop="20261224112000 +0100" channel="Movistar Plus">
+  <programme start="20261224103300 +0100" stop="20261224111800 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El día gordo</title>
-    <sub-title>2026 | ⑦ | ★10.0/10</sub-title>
+    <sub-title>2026 | ⑦ | ★9.4/10</sub-title>
     <desc>(Documentales,Actualidad) La primavera llega a Villamanín y comienza el cobro del premio. Mientras persiste el miedo a una denuncia, la comisión debe decidir si organizará las fiestas. Si todo sale bien, cumplirán su promesa y traer a Carolina Durante a tocar en el pueblo.
 · País: España
 · Dirección: Paula Palacios.</desc>
     <category>Documentales, Actualidad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523938"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527418"/>
     <rating system="ES">
       <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>10.0/10</value>
+      <value>9.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224112000 +0100" stop="20261224131800 +0100" channel="Movistar Plus">
+  <programme start="20261224111800 +0100" stop="20261224131800 +0100" channel="Movistar Plus">
     <title>La invención de Hugo</title>
     <sub-title>2011 | TP | ★7.4/10</sub-title>
     <desc>(Cine,Aventuras) París, década de 1930. Hugo, un niño huérfano que vive en una estación de tren, aprendió de su padre y de su tío cómo arreglar relojes y otros artilugios. Ahora, la única cosa que le queda de su padre es un robot que funciona con una llave especial.
@@ -45367,7 +45467,7 @@
       <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224131800 +0100" stop="20261224141300 +0100" channel="Movistar Plus">
+  <programme start="20261224131800 +0100" stop="20261224141500 +0100" channel="Movistar Plus">
     <title>El primer villancico</title>
     <sub-title>2015 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Sociedad) ¿Qué sería de la Navidad sin villancicos? Estas canciones populares son una parte esencial de la cultura cristiana. Este documental indaga sobre el origen de "Noche de Paz", un villancico que ha sido traducido a más de 300 idiomas.
@@ -45382,10 +45482,10 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224141300 +0100" stop="20261224154000 +0100" channel="Movistar Plus">
+  <programme start="20261224141500 +0100" stop="20261224154000 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Informe Plus. Amaya Valdemoro. Un caballo de carreras -.
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525472"/>
@@ -45393,10 +45493,10 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>2.0/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224154000 +0100" stop="20261224172200 +0100" channel="Movistar Plus">
+  <programme start="20261224154000 +0100" stop="20261224172300 +0100" channel="Movistar Plus">
     <title>La leyenda de Tarzán</title>
     <sub-title>2016 | ⑦ | ★7.2/10</sub-title>
     <desc>(Cine,Aventuras) El Primer Ministro británico anuncia a Lord Greystoke que Leopoldo de Bélgica lo ha invitado a volver al Congo para contemplar las mejoras que lleva a cabo en el país... una misión que puede ser muy beneficiosa para los intereses del propio Reino Unido.
@@ -45416,7 +45516,7 @@
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224172200 +0100" stop="20261224190000 +0100" channel="Movistar Plus">
+  <programme start="20261224172300 +0100" stop="20261224190200 +0100" channel="Movistar Plus">
     <title>Gremlins</title>
     <sub-title>1984 | ⑦ | ★7.8/10</sub-title>
     <desc>(Cine,Fantástico) Un adolescente recibe un extraño animalito llamado Guizmo como regalo. Para su cuidado solo hay que seguir tres sencillas reglas que nunca se debe saltar.
@@ -45436,7 +45536,7 @@
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224190000 +0100" stop="20261224195500 +0100" channel="Movistar Plus">
+  <programme start="20261224190200 +0100" stop="20261224195700 +0100" channel="Movistar Plus">
     <title>Gremlins: la historia de la saga</title>
     <sub-title>2025 | ⑦</sub-title>
     <desc>(Documentales,Documental cine) “Gremlins” es mucho más que una entrañable comedia de terror navideña. A través de material de archivo, fragmentos de la película, y entrevistas a sus creadores, este documental muestra cómo la cinta es una crítica al "sueño americano" de los 80.
@@ -45448,7 +45548,7 @@
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261224195500 +0100" stop="20261224204500 +0100" channel="Movistar Plus">
+  <programme start="20261224195700 +0100" stop="20261224204500 +0100" channel="Movistar Plus">
     <title>Dulce Navidad</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Sociedad) Este documental viaja a Nueva York, Reino Unido y Suecia para visitar tres de las tiendas de caramelos más grandes del mundo durante una de las épocas más especiales del año. Un viaje navideño a través de algunos de los destinos más dulces del planeta.
@@ -45508,7 +45608,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261224231000 +0100" stop="20261225005500 +0100" channel="Movistar Plus">
+  <programme start="20261224231000 +0100" stop="20261225005300 +0100" channel="Movistar Plus">
     <title>La cena</title>
     <sub-title>2025 | ⑫ | ★7.0/10</sub-title>
     <desc>(Cine,Comedia) Tras el final de la Guerra Civil, a Franco se le antoja celebrar la victoria en el Hotel Palace, ahora un hospital. Un teniente, un maître y un grupo de prisioneros republicanos, deben preparar un banquete exprés... pero, en la cocina, se trama algo más.
@@ -45528,7 +45628,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225005500 +0100" stop="20261225013000 +0100" channel="Movistar Plus">
+  <programme start="20261225005300 +0100" stop="20261225012800 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · El karma</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Humor) Valeria Ros y Andoni Agirregomezkorta son los invitados de este "Ilustres Ignorantes Viajeros" desde Bilbao en el que debaten sobre "El karma" ¿Qué les ha devuelto la vida en forma de karma, para bien o para mal?
@@ -45542,7 +45642,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225013000 +0100" stop="20261225022700 +0100" channel="Movistar Plus">
+  <programme start="20261225012800 +0100" stop="20261225022700 +0100" channel="Movistar Plus">
     <title>Una noche con Elton John y Brandi Carlile</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Música,Concierto) Sir Elton John y la ganadora de 11 premios Grammy Brandi Carlile interpretan las canciones de su álbum conjunto “Who Believes in Angels?” así como clásicos atemporales de cada una de sus carreras como "Your song" o "I'm Still Standing".
@@ -45571,7 +45671,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225033200 +0100" stop="20261225050700 +0100" channel="Movistar Plus">
+  <programme start="20261225033200 +0100" stop="20261225050800 +0100" channel="Movistar Plus">
     <title>Queen Rock Montreal</title>
     <sub-title>2024 | TP | ★6.0/10</sub-title>
     <desc>(Música,Concierto) El icónico concierto de 1981 en Montreal remasterizado digitalmente por primera vez con la calidad de imagen y sonido propia de The IMAX Experience, incluyendo sonido envolvente e imágenes de una nitidez extraordinaria.
@@ -45587,7 +45687,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225050700 +0100" stop="20261225062900 +0100" channel="Movistar Plus">
+  <programme start="20261225050800 +0100" stop="20261225062900 +0100" channel="Movistar Plus">
     <title>We Want the Funk!</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Música) El funk fue la banda sonora de una época, finales de los 60, cuando los afroamericanos expresaban su identidad con fuerza. Músicos como Sly Stone y Prince lo impulsaron, allanando el camino para el surgimiento del hip-hop a principios de los 80.
@@ -45602,8 +45702,18 @@
     </star-rating>
   </programme>
   <programme start="20261225062900 +0100" stop="20261225080500 +0100" channel="Movistar Plus">
-    <title>Documentales</title>
-    <desc>Programa por determinar...</desc>
+    <title>Lucha de gigantes 2026</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Música,Concierto) El concierto "Lucha de Gigantes" de Acción contra el Hambre, con Emilio Aragón al frente, ha reunido a artistas como Raphael, Ara Malikian, Alice Wonder, Salvador Sobral, Travis Birds o Ismael Serrano para rendir tributo a los que luchan por los demás.
+· País: España</desc>
+    <category>Música, Concierto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4467804"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261225080500 +0100" stop="20261225094700 +0100" channel="Movistar Plus">
     <title>Andrea Bocelli: Because I Believe</title>
@@ -45723,7 +45833,7 @@
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2736117V4483546"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526692"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
