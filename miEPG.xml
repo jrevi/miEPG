@@ -9775,7 +9775,7 @@
   </programme>
   <programme start="20261222200500 +0100" stop="20261222204500 +0100" channel="DAZN 1">
     <title>The Post T1 E11</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Revive lo mejor de cada fin de semana en "The Post", el programa con el mejor análisis y resúmenes de la jornada de fútbol internacional con Jaume Naveira, Nacho González y David Fer a los mandos.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -9783,6 +9783,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261222204500 +0100" stop="20261222224800 +0100" channel="DAZN 1">
     <title>DIRECTO Inter - Lazio T26/27 · Supercopa de Italia</title>
@@ -9936,7 +9939,7 @@
   </programme>
   <programme start="20261223183000 +0100" stop="20261223190500 +0100" channel="DAZN 1">
     <title>The Post T1 E11</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Revive lo mejor de cada fin de semana en "The Post", el programa con el mejor análisis y resúmenes de la jornada de fútbol internacional con Jaume Naveira, Nacho González y David Fer a los mandos.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -9944,6 +9947,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261223190500 +0100" stop="20261223210500 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 16: Liverpool - Tottenham</title>
@@ -16798,7 +16804,7 @@
   </programme>
   <programme start="20261222061500 +0100" stop="20261222071500 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -16806,9 +16812,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222071500 +0100" stop="20261222083000 +0100" channel="Eurosport 1">
     <title>Resumen de la temporada ciclista F</title>
@@ -16848,7 +16851,7 @@
   </programme>
   <programme start="20261222110000 +0100" stop="20261222120000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -16856,9 +16859,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222120000 +0100" stop="20261222124000 +0100" channel="Eurosport 1">
     <title>Mundial de snooker T25/26 · Final: Shaun Murphy - Wu Yize</title>
@@ -16970,7 +16970,7 @@
   </programme>
   <programme start="20261222200000 +0100" stop="20261222203000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -16978,9 +16978,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222203000 +0100" stop="20261222220000 +0100" channel="Eurosport 1">
     <title>DIRECTO Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Courchevel</title>
@@ -17038,7 +17035,7 @@
   </programme>
   <programme start="20261223013000 +0100" stop="20261223020000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -17046,9 +17043,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261223020000 +0100" stop="20261223030000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí acrobático - Copper T26/27 · Halfpipe</title>
@@ -17229,7 +17223,7 @@
   </programme>
   <programme start="20261223170000 +0100" stop="20261223173000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -17237,9 +17231,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261223173000 +0100" stop="20261223191500 +0100" channel="Eurosport 1">
     <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Madonna di Campiglio</title>
@@ -18122,7 +18113,7 @@
   </programme>
   <programme start="20261222091500 +0100" stop="20261222100000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -18130,9 +18121,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222100000 +0100" stop="20261222120000 +0100" channel="Eurosport 2">
     <title>Mundial de snooker T25/26 · Final: Shaun Murphy - Wu Yize</title>
@@ -18169,7 +18157,7 @@
   </programme>
   <programme start="20261222140000 +0100" stop="20261222150000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -18177,9 +18165,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222150000 +0100" stop="20261222153500 +0100" channel="Eurosport 2">
     <title>Copa del mundo de combinada nórdica M - Ramsau T26/27 · Trampolín normal - Día 2</title>
@@ -18275,7 +18260,7 @@
   </programme>
   <programme start="20261222230000 +0100" stop="20261223000000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -18283,9 +18268,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261223000000 +0100" stop="20261223020000 +0100" channel="Eurosport 2">
     <title>Abierto de Gran Bretaña de snooker T26/27 · Final: Mark Selby vs Jak Jones</title>
@@ -18328,7 +18310,7 @@
   </programme>
   <programme start="20261223040000 +0100" stop="20261223050000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -18336,9 +18318,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261223050000 +0100" stop="20261223070000 +0100" channel="Eurosport 2">
     <title>Abierto de Gran Bretaña de snooker T26/27 · Final: Mark Selby vs Jak Jones</title>
@@ -19112,7 +19091,7 @@
   </programme>
   <programme start="20261226070000 +0100" stop="20261226080000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Alta Badía T26/27 · Eslalon - 2ª manga</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Una de las citas más exigentes del calendario técnico en la Copa del mundo.
 · País: Italia</desc>
     <category>Deportes, Esquí alpino</category>
@@ -19120,9 +19099,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261226080000 +0100" stop="20261226090000 +0100" channel="Eurosport 2">
     <title>Eslalon - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Courchevel</title>
@@ -26728,14 +26704,14 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222163000 +0100" stop="20261222173000 +0100" channel="M+ Deportes">
+  <programme start="20261222163000 +0100" stop="20261222172500 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · Next Gen ATP</title>
     <sub-title>2026</sub-title>
     <desc>(Deportes,Programa deportes) Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
     <category>Deportes, Programa deportes</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2735262V4483969"/>
   </programme>
-  <programme start="20261222173000 +0100" stop="20261222180500 +0100" channel="M+ Deportes">
+  <programme start="20261222172500 +0100" stop="20261222180000 +0100" channel="M+ Deportes">
     <title>Eurofighters T26/27 E13</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Eurofighters llega una temporada más para ofrecerte el mejor repaso de cada semana de competición en este clásico de los viernes. Los equipos españoles serán nuestro centro de atención, pero no nos perderemos nada de lo que suceda por toda Europa.
@@ -26750,7 +26726,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222180500 +0100" stop="20261222193500 +0100" channel="M+ Deportes">
+  <programme start="20261222180000 +0100" stop="20261222193500 +0100" channel="M+ Deportes">
     <title>NCAA T26/27 · Temporada Regular: Houston - Florida St</title>
     <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Arranca la NCAA, la competición que nos hace disfrutar del mejor baloncesto universitario del mundo. 68 equipos luchan por llegar a la gran final de esta 80ª edición, donde North Carolina defiende título.</desc>
@@ -29706,16 +29682,13 @@
   </programme>
   <programme start="20261222111500 +0100" stop="20261222161500 +0100" channel="M+ Golf">
     <title>Masters de Augusta T2026 · (World Feed) Jornada 4. Parte 2</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Primer Major de la temporada. Augusta National recibirá a Jon Rahm, Sergio García y José María Olazabal. Rory McIlroy defenderá Chaqueta Verde ante Scottie Scheffler, nº1 del mundo, Bryson Dechambeau o Justin Rose.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4469118"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222161500 +0100" stop="20261222164000 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · Cambo</title>
@@ -29768,16 +29741,13 @@
   </programme>
   <programme start="20261222201500 +0100" stop="20261223011500 +0100" channel="M+ Golf">
     <title>Masters de Augusta T2026 · (World Feed) Jornada 4. Parte 2</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Primer Major de la temporada. Augusta National recibirá a Jon Rahm, Sergio García y José María Olazabal. Rory McIlroy defenderá Chaqueta Verde ante Scottie Scheffler, nº1 del mundo, Bryson Dechambeau o Justin Rose.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4469118"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261223011500 +0100" stop="20261223080000 +0100" channel="M+ Golf">
     <title>M+ Golf</title>
@@ -29832,7 +29802,7 @@
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
     <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2725321V4467367"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2739372V4467367"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -31964,7 +31934,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222073000 +0100" stop="20261222080100 +0100" channel="M+ LaLiga">
+  <programme start="20261222073000 +0100" stop="20261222080000 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. Ronaldo al Madrid. Historia de un fichaje</title>
     <sub-title>2022 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) En el verano de 2002 y tras los fichajes de Figo y Zidane, el R. Madrid consolidaba su proyecto galáctico con la llegada del campeón Mundial Ronaldo Nazario. Informe+ reconstruye la historia de un fichaje marcado por una por una negociación in extremis.
@@ -31978,7 +31948,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222080100 +0100" stop="20261222095400 +0100" channel="M+ LaLiga">
+  <programme start="20261222080000 +0100" stop="20261222095400 +0100" channel="M+ LaLiga">
     <title>LALIGA HYPERMOTION T26/27 · Jornada 19: Albacete BP - RCD Mallorca</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Albacete BP ha hecho del Carlos Belmonte su refugio en plena pelea por la permanencia.El RCD Mallorca, quinto con 31 puntos, solo ha encajado 11 goles, la cifra más baja de la categoría tras la del líder.
@@ -32000,7 +31970,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222100600 +0100" stop="20261222101900 +0100" channel="M+ LaLiga">
+  <programme start="20261222100600 +0100" stop="20261222101800 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA EA Sports T26/27 · Jornada 17: Athletic Club - Real Betis</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.
@@ -32011,7 +31981,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222101900 +0100" stop="20261222103100 +0100" channel="M+ LaLiga">
+  <programme start="20261222101800 +0100" stop="20261222103100 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA EA Sports T26/27 · Jornada 17: FC Barcelona - Real Sociedad</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.
@@ -32044,7 +32014,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222105500 +0100" stop="20261222110800 +0100" channel="M+ LaLiga">
+  <programme start="20261222105500 +0100" stop="20261222110700 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA EA Sports T26/27 · Jornada 17: Getafe CF - Levante UD</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.
@@ -32055,7 +32025,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222110800 +0100" stop="20261222112000 +0100" channel="M+ LaLiga">
+  <programme start="20261222110700 +0100" stop="20261222112000 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA EA Sports T26/27 · Jornada 17: CA Osasuna - Villarreal CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Primera División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la máxima competición del fútbol español.
@@ -32099,7 +32069,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222120100 +0100" stop="20261222132600 +0100" channel="M+ LaLiga">
+  <programme start="20261222120100 +0100" stop="20261222132500 +0100" channel="M+ LaLiga">
     <title>DeportePlus con Juanma Castaño T26/27 · 20/12/2026</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un lugar donde cabe todo el deporte que se juega en el planeta. La emoción y la pasión al completo de la mano de Juanma Castaño.
@@ -32114,7 +32084,7 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222132600 +0100" stop="20261222151900 +0100" channel="M+ LaLiga">
+  <programme start="20261222132500 +0100" stop="20261222151800 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: Valencia CF - RCD Espanyol de Barcelona</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -32125,7 +32095,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222151900 +0100" stop="20261222161500 +0100" channel="M+ LaLiga">
+  <programme start="20261222151800 +0100" stop="20261222161500 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T10 · Mikel Merino</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
@@ -32141,7 +32111,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222161500 +0100" stop="20261222181100 +0100" channel="M+ LaLiga">
+  <programme start="20261222161500 +0100" stop="20261222181000 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: CA Osasuna - Villarreal CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -32152,7 +32122,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222181100 +0100" stop="20261222193400 +0100" channel="M+ LaLiga">
+  <programme start="20261222181000 +0100" stop="20261222193400 +0100" channel="M+ LaLiga">
     <title>DeportePlus con Juanma Castaño T26/27 · 20/12/2026</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un lugar donde cabe todo el deporte que se juega en el planeta. La emoción y la pasión al completo de la mano de Juanma Castaño.
@@ -32200,7 +32170,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222195000 +0100" stop="20261222195600 +0100" channel="M+ LaLiga">
+  <programme start="20261222195000 +0100" stop="20261222195500 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Real Sociedad B - Córdoba CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32211,7 +32181,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222195600 +0100" stop="20261222200100 +0100" channel="M+ LaLiga">
+  <programme start="20261222195500 +0100" stop="20261222200100 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: UD Almería - Real Valladolid CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32233,7 +32203,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222200600 +0100" stop="20261222201200 +0100" channel="M+ LaLiga">
+  <programme start="20261222200600 +0100" stop="20261222201100 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: CD Tenerife - Real Oviedo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32244,7 +32214,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222201200 +0100" stop="20261222202400 +0100" channel="M+ LaLiga">
+  <programme start="20261222201100 +0100" stop="20261222202400 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: FC Andorra - Cádiz CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32277,7 +32247,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222204200 +0100" stop="20261222205100 +0100" channel="M+ LaLiga">
+  <programme start="20261222204200 +0100" stop="20261222205000 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: CD Castellón - Granada CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32288,7 +32258,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222205100 +0100" stop="20261222224200 +0100" channel="M+ LaLiga">
+  <programme start="20261222205000 +0100" stop="20261222224100 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: Deportivo Alavés - Elche CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -32299,7 +32269,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222224200 +0100" stop="20261222234200 +0100" channel="M+ LaLiga">
+  <programme start="20261222224100 +0100" stop="20261222234100 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. Tenerife 1992</title>
     <sub-title>2022 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) El desenlace de LaLiga 91/92, fue uno de los más agónicos que se recuerdan. Sin embargo, aquella disputa entre Barça y Real Madrid esconde la historia de un tercero en discordia, la del CD Tenerife de Jorge Valdano.
@@ -32313,7 +32283,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222234200 +0100" stop="20261223015400 +0100" channel="M+ LaLiga">
+  <programme start="20261222234100 +0100" stop="20261223015300 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: FC Barcelona - Real Sociedad</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -32324,7 +32294,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223015400 +0100" stop="20261223015900 +0100" channel="M+ LaLiga">
+  <programme start="20261223015300 +0100" stop="20261223015800 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: CE Sabadell - UD Las Palmas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32335,7 +32305,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223015900 +0100" stop="20261223020400 +0100" channel="M+ LaLiga">
+  <programme start="20261223015800 +0100" stop="20261223020400 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: AD Ceuta FC - SD Eibar</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32346,7 +32316,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223020400 +0100" stop="20261223021000 +0100" channel="M+ LaLiga">
+  <programme start="20261223020400 +0100" stop="20261223020900 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Burgos CF - Girona FC</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32357,7 +32327,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223021000 +0100" stop="20261223021500 +0100" channel="M+ LaLiga">
+  <programme start="20261223020900 +0100" stop="20261223021500 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Real Sociedad B - Córdoba CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32368,7 +32338,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223021500 +0100" stop="20261223022100 +0100" channel="M+ LaLiga">
+  <programme start="20261223021500 +0100" stop="20261223022000 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: UD Almería - Real Valladolid CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32379,7 +32349,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223022100 +0100" stop="20261223022600 +0100" channel="M+ LaLiga">
+  <programme start="20261223022000 +0100" stop="20261223022500 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Albacete BP - RCD Mallorca</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32390,7 +32360,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223022600 +0100" stop="20261223023100 +0100" channel="M+ LaLiga">
+  <programme start="20261223022500 +0100" stop="20261223023100 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: CD Tenerife - Real Oviedo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32401,7 +32371,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223023100 +0100" stop="20261223024400 +0100" channel="M+ LaLiga">
+  <programme start="20261223023100 +0100" stop="20261223024300 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: FC Andorra - Cádiz CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32412,7 +32382,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223024400 +0100" stop="20261223025600 +0100" channel="M+ LaLiga">
+  <programme start="20261223024300 +0100" stop="20261223025500 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Real Sporting - CD Leganés</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32423,7 +32393,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223025600 +0100" stop="20261223030100 +0100" channel="M+ LaLiga">
+  <programme start="20261223025500 +0100" stop="20261223030100 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: Celta Fortuna - CD Eldense</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32434,7 +32404,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223030100 +0100" stop="20261223031000 +0100" channel="M+ LaLiga">
+  <programme start="20261223030100 +0100" stop="20261223030900 +0100" channel="M+ LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: CD Castellón - Granada CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
@@ -32445,7 +32415,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223031000 +0100" stop="20261223040500 +0100" channel="M+ LaLiga">
+  <programme start="20261223030900 +0100" stop="20261223040400 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T5 · Thibaut Courtois</title>
     <sub-title>2022 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Jorge Valdano visita a uno de los jugadores básicos en el Real Madrid campeón de liga y finalista de la Liga de Campeones. Courtois y Valdano tendrán una charla muy distendida no sólo sobre el fútbol, también sobre la vida en general del portero belga.
@@ -32461,7 +32431,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223040500 +0100" stop="20261223055800 +0100" channel="M+ LaLiga">
+  <programme start="20261223040400 +0100" stop="20261223055800 +0100" channel="M+ LaLiga">
     <title>LALIGA HYPERMOTION T26/27 · Jornada 19: Albacete BP - RCD Mallorca</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Albacete BP ha hecho del Carlos Belmonte su refugio en plena pelea por la permanencia.El RCD Mallorca, quinto con 31 puntos, solo ha encajado 11 goles, la cifra más baja de la categoría tras la del líder.
@@ -37529,7 +37499,7 @@
   </programme>
   <programme start="20261222111200 +0100" stop="20261222123600 +0100" channel="M+ Vamos">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -37538,7 +37508,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261222123600 +0100" stop="20261222140800 +0100" channel="M+ Vamos">
@@ -37622,7 +37592,7 @@
   </programme>
   <programme start="20261222182900 +0100" stop="20261222195300 +0100" channel="M+ Vamos">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -37631,7 +37601,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261222195300 +0100" stop="20261222205500 +0100" channel="M+ Vamos">
@@ -38721,7 +38691,7 @@
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222060800 +0100" stop="20261222072800 +0100" channel="Movistar Plus">
+  <programme start="20261222060700 +0100" stop="20261222072700 +0100" channel="Movistar Plus">
     <title>Yo soy Joe Frazier</title>
     <sub-title>2025 | ⑯ | ★6.0/10</sub-title>
     <desc>(Documentales,Biografía) Joe Frazier fue campeón mundial de los pesos pesados entre 1970 y 1973. Este documental narra su ascenso, tanto dentro como fuera del ring, hasta alcanzar la cima del boxeo mundial.
@@ -38738,7 +38708,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222072800 +0100" stop="20261222075000 +0100" channel="Movistar Plus">
+  <programme start="20261222072700 +0100" stop="20261222075000 +0100" channel="Movistar Plus">
     <title>One Zoo Three: Superhéroes</title>
     <sub-title>2022 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Naturaleza) Con más de 800 animales en el zoo, los cuidadores no dan abasto. Siempre que pueden, los hermanos les echan una mano. Tras el consejo de su abuelo, prestan mucha atención a los superpoderes secretos de los animales.
@@ -38768,7 +38738,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222092700 +0100" stop="20261222112200 +0100" channel="Movistar Plus">
+  <programme start="20261222092700 +0100" stop="20261222112100 +0100" channel="Movistar Plus">
     <title>Memoria letal</title>
     <sub-title>1996 | ⑱ | ★6.4/10</sub-title>
     <desc>(Cine,Acción) Una maestra de escuela con amnesia contrata a un detective privado para que la ayude a descubrir su pasado.
@@ -38788,7 +38758,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222112200 +0100" stop="20261222121300 +0100" channel="Movistar Plus">
+  <programme start="20261222112100 +0100" stop="20261222121200 +0100" channel="Movistar Plus">
     <title>Maillot Verde. Otra forma de ganar · El rey de la montaña</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Documentales,Deportes) Tras años de trabajo, Caja Rural-Seguros RGA arranca el Tour de Francia consciente de que nadie espera grandes resultados de ellos. Frente a las enormes estructuras de los mejores equipos del mundo, parten como uno de los conjuntos más modestos.
@@ -38799,7 +38769,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222121300 +0100" stop="20261222131400 +0100" channel="Movistar Plus">
+  <programme start="20261222121200 +0100" stop="20261222131300 +0100" channel="Movistar Plus">
     <title>Maillot Verde. Otra forma de ganar · Sobrevivir al Tour</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Documentales,Deportes) Con el paso de los días, el Tour deja de ser una carrera para convertirse en una cuestión de resistencia. Las fuerzas empiezan a escasear, las lesiones aparecen y la fatiga se instala en cada miembro del equipo.
@@ -38810,9 +38780,9 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222131400 +0100" stop="20261222143800 +0100" channel="Movistar Plus">
+  <programme start="20261222131300 +0100" stop="20261222143700 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -38821,10 +38791,10 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222143800 +0100" stop="20261222153900 +0100" channel="Movistar Plus">
+  <programme start="20261222143700 +0100" stop="20261222153800 +0100" channel="Movistar Plus">
     <title>El día después T26/27 E15</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) 'El Día Después', uno de nuestros grandes clásicos, que una temporada más ofrece la visión más entretenida y original de la jornada liguera, y donde no va a faltar 'Lo que el ojo no ve'.
@@ -38839,7 +38809,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222153900 +0100" stop="20261222170600 +0100" channel="Movistar Plus">
+  <programme start="20261222153800 +0100" stop="20261222170600 +0100" channel="Movistar Plus">
     <title>El casoplón</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) Toñi, Carlos y sus hijos están pasando el peor verano de sus vidas: sin vacaciones, encerrados en su asfixiante piso y, para colmo, sin aire acondicionado. Todo cambia cuando a Carlos le dan trabajo como jardinero ¡en un casoplón!
@@ -38891,9 +38861,9 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222193500 +0100" stop="20261222201100 +0100" channel="Movistar Plus">
+  <programme start="20261222193500 +0100" stop="20261222201000 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · El karma</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Valeria Ros y Andoni Agirregomezkorta son los invitados de este "Ilustres Ignorantes Viajeros" desde Bilbao en el que debaten sobre "El karma" ¿Qué les ha devuelto la vida en forma de karma, para bien o para mal?
 · País: España
 · Presenta: Javier Coronas.
@@ -38904,9 +38874,12 @@
     <rating system="ES">
       <value>16</value>
     </rating>
+    <star-rating system="ES">
+      <value>2.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261222201100 +0100" stop="20261222203000 +0100" channel="Movistar Plus">
-    <title>Jornada 19: Virtus - Real Madrid T26/27 · Previa Euroliga de baloncesto</title>
+  <programme start="20261222201000 +0100" stop="20261222203000 +0100" channel="Movistar Plus">
+    <title>DIRECTO Jornada 19: Virtus - Real Madrid T26/27 · Previa Euroliga de baloncesto</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
@@ -38929,7 +38902,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222223000 +0100" stop="20261222231600 +0100" channel="Movistar Plus">
+  <programme start="20261222223000 +0100" stop="20261222231500 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El premio gordo</title>
     <sub-title>2026 | ⑦ | ★9.2/10</sub-title>
     <desc>(Documentales,Actualidad) El 22 de diciembre de 2025 cae el Gordo de la Lotería en Villamanín, León. La comisión de fiestas del pueblo ha vendido el número premiado. Pero la alegría dura poco, han vendido 50 papeletas de más y ahora tienen que explicárselo a todo el mundo.
@@ -38944,7 +38917,7 @@
       <value>9.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222231600 +0100" stop="20261222235600 +0100" channel="Movistar Plus">
+  <programme start="20261222231500 +0100" stop="20261222235500 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El lío gordo</title>
     <sub-title>2026 | ⑦</sub-title>
     <desc>(Documentales,Actualidad) Comienza el registro de papeletas y la tensión se apodera de Villamanín, que tiene que decidir si acepta la solución propuesta por la comisión. Además, se añade la tentación de la compra-venta de papeletas, que es considerada un delito.
@@ -38956,7 +38929,7 @@
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261222235600 +0100" stop="20261223003800 +0100" channel="Movistar Plus">
+  <programme start="20261222235500 +0100" stop="20261223003700 +0100" channel="Movistar Plus">
     <title>El Gordo de Villamanín: El día gordo</title>
     <sub-title>2026 | ⑦ | ★9.4/10</sub-title>
     <desc>(Documentales,Actualidad) La primavera llega a Villamanín y comienza el cobro del premio. Mientras persiste el miedo a una denuncia, la comisión debe decidir si organizará las fiestas. Si todo sale bien, cumplirán su promesa y traer a Carolina Durante a tocar en el pueblo.
@@ -38971,7 +38944,7 @@
       <value>9.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223003800 +0100" stop="20261223021100 +0100" channel="Movistar Plus">
+  <programme start="20261223003700 +0100" stop="20261223021100 +0100" channel="Movistar Plus">
     <title>Sin piedad</title>
     <sub-title>2019 | ⑯ | ★6.6/10</sub-title>
     <desc>(Cine,Oeste) Dos hermanos que huyen de una venganza segura se ven en medio de un duelo entre dos enemigos legendarios: Billy el Niño y el 'sheriff' Pat Garret.
@@ -38990,7 +38963,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223021100 +0100" stop="20261223030600 +0100" channel="Movistar Plus">
+  <programme start="20261223021100 +0100" stop="20261223030500 +0100" channel="Movistar Plus">
     <title>Crímenes: Traición</title>
     <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,True crime) El engaño más devastador es el que se vive dentro de casa. Una mujer asesinada por su pareja, ante una familia que lo consideraba un hijo más. La violencia machista se esconde tras gestos cotidianos, silencios y complicidades involuntarias.
@@ -39005,7 +38978,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223030600 +0100" stop="20261223053700 +0100" channel="Movistar Plus">
+  <programme start="20261223030500 +0100" stop="20261223053600 +0100" channel="Movistar Plus">
     <title>Patton</title>
     <sub-title>1970 | TP | ★6.6/10</sub-title>
     <desc>(Cine,Biopic) Biografía del general George S. Patton, quien tras vencer a Rommel en el norte de África, condujo a sus tropas de manera imparable a través de Europa hasta llegar al corazón de Alemania.
@@ -39025,7 +38998,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223053700 +0100" stop="20261223062300 +0100" channel="Movistar Plus">
+  <programme start="20261223053600 +0100" stop="20261223062200 +0100" channel="Movistar Plus">
     <title>Unidad 731: el Auschwitz japonés · En tiempo de monstruos</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Documentales,Sociedad) Los testimonios de supervivientes y de Hideo Shimizu, exmiembro vivo de la Unidad 731, revelan el funcionamiento interno del programa secreto japonés. Los experimentos médicos realizados con prisioneros demuestran que Japón usó armas biológicas masivas.
@@ -39039,7 +39012,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223062300 +0100" stop="20261223071200 +0100" channel="Movistar Plus">
+  <programme start="20261223062200 +0100" stop="20261223071200 +0100" channel="Movistar Plus">
     <title>Unidad 731: el Auschwitz japonés · La sombra alargada</title>
     <sub-title>2026 | ⑫ | ★6.4/10</sub-title>
     <desc>(Documentales,Sociedad) Muchos científicos y responsables de la Unidad 731 evitaron ser juzgados, amparados por un supuesto acuerdo secreto con Estados Unidos: dicha potencia obtuvo los datos de la investigación a cambio de inmunidad a miembros de la unidad.
@@ -39053,7 +39026,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223071200 +0100" stop="20261223073500 +0100" channel="Movistar Plus">
+  <programme start="20261223071200 +0100" stop="20261223073400 +0100" channel="Movistar Plus">
     <title>Informe Robinson T7 · La nostalgia de Pamich</title>
     <sub-title>2019 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un lugar y un deporte han marcado la vida de Abdon Pamich. Leyenda de los 50 kilómetros marcha, lo ganó todo en esa distancia. Su historia arranca en Fiume, la ciudad donde nació, en 1933. Una tierra de la que tuvo que huir con 14 años.
@@ -39068,7 +39041,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223073500 +0100" stop="20261223080500 +0100" channel="Movistar Plus">
+  <programme start="20261223073400 +0100" stop="20261223080500 +0100" channel="Movistar Plus">
     <title>Pequeños hábitos, grandes beneficios: Tomar el sol · Pequeños hábitos: Tomar el sol</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Ciencia tecnología) Tomar el sol con moderación activa la producción de vitamina C, que ayuda a absorver calcio y mantener los huesos fuertes.
@@ -39223,7 +39196,7 @@
   </programme>
   <programme start="20261223184000 +0100" stop="20261223191500 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · El karma</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Valeria Ros y Andoni Agirregomezkorta son los invitados de este "Ilustres Ignorantes Viajeros" desde Bilbao en el que debaten sobre "El karma" ¿Qué les ha devuelto la vida en forma de karma, para bien o para mal?
 · País: España
 · Presenta: Javier Coronas.
@@ -39234,6 +39207,9 @@
     <rating system="ES">
       <value>16</value>
     </rating>
+    <star-rating system="ES">
+      <value>2.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261223191500 +0100" stop="20261223194400 +0100" channel="Movistar Plus">
     <title>Leo Talks T6 · Bendita pereza</title>
@@ -39252,7 +39228,7 @@
   </programme>
   <programme start="20261223194400 +0100" stop="20261223211000 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -39261,7 +39237,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261223211000 +0100" stop="20261223220700 +0100" channel="Movistar Plus">
@@ -39356,7 +39332,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224031600 +0100" stop="20261224035700 +0100" channel="Movistar Plus">
+  <programme start="20261224031600 +0100" stop="20261224035800 +0100" channel="Movistar Plus">
     <title>La historia de Michael Jackson · Repercusiones</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Documentales,Biografía) A principios de los años 90, Michael Jackson parece intocable. Encadena éxitos mundiales y mientras la prensa sensacionalista lo presenta como un excéntrico inofensivo, las primeras acusaciones de abuso infantil sacuden su imagen.
@@ -39371,7 +39347,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224035700 +0100" stop="20261224044000 +0100" channel="Movistar Plus">
+  <programme start="20261224035800 +0100" stop="20261224044000 +0100" channel="Movistar Plus">
     <title>La historia de Michael Jackson · Contraataque</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Documentales,Biografía) El caso judicial contra Michael es archivado y el artista intenta reconstruir su imagen pública formando una familia y presentándose como un padre ejemplar.
@@ -39758,7 +39734,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225094700 +0100" stop="20261225122200 +0100" channel="Movistar Plus">
+  <programme start="20261225094700 +0100" stop="20261225122300 +0100" channel="Movistar Plus">
     <title>Wicked</title>
     <sub-title>2024 | TP | ★7.4/10</sub-title>
     <desc>(Cine,Cine musical) Glinda y Elphaba están a punto de comenzar su etapa como aprendices de brujas en la elitista universidad de Shiz en la Tierra de Oz.
@@ -39778,9 +39754,9 @@
       <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225122200 +0100" stop="20261225125800 +0100" channel="Movistar Plus">
+  <programme start="20261225122300 +0100" stop="20261225130000 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · El karma</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Valeria Ros y Andoni Agirregomezkorta son los invitados de este "Ilustres Ignorantes Viajeros" desde Bilbao en el que debaten sobre "El karma" ¿Qué les ha devuelto la vida en forma de karma, para bien o para mal?
 · País: España
 · Presenta: Javier Coronas.
@@ -39791,8 +39767,11 @@
     <rating system="ES">
       <value>16</value>
     </rating>
+    <star-rating system="ES">
+      <value>2.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261225125800 +0100" stop="20261225132900 +0100" channel="Movistar Plus">
+  <programme start="20261225130000 +0100" stop="20261225133000 +0100" channel="Movistar Plus">
     <title>Leo Talks T6 · La caña de España</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Leo Harlem celebra España en clave de humor. Critica la obsesión por viajar al extranjero, descubre tesoros locales, gastronomía, regiones y tradiciones poniendo en valor lo propio antes de admirar lo ajeno.
@@ -39807,7 +39786,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225132900 +0100" stop="20261225144100 +0100" channel="Movistar Plus">
+  <programme start="20261225133000 +0100" stop="20261225144300 +0100" channel="Movistar Plus">
     <title>Elegí un mal día para ser cómico</title>
     <sub-title>2026 | ⑯ | ★7.0/10</sub-title>
     <desc>(Entretenimiento) Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
@@ -39822,7 +39801,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225144100 +0100" stop="20261225155100 +0100" channel="Movistar Plus">
+  <programme start="20261225144300 +0100" stop="20261225155200 +0100" channel="Movistar Plus">
     <title>Somos monos</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
@@ -39834,7 +39813,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261225155100 +0100" stop="20261225180000 +0100" channel="Movistar Plus">
+  <programme start="20261225155200 +0100" stop="20261225180000 +0100" channel="Movistar Plus">
     <title>Love Actually</title>
     <sub-title>2003 | ⑯ | ★7.0/10</sub-title>
     <desc>(Cine,Comedia romántica) Varias historias románticas, desde un camarero sin suerte en el amor hasta el Primer Ministro británico, enamorado de una ayudante de su gabinete, se entrecruzan en el Londres previo a la Navidad.
@@ -39854,7 +39833,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225180000 +0100" stop="20261225203000 +0100" channel="Movistar Plus">
+  <programme start="20261225180000 +0100" stop="20261225203900 +0100" channel="Movistar Plus">
     <title>DIRECTO Diciembre: New York Knicks - San Antonio Spurs T26/27 · NBA</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
@@ -39868,9 +39847,9 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225203000 +0100" stop="20261225220000 +0100" channel="Movistar Plus">
+  <programme start="20261225203900 +0100" stop="20261225220600 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -39879,10 +39858,10 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>2.0/10</value>
+      <value>5.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225220000 +0100" stop="20261226004000 +0100" channel="Movistar Plus">
+  <programme start="20261225220600 +0100" stop="20261226004600 +0100" channel="Movistar Plus">
     <title>Misión: Imposible. Sentencia final</title>
     <sub-title>2025 | ⑫ | ★6.6/10</sub-title>
     <desc>(Cine,Acción) En la octava entrega de la legendaria saga, Ethan Hunt vuelve a desplegar toda su habilidad para una peligrosa misión: detener a Gabriel, un enemigo implacable que busca dominar "la Entidad", una IA capaz de cambiar el equilibrio global.
@@ -39902,7 +39881,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226004000 +0100" stop="20261226023500 +0100" channel="Movistar Plus">
+  <programme start="20261226004600 +0100" stop="20261226024100 +0100" channel="Movistar Plus">
     <title>The Punisher (El castigador)</title>
     <sub-title>2004 | ⑱ | ★6.8/10</sub-title>
     <desc>(Cine,Acción) Frank Castle, agente del FBI y exoperativo de las Fuerzas Especiales, realiza su última misión para poder tener una vida normal con su esposa e hijo. Sin embargo, durante la misión muere el hijo de un mafioso, que decide matar a la familia de Castle.
@@ -39922,7 +39901,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226023500 +0100" stop="20261226032000 +0100" channel="Movistar Plus">
+  <programme start="20261226024100 +0100" stop="20261226032600 +0100" channel="Movistar Plus">
     <title>Crímenes: Una muerte anunciada</title>
     <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,True crime) Rafael Mora sabía que querían matarlo. Lo dijo. Lo advirtió. Y, por eso, cuando lo asesinaron, nadie se sorprendió.
@@ -39937,7 +39916,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226032000 +0100" stop="20261226040500 +0100" channel="Movistar Plus">
+  <programme start="20261226032600 +0100" stop="20261226041300 +0100" channel="Movistar Plus">
     <title>Crímenes: Villa Olímpica</title>
     <sub-title>2026 | ⑯ | ★6.4/10</sub-title>
     <desc>(Documentales,True crime) El engaño es social. Una ciudad que se vende como moderna y segura descubre de golpe su cara más salvaje. Un grupo de jóvenes sale "de caza" y la violencia se normaliza hasta límites insoportables.
@@ -39952,7 +39931,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226040500 +0100" stop="20261226044900 +0100" channel="Movistar Plus">
+  <programme start="20261226041300 +0100" stop="20261226045700 +0100" channel="Movistar Plus">
     <title>Esta ambición desmedida E1</title>
     <sub-title>2023 | ⑫ | ★6.4/10</sub-title>
     <desc>(Documentales,Música) En 2021, el disco "El Madrileño" se convierte en un éxito sin precedentes. Un año después, hay que hacer una gira a la altura: el objetivo es cambiar las reglas del directo y hacer cine en tiempo real, una apuesta creativa monumental.
@@ -39968,7 +39947,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226044900 +0100" stop="20261226053700 +0100" channel="Movistar Plus">
+  <programme start="20261226045700 +0100" stop="20261226054500 +0100" channel="Movistar Plus">
     <title>Esta ambición desmedida E2</title>
     <sub-title>2023 | ⑫ | ★6.2/10</sub-title>
     <desc>(Documentales,Música) Arranca en España la gira con todas las entradas vendidas, un público entregado y el reconocimiento de la crítica. Sin embargo, a nivel interno, las tensiones para asimilar la estructura de un show tan complicado dan lugar a fricciones.
@@ -39984,7 +39963,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226053700 +0100" stop="20261226062200 +0100" channel="Movistar Plus">
+  <programme start="20261226054500 +0100" stop="20261226062800 +0100" channel="Movistar Plus">
     <title>Esta ambición desmedida E3</title>
     <sub-title>2023 | ⑫ | ★6.2/10</sub-title>
     <desc>(Documentales,Música) Llega el final de una gira que es ya un éxito indiscutible y que ha conquistado todo el mundo. Ahora que todo por fin funciona y ha superado el reto, ¿cuál será la nueva transformación que despierte su ambición de C. Tangana?
@@ -40000,7 +39979,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226062200 +0100" stop="20261226071100 +0100" channel="Movistar Plus">
+  <programme start="20261226062800 +0100" stop="20261226071600 +0100" channel="Movistar Plus">
     <title>Navidades en el Plaza</title>
     <sub-title>2020 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Sociedad) El Hotel Plaza de Nueva York se transforma todas las Navidades para convertirse en una de las principales atracciones turísticas de la isla de Manhattan. Descubrimos su interior y cómo se prepara su personal en unas fechas tan especiales.
@@ -40015,7 +39994,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226071100 +0100" stop="20261226074000 +0100" channel="Movistar Plus">
+  <programme start="20261226071600 +0100" stop="20261226074500 +0100" channel="Movistar Plus">
     <title>Pequeños hábitos, grandes beneficios: La jardinería · Pequeños hábitos: La jardinería</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Ciencia tecnología) La jardinería reduce el cortisol y estimula la liberación de endorfinas.
@@ -40029,7 +40008,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226074000 +0100" stop="20261226083100 +0100" channel="Movistar Plus">
+  <programme start="20261226074500 +0100" stop="20261226083600 +0100" channel="Movistar Plus">
     <title>Mundos inexplorados con Steve Backshall · Kamchatka: expedición al río de osos pardos</title>
     <sub-title>2021 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Naturaleza) Steve Backshall viaja a Rusia para realizar el primer descenso de un río inexplorado, que los lleva al corazón de una tierra con más osos pardos que cualquier otro lugar del mundo: Kamchatka, un territorio remoto en el lejano oriente de Rusia.
@@ -40045,7 +40024,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226083100 +0100" stop="20261226092600 +0100" channel="Movistar Plus">
+  <programme start="20261226083600 +0100" stop="20261226093100 +0100" channel="Movistar Plus">
     <title>Mundos inexplorados con Steve Backshall · Arabia Saudí: expedición al inframundo volcánico</title>
     <sub-title>2021 | TP | ★6.4/10</sub-title>
     <desc>(Documentales,Naturaleza) El paisaje de Arabia Saudí es mucho más que un desierto. Alberga extensos campos de lava volcánica. Ahora, nuevas investigaciones revelan una historia inesperada. Estos desiertos abrasadores fueron en su día verdes sabanas, repletas de todo tipo de vida.
@@ -40061,7 +40040,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226092600 +0100" stop="20261226101900 +0100" channel="Movistar Plus">
+  <programme start="20261226093100 +0100" stop="20261226102400 +0100" channel="Movistar Plus">
     <title>Planeta azul III: Costas tropicales</title>
     <sub-title>2025 | TP</sub-title>
     <desc>(Documentales,Naturaleza) Las aguas cálidas y soleadas de los trópicos albergan algunos de los ecosistemas más ricos del planeta: desde arrecifes de coral hasta lagunas y manglares.Los peces, tortugas, tiburones y otras especies intentan prosperar en un entorno competitivo.
@@ -40073,7 +40052,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261226101900 +0100" stop="20261226115500 +0100" channel="Movistar Plus">
+  <programme start="20261226102400 +0100" stop="20261226120000 +0100" channel="Movistar Plus">
     <title>El tesoro de Keops</title>
     <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
     <desc>(Cine,Aventuras) Cuando Christian Robinson descubre en unas excavaciones en El Ciro una misteriosa inscripción decide descifrar las pistas dejadas por Dominique Vivant Denon, el primer director del Louvre y emprende la mayor aventura de su vida.
@@ -40093,7 +40072,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226115500 +0100" stop="20261226132200 +0100" channel="Movistar Plus">
+  <programme start="20261226120000 +0100" stop="20261226132700 +0100" channel="Movistar Plus">
     <title>Karate Kid: Legends</title>
     <sub-title>2025 | ⑫ | ★6.4/10</sub-title>
     <desc>(Cine,Acción) Hace ya muchas generaciones que los Miyagi y los Han están unidos por la amistad y las artes marciales... y ahora el joven Li va a hacer que vuelvan a trabajar juntos.
@@ -40113,9 +40092,9 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226132200 +0100" stop="20261226135800 +0100" channel="Movistar Plus">
+  <programme start="20261226132700 +0100" stop="20261226140200 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · El karma</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Valeria Ros y Andoni Agirregomezkorta son los invitados de este "Ilustres Ignorantes Viajeros" desde Bilbao en el que debaten sobre "El karma" ¿Qué les ha devuelto la vida en forma de karma, para bien o para mal?
 · País: España
 · Presenta: Javier Coronas.
@@ -40126,8 +40105,11 @@
     <rating system="ES">
       <value>16</value>
     </rating>
+    <star-rating system="ES">
+      <value>2.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261226135800 +0100" stop="20261226153100 +0100" channel="Movistar Plus">
+  <programme start="20261226140200 +0100" stop="20261226153500 +0100" channel="Movistar Plus">
     <title>Wham! 10 días en China</title>
     <sub-title>2026 | ⑦</sub-title>
     <desc>(Documentales,Música) En abril de 1985, Wham! hizo historia al convertirse en el primer grupo de pop occidental en actuar en la China comunista. Los conciertos del dúo musical marcaron un hito cultural: el encuentro entre Oriente y Occidente, entre la música y la política.
@@ -40139,7 +40121,7 @@
       <value>7</value>
     </rating>
   </programme>
-  <programme start="20261226153100 +0100" stop="20261226170100 +0100" channel="Movistar Plus">
+  <programme start="20261226153500 +0100" stop="20261226170500 +0100" channel="Movistar Plus">
     <title>Tadeo Jones y la lámpara maravillosa</title>
     <sub-title>2026 | TP | ★7.8/10</sub-title>
     <desc>(Cine,Animación) Tadeo y Sara son ahora padres de Olimpia, una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el favorito. Mientras están de vacaciones en Londres, Sara sigue la pista hacia una lámpara maravillosa.
@@ -40157,9 +40139,9 @@
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226170100 +0100" stop="20261226182700 +0100" channel="Movistar Plus">
+  <programme start="20261226170500 +0100" stop="20261226182900 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -40168,10 +40150,10 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226182700 +0100" stop="20261226194100 +0100" channel="Movistar Plus">
+  <programme start="20261226182900 +0100" stop="20261226194100 +0100" channel="Movistar Plus">
     <title>Elegí un mal día para ser cómico</title>
     <sub-title>2026 | ⑯ | ★7.0/10</sub-title>
     <desc>(Entretenimiento) Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
@@ -40212,7 +40194,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261226230000 +0100" stop="20261227005100 +0100" channel="Movistar Plus">
+  <programme start="20261226230000 +0100" stop="20261227005000 +0100" channel="Movistar Plus">
     <title>Los mejores años de nuestra vida</title>
     <sub-title>2026 | ⑫ | ★7.0/10</sub-title>
     <desc>(Documentales,Música) Narra la trayectoria de Hombres G durante más de cuatro décadas. Con material inédito y testimonios exclusivos, el documental desvela momentos nunca contados que reflejan la esencia y el legado de una banda de cuatro amigos que sigue uniendo generaciones.
