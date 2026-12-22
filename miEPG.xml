@@ -9697,7 +9697,7 @@
   </programme>
   <programme start="20261222125800 +0100" stop="20261222135300 +0100" channel="DAZN 1">
     <title>MotoGP - GP de San Marino T2026 · Carrera Moto3</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El Mundial de MotoGP ruge en el Misano World Circuit con el GP de San Marino 2026. Del 4 al 6 de septiembre, Jorge Martín, Pecco Bagnaia y Marc Márquez se baten en duelo en territorio italiano. El campeonato entra en su fase más crítica.
 · País: Italia</desc>
     <category>Deportes, Motociclismo</category>
@@ -9705,13 +9705,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222135300 +0100" stop="20261222144900 +0100" channel="DAZN 1">
     <title>MotoGP - GP de San Marino T2026 · Carrera Moto2</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El Mundial de MotoGP ruge en el Misano World Circuit con el GP de San Marino 2026. Del 4 al 6 de septiembre, Jorge Martín, Pecco Bagnaia y Marc Márquez se baten en duelo en territorio italiano. El campeonato entra en su fase más crítica.
 · País: Italia</desc>
     <category>Deportes, Motociclismo</category>
@@ -9719,13 +9716,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222144900 +0100" stop="20261222155600 +0100" channel="DAZN 1">
     <title>MotoGP - GP de San Marino T2026 · Carrera MotoGP</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El Mundial de MotoGP ruge en el Misano World Circuit con el GP de San Marino 2026. Del 4 al 6 de septiembre, Jorge Martín, Pecco Bagnaia y Marc Márquez se baten en duelo en territorio italiano. El campeonato entra en su fase más crítica.
 · País: Italia</desc>
     <category>Deportes, Motociclismo</category>
@@ -9733,9 +9727,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222155600 +0100" stop="20261222174800 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 16: Chelsea - Aston Villa</title>
@@ -12559,7 +12550,7 @@
     </rating>
   </programme>
   <programme start="20261222150000 +0100" stop="20261222163000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Programa 59 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 59</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -12639,7 +12630,7 @@
     </star-rating>
   </programme>
   <programme start="20261222210000 +0100" stop="20261222223000 +0100" channel="DAZN LaLiga">
-    <title>Programa 59 T26/27 · Trending</title>
+    <title>Trending T26/27 · Programa 59</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Una cita diaria con el latido del fútbol internacional. Un rincón exclusivo donde se desmenuza la actualidad de las grandes ligas, con las mejores imágenes y el testimonio de los protagonistas.
 · País: España</desc>
@@ -12841,7 +12832,7 @@
   </programme>
   <programme start="20261223223000 +0100" stop="20261224003000 +0100" channel="DAZN LaLiga">
     <title>LALIGA EA SPORTS T25/26 · Jornada 30: Atlético de Madrid - Barcelona</title>
-    <sub-title>2025 | TP | ★6.6/10</sub-title>
+    <sub-title>2025 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -12850,7 +12841,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261224003000 +0100" stop="20261224004500 +0100" channel="DAZN LaLiga">
@@ -16886,7 +16877,7 @@
     </star-rating>
   </programme>
   <programme start="20261222134000 +0100" stop="20261222144500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Hofsade - Carrera F T2026 · Trofeo X²O</title>
+    <title>Trofeo X²O T2026 · Hofsade - Carrera F</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Trofeo X²O Badkamers es uno de los grandes campeonatos de ciclocrós del calendario.
 · País: Bélgica</desc>
@@ -16911,7 +16902,7 @@
     </star-rating>
   </programme>
   <programme start="20261222145500 +0100" stop="20261222161500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Hofstade - Carrera M T2026 · Trofeo X²O</title>
+    <title>Trofeo X²O T2026 · Hofstade - Carrera M</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Trofeo X²O Badkamers es uno de los grandes campeonatos de ciclocrós del calendario.
 · País: Bélgica</desc>
@@ -27328,11 +27319,11 @@
     </star-rating>
   </programme>
   <programme start="20261225153600 +0100" stop="20261225155600 +0100" channel="M+ Deportes">
-    <title>En estado puro T2026 E32</title>
+    <title>Nitto ATP Finals 2026 T2026 · Resumen</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Únete a nosotros en un emocionante viaje a través de los deportes de acción y el turismo de aventura. En nuestro programa, los amantes de los deportes extremos y la naturaleza explorarán nuevos destinos de la mano de los mejores expertos.</desc>
+    <desc>(Deportes,Programa deportes) Zverev, Alcaraz, Shelton, Medvedev, Cobolli, Fils, Tiafoe y Jódar, los ocho mejores de la temporada, se juegan en Turín el último título de la temporada ATP.</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2730553V4216907"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4518982"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -27591,14 +27582,9 @@
     </star-rating>
   </programme>
   <programme start="20261226175800 +0100" stop="20261226181800 +0100" channel="M+ Deportes">
-    <title>En estado puro T2026 E32</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Únete a nosotros en un emocionante viaje a través de los deportes de acción y el turismo de aventura. En nuestro programa, los amantes de los deportes extremos y la naturaleza explorarán nuevos destinos de la mano de los mejores expertos.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2730553V4216907"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
+    <title>Next Gen ATP Finals T2026</title>
+    <desc>(Deportes) Disfruta de programas deportivos, documentales, entrevistas y reportajes exclusivos sobre fútbol, tenis, baloncesto, golf, y mucho más en Movistar Plus.</desc>
+    <category>Deportes</category>
   </programme>
   <programme start="20261226181800 +0100" stop="20261226191800 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · ATP Season Review</title>
@@ -27622,11 +27608,10 @@
     </rating>
   </programme>
   <programme start="20261226200800 +0100" stop="20261226202300 +0100" channel="M+ Deportes">
-    <title>VKS T2026 E270</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Las mejores imágenes de los eventos deportivos nacionales e internacionales, entrevistas y seguimientos a los atletas del momento. Actualidad, dinamismo, fuerza y sobre todo, deportividad.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3359249"/>
+    <title>Resumen Final Copa Davis</title>
+    <sub-title>TP</sub-title>
+    <desc>(Deportes,Tenis) Nadal se despide del tenis en la final a 8 de la Copa Davis que se disputa en Málaga. Las ocho mejores selecciones nacionales (España, Paises Bajos, Alemania, Canadá, Estados Unidos, Australia, Argentina e Italia) se miden en el Martín Carpena.</desc>
+    <category>Deportes, Tenis</category>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -29772,7 +29757,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223110000 +0100" stop="20261223112500 +0100" channel="M+ Golf">
+  <programme start="20261223110000 +0100" stop="20261223112800 +0100" channel="M+ Golf">
     <title>Campus M+ Golf T2026 · Putt</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Campus M+ Golf (2026): Putt -.
@@ -29783,7 +29768,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223112500 +0100" stop="20261223115500 +0100" channel="M+ Golf">
+  <programme start="20261223112800 +0100" stop="20261223115800 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · David Howell, Marathon Man</title>
     <sub-title>2026 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) 726 torneos del DP World Tour y miles de historias. David Howell es el gran maratoniano del golf europeo. Ha ganado a Seve en match play, al mejor Tiger en un Mundial HSBC, ha sido miembro del equipo europeo de la Ryder en dos victorias récord.
@@ -29797,7 +29782,7 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223115500 +0100" stop="20261223125500 +0100" channel="M+ Golf">
+  <programme start="20261223115800 +0100" stop="20261223125200 +0100" channel="M+ Golf">
     <title>PGA Tour Season in Review</title>
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
@@ -29810,7 +29795,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223125500 +0100" stop="20261223155000 +0100" channel="M+ Golf">
+  <programme start="20261223125200 +0100" stop="20261223155000 +0100" channel="M+ Golf">
     <title>DP World Tour T25/26 · BMW Australian PGA Championship (World Feed) Jornada 4. Parte 2</title>
     <sub-title>2025 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Golf) Comienza la temporada 25/26 del DP World Tour en Australia, con uno de los torneos más clásicos en el golf. Además, contaremos con 7 jugadores españoles, 2 de ellos miembros del LIV Golf: David Puig y Josele Ballester.</desc>
@@ -29823,7 +29808,7 @@
       <value>5.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223155000 +0100" stop="20261223162500 +0100" channel="M+ Golf">
+  <programme start="20261223155000 +0100" stop="20261223162200 +0100" channel="M+ Golf">
     <title>Lara Academy T5 · Hoy estamos con Jaime Astrain</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) José Manuel Lara, dos veces ganador en el European Tour, se convierte en el profesor particular de los abonados de Movistar Golf con consejos en el campo de prácticas, situaciones reales, consultas de espectadores y análisis de los profesionales.
@@ -29838,7 +29823,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223162500 +0100" stop="20261223193000 +0100" channel="M+ Golf">
+  <programme start="20261223162200 +0100" stop="20261223193000 +0100" channel="M+ Golf">
     <title>PGA Championship T2026 · Jornada 4 (World Feed). Parte 1</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Segundo Major del año y segunda vez que Aronimink Golf Club, en Pennsylvania, es la sede del torneo. En esta 108ª edición, Jon Rahm, David Puig y el debutante Ángel Ayora, buscarán la primera victoria española en este Grande.</desc>
@@ -29851,7 +29836,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223193000 +0100" stop="20261223195000 +0100" channel="M+ Golf">
+  <programme start="20261223193000 +0100" stop="20261223195500 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · Bubba</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Nos gusta soñar en verde. Todos los sueños, grandes y pequeños, caben en un deporte que te atrapa. Historias de ayer y de hoy.
@@ -29865,7 +29850,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223195000 +0100" stop="20261223205000 +0100" channel="M+ Golf">
+  <programme start="20261223195500 +0100" stop="20261223205000 +0100" channel="M+ Golf">
     <title>PGA Championship. Película Oficial 2026 T2026</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Segundo Major del año y segunda vez que Aronimink Golf Club, en Pennsylvania, es la sede del torneo. Repasamos lo que dio de si la 108ª edición que contó con Jon Rahm, David Puig y el debutante Ángel Ayora.</desc>
@@ -34546,7 +34531,7 @@
   </programme>
   <programme start="20261222090000 +0100" stop="20261222103000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -34556,7 +34541,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261222103000 +0100" stop="20261222113000 +0100" channel="M+ Liga de Campeones">
@@ -34594,7 +34579,7 @@
   </programme>
   <programme start="20261222140000 +0100" stop="20261222153000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -34604,7 +34589,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261222153000 +0100" stop="20261222160000 +0100" channel="M+ Liga de Campeones">
@@ -34631,7 +34616,7 @@
   </programme>
   <programme start="20261222170000 +0100" stop="20261222183000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -34641,7 +34626,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261222183000 +0100" stop="20261222203000 +0100" channel="M+ Liga de Campeones">
@@ -34701,7 +34686,7 @@
   </programme>
   <programme start="20261223010000 +0100" stop="20261223023000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -34711,7 +34696,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261223023000 +0100" stop="20261223043000 +0100" channel="M+ Liga de Campeones">
@@ -34776,7 +34761,7 @@
   </programme>
   <programme start="20261223103000 +0100" stop="20261223120000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -34786,7 +34771,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261223120000 +0100" stop="20261223130000 +0100" channel="M+ Liga de Campeones">
@@ -34846,7 +34831,7 @@
   </programme>
   <programme start="20261223200000 +0100" stop="20261223213000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -34856,7 +34841,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261223213000 +0100" stop="20261223233000 +0100" channel="M+ Liga de Campeones">
@@ -34921,7 +34906,7 @@
   </programme>
   <programme start="20261224040000 +0100" stop="20261224053000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -34931,7 +34916,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261224053000 +0100" stop="20261224063000 +0100" channel="M+ Liga de Campeones">
@@ -34979,7 +34964,7 @@
   </programme>
   <programme start="20261224093000 +0100" stop="20261224112000 +0100" channel="M+ Liga de Campeones">
     <title>UEFA Champions League T26/27 · Jornada 6: Villarreal - Sabah</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Fútbol) La máxima competición del deporte europeo garantiza emoción y buen fútbol. 36 equipos se juegan el pase a la gloria durante una fase liga antes de llegar a las eliminatorias, en las que los partidos son a cara de perro. El PSG defiende título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -34987,6 +34972,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>7.4/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224112000 +0100" stop="20261224131000 +0100" channel="M+ Liga de Campeones">
     <title>UEFA Champions League T26/27 · Jornada 6: Betis - Como</title>
@@ -35103,7 +35091,7 @@
   </programme>
   <programme start="20261225020000 +0100" stop="20261225033000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -35113,7 +35101,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261225033000 +0100" stop="20261225053000 +0100" channel="M+ Liga de Campeones">
@@ -35156,7 +35144,7 @@
   </programme>
   <programme start="20261225083000 +0100" stop="20261225100000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -35166,7 +35154,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261225100000 +0100" stop="20261225110000 +0100" channel="M+ Liga de Campeones">
@@ -35204,7 +35192,7 @@
   </programme>
   <programme start="20261225150000 +0100" stop="20261225163000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -35214,12 +35202,12 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261225163000 +0100" stop="20261225182000 +0100" channel="M+ Liga de Campeones">
     <title>UEFA Champions League T26/27 · Jornada 6: Villarreal - Sabah</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Fútbol) La máxima competición del deporte europeo garantiza emoción y buen fútbol. 36 equipos se juegan el pase a la gloria durante una fase liga antes de llegar a las eliminatorias, en las que los partidos son a cara de perro. El PSG defiende título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -35227,6 +35215,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>7.4/10</value>
+    </star-rating>
   </programme>
   <programme start="20261225182000 +0100" stop="20261225201000 +0100" channel="M+ Liga de Campeones">
     <title>UEFA Champions League T26/27 · Jornada 6: Betis - Como</title>
@@ -37499,7 +37490,7 @@
   </programme>
   <programme start="20261222111200 +0100" stop="20261222123600 +0100" channel="M+ Vamos">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <sub-title>2026 | TP | ★4.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -37508,12 +37499,12 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>5.6/10</value>
+      <value>4.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261222123600 +0100" stop="20261222140800 +0100" channel="M+ Vamos">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -37523,7 +37514,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261222140800 +0100" stop="20261222150400 +0100" channel="M+ Vamos">
@@ -37592,7 +37583,7 @@
   </programme>
   <programme start="20261222182900 +0100" stop="20261222195300 +0100" channel="M+ Vamos">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <sub-title>2026 | TP | ★4.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -37601,7 +37592,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>5.6/10</value>
+      <value>4.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261222195300 +0100" stop="20261222205500 +0100" channel="M+ Vamos">
@@ -38725,7 +38716,7 @@
   </programme>
   <programme start="20261222075000 +0100" stop="20261222092700 +0100" channel="Movistar Plus">
     <title>El tercer tiempo T26/27 E16</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★5.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa de análisis de toda la jornada liguera, dirigido por José Sanchis, que echa un vistazo a lo mejor del fútbol internacional de la mano de Axel Torres.
 · País: España
 · Presenta: Julio Maldonado, Axel Torres, José Sanchís, Joaquín Ramos Marcos.</desc>
@@ -38735,7 +38726,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261222092700 +0100" stop="20261222112100 +0100" channel="Movistar Plus">
@@ -38769,7 +38760,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222121200 +0100" stop="20261222131300 +0100" channel="Movistar Plus">
+  <programme start="20261222121200 +0100" stop="20261222131400 +0100" channel="Movistar Plus">
     <title>Maillot Verde. Otra forma de ganar · Sobrevivir al Tour</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Documentales,Deportes) Con el paso de los días, el Tour deja de ser una carrera para convertirse en una cuestión de resistencia. Las fuerzas empiezan a escasear, las lesiones aparecen y la fatiga se instala en cada miembro del equipo.
@@ -38780,9 +38771,9 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261222131300 +0100" stop="20261222143700 +0100" channel="Movistar Plus">
+  <programme start="20261222131400 +0100" stop="20261222143800 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <sub-title>2026 | TP | ★4.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -38791,10 +38782,10 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>5.6/10</value>
+      <value>4.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222143700 +0100" stop="20261222153800 +0100" channel="Movistar Plus">
+  <programme start="20261222143800 +0100" stop="20261222153900 +0100" channel="Movistar Plus">
     <title>El día después T26/27 E15</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) 'El Día Después', uno de nuestros grandes clásicos, que una temporada más ofrece la visión más entretenida y original de la jornada liguera, y donde no va a faltar 'Lo que el ojo no ve'.
@@ -38809,7 +38800,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222153800 +0100" stop="20261222170600 +0100" channel="Movistar Plus">
+  <programme start="20261222153900 +0100" stop="20261222170700 +0100" channel="Movistar Plus">
     <title>El casoplón</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) Toñi, Carlos y sus hijos están pasando el peor verano de sus vidas: sin vacaciones, encerrados en su asfixiante piso y, para colmo, sin aire acondicionado. Todo cambia cuando a Carlos le dan trabajo como jardinero ¡en un casoplón!
@@ -38829,7 +38820,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222170600 +0100" stop="20261222183800 +0100" channel="Movistar Plus">
+  <programme start="20261222170700 +0100" stop="20261222183700 +0100" channel="Movistar Plus">
     <title>Castigo divino</title>
     <sub-title>2026 | ⑫ | ★5.8/10</sub-title>
     <desc>(Cine,Comedia) Pedro, un enfermero caótico y solitario, recibe por accidente una caja mágica que le concede poderes sobrenaturales. Mientras aprende a usarlos con ayuda de la enigmática Gael, deberá enfrentarse a las heridas de su pasado.
@@ -38846,7 +38837,7 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222183800 +0100" stop="20261222193500 +0100" channel="Movistar Plus">
+  <programme start="20261222183700 +0100" stop="20261222193400 +0100" channel="Movistar Plus">
     <title>¿Qué dicen los perros?</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Sociedad) Los perros que parecen comunicarse con sus dueños mediante tecnología diseñada para mascotas han conquistado las redes sociales de todo el mundo, y esto ha llevado a los científicos a plantearse una gran pregunta: ¿Pueden hablar los perros?
@@ -38861,7 +38852,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261222193500 +0100" stop="20261222201000 +0100" channel="Movistar Plus">
+  <programme start="20261222193400 +0100" stop="20261222201000 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · El karma</title>
     <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Valeria Ros y Andoni Agirregomezkorta son los invitados de este "Ilustres Ignorantes Viajeros" desde Bilbao en el que debaten sobre "El karma" ¿Qué les ha devuelto la vida en forma de karma, para bien o para mal?
@@ -39228,7 +39219,7 @@
   </programme>
   <programme start="20261223194400 +0100" stop="20261223211000 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <sub-title>2026 | TP | ★4.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -39237,7 +39228,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>5.6/10</value>
+      <value>4.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261223211000 +0100" stop="20261223220700 +0100" channel="Movistar Plus">
@@ -43971,7 +43962,7 @@
   </programme>
   <programme start="20261222130500 +0100" stop="20261222152500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 17: Pontevedra - Mirandés</title>
-    <sub-title>2026 | TP | ★2.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -43979,9 +43970,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>2.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261222152500 +0100" stop="20261222174500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 17: Atlético de Madrid B - Algeciras</title>
@@ -47577,7 +47565,7 @@
   </programme>
   <programme start="20261223183500 +0100" stop="20261223192000 +0100" channel="SkyShowtime">
     <title>Suits T8 E3 · Promesas, promesas</title>
-    <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2018 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Drama) Harvey se ve envuelto en una disputa con los socios de la empresa.
 · País: Estados Unidos
 · Reparto: Rick Hoffman, Gabriel Macht, Sarah Rafferty, Dulé Hill, Katherine Heigl, Amanda Schull.
@@ -47588,7 +47576,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261223192000 +0100" stop="20261223201500 +0100" channel="SkyShowtime">
@@ -47659,7 +47647,7 @@
   </programme>
   <programme start="20261224002500 +0100" stop="20261224011000 +0100" channel="SkyShowtime">
     <title>Suits T8 E3 · Promesas, promesas</title>
-    <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2018 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Drama) Harvey se ve envuelto en una disputa con los socios de la empresa.
 · País: Estados Unidos
 · Reparto: Rick Hoffman, Gabriel Macht, Sarah Rafferty, Dulé Hill, Katherine Heigl, Amanda Schull.
@@ -47670,7 +47658,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261224011000 +0100" stop="20261224020500 +0100" channel="SkyShowtime">
