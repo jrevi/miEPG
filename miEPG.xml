@@ -23875,16 +23875,13 @@
   </programme>
   <programme start="20261223092500 +0100" stop="20261223124600 +0100" channel="M+ Deportes">
     <title>Premier Padel Miami T2026 · Final Femenino: Brea/Triay - Josemaria/González</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4459304"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261223124600 +0100" stop="20261223151400 +0100" channel="M+ Deportes">
     <title>Premier Padel Miami T2026 · Final: Tapia/Coello - Galán/Chingotto</title>
@@ -23912,7 +23909,7 @@
   </programme>
   <programme start="20261223173200 +0100" stop="20261223192500 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 19: ASVEL - FC Barcelona</title>
-    <sub-title>2026 | TP | ★3.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga. El Barcelona, en crisis de resultados con siete derrotas seguidas, visita al último clasificado, el ASVEL Villeurbanne.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -23920,9 +23917,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>3.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261223192500 +0100" stop="20261223220200 +0100" channel="M+ Deportes">
     <title>Torneo de Shanghai T2026 · Final: Davidovich - Jodar</title>
@@ -24664,7 +24658,7 @@
   </programme>
   <programme start="20261227030800 +0100" stop="20261227045800 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 19: ASVEL - FC Barcelona</title>
-    <sub-title>2026 | TP | ★3.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga. El Barcelona, en crisis de resultados con siete derrotas seguidas, visita al último clasificado, el ASVEL Villeurbanne.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -24672,9 +24666,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>3.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227045800 +0100" stop="20261227052400 +0100" channel="M+ Deportes">
     <title>Highlights Top 14 T26/27 · Jornada 12</title>
@@ -30233,7 +30224,7 @@
   </programme>
   <programme start="20261223165500 +0100" stop="20261223190000 +0100" channel="M+ Liga de Campeones">
     <title>DIRECTO Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -30241,6 +30232,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261223190000 +0100" stop="20261223200000 +0100" channel="M+ Liga de Campeones">
     <title>Magazine Europa League T26/27 E8</title>
@@ -30270,7 +30264,7 @@
   </programme>
   <programme start="20261223213000 +0100" stop="20261223233000 +0100" channel="M+ Liga de Campeones">
     <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -30278,6 +30272,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261223233000 +0100" stop="20261224000000 +0100" channel="M+ Liga de Campeones">
     <title>Magazine Champions League T26/27 E15</title>
@@ -30319,7 +30316,7 @@
   </programme>
   <programme start="20261224020000 +0100" stop="20261224040000 +0100" channel="M+ Liga de Campeones">
     <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -30327,6 +30324,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224040000 +0100" stop="20261224053000 +0100" channel="M+ Liga de Campeones">
     <title>El tercer tiempo T26/27 E16</title>
@@ -30463,7 +30463,7 @@
   </programme>
   <programme start="20261224191000 +0100" stop="20261224211000 +0100" channel="M+ Liga de Campeones">
     <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -30471,6 +30471,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224211000 +0100" stop="20261224214000 +0100" channel="M+ Liga de Campeones">
     <title>Magazine Champions League T26/27 E15</title>
@@ -30499,7 +30502,7 @@
   </programme>
   <programme start="20261224233000 +0100" stop="20261225013000 +0100" channel="M+ Liga de Campeones">
     <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -30507,6 +30510,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261225013000 +0100" stop="20261225020000 +0100" channel="M+ Liga de Campeones">
     <title>Magazine Champions League T26/27 E15</title>
@@ -31788,7 +31794,7 @@
   </programme>
   <programme start="20261223165500 +0100" stop="20261223191000 +0100" channel="M+ Vamos 2">
     <title>DIRECTO Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -31796,6 +31802,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261223191000 +0100" stop="20261223205500 +0100" channel="M+ Vamos 2">
     <title>M+ Vamos 2</title>
@@ -32638,7 +32647,7 @@
   </programme>
   <programme start="20261226191500 +0100" stop="20261226214500 +0100" channel="M+ Vamos 3">
     <title>US Open T2026 · Femenino: Sabalenka - Rybakina</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Tenis) Los Grand Slam son los torneos más importantes del circuito del tenis. Cada temporada, cuatro ciudades albergan estos eventos cargados de tradición: Melbourne, París, Londres y Nueva York.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502487"/>
@@ -32646,7 +32655,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261226214500 +0100" stop="20261226232500 +0100" channel="M+ Vamos 3">
@@ -32839,7 +32848,7 @@
   </programme>
   <programme start="20261227233000 +0100" stop="20261228020000 +0100" channel="M+ Vamos 3">
     <title>US Open T2026 · Femenino: Sabalenka - Rybakina</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Tenis) Los Grand Slam son los torneos más importantes del circuito del tenis. Cada temporada, cuatro ciudades albergan estos eventos cargados de tradición: Melbourne, París, Londres y Nueva York.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502487"/>
@@ -32847,7 +32856,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261223072200 +0100" stop="20261223093300 +0100" channel="M+ Vamos">
@@ -32863,7 +32872,7 @@
   </programme>
   <programme start="20261223093300 +0100" stop="20261223112600 +0100" channel="M+ Vamos">
     <title>Euroliga de baloncesto T26/27 · Jornada 19: ASVEL - FC Barcelona</title>
-    <sub-title>2026 | TP | ★3.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Última jornada del año en la Euroliga. El Barcelona, en crisis de resultados con siete derrotas seguidas, visita al último clasificado, el ASVEL Villeurbanne.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -32871,9 +32880,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>3.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261223112600 +0100" stop="20261223121900 +0100" channel="M+ Vamos">
     <title>Maillot Verde. Otra forma de ganar · El rey de la montaña</title>
@@ -33020,7 +33026,7 @@
   </programme>
   <programme start="20261223230000 +0100" stop="20261224005000 +0100" channel="M+ Vamos">
     <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -33028,6 +33034,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224005000 +0100" stop="20261224023500 +0100" channel="M+ Vamos">
     <title>Jornada 19: Zalgiris - Valencia Basket T26/27 · Euroliga de baloncesto</title>
@@ -33167,7 +33176,7 @@
   </programme>
   <programme start="20261224152500 +0100" stop="20261224171500 +0100" channel="M+ Vamos">
     <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -33175,6 +33184,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261224171500 +0100" stop="20261224175000 +0100" channel="M+ Vamos">
     <title>Informe Plus+. El mejor equipo de Zupo</title>
@@ -33322,7 +33334,7 @@
   </programme>
   <programme start="20261225053500 +0100" stop="20261225073000 +0100" channel="M+ Vamos">
     <title>Final: Al Ahli - Al Nassr T2026 · Supercopa de Arabia Saudí</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) Kuwait acoge la disputa de la Supercopa de Arabia Saudí, que se disputa en formato de Final Four. Al Nassr, campeón de liga, Al Kholood, Al Ahli y Al Qadsiah pelean por el título del 19 al 23 de diciembre en el Estadio Internacional Jaber Al-Ahmad.
 · País: Arabia Saudí</desc>
     <category>Deportes, Fútbol</category>
@@ -33330,6 +33342,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261225073000 +0100" stop="20261225083500 +0100" channel="M+ Vamos">
     <title>Informe Plus+. Romario en España</title>
@@ -34116,7 +34131,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223080500 +0100" stop="20261223092800 +0100" channel="Movistar Plus">
+  <programme start="20261223080500 +0100" stop="20261223093000 +0100" channel="Movistar Plus">
     <title>La leyenda de Cocodrilo Dundee</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Documental cine) "Cocodrilo Dundee" fue un éxito mundial. Este documental revisita su historia, los desafíos de su producción y el fenómeno cultural en el que se convirtió la mítica película australiana.
@@ -34131,46 +34146,45 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223092800 +0100" stop="20261223110000 +0100" channel="Movistar Plus">
-    <title>Crocodile Dundee: The Encore Cut</title>
-    <sub-title>2025 | ⑫ | ★6.4/10</sub-title>
-    <desc>(Cine,Comedia) Michael Dundee es un amigable y rudo cazador de cocodrilos del salvaje interior australiano, que por su original filosofía de la vida, es considerado como un héroe entre los suyos. Su fama llega a oídos de Sue Charlton, una reportera de Nueva York.
-· País: Australia
-· Dirección: Peter Faiman.
-· Reparto: Paul Hogan, John Meillon, Linda Kozlowski, Michael Lombardi.
-· Guion: Ken Shadie.
-· Música: Peter Best.
-· Productora: Paramount Pictures.</desc>
-    <category>Cine, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4443930"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223110000 +0100" stop="20261223130600 +0100" channel="Movistar Plus">
-    <title>Conan, el bárbaro</title>
-    <sub-title>1982 | ⑯ | ★7.0/10</sub-title>
-    <desc>(Cine,Fantástico) Conan es un corpulento guerrero que no cesará en su empeño de vengar la muerte de su familia, asesinada por una tribu enemiga.
-· País: Estados Unidos, España y México
-· Dirección: John Milius.
-· Reparto: Arnold Schwarzenegger, James Earl Jones, Max von Sydow, Sandahl Bergman, William Smith, Ben Davidson, Gerry Lopez, Mako, Akio Mitamura.
-· Guion: John Milius, Oliver Stone, Robert E. Howard.
-· Música: Basil Poledouris.
-· Producción: Ed Summer, Edward R. Pressman, Buzz Feitshans, Raffaella De Laurentiis.
-· Productora: Universal Pictures.</desc>
-    <category>Cine, Fantástico</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4074409"/>
+  <programme start="20261223093000 +0100" stop="20261223113500 +0100" channel="Movistar Plus">
+    <title>El sargento de hierro</title>
+    <sub-title>1986 | ⑯ | ★7.2/10</sub-title>
+    <desc>(Cine,Drama) El sargento Tom Highway es un perdedor en el plano personal que sacrificó a su mujer y todo lo que tenía para rendir pleitesía al cuerpo de los marines. Veterano de guerra, vuelve a Estados Unidos para instruir a un grupo de novatos.
+· País: Estados Unidos
+· Dirección: Clint Eastwood.
+· Reparto: Clint Eastwood, Marsha Mason, Everett McGill, Moses Gunn, Mario Van Peebles, Bo Svenson, Eileen Heckart, Boyd Gaines, Arlen Dean Snyder.
+· Guion: James Carabatsos.
+· Música: Clint Eastwood, Lennie Niehaus.
+· Producción: Clint Eastwood.
+· Productora: The Malpaso Company.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3858524"/>
     <rating system="ES">
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>7.0/10</value>
+      <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223130600 +0100" stop="20261223135500 +0100" channel="Movistar Plus">
+  <programme start="20261223113500 +0100" stop="20261223131500 +0100" channel="Movistar Plus">
+    <title>Por un puñado de dólares</title>
+    <sub-title>1964 | ⑱ | ★7.6/10</sub-title>
+    <desc>(Cine,Oeste) Un errante pistolero juega con dos familias rivales, enfrentándolas astutamente, en un pueblo seccionado por la guerra.
+· País: Alemania, España e Italia
+· Dirección: Sergio Leone.
+· Reparto: Clint Eastwood, Marianne Koch, Gian Maria Volonté, Wolfgang Lukschy, Sieghardt Rupp, Joseph Egger.
+· Guion: Adriano Bolzoni, Víctor Andrés Catena, Sergio Leone.
+· Productora: Jolly Film, Constantin Films.</desc>
+    <category>Cine, Oeste</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3742906"/>
+    <rating system="ES">
+      <value>18</value>
+    </rating>
+    <star-rating system="ES">
+      <value>7.6/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223131500 +0100" stop="20261223140300 +0100" channel="Movistar Plus">
     <title>Dulce Navidad</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Sociedad) Este documental viaja a Nueva York, Reino Unido y Suecia para visitar tres de las tiendas de caramelos más grandes del mundo durante una de las épocas más especiales del año. Un viaje navideño a través de algunos de los destinos más dulces del planeta.
@@ -34186,22 +34200,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223135500 +0100" stop="20261223143100 +0100" channel="Movistar Plus">
-    <title>Informe Plus. Atypical Spanish</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
-    <desc>(Deportes,Programa deportes) El patinaje sobre hielo español vive una etapa de transformación, frescura y vanguardia. La británica Olivia Smart y el alemán Tim Dieck conforman una alianza tan singular como brillante que compite con orgullo y entusiasmo representando a España.
-· País: España
-· Productora: Movistar+.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504049"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223143100 +0100" stop="20261223153000 +0100" channel="Movistar Plus">
+  <programme start="20261223140300 +0100" stop="20261223150100 +0100" channel="Movistar Plus">
     <title>Informe Plus. Ba-lon-ces-to. 2006. Más allá del oro</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Los doce campeones del mundo de Japón 2006, con Pau Gasol, Juan Carlos Navarro y Jorge Garbajosa a la cabeza, se reúnen en esta nueva entrega de Informe Plus para recordar el campeonato que cambió el deporte español.
@@ -34215,64 +34214,61 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223153000 +0100" stop="20261223171900 +0100" channel="Movistar Plus">
-    <title>Arma letal 2</title>
-    <sub-title>1989 | ⑱ | ★6.8/10</sub-title>
-    <desc>(Cine,Acción) Relegados a vigilar a un testigo protegido, los detectives Riggs y Murtaugh deciden investigar por su cuenta.
-· País: Estados Unidos
-· Dirección: Richard Donner.
-· Reparto: Mel Gibson, Danny Glover, Joss Ackland, Joe Pesci, Darlene Love, Patsy Kensit.
-· Guion: Jeffrey Boam, Warren Murphy, Shane Black.
-· Música: Eric Clapton, David Sanborn, Michael Kamen.
-· Producción: Richard Donner, Joel Silver.
-· Productora: Warner Bros, Silver Pictures.</desc>
-    <category>Cine, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3636553"/>
-    <rating system="ES">
-      <value>18</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223171900 +0100" stop="20261223184000 +0100" channel="Movistar Plus">
-    <title>Un verano en Ibiza</title>
-    <sub-title>2019 | ⑦ | ★6.6/10</sub-title>
-    <desc>(Cine,Comedia) Philippe, un veterano podólogo, trata de llevarse bien con los hijos adolescentes de su nueva y joven pareja.
-· País: Bélgica y Francia
-· Dirección: Arnaud Lemort.
-· Reparto: Christian Clavier, Mathilde Seigner, Leopold Buchsbaum, Pili Groyne, Joey Starr, Olivier Marchal, Frédérique Bel, Louis-Do de Lencquesaing, Cathy Guetta.
-· Guion: Arnaud Lemort, Mathieu Oullion.
-· Música: Julien Grunberg, Paul-Marie Barbier.
-· Producción: Sidonie Dumas, Thomas Verhaeghe, Mathieu Verhaeghe.
-· Productora: Atelier de Production, Gaumont, France 2 Cinéma.</desc>
-    <category>Cine, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3796433"/>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261223184000 +0100" stop="20261223191500 +0100" channel="Movistar Plus">
-    <title>Ilustres ignorantes T20 · El karma</title>
-    <sub-title>2026 | ⑯ | ★4.0/10</sub-title>
-    <desc>(Entretenimiento,Humor) Valeria Ros y Andoni Agirregomezkorta son los invitados de este "Ilustres Ignorantes Viajeros" desde Bilbao en el que debaten sobre "El karma" ¿Qué les ha devuelto la vida en forma de karma, para bien o para mal?
-· País: España
-· Presenta: Javier Coronas.
-· Dirección: Javier Coronas.
-· Productora: Movistar+.</desc>
-    <category>Entretenimiento, Humor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523336"/>
+  <programme start="20261223150100 +0100" stop="20261223150600 +0100" channel="Movistar Plus">
+    <title>Así se hizo 'La bola negra'. Primer día de rodaje</title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <desc>(Entretenimiento) Nos adentramos en el primer día de rodaje de 'La bola negra', dirigida por Javier Calvo y Javier Ambrossi.
+· País: España</desc>
+    <category>Entretenimiento</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523828"/>
     <rating system="ES">
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>4.0/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223191500 +0100" stop="20261223194400 +0100" channel="Movistar Plus">
+  <programme start="20261223150600 +0100" stop="20261223171500 +0100" channel="Movistar Plus">
+    <title>Los puentes de Madison</title>
+    <sub-title>1995 | TP | ★7.2/10</sub-title>
+    <desc>(Cine,Drama romántico) La última voluntad de Francesca Johnson, una mujer considerada modélica como madre y como esposa, es que sus cenizas sean esparcidas junto a los puentes de Madison, en Iowa. Sus hijos descubrirán, a través de unas notas guardadas en un arca, por qué.
+· País: Estados Unidos
+· Dirección: Clint Eastwood.
+· Reparto: Clint Eastwood, Meryl Streep, Jim Haynie, Annie Corley, Victor Slezak, Sarah Kathryn Schmitt, Phyllis Lyons, Debra Monk, Christopher Kroon, Kyle Eastwood, George Orrison, Julio Manrique, James Gavin, Billie McNabb.
+· Guion: Richard LaGravenese, Michael Ansara (I).
+· Música: Lennie Niehaus, Clint Eastwood.
+· Producción: Kathleen Kennedy, Clint Eastwood.
+· Productora: Warner Bros, Amblin Entertainment, Malpaso Productions.</desc>
+    <category>Cine, Drama romántico</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3652326"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>7.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223171500 +0100" stop="20261223190600 +0100" channel="Movistar Plus">
+    <title>Gran Torino</title>
+    <sub-title>2008 | ⑱ | ★8.4/10</sub-title>
+    <desc>(Cine,Drama) Walt es un veterano de la guerra de Corea, trabajador jubilado del sector del automóvil cuya máxima pasión es cuidar un coche Gran Torino de 1972. Walt es inflexible, pero sus vecinos inmigrantes harán que se vea obligado a enfrentarse a sus prejuicios.
+· País: Alemania y Estados Unidos
+· Dirección: Clint Eastwood.
+· Reparto: Clint Eastwood, Christopher Carley, Bee Vang, Ahney Her, Brian Haley, Geraldine Hughes, Dreama Walker, Brian Howe, John Carroll Lynch.
+· Guion: Nick Schenk.
+· Música: Kyle Eastwood, Michael Stevens.
+· Producción: Clint Eastwood, Bill Gerber, Robert Lorenz.
+· Productora: Warner Bros. Pictures, Village Roadshow Pictures, Malpaso Productions, Double Nickel Entertainment, Matten Productions, Gerber Pictures.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3926833"/>
+    <rating system="ES">
+      <value>18</value>
+    </rating>
+    <star-rating system="ES">
+      <value>8.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261223190600 +0100" stop="20261223193400 +0100" channel="Movistar Plus">
     <title>Leo Talks T6 · Bendita pereza</title>
     <sub-title>2026 | ⑫ | ★6.6/10</sub-title>
     <desc>(Entretenimiento,Humor) Leo reivindica la pereza como motor del progreso. El cómico repasa en clave de humor los inventos, costumbres y absurdos de la vida moderna para demostrar que los grandes avances nacen de querer esforzarse lo menos posible. La risa está asegurada.
@@ -34287,7 +34283,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223194400 +0100" stop="20261223211000 +0100" channel="Movistar Plus">
+  <programme start="20261223193400 +0100" stop="20261223210000 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
     <sub-title>2026 | TP | ★5.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
@@ -34301,7 +34297,7 @@
       <value>5.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261223211000 +0100" stop="20261223220700 +0100" channel="Movistar Plus">
+  <programme start="20261223210000 +0100" stop="20261223220000 +0100" channel="Movistar Plus">
     <title>Planeta azul III: Costas tropicales</title>
     <sub-title>2025 | TP</sub-title>
     <desc>(Documentales,Naturaleza) Las aguas cálidas y soleadas de los trópicos albergan algunos de los ecosistemas más ricos del planeta: desde arrecifes de coral hasta lagunas y manglares.Los peces, tortugas, tiburones y otras especies intentan prosperar en un entorno competitivo.
@@ -34313,27 +34309,45 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261223220700 +0100" stop="20261224004000 +0100" channel="Movistar Plus">
-    <title>Misión: Imposible. Sentencia mortal. Parte uno</title>
-    <sub-title>2023 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Cine,Acción) En su vuelta a casa bajo el hielo del mar de Bering, el submarino más avanzado de la Federación Rusa, el supuestamente indetectable K599 Sebastopol, es localizado y atacado por un submarino estadounidense que inmediatamente desaparece como un fantasma.
-· País: Estados Unidos y Reino Unido
-· Dirección: Christopher McQuarrie.
-· Reparto: Tom Cruise, Hayley Atwell, Ving Rhames, Simon Pegg, Rebecca Ferguson, Vanessa Kirby, Esai Morales, Pom Klementieff, Henry Czerny.
-· Guion: Erik Jendresen, Christopher McQuarrie.
-· Música: Lorne Balfe.
-· Producción: Tom Cruise, Christopher McQuarrie.
-· Productora: TC Productions, Skydance Media.</desc>
-    <category>Cine, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4140250"/>
+  <programme start="20261223220000 +0100" stop="20261224000300 +0100" channel="Movistar Plus">
+    <title>Sin perdón</title>
+    <sub-title>1992 | ⑯ | ★7.8/10</sub-title>
+    <desc>(Cine,Oeste) William Munny es un expistolero que vive con sus dos hijos en una pequeña granja. Acuciado por su precaria economía, decide aceptar el encargo de un joven pistolero.
+· País: Estados Unidos
+· Dirección: Clint Eastwood.
+· Reparto: Clint Eastwood, Gene Hackman, Henry Kope, Morgan Freeman, Jeremy Ratchford, Richard Harris.
+· Guion: David Webb Peoples.
+· Producción: Clint Eastwood.
+· Productora: Malpaso Productions, Warner Bros, Warner Bros. Pictures.</desc>
+    <category>Cine, Oeste</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3800788"/>
     <rating system="ES">
-      <value>12</value>
+      <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224004000 +0100" stop="20261224010900 +0100" channel="Movistar Plus">
+  <programme start="20261224000300 +0100" stop="20261224023500 +0100" channel="Movistar Plus">
+    <title>El desafío de las águilas</title>
+    <sub-title>1968 | ⑯ | ★6.8/10</sub-title>
+    <desc>(Cine,Bélico) Durante la II Guerra Mundial, un comando de élite tiene la misión de rescatar a un general americano retenido por los nazis.
+· País: Estados Unidos y Reino Unido
+· Dirección: Brian G. Hutton.
+· Reparto: Richard Burton, Clint Eastwood, Mary Ure, Patrick Wymark, Michael Hordern, Robert Beatty, Victor Beaumont, Ivor Dean.
+· Guion: Alistair MacLean.
+· Música: Ron Goodwin.
+· Productora: Metro-Goldwyn-Mayer (MGM), Winkast.</desc>
+    <category>Cine, Bélico</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4044233"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261224023500 +0100" stop="20261224030300 +0100" channel="Movistar Plus">
     <title>Bakalá T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -34348,7 +34362,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224010900 +0100" stop="20261224014900 +0100" channel="Movistar Plus">
+  <programme start="20261224030300 +0100" stop="20261224034200 +0100" channel="Movistar Plus">
     <title>Crímenes: Muerte en el taxi (parte 1)</title>
     <sub-title>2026 | ⑯ | ★6.4/10</sub-title>
     <desc>(Documentales,True crime) Todo apunta a un robo que no lo es. Pistas falsas, mensajes anónimos y relaciones que parecen irrelevantes construyen un laberinto donde nada es lo que parece.
@@ -34363,7 +34377,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224014900 +0100" stop="20261224023300 +0100" channel="Movistar Plus">
+  <programme start="20261224034200 +0100" stop="20261224042500 +0100" channel="Movistar Plus">
     <title>Crímenes: Muerte en el taxi (parte 2)</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Documentales,True crime) Todo apunta a un robo que no lo es. Pistas falsas, mensajes anónimos y relaciones que parecen irrelevantes construyen un laberinto donde nada es lo que parece.
@@ -34378,79 +34392,46 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224023300 +0100" stop="20261224031600 +0100" channel="Movistar Plus">
-    <title>La historia de Michael Jackson · Fama</title>
-    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
-    <desc>(Documentales,Biografía) Michael Jackson pasa de ser un artista infantil a convertirse en una superestrella. Jackson tuvo una infancia estricta junto a sus diez hermanos, dedicada a actuar en clubes de striptease y bares de mala reputación.
-· País: Reino Unido
-· Dirección: Sophie Fuller.</desc>
-    <category>Documentales, Biografía</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4491881"/>
+  <programme start="20261224042500 +0100" stop="20261224051000 +0100" channel="Movistar Plus">
+    <title>Free Nelson Mandela E1</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Documentales,Historia) Los inicios de Nelson Mandela como activista y líder del ANC en la lucha contra el apartheid. Mandela pasa de la resistencia pacífica a la lucha armada y termina siendo arrestado y condenado a cadena perpetua, convirtiéndose en un símbolo de resistencia.
+· País: Reino Unido</desc>
+    <category>Documentales, Historia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4487454"/>
     <rating system="ES">
-      <value>16</value>
+      <value>12</value>
     </rating>
     <star-rating system="ES">
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224031600 +0100" stop="20261224035800 +0100" channel="Movistar Plus">
-    <title>La historia de Michael Jackson · Repercusiones</title>
-    <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
-    <desc>(Documentales,Biografía) A principios de los años 90, Michael Jackson parece intocable. Encadena éxitos mundiales y mientras la prensa sensacionalista lo presenta como un excéntrico inofensivo, las primeras acusaciones de abuso infantil sacuden su imagen.
-· País: Reino Unido
-· Dirección: Sophie Fuller.</desc>
-    <category>Documentales, Biografía</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4491881"/>
+  <programme start="20261224051000 +0100" stop="20261224055500 +0100" channel="Movistar Plus">
+    <title>Free Nelson Mandela E2</title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Documentales,Historia) Mandela es encarcelado en Robben Island, mientras crece la presión interna en Sudáfrica y la resistencia se intensifica. El movimiento internacional anti-apartheid gana fuerza, exigiendo su liberación.
+· País: Reino Unido</desc>
+    <category>Documentales, Historia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4487454"/>
     <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224035800 +0100" stop="20261224044000 +0100" channel="Movistar Plus">
-    <title>La historia de Michael Jackson · Contraataque</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
-    <desc>(Documentales,Biografía) El caso judicial contra Michael es archivado y el artista intenta reconstruir su imagen pública formando una familia y presentándose como un padre ejemplar.
-· País: Reino Unido
-· Dirección: Sophie Fuller.</desc>
-    <category>Documentales, Biografía</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4491881"/>
-    <rating system="ES">
-      <value>16</value>
+      <value>12</value>
     </rating>
     <star-rating system="ES">
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261224044000 +0100" stop="20261224052700 +0100" channel="Movistar Plus">
-    <title>La historia de Michael Jackson · Resurrección</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
-    <desc>(Documentales,Biografía) Problemas financieros, polémicas y episodios cada vez más desconcertantes marcan los últimos años de Michael. En 2009 anuncia su esperado regreso a los escenarios con una serie de conciertos en Londres, pero el 25 de junio fallece inesperadamente.
-· País: Reino Unido
-· Dirección: Sophie Fuller.</desc>
-    <category>Documentales, Biografía</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4491881"/>
+  <programme start="20261224055500 +0100" stop="20261224064500 +0100" channel="Movistar Plus">
+    <title>Free Nelson Mandela E3</title>
+    <sub-title>2025 | ⑫ | ★5.8/10</sub-title>
+    <desc>(Documentales,Historia) Continúa la campaña global para liberar a Mandela, incluyendo el papel clave de la cultura popular y la política internacional. Su liberación se produce en 1990 y supuso la transición de Sudáfrica hacia la democracia.
+· País: Reino Unido</desc>
+    <category>Documentales, Historia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4487454"/>
     <rating system="ES">
-      <value>16</value>
+      <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261224052700 +0100" stop="20261224064500 +0100" channel="Movistar Plus">
-    <title>Mitski en concierto</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
-    <desc>(Música,Concierto) En septiembre de 2024, Mitski se presentó en el Fox Theatre de Atlanta con una banda de siete músicos. La cantautora indie mezcló temas de su aclamado séptimo álbum, “The land is inhospitable and so are we”, con nuevas versiones de su repertorio.
-· País: Estados Unidos
-· Dirección: Grant James.</desc>
-    <category>Música, Concierto</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4522712"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261224064500 +0100" stop="20261224090800 +0100" channel="Movistar Plus">
@@ -34633,7 +34614,7 @@
   </programme>
   <programme start="20261224204500 +0100" stop="20261224213000 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · El humor</title>
-    <sub-title>2026 | ⑯ | ★6.4/10</sub-title>
+    <sub-title>2026 | ⑯ | ★6.6/10</sub-title>
     <desc>(Entretenimiento,Humor) Pepín Tre inaugura la temporada 20 de Ilustres. Acompañado por Raúl Pérez como Raphael debaten sobre el “Humor” ¿Qué es lo que más les hace reír en la vida: un pedo, una caída, una junta de vecinos…? ¿Qué les pone realmente de mal humor?
 · País: España
 · Presenta: Javier Coronas.
@@ -34645,7 +34626,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.4/10</value>
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261224213000 +0100" stop="20261224220000 +0100" channel="Movistar Plus">
@@ -42651,7 +42632,7 @@
   </programme>
   <programme start="20261224080000 +0100" stop="20261224084200 +0100" channel="SkyShowtime">
     <title>Albert</title>
-    <sub-title>2015 | ⑦ | ★6.0/10</sub-title>
+    <sub-title>2015 | ⑦ | ★5.8/10</sub-title>
     <desc>(Cine,Animación) Albert es la historia de un abeto al que le encanta la navidad más que a nadie, pero debido a su pequeño tamaño, ha estado durante años en un invernadero.
 · País: Dinamarca y Estados Unidos
 · Dirección: Max Lang.
@@ -42664,7 +42645,7 @@
       <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261224084200 +0100" stop="20261224091200 +0100" channel="SkyShowtime">
