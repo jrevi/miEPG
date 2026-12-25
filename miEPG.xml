@@ -13675,7 +13675,7 @@
   </programme>
   <programme start="20261225140000 +0100" stop="20261225150000 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Indonesia T2026 · Carrera Moto2</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Indonesia se corre en el vibrante circuito callejero de Pertamina Mandalika, en la isla de Lombok. Un trazado ultrarrápido y técnico marcado por el calor extremo, la pasión de la afición local y una altísima exigencia física.
 · País: Indonesia</desc>
     <category>Deportes, Motociclismo</category>
@@ -13683,13 +13683,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225150000 +0100" stop="20261225160800 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Indonesia T2026 · Carrera MotoGP</title>
-    <sub-title>2026 | TP | ★5.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Indonesia se corre en el vibrante circuito callejero de Pertamina Mandalika, en la isla de Lombok. Un trazado ultrarrápido y técnico marcado por el calor extremo, la pasión de la afición local y una altísima exigencia física.
 · País: Indonesia</desc>
     <category>Deportes, Motociclismo</category>
@@ -13697,9 +13694,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225160800 +0100" stop="20261225164200 +0100" channel="DAZN 1">
     <title>Código MotoGP T2026 · Indonesia</title>
@@ -13718,7 +13712,7 @@
   </programme>
   <programme start="20261225164200 +0100" stop="20261225193300 +0100" channel="DAZN 1">
     <title>NFL T26/27 · Jornada 16: Philadelphia Eagles - Houston Texans</title>
-    <sub-title>2026 | TP | ★7.4/10</sub-title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol americano) Los Eagles reciben a los Texans en la decimosexta semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol americano</category>
@@ -13727,7 +13721,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.4/10</value>
+      <value>8.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261225193300 +0100" stop="20261225213200 +0100" channel="DAZN 1">
@@ -15673,16 +15667,13 @@
   </programme>
   <programme start="20261225142500 +0100" stop="20261225163500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Países Bajos T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4392497"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225163500 +0100" stop="20261225171500 +0100" channel="DAZN F1">
     <title>Gearbox T2026 E28</title>
@@ -16069,16 +16060,13 @@
   </programme>
   <programme start="20261228023500 +0100" stop="20261228044500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Países Bajos T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★6.0/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4392497"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261228044500 +0100" stop="20261228064000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Austria: Carrera</title>
@@ -21512,7 +21500,7 @@
     </rating>
   </programme>
   <programme start="20261225133500 +0100" stop="20261225144500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Zolder - Carrera F T26/27 · Ciclocross Superprestige</title>
+    <title>Ciclocross Superprestige T26/27 · Zolder - Carrera F</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
@@ -21534,7 +21522,7 @@
     </rating>
   </programme>
   <programme start="20261225150500 +0100" stop="20261225161500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Zolder - Carrera M T26/27 · Ciclocross Superprestige</title>
+    <title>Ciclocross Superprestige T26/27 · Zolder - Carrera M</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
@@ -21608,7 +21596,7 @@
     </rating>
   </programme>
   <programme start="20261225220000 +0100" stop="20261225230000 +0100" channel="Eurosport 1">
-    <title>Zolder - Carrera M T26/27 · Ciclocross Superprestige</title>
+    <title>Ciclocross Superprestige T26/27 · Zolder - Carrera M</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
@@ -22811,7 +22799,7 @@
     </star-rating>
   </programme>
   <programme start="20261225200000 +0100" stop="20261225210000 +0100" channel="Eurosport 2">
-    <title>Zolder - Carrera F T26/27 · Ciclocross Superprestige</title>
+    <title>Ciclocross Superprestige T26/27 · Zolder - Carrera F</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
@@ -22822,7 +22810,7 @@
     </rating>
   </programme>
   <programme start="20261225210000 +0100" stop="20261225213000 +0100" channel="Eurosport 2">
-    <title>Zolder - Carrera M T26/27 · Ciclocross Superprestige</title>
+    <title>Ciclocross Superprestige T26/27 · Zolder - Carrera M</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
@@ -34709,7 +34697,7 @@
   </programme>
   <programme start="20261226010800 +0100" stop="20261226021800 +0100" channel="M+ Comedia">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -34719,7 +34707,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.8/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261226021800 +0100" stop="20261226032900 +0100" channel="M+ Comedia">
@@ -34856,7 +34844,7 @@
   </programme>
   <programme start="20261226130600 +0100" stop="20261226141700 +0100" channel="M+ Comedia">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -34866,7 +34854,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.8/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261226141700 +0100" stop="20261226155000 +0100" channel="M+ Comedia">
@@ -36398,16 +36386,13 @@
   </programme>
   <programme start="20261225134800 +0100" stop="20261225153600 +0100" channel="M+ Deportes">
     <title>Premier Padel. Italia T2026 · Final: Galán/Chingotto - Tapia/Coello</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4459017"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225153600 +0100" stop="20261225155600 +0100" channel="M+ Deportes">
     <title>Nitto ATP Finals 2026 T2026 · Resumen</title>
@@ -36431,16 +36416,13 @@
   </programme>
   <programme start="20261225162600 +0100" stop="20261225183600 +0100" channel="M+ Deportes">
     <title>Indycar T2026 · Carrera: Grand Prix of Nashville</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) La duodécima cita de la temporada del IndyCar se celebra en el circuito oval de Nashville. El español Álex Palou llega líder del campeonato tras haber logrado 4 victorias este año.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4460441"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225183600 +0100" stop="20261225221600 +0100" channel="M+ Deportes">
     <title>US Open T2026 · Masculino: Zverev - Shelton</title>
@@ -37809,7 +37791,7 @@
   </programme>
   <programme start="20261226133500 +0100" stop="20261226145900 +0100" channel="M+ Documentales">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -37818,7 +37800,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261226145900 +0100" stop="20261226155600 +0100" channel="M+ Documentales">
@@ -40611,7 +40593,7 @@
   </programme>
   <programme start="20261226173900 +0100" stop="20261226191800 +0100" channel="M+ Estrenos">
     <title>Fantasmas: La posesión de Buttom House</title>
-    <sub-title>2026 | TP | ★8.2/10</sub-title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Cine,Fantástico) Una sesión de espiritismo acaba regular: Julian posee a un adolescente y descubre las ventajas de volver a tener cuerpo. El problema será convencerle de que lo devuelva antes de que el intercambio sea para siempre.
 · País: Reino Unido
 · Dirección: Simon Hynd.
@@ -40625,7 +40607,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>8.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261226191800 +0100" stop="20261226210000 +0100" channel="M+ Estrenos">
@@ -41608,16 +41590,13 @@
   </programme>
   <programme start="20261225131800 +0100" stop="20261225162000 +0100" channel="M+ Golf">
     <title>The 154th Open Championship. Jornada 4. Parte 2 T2026</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) The Open vuelve a Royal Birkdale Golf Club, Inglaterra, para la edición nº154 en la que seis españoles lucharán por levantar la Jarra de Clarete.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4486981"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225162000 +0100" stop="20261225170200 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · Camino Real, la batalla por la Ryder Cup 2031</title>
@@ -41743,16 +41722,13 @@
   </programme>
   <programme start="20261226053700 +0100" stop="20261226063300 +0100" channel="M+ Golf">
     <title>The 154th Open Championship. Jornada 4. Parte 2 T2026</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) The Open vuelve a Royal Birkdale Golf Club, Inglaterra, para la edición nº154 en la que seis españoles lucharán por levantar la Jarra de Clarete.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4486981"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261226063300 +0100" stop="20261226073600 +0100" channel="M+ Golf">
     <title>The 154th Open Championship. Jornada 4. Parte 3 T2026</title>
@@ -42085,16 +42061,13 @@
   </programme>
   <programme start="20261227215500 +0100" stop="20261227225500 +0100" channel="M+ Golf">
     <title>The 154th Open Championship. Jornada 4. Parte 2 T2026</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) The Open vuelve a Royal Birkdale Golf Club, Inglaterra, para la edición nº154 en la que seis españoles lucharán por levantar la Jarra de Clarete.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4486981"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227225500 +0100" stop="20261228005500 +0100" channel="M+ Golf">
     <title>The 154th Open Championship. Jornada 4. Parte 3 T2026</title>
@@ -43711,7 +43684,7 @@
   </programme>
   <programme start="20261225105900 +0100" stop="20261225124100 +0100" channel="M+ Indie">
     <title>Vigo, historia de una pasión</title>
-    <sub-title>1998 | ⑯</sub-title>
+    <sub-title>1998 | ⑯ | ★10.0/10</sub-title>
     <desc>(Cine,Drama) Jean Vigo se enamora de una muchacha en el sanatorio en el que ambos están ingresados por la tuberculosis.
 · País: España, Francia y Reino Unido
 · Dirección: Julien Temple.
@@ -43724,6 +43697,9 @@
     <rating system="ES">
       <value>16</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261225124100 +0100" stop="20261225141700 +0100" channel="M+ Indie">
     <title>Un hijo</title>
@@ -48326,7 +48302,7 @@
   </programme>
   <programme start="20261225173800 +0100" stop="20261225184900 +0100" channel="M+ Originales">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -48336,7 +48312,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.8/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261225184900 +0100" stop="20261225191900 +0100" channel="M+ Originales">
@@ -48390,7 +48366,7 @@
   </programme>
   <programme start="20261225223000 +0100" stop="20261225234100 +0100" channel="M+ Originales">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -48400,7 +48376,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.8/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261225234100 +0100" stop="20261226005400 +0100" channel="M+ Originales">
@@ -48697,7 +48673,7 @@
   </programme>
   <programme start="20261226152400 +0100" stop="20261226163400 +0100" channel="M+ Originales">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -48707,7 +48683,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.8/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261226163400 +0100" stop="20261226175400 +0100" channel="M+ Originales">
@@ -50538,16 +50514,13 @@
   </programme>
   <programme start="20261225153500 +0100" stop="20261225165000 +0100" channel="M+ Vamos 2">
     <title>Torneo de Doha T2026 · Final: Alcaraz - Fils</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Los mejores tenistas recorren las pistas de todo el mundo luchando por ir sumando puntos que les aúpen a lo más alto del Ranking ATP. En arcilla, en hierba o en pista dura estos torneos se agrupan en cuatro categorías: 250, 500, 1000 y Grand Slams.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4461185"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225165000 +0100" stop="20261225175000 +0100" channel="M+ Vamos 2">
     <title>Álex Palou, a fondo</title>
@@ -53010,7 +52983,7 @@
   </programme>
   <programme start="20261225144300 +0100" stop="20261225155200 +0100" channel="Movistar Plus">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -53020,7 +52993,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.8/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261225155200 +0100" stop="20261225180000 +0100" channel="Movistar Plus">
@@ -53059,7 +53032,7 @@
   </programme>
   <programme start="20261225203900 +0100" stop="20261225220600 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -53068,7 +53041,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261225220600 +0100" stop="20261226004600 +0100" channel="Movistar Plus">
@@ -53351,7 +53324,7 @@
   </programme>
   <programme start="20261226170500 +0100" stop="20261226182900 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -53360,7 +53333,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261226182900 +0100" stop="20261226194100 +0100" channel="Movistar Plus">
@@ -53380,7 +53353,7 @@
   </programme>
   <programme start="20261226194100 +0100" stop="20261226205000 +0100" channel="Movistar Plus">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -53390,7 +53363,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.8/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261226205000 +0100" stop="20261226230000 +0100" channel="Movistar Plus">
@@ -57793,7 +57766,7 @@
   </programme>
   <programme start="20261225134500 +0100" stop="20261225161500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 2: Sant Andreu - Águilas</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -57801,13 +57774,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225161500 +0100" stop="20261225190000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 2: Unionistas - Real Unión</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -57815,9 +57785,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225190000 +0100" stop="20261225211500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 2: Pontevedra - Arenas Club</title>
@@ -64929,7 +64896,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225095400 +0100" stop="20261225134000 +0100" channel="Telecinco">
+  <programme start="20261225095400 +0100" stop="20261225133900 +0100" channel="Telecinco">
     <title>Got Talent España T11 E2</title>
     <sub-title>2026 | ⑦ | ★6.2/10</sub-title>
     <desc>(Entretenimiento,Concurso) Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.
@@ -64944,7 +64911,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225134000 +0100" stop="20261225150000 +0100" channel="Telecinco">
+  <programme start="20261225133900 +0100" stop="20261225145900 +0100" channel="Telecinco">
     <title>El precio justo (diario) T3 E65</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Entretenimiento,Concurso) Carlos Sobera premia a quien más se aproxime al valor de un artículo.
@@ -64955,7 +64922,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261225150000 +0100" stop="20261225153000 +0100" channel="Telecinco">
+  <programme start="20261225145900 +0100" stop="20261225153300 +0100" channel="Telecinco">
     <title>Informativos Telecinco Fin de Semana</title>
     <sub-title>★6.2/10</sub-title>
     <desc>(Información,Informativo) Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.
@@ -64968,7 +64935,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225153000 +0100" stop="20261225154500 +0100" channel="Telecinco">
+  <programme start="20261225153300 +0100" stop="20261225154500 +0100" channel="Telecinco">
     <title>ElDesmarque Telecinco fin de semana</title>
     <sub-title>2026 | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.
