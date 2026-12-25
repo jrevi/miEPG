@@ -13712,7 +13712,7 @@
   </programme>
   <programme start="20261225164200 +0100" stop="20261225193300 +0100" channel="DAZN 1">
     <title>NFL T26/27 · Jornada 16: Philadelphia Eagles - Houston Texans</title>
-    <sub-title>2026 | TP | ★8.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol americano) Los Eagles reciben a los Texans en la decimosexta semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol americano</category>
@@ -13720,9 +13720,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>8.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225193300 +0100" stop="20261225213200 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 16: Manchester City - Hull City</title>
@@ -15087,8 +15084,8 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261225180000 +0100" stop="20261225213000 +0100" channel="DAZN Baloncesto">
-    <title>DIRECTO Diciembre: New York Knicks - San Antonio Spurs T26/27 · NBA</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>NBA T26/27 · Diciembre: New York Knicks - San Antonio Spurs</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
@@ -15096,9 +15093,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225213000 +0100" stop="20261226013000 +0100" channel="DAZN Baloncesto">
     <title>DAZN Baloncesto</title>
@@ -15278,8 +15272,8 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261225203000 +0100" stop="20261226000000 +0100" channel="DAZN Baloncesto 2">
-    <title>DIRECTO Diciembre: Boston Celtics - Miami Heat T26/27 · NBA</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>NBA T26/27 · Diciembre: Boston Celtics - Miami Heat</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
@@ -15287,9 +15281,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261226000000 +0100" stop="20261226040000 +0100" channel="DAZN Baloncesto 2">
     <title>DAZN Baloncesto 2</title>
@@ -15690,42 +15681,33 @@
   </programme>
   <programme start="20261225171500 +0100" stop="20261225182500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Singapur T2026 · Sprint</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4507677"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225182500 +0100" stop="20261225202000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Bélgica: Carrera</title>
-    <sub-title>2024 | TP | ★5.8/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4251186"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225202000 +0100" stop="20261225222500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Japón: Carrera</title>
-    <sub-title>2023 | TP | ★6.2/10</sub-title>
+    <sub-title>2023 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4131314"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225222500 +0100" stop="20261225232000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de China T2026 · Sprint</title>
@@ -16003,13 +15985,16 @@
   </programme>
   <programme start="20261227180000 +0100" stop="20261227185000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Miami T2026 · Sprint</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4472237"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20261227185000 +0100" stop="20261227204500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Arabia Saudi: Carrera</title>
@@ -16106,7 +16091,7 @@
   </programme>
   <programme start="20261228105500 +0100" stop="20261228113500 +0100" channel="DAZN F1">
     <title>Gearbox T2026 E25</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Fórmula 1) Los fanáticos de la conducción tienen una cita en Gearbox, donde los volantes del presente, del pasado y del futuro se ponen en las manos de los mejores expertos.</desc>
     <category>Deportes, Fórmula 1</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2615952V4220778"/>
@@ -16114,7 +16099,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261228113500 +0100" stop="20261228140000 +0100" channel="DAZN F1">
@@ -16628,7 +16613,7 @@
   </programme>
   <programme start="20261225190000 +0100" stop="20261225210000 +0100" channel="DAZN LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 10: Barcelona - Real Madrid</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -16636,9 +16621,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>7.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225210000 +0100" stop="20261225223000 +0100" channel="DAZN LaLiga">
     <title>Ronaldo: el fenómeno</title>
@@ -16871,7 +16853,7 @@
   </programme>
   <programme start="20261226223000 +0100" stop="20261227003000 +0100" channel="DAZN LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 10: Barcelona - Real Madrid</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -16879,9 +16861,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>7.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227003000 +0100" stop="20261227004500 +0100" channel="DAZN LaLiga">
     <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 19: CD Tenerife - Real Oviedo</title>
@@ -21505,7 +21484,7 @@
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
     <category>Deportes, Ciclismo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4483701"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4483701"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21527,7 +21506,7 @@
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
     <category>Deportes, Ciclismo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4483703"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4483703"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21601,7 +21580,7 @@
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
     <category>Deportes, Ciclismo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4483703"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4483703"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22804,7 +22783,7 @@
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
     <category>Deportes, Ciclismo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4483701"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4483701"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22815,7 +22794,7 @@
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
     <category>Deportes, Ciclismo</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4483703"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4483703"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -34697,7 +34676,7 @@
   </programme>
   <programme start="20261226010800 +0100" stop="20261226021800 +0100" channel="M+ Comedia">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -34707,7 +34686,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>8.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261226021800 +0100" stop="20261226032900 +0100" channel="M+ Comedia">
@@ -34844,7 +34823,7 @@
   </programme>
   <programme start="20261226130600 +0100" stop="20261226141700 +0100" channel="M+ Comedia">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -34854,7 +34833,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>8.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261226141700 +0100" stop="20261226155000 +0100" channel="M+ Comedia">
@@ -36426,16 +36405,13 @@
   </programme>
   <programme start="20261225183600 +0100" stop="20261225221600 +0100" channel="M+ Deportes">
     <title>US Open T2026 · Masculino: Zverev - Shelton</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Los Grand Slam son los torneos más importantes del circuito del tenis. Cada temporada, cuatro ciudades albergan estos eventos cargados de tradición: Melbourne, París, Londres y Nueva York.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502503"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225221600 +0100" stop="20261226003600 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T25/26 · Final: Olympiacos - Real Madrid</title>
@@ -37555,7 +37531,7 @@
   </programme>
   <programme start="20261225220000 +0100" stop="20261225233600 +0100" channel="M+ Documentales">
     <title>Wham! 10 días en China</title>
-    <sub-title>2026 | ⑦</sub-title>
+    <sub-title>2026 | ⑦ | ★8.0/10</sub-title>
     <desc>(Documentales,Música) En abril de 1985, Wham! hizo historia al convertirse en el primer grupo de pop occidental en actuar en la China comunista. Los conciertos del dúo musical marcaron un hito cultural: el encuentro entre Oriente y Occidente, entre la música y la política.
 · País: Reino Unido
 · Dirección: Mike Christie.</desc>
@@ -37564,6 +37540,9 @@
     <rating system="ES">
       <value>7</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261225233600 +0100" stop="20261226012800 +0100" channel="M+ Documentales">
     <title>Los mejores años de nuestra vida</title>
@@ -37791,7 +37770,7 @@
   </programme>
   <programme start="20261226133500 +0100" stop="20261226145900 +0100" channel="M+ Documentales">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -37800,7 +37779,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261226145900 +0100" stop="20261226155600 +0100" channel="M+ Documentales">
@@ -37883,7 +37862,7 @@
   </programme>
   <programme start="20261226202500 +0100" stop="20261226220000 +0100" channel="M+ Documentales">
     <title>Wham! 10 días en China</title>
-    <sub-title>2026 | ⑦</sub-title>
+    <sub-title>2026 | ⑦ | ★8.0/10</sub-title>
     <desc>(Documentales,Música) En abril de 1985, Wham! hizo historia al convertirse en el primer grupo de pop occidental en actuar en la China comunista. Los conciertos del dúo musical marcaron un hito cultural: el encuentro entre Oriente y Occidente, entre la música y la política.
 · País: Reino Unido
 · Dirección: Mike Christie.</desc>
@@ -37892,6 +37871,9 @@
     <rating system="ES">
       <value>7</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261226220000 +0100" stop="20261226235700 +0100" channel="M+ Documentales">
     <title>Rihanna en concierto</title>
@@ -41614,16 +41596,13 @@
   </programme>
   <programme start="20261225170200 +0100" stop="20261225200500 +0100" channel="M+ Golf">
     <title>DP World Tour T25/26 · Dubai Invitational (World Feed) Jornada 4. Parte 2</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Después de tres semanas de parón, vuelve el DP World Tour con el Dubai Invitational. 7 españoles lucharán por el trofeo el domingo. Destaca la presencia de Rory McIlroy, Tommy Fleetwood y Patrick Reed.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4452902"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225200500 +0100" stop="20261225210100 +0100" channel="M+ Golf">
     <title>The 154th Open Championship T2026 · Película Oficial The Open 2026</title>
@@ -43811,7 +43790,7 @@
   </programme>
   <programme start="20261225220000 +0100" stop="20261226000000 +0100" channel="M+ Indie">
     <title>Tres amigas</title>
-    <sub-title>2024 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>2024 | ⑫ | ★6.4/10</sub-title>
     <desc>(Cine,Comedia) Cada una de ellas vive de manera diferente el amor, pero son amigas que hablan, se escuchan y caminan juntas en esta comedia delicada, a veces triste y a veces divertidad pero muy disfrutable.
 · País: Francia
 · Dirección: Emmanuel Mouret.
@@ -43825,7 +43804,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261226000000 +0100" stop="20261226013500 +0100" channel="M+ Indie">
@@ -46461,7 +46440,7 @@
   </programme>
   <programme start="20261229131100 +0100" stop="20261229151000 +0100" channel="M+ LaLiga">
     <title>Copa del Rey Mapfre T26/27 · Dieciseisavos: Granada - Athletic</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Granada de Pacheta no va a ser un rival cómodo para el Athletic. Los nazaríes aspiran a volver a primera y ya han superado a Cieza y Almería en Copa. Terzic distribuirá esfuerzos para seguir adelante en una competición muy afín al conjunto vizcaíno.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -46469,6 +46448,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229151000 +0100" stop="20261229174500 +0100" channel="M+ LaLiga">
     <title>Copa del Rey Mapfre T26/27 · Dieciseisavos: Antequera - Villarreal</title>
@@ -48302,7 +48284,7 @@
   </programme>
   <programme start="20261225173800 +0100" stop="20261225184900 +0100" channel="M+ Originales">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -48312,7 +48294,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>8.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261225184900 +0100" stop="20261225191900 +0100" channel="M+ Originales">
@@ -48366,7 +48348,7 @@
   </programme>
   <programme start="20261225223000 +0100" stop="20261225234100 +0100" channel="M+ Originales">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -48376,7 +48358,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>8.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261225234100 +0100" stop="20261226005400 +0100" channel="M+ Originales">
@@ -48673,7 +48655,7 @@
   </programme>
   <programme start="20261226152400 +0100" stop="20261226163400 +0100" channel="M+ Originales">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -48683,7 +48665,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>8.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261226163400 +0100" stop="20261226175400 +0100" channel="M+ Originales">
@@ -50538,16 +50520,13 @@
   </programme>
   <programme start="20261225175000 +0100" stop="20261225203000 +0100" channel="M+ Vamos 2">
     <title>Indycar T2026 · Carrera: Grand Prix of St Petersburg</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Las calles de St. Petersburg, en Florida, son el escenario de la primera prueba de la temporada 2026 del IndyCar. El español Álex Palou, que ganó aquí en 2025, busca la defensa del título, el cuarto, que consiguió la pasada temporada.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4460419"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225203000 +0100" stop="20261225213000 +0100" channel="M+ Vamos 2">
     <title>Informe Plus. Toni Bou, 40 de 40</title>
@@ -51164,16 +51143,13 @@
   </programme>
   <programme start="20261225202000 +0100" stop="20261225221000 +0100" channel="M+ Vamos 3">
     <title>Liga Iberdrola de Rugby T26/27 · Jornada 8: Rialta Crat Coruña - Getxo Rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Rialta CRAT Coruña y Getxo Rugby cierran el año 2026 con el duelo de la jornada 8 de la Liga Iberdrola de Rugby femenino. Las locales son cuartas, con 3 victorias y 4 partidos perdidos, y las visitantes son segundas con solo un partido perdido.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524253"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225221000 +0100" stop="20261225234000 +0100" channel="M+ Vamos 3">
     <title>Derecho a boxear</title>
@@ -51272,16 +51248,13 @@
   </programme>
   <programme start="20261226151000 +0100" stop="20261226170000 +0100" channel="M+ Vamos 3">
     <title>Liga Iberdrola de Rugby T26/27 · Jornada 8: Rialta Crat Coruña - Getxo Rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Rialta CRAT Coruña y Getxo Rugby cierran el año 2026 con el duelo de la jornada 8 de la Liga Iberdrola de Rugby femenino. Las locales son cuartas, con 3 victorias y 4 partidos perdidos, y las visitantes son segundas con solo un partido perdido.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524253"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261226170000 +0100" stop="20261226191500 +0100" channel="M+ Vamos 3">
     <title>Premier Padel Finals. Barcelona T2026 · Final Femenina: Josemaría/González - Calvo/Fernández</title>
@@ -51400,16 +51373,13 @@
   </programme>
   <programme start="20261227114000 +0100" stop="20261227133000 +0100" channel="M+ Vamos 3">
     <title>Liga Iberdrola de Rugby T26/27 · Jornada 8: Rialta Crat Coruña - Getxo Rugby</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) Rialta CRAT Coruña y Getxo Rugby cierran el año 2026 con el duelo de la jornada 8 de la Liga Iberdrola de Rugby femenino. Las locales son cuartas, con 3 victorias y 4 partidos perdidos, y las visitantes son segundas con solo un partido perdido.</desc>
     <category>Deportes, Rugby</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524253"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227133000 +0100" stop="20261227144000 +0100" channel="M+ Vamos 3">
     <title>DIRECTO 27/12/2026 Hipódromo de Dos Hermanas T2026 · Carreras de Caballos- Turf</title>
@@ -51710,7 +51680,7 @@
   </programme>
   <programme start="20261225170200 +0100" stop="20261225175100 +0100" channel="M+ Vamos">
     <title>Serena Williams: Hacia la luz</title>
-    <sub-title>2024 | ⑯ | ★6.2/10</sub-title>
+    <sub-title>2024 | ⑯ | ★6.0/10</sub-title>
     <desc>(Documentales,Biografía) Venus Williams gana cuatro Grand Slam en tan solo dos años. Serena Williams comienza a encontrar su lugar, pero esto supondrá enfrentarse a su hermana.
 · País: Estados Unidos</desc>
     <category>Documentales, Biografía</category>
@@ -51719,7 +51689,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261225175100 +0100" stop="20261225180500 +0100" channel="M+ Vamos">
@@ -51769,8 +51739,8 @@
     </star-rating>
   </programme>
   <programme start="20261225203000 +0100" stop="20261225230000 +0100" channel="M+ Vamos">
-    <title>DIRECTO Diciembre: Boston Celtics - Miami Heat T26/27 · NBA</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>NBA T26/27 · Diciembre: Boston Celtics - Miami Heat</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
@@ -51778,9 +51748,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225230000 +0100" stop="20261226013000 +0100" channel="M+ Vamos">
     <title>DIRECTO Diciembre: Los Angeles Lakers - Philadelphia 76ers T26/27 · NBA</title>
@@ -52983,7 +52950,7 @@
   </programme>
   <programme start="20261225144300 +0100" stop="20261225155200 +0100" channel="Movistar Plus">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -52993,7 +52960,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>8.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261225155200 +0100" stop="20261225180000 +0100" channel="Movistar Plus">
@@ -53017,8 +52984,8 @@
     </star-rating>
   </programme>
   <programme start="20261225180000 +0100" stop="20261225203900 +0100" channel="Movistar Plus">
-    <title>DIRECTO Diciembre: New York Knicks - San Antonio Spurs T26/27 · NBA</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>NBA T26/27 · Diciembre: New York Knicks - San Antonio Spurs</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) El baloncesto se convierte en puro espectáculo en la NBA. Los Knicks defienden título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
@@ -53026,13 +52993,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225203900 +0100" stop="20261225220600 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -53041,7 +53005,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261225220600 +0100" stop="20261226004600 +0100" channel="Movistar Plus">
@@ -53294,7 +53258,7 @@
   </programme>
   <programme start="20261226140200 +0100" stop="20261226153500 +0100" channel="Movistar Plus">
     <title>Wham! 10 días en China</title>
-    <sub-title>2026 | ⑦</sub-title>
+    <sub-title>2026 | ⑦ | ★8.0/10</sub-title>
     <desc>(Documentales,Música) En abril de 1985, Wham! hizo historia al convertirse en el primer grupo de pop occidental en actuar en la China comunista. Los conciertos del dúo musical marcaron un hito cultural: el encuentro entre Oriente y Occidente, entre la música y la política.
 · País: Reino Unido
 · Dirección: Mike Christie.</desc>
@@ -53303,6 +53267,9 @@
     <rating system="ES">
       <value>7</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261226153500 +0100" stop="20261226170500 +0100" channel="Movistar Plus">
     <title>Tadeo Jones y la lámpara maravillosa</title>
@@ -53324,7 +53291,7 @@
   </programme>
   <programme start="20261226170500 +0100" stop="20261226182900 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -53333,7 +53300,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261226182900 +0100" stop="20261226194100 +0100" channel="Movistar Plus">
@@ -53353,7 +53320,7 @@
   </programme>
   <programme start="20261226194100 +0100" stop="20261226205000 +0100" channel="Movistar Plus">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -53363,7 +53330,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>8.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261226205000 +0100" stop="20261226230000 +0100" channel="Movistar Plus">
@@ -57788,7 +57755,7 @@
   </programme>
   <programme start="20261225190000 +0100" stop="20261225211500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 2: Pontevedra - Arenas Club</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -57796,9 +57763,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261225211500 +0100" stop="20261225232000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 2: Coria - Barakaldo</title>
@@ -58142,7 +58106,7 @@
   </programme>
   <programme start="20261228180000 +0100" stop="20261228201500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 6: Huesca - Europa</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -58151,7 +58115,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261228201500 +0100" stop="20261228225000 +0100" channel="Primera Federación">
@@ -60897,7 +60861,7 @@
   </programme>
   <programme start="20261225184000 +0100" stop="20261225192600 +0100" channel="SkyShowtime">
     <title>Suits T8 E5 · Baños de barro</title>
-    <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2018 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Drama) Harvey defiende a su hermano mientras lidia con sus propios problemas personales.
 · País: Estados Unidos
 · Reparto: Rick Hoffman, Gabriel Macht, Sarah Rafferty, Dulé Hill, Katherine Heigl, Amanda Schull.
@@ -60908,7 +60872,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261225192600 +0100" stop="20261225201700 +0100" channel="SkyShowtime">
@@ -61031,7 +60995,7 @@
   </programme>
   <programme start="20261226022300 +0100" stop="20261226031100 +0100" channel="SkyShowtime">
     <title>Suits T8 E5 · Baños de barro</title>
-    <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2018 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Drama) Harvey defiende a su hermano mientras lidia con sus propios problemas personales.
 · País: Estados Unidos
 · Reparto: Rick Hoffman, Gabriel Macht, Sarah Rafferty, Dulé Hill, Katherine Heigl, Amanda Schull.
@@ -61042,7 +61006,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261226031100 +0100" stop="20261226040500 +0100" channel="SkyShowtime">
@@ -62275,7 +62239,7 @@
   </programme>
   <programme start="20261229013000 +0100" stop="20261229021500 +0100" channel="SkyShowtime">
     <title>Suits T8 E5 · Baños de barro</title>
-    <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2018 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Drama) Harvey defiende a su hermano mientras lidia con sus propios problemas personales.
 · País: Estados Unidos
 · Reparto: Rick Hoffman, Gabriel Macht, Sarah Rafferty, Dulé Hill, Katherine Heigl, Amanda Schull.
@@ -62286,7 +62250,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261229021500 +0100" stop="20261229031000 +0100" channel="SkyShowtime">
@@ -64935,7 +64899,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225153300 +0100" stop="20261225154500 +0100" channel="Telecinco">
+  <programme start="20261225153300 +0100" stop="20261225154700 +0100" channel="Telecinco">
     <title>ElDesmarque Telecinco fin de semana</title>
     <sub-title>2026 | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) El mundo del deporte es el protagonista de este programa, en el que el periodista Matías Prats Chacón presenta la actualidad y las últimas noticias de la jornada.
@@ -64947,7 +64911,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225154500 +0100" stop="20261225160000 +0100" channel="Telecinco">
+  <programme start="20261225154700 +0100" stop="20261225155900 +0100" channel="Telecinco">
     <title>El tiempo</title>
     <sub-title>2017 | ★6.0/10</sub-title>
     <desc>(Información,Meteorología) Espacio informativo que ofrece la previsión meteorológica.
@@ -64959,7 +64923,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261225160000 +0100" stop="20261225210000 +0100" channel="Telecinco">
+  <programme start="20261225155900 +0100" stop="20261225210000 +0100" channel="Telecinco">
     <title>Fiesta T7 E45</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Variedades) Magacín presentado por Àlex Blanquer y César Muñoz que se centra en el mundo del corazón.
