@@ -9047,7 +9047,7 @@
   </programme>
   <programme start="20261228065000 +0100" stop="20261228072000 +0100" channel="Caza y Pesca">
     <title>La forja de un arquero T2 E3</title>
-    <sub-title>2023 | ⑫ | ★5.8/10</sub-title>
+    <sub-title>2023 | ⑫ | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Caza y pesca) La elección de las piezas metálicas para rellenar el volumen del macho es un trabajo muy laborioso para el cual se necesita mucho tiempo ya que se van probando las piezas una a una y la finalidad es cubrirlas artísticamente.
 · País: España</desc>
     <category>Ocio y Aficiones, Caza y pesca</category>
@@ -9056,7 +9056,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>5.8/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261228072000 +0100" stop="20261228075000 +0100" channel="Caza y Pesca">
@@ -13471,7 +13471,7 @@
   </programme>
   <programme start="20261227125600 +0100" stop="20261227145000 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -13480,11 +13480,11 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261227145000 +0100" stop="20261227165600 +0100" channel="DAZN 1">
-    <title>DIRECTO Jornada 17: Coventry City - Chelsea T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 17: Coventry City - Chelsea</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Coventry tiene una difícil vista ante el Chelsea de Xabi Alonso que busca la regularidad en la zona noble de la tabla.
 · País: Reino Unido</desc>
@@ -13510,7 +13510,7 @@
   </programme>
   <programme start="20261227172000 +0100" stop="20261227192500 +0100" channel="DAZN 1">
     <title>DIRECTO Jornada 17: Manchester United - Nottingham Forest T26/27 · Premier League</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★4.0/10</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -13518,6 +13518,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>4.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261227192500 +0100" stop="20261227195000 +0100" channel="DAZN 1">
     <title>Premier Corner by Guiness 0,0 · Mikel Arteta</title>
@@ -13768,7 +13771,7 @@
     </star-rating>
   </programme>
   <programme start="20261229162000 +0100" stop="20261229182000 +0100" channel="DAZN 1">
-    <title>Jornada 17: Coventry City - Chelsea T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 17: Coventry City - Chelsea</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Coventry tiene una difícil vista ante el Chelsea de Xabi Alonso que busca la regularidad en la zona noble de la tabla.
 · País: Reino Unido</desc>
@@ -13780,7 +13783,7 @@
   </programme>
   <programme start="20261229182000 +0100" stop="20261229202000 +0100" channel="DAZN 1">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -13789,7 +13792,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261229202000 +0100" stop="20261229210500 +0100" channel="DAZN 1">
@@ -14873,7 +14876,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261227162100 +0100" stop="20261227185400 +0100" channel="DAZN Baloncesto">
-    <title>DIRECTO Jornada 14: Leyma Coruña - Unicaja T26/27 · Liga Endesa</title>
+    <title>Liga Endesa T26/27 · Jornada 14: Leyma Coruña - Unicaja</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
@@ -15050,8 +15053,8 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261227125100 +0100" stop="20261227152400 +0100" channel="DAZN Baloncesto 2">
-    <title>DIRECTO Jornada 14: La Laguna Tenerife - Bilbao Basket T26/27 · Liga Endesa</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>Liga Endesa T26/27 · Jornada 14: La Laguna Tenerife - Bilbao Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -15059,9 +15062,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227152400 +0100" stop="20261227185100 +0100" channel="DAZN Baloncesto 2">
     <title>DAZN Baloncesto 2</title>
@@ -15231,7 +15231,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261227162100 +0100" stop="20261227185400 +0100" channel="DAZN Baloncesto 3">
-    <title>DIRECTO Jornada 14: Recoletas Salud - Casademont Zaragoza T26/27 · Liga Endesa</title>
+    <title>Liga Endesa T26/27 · Jornada 14: Recoletas Salud - Casademont Zaragoza</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
@@ -15427,20 +15427,17 @@
   </programme>
   <programme start="20261227135500 +0100" stop="20261227160000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Hungría T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★6.4/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4389906"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227160000 +0100" stop="20261227180000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de España: Carrera</title>
-    <sub-title>2024 | TP | ★6.2/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.
 · País: España</desc>
     <category>Deportes, Motor</category>
@@ -15448,9 +15445,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227180000 +0100" stop="20261227185000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Miami T2026 · Sprint</title>
@@ -16347,7 +16341,7 @@
     </rating>
   </programme>
   <programme start="20261227123000 +0100" stop="20261227130000 +0100" channel="DAZN LaLiga">
-    <title>Fase de grupos: Atlético de Madrid - Tenerife T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Atlético de Madrid - Tenerife</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -16358,8 +16352,8 @@
     </rating>
   </programme>
   <programme start="20261227130000 +0100" stop="20261227133000 +0100" channel="DAZN LaLiga">
-    <title>Fase de grupos: Betis - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Betis - PSG</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -16367,13 +16361,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227133000 +0100" stop="20261227140000 +0100" channel="DAZN LaLiga">
-    <title>Fase de grupos: Barcelona - Elche T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Elche</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -16381,9 +16372,12 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261227140000 +0100" stop="20261227143000 +0100" channel="DAZN LaLiga">
-    <title>Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Real Madrid - Borussia Dortmund</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -16549,7 +16543,7 @@
     </rating>
   </programme>
   <programme start="20261227203000 +0100" stop="20261227210000 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen</title>
+    <title>Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -21156,7 +21150,7 @@
     </rating>
   </programme>
   <programme start="20261227133000 +0100" stop="20261227145000 +0100" channel="Eurosport 1">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós F</title>
+    <title>Copa del mundo de ciclocrós F T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Lucinda Brand se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -21181,7 +21175,7 @@
     </star-rating>
   </programme>
   <programme start="20261227150000 +0100" stop="20261227163000 +0100" channel="Eurosport 1">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós M</title>
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -21247,7 +21241,7 @@
     </rating>
   </programme>
   <programme start="20261227220000 +0100" stop="20261227230000 +0100" channel="Eurosport 1">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós M</title>
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -22477,7 +22471,7 @@
     </star-rating>
   </programme>
   <programme start="20261227200000 +0100" stop="20261227210000 +0100" channel="Eurosport 2">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós F</title>
+    <title>Copa del mundo de ciclocrós F T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Lucinda Brand se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -22488,7 +22482,7 @@
     </rating>
   </programme>
   <programme start="20261227210000 +0100" stop="20261227220000 +0100" channel="Eurosport 2">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós M</title>
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -22911,7 +22905,7 @@
     </star-rating>
   </programme>
   <programme start="20261229123000 +0100" stop="20261229130000 +0100" channel="Eurosport 2">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós F</title>
+    <title>Copa del mundo de ciclocrós F T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Lucinda Brand se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -22922,7 +22916,7 @@
     </rating>
   </programme>
   <programme start="20261229130000 +0100" stop="20261229133000 +0100" channel="Eurosport 2">
-    <title>Namur T26/27 · Copa del mundo de ciclocrós M</title>
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
 · País: Bélgica</desc>
@@ -29868,7 +29862,7 @@
   </programme>
   <programme start="20261229173000 +0100" stop="20261229183000 +0100" channel="LaLiga TV Hypermotion">
     <title>LALIGA HYPERMOTION T26/27 · Jornada 19: UD Almería - Real Valladolid CF</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★7.6/10</sub-title>
     <desc>(Deportes,Fútbol) La UD Almería, segunda con 39 puntos, es uno de los tres equipos que todavía no han perdido como locales, con siete victorias y dos empates en su estadio. El Real Valladolid CF, décimo con 25 puntos, recuperó la sonrisa ante el CD Tenerife.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -29876,6 +29870,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>7.6/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229183000 +0100" stop="20261229190000 +0100" channel="LaLiga TV Hypermotion">
     <title>Tiempo de revisión T26/27 E16</title>
@@ -33713,7 +33710,7 @@
   </programme>
   <programme start="20261227215000 +0100" stop="20261227220000 +0100" channel="M+ Clásicos">
     <title>Así se hizo 'La bola negra'. Primer día de rodaje</title>
-    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
     <desc>(Entretenimiento) Nos adentramos en el primer día de rodaje de 'La bola negra', dirigida por Javier Calvo y Javier Ambrossi.
 · País: España</desc>
     <category>Entretenimiento</category>
@@ -33722,7 +33719,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>7.4/10</value>
+      <value>7.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261227220000 +0100" stop="20261227233300 +0100" channel="M+ Clásicos">
@@ -36753,7 +36750,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261227144500 +0100" stop="20261227150000 +0100" channel="M+ Deportes">
+  <programme start="20261227144500 +0100" stop="20261227150100 +0100" channel="M+ Deportes">
     <title>Resumen Final Copa Davis</title>
     <sub-title>TP</sub-title>
     <desc>(Deportes,Tenis) Nadal se despide del tenis en la final a 8 de la Copa Davis que se disputa en Málaga. Las ocho mejores selecciones nacionales (España, Paises Bajos, Alemania, Canadá, Estados Unidos, Australia, Argentina e Italia) se miden en el Martín Carpena.</desc>
@@ -36763,7 +36760,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261227150000 +0100" stop="20261227170500 +0100" channel="M+ Deportes">
+  <programme start="20261227150100 +0100" stop="20261227170400 +0100" channel="M+ Deportes">
     <title>Diamond League T2026 · Meeting: Bruselas II</title>
     <sub-title>TP | ★6.2/10</sub-title>
     <desc>(Deportes,Atletismo) La Diamond League volverá a ser uno de los grandes focos de atención del atletismo en la temporada 2025. Serán 14 citas repartidas entre Europa, Asia, África y Estados Unidos, con la gran final de regreso en Zúrich (Suiza) durante el 27 y 28 de agosto.</desc>
@@ -36776,7 +36773,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227170500 +0100" stop="20261227180000 +0100" channel="M+ Deportes">
+  <programme start="20261227170400 +0100" stop="20261227180000 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · ATP Season Review</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
@@ -36977,7 +36974,7 @@
     </star-rating>
   </programme>
   <programme start="20261228195100 +0100" stop="20261228205000 +0100" channel="M+ Deportes">
-    <title>27/12/2026 Hipódromo de Dos Hermanas T2026 · Carreras de Caballos- Turf</title>
+    <title>Carreras de Caballos- Turf T2026 · 27/12/2026 Hipódromo de Dos Hermanas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
     <category>Deportes, Programa deportes</category>
@@ -37387,7 +37384,7 @@
     </rating>
   </programme>
   <programme start="20261230091700 +0100" stop="20261230101700 +0100" channel="M+ Deportes">
-    <title>27/12/2026 Hipódromo de Dos Hermanas T2026 · Carreras de Caballos- Turf</title>
+    <title>Carreras de Caballos- Turf T2026 · 27/12/2026 Hipódromo de Dos Hermanas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
     <category>Deportes, Programa deportes</category>
@@ -44285,7 +44282,7 @@
   </programme>
   <programme start="20261228031500 +0100" stop="20261228050100 +0100" channel="M+ Indie">
     <title>Directoras sin piedad</title>
-    <sub-title>2025 | ⑯ | ★6.2/10</sub-title>
+    <sub-title>2025 | ⑯ | ★5.8/10</sub-title>
     <desc>(Documentales,Documental cine) "La verdad es que las mujeres hacen las películas más duras", le dijo la directora de culto Kira Muratova a la cineasta Isa Willinger al comienzo de su carrera. En el documental Isa se cuestiona si las mujeres hacen películas más duras que los hombres.
 · País: Alemania
 · Dirección: Isabella Willinger.
@@ -44296,7 +44293,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261228050100 +0100" stop="20261228064700 +0100" channel="M+ Indie">
@@ -44319,7 +44316,7 @@
   </programme>
   <programme start="20261228064700 +0100" stop="20261228081500 +0100" channel="M+ Indie">
     <title>La herencia del mal</title>
-    <sub-title>2025 | ⑯ | ★6.2/10</sub-title>
+    <sub-title>2025 | ⑯ | ★6.0/10</sub-title>
     <desc>(Cine,Thriller) En los páramos de North Yorkshire, durante la época victoriana, Mary Stevens, una mujer maorí que busca la verdad sobre su familia, llega a Hawkser Manor. En sus sombríos pasillos, aparecen visiones ancestrales que revelan un misterio aterrador.
 · País: Nueva Zelanda y Reino Unido
 · Dirección: Taratoa Stappard.
@@ -44331,7 +44328,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261228081500 +0100" stop="20261228105400 +0100" channel="M+ Indie">
@@ -45567,7 +45564,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227102700 +0100" stop="20261227105300 +0100" channel="M+ LaLiga">
+  <programme start="20261227102700 +0100" stop="20261227105900 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Sevilla FC - UD Las Palmas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
@@ -45578,7 +45575,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261227105300 +0100" stop="20261227111900 +0100" channel="M+ LaLiga">
+  <programme start="20261227105900 +0100" stop="20261227113100 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: RCD Espanyol - B. Leverkusen</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
@@ -45589,7 +45586,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261227111900 +0100" stop="20261227114500 +0100" channel="M+ LaLiga">
+  <programme start="20261227113100 +0100" stop="20261227120200 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Inter - Villarreal CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
@@ -45600,7 +45597,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261227114500 +0100" stop="20261227121100 +0100" channel="M+ LaLiga">
+  <programme start="20261227120200 +0100" stop="20261227123500 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Juventus - Getafe</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
@@ -45611,8 +45608,8 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261227121100 +0100" stop="20261227123700 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Fase de grupos: Atlético de Madrid - Tenerife T2026 · Torneo Internacional LaLiga FC Futures</title>
+  <programme start="20261227123500 +0100" stop="20261227130800 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Atlético de Madrid - Tenerife</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -45622,9 +45619,9 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261227123700 +0100" stop="20261227130300 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Fase de grupos: Betis - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+  <programme start="20261227130800 +0100" stop="20261227134000 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Betis - PSG</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -45632,13 +45629,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
-  <programme start="20261227130300 +0100" stop="20261227132900 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Fase de grupos: Barcelona - Elche T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+  <programme start="20261227134000 +0100" stop="20261227141300 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Elche</title>
+    <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -45646,9 +45640,12 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
-  <programme start="20261227132900 +0100" stop="20261227135900 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Fase de grupos: Real Madrid - Borussia Dortmund T2026 · Torneo Internacional LaLiga FC Futures</title>
+  <programme start="20261227141300 +0100" stop="20261227144800 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Real Madrid - Borussia Dortmund</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -45661,22 +45658,7 @@
       <value>8.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227135900 +0100" stop="20261227143000 +0100" channel="M+ LaLiga">
-    <title>Informe Robinson T7 · De Conchi Amancio a Conchi Maradona</title>
-    <sub-title>2019 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Hace 50 años se disputó el primer partido de fútbol femenino en España. Ocurrió en Madrid y el encuentro acabó con un resultado de cinco goles a uno a favor del Sizam, un equipo liderado por una adolescente de 13 años de nombre Conchi Sánchez.
-· País: España
-· Presenta: Michael Robinson.</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3807216"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261227143000 +0100" stop="20261227162600 +0100" channel="M+ LaLiga">
+  <programme start="20261227144800 +0100" stop="20261227163800 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: CA Osasuna - Villarreal CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -45687,18 +45669,18 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261227162600 +0100" stop="20261227165700 +0100" channel="M+ LaLiga">
-    <title>90 años de historias T2019 · Larrañaga y Górriz</title>
-    <sub-title>2019 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Programa deportes) Juan Antonio Larrañaga Gurrutxaga, futbolista español de los años 80 y principios de los 90, es protagonista estelar de LaLiga por ser el jugador que más partidos consecutivos ha disputado en estos 90 años. Un total de 202 encuentros de carrerilla.
+  <programme start="20261227163800 +0100" stop="20261227165700 +0100" channel="M+ LaLiga">
+    <title>El Legado de Raúl</title>
+    <sub-title>2020 | TP | ★6.4/10</sub-title>
+    <desc>(Deportes,Programa deportes) En el verano de 2010 Raúl González Blanco aterrizaba en Alemania para jugar en el Schalke 04. Cómo fue su vida en esos dos años pasa por comprender las razones que le llevaron hasta allí.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3807163"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4044130"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261227165700 +0100" stop="20261227172300 +0100" channel="M+ LaLiga">
@@ -45778,7 +45760,7 @@
     </rating>
   </programme>
   <programme start="20261227195900 +0100" stop="20261227203000 +0100" channel="M+ LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Fase de grupos: Barcelona - Bayer Leverkusen</title>
+    <title>Fase de grupos: Barcelona - Bayer Leverkusen T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -47529,7 +47511,7 @@
   </programme>
   <programme start="20261227191000 +0100" stop="20261227211000 +0100" channel="M+ Liga de Campeones">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -47538,7 +47520,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261227211000 +0100" stop="20261227221000 +0100" channel="M+ Liga de Campeones">
@@ -47570,7 +47552,7 @@
   </programme>
   <programme start="20261227231000 +0100" stop="20261228011000 +0100" channel="M+ Liga de Campeones">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -47579,7 +47561,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261228011000 +0100" stop="20261228013000 +0100" channel="M+ Liga de Campeones">
@@ -48449,7 +48431,7 @@
   </programme>
   <programme start="20261227101400 +0100" stop="20261227102300 +0100" channel="M+ Originales">
     <title>Así se hizo 'La bola negra'. Primer día de rodaje</title>
-    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
     <desc>(Entretenimiento) Nos adentramos en el primer día de rodaje de 'La bola negra', dirigida por Javier Calvo y Javier Ambrossi.
 · País: España</desc>
     <category>Entretenimiento</category>
@@ -48458,7 +48440,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>7.4/10</value>
+      <value>7.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261227102300 +0100" stop="20261227110000 +0100" channel="M+ Originales">
@@ -49202,7 +49184,7 @@
   </programme>
   <programme start="20261228173300 +0100" stop="20261228174100 +0100" channel="M+ Originales">
     <title>Así se hizo 'La bola negra'. Primer día de rodaje</title>
-    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.6/10</sub-title>
     <desc>(Entretenimiento) Nos adentramos en el primer día de rodaje de 'La bola negra', dirigida por Javier Calvo y Javier Ambrossi.
 · País: España</desc>
     <category>Entretenimiento</category>
@@ -49211,7 +49193,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>7.4/10</value>
+      <value>7.6/10</value>
     </star-rating>
   </programme>
   <programme start="20261228174100 +0100" stop="20261228190200 +0100" channel="M+ Originales">
@@ -50913,16 +50895,13 @@
   </programme>
   <programme start="20261227151000 +0100" stop="20261227170000 +0100" channel="M+ Vamos 2">
     <title>Torneo de Tokio T2026 · Final: Alcaraz - Lehecka</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Carlos Alcaraz acude al ATP 500 a defender el título logrado el año pasado y a seguir cogiendo la forma para el final de la temporada.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4508971"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227170000 +0100" stop="20261227180000 +0100" channel="M+ Vamos 2">
     <title>Informe Plus+. Ahora Quini</title>
@@ -51166,7 +51145,7 @@
     </rating>
   </programme>
   <programme start="20261227133000 +0100" stop="20261227144000 +0100" channel="M+ Vamos 3">
-    <title>DIRECTO 27/12/2026 Hipódromo de Dos Hermanas T2026 · Carreras de Caballos- Turf</title>
+    <title>Carreras de Caballos- Turf T2026 · 27/12/2026 Hipódromo de Dos Hermanas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
     <category>Deportes, Programa deportes</category>
@@ -51398,7 +51377,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227110000 +0100" stop="20261227114000 +0100" channel="M+ Vamos">
+  <programme start="20261227110000 +0100" stop="20261227114300 +0100" channel="M+ Vamos">
     <title>Informe Plus. Atypical Spanish</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) El patinaje sobre hielo español vive una etapa de transformación, frescura y vanguardia. La británica Olivia Smart y el alemán Tim Dieck conforman una alianza tan singular como brillante que compite con orgullo y entusiasmo representando a España.
@@ -51413,7 +51392,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227114000 +0100" stop="20261227125100 +0100" channel="M+ Vamos">
+  <programme start="20261227114300 +0100" stop="20261227125100 +0100" channel="M+ Vamos">
     <title>¡Qué suerte hemos tenido!</title>
     <sub-title>2024 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un reportaje especial que, de la mano de las personas que más cerca han estado de Rafa Nadal, echa la vista atrás para recordar la carrera inolvidable de un deportista irrepetible. Los mejores golpes y las victorias épicas del mejor deportista español.
@@ -51427,9 +51406,9 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227125100 +0100" stop="20261227150000 +0100" channel="M+ Vamos">
-    <title>DIRECTO Jornada 14: La Laguna Tenerife - Bilbao Basket T26/27 · Liga Endesa</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+  <programme start="20261227125100 +0100" stop="20261227151400 +0100" channel="M+ Vamos">
+    <title>Liga Endesa T26/27 · Jornada 14: La Laguna Tenerife - Bilbao Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) La Liga Endesa apuesta por el espectáculo. La máxima competición española de clubes cuenta, como es habitual, con una liga regular de 34 jornadas.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -51437,11 +51416,8 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
-  <programme start="20261227150000 +0100" stop="20261227153000 +0100" channel="M+ Vamos">
+  <programme start="20261227151400 +0100" stop="20261227154500 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -51456,7 +51432,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227153000 +0100" stop="20261227163500 +0100" channel="M+ Vamos">
+  <programme start="20261227154500 +0100" stop="20261227164600 +0100" channel="M+ Vamos">
     <title>Vamos al Frontón T2026 E52</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Todos los amantes de este deporte tienen una cita en ¡Vamos al frontón!</desc>
@@ -51466,18 +51442,34 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261227163500 +0100" stop="20261227180000 +0100" channel="M+ Vamos">
-    <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★7.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
-· País: España</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525472"/>
+  <programme start="20261227164600 +0100" stop="20261227173000 +0100" channel="M+ Vamos">
+    <title>Antoine Griezmann. Enamorado del Atleti</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
+    <desc>(Documentales,Deportes) Vivimos junto a Antoine Griezmann el día que se despide ante su afición. Un documental íntimo que repasa sus sensaciones y reflexiones tras convertirse en una de las leyendas del club.
+· País: España
+· Dirección: Javier Jiménez Vaquerizo.
+· Producción: Atleti Studios.</desc>
+    <category>Documentales, Deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4481573"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.0/10</value>
+      <value>7.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261227173000 +0100" stop="20261227180000 +0100" channel="M+ Vamos">
+    <title>Siempre hay una primera vez</title>
+    <sub-title>2026 | TP | ★7.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) España visita Chile para su eliminatoria de Copa Davis. Para ello, David Ferrer decide convocar a un equipo lleno de debutantes como Jódar y Mérida. Landaluce es casi novato también. Es la primera vez que España juega la Davis en terreno chileno.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4511860"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>7.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261227180000 +0100" stop="20261227200500 +0100" channel="M+ Vamos">
@@ -51522,9 +51514,9 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227221000 +0100" stop="20261228000200 +0100" channel="M+ Vamos">
+  <programme start="20261227221000 +0100" stop="20261228000800 +0100" channel="M+ Vamos">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -51533,10 +51525,10 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261228000200 +0100" stop="20261228014300 +0100" channel="M+ Vamos">
+  <programme start="20261228000800 +0100" stop="20261228014800 +0100" channel="M+ Vamos">
     <title>Topuria: Matador</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Documentales,Deportes) La historia de superación personal de Ilia Topuria, el flamante campeón mundial de Peso Ligero de UFC, desde su Georgia natal en guerra y su llegada a España. Hay muchos números uno, pero solo uno logra ser leyenda.
@@ -51551,7 +51543,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261228014300 +0100" stop="20261228031700 +0100" channel="M+ Vamos">
+  <programme start="20261228014800 +0100" stop="20261228032300 +0100" channel="M+ Vamos">
     <title>Estrellas del fútbol mundial: Paolo Rossi</title>
     <sub-title>2018 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Biografía) Poco antes del Mundial 82, Paolo Rossi cumplía dos años de sanción por participar en una red de apuestas fraudulentas. Apenas tuvo tiempo de ponerse en forma, reaparecer, acabar como máximo goleador del torneo y llevar a Italia a la conquista del título.
@@ -51566,7 +51558,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261228031700 +0100" stop="20261228032800 +0100" channel="M+ Vamos">
+  <programme start="20261228032300 +0100" stop="20261228032900 +0100" channel="M+ Vamos">
     <title>Top Bakalá T26/27 E16</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -51578,7 +51570,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261228032800 +0100" stop="20261228065800 +0100" channel="M+ Vamos">
+  <programme start="20261228032900 +0100" stop="20261228065800 +0100" channel="M+ Vamos">
     <title>Premier Padel Finals. Barcelona T2026 · Final: Tapia/Coello - Lebron/Augsburger</title>
     <sub-title>TP</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.
@@ -51843,7 +51835,7 @@
   </programme>
   <programme start="20261229032300 +0100" stop="20261229051500 +0100" channel="M+ Vamos">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -51852,7 +51844,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261229051500 +0100" stop="20261229072500 +0100" channel="M+ Vamos">
@@ -52160,7 +52152,7 @@
   </programme>
   <programme start="20261230061500 +0100" stop="20261230080500 +0100" channel="M+ Vamos">
     <title>Premier League T26/27 · Jornada 17: Newcastle - Manchester City</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Newcastle, en el mejor momento de la temporada tras cuatro victorias en cinco jornadas, recibe en el Boxing Day a un Man.City que es segundo a seis puntos del Arsenal.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -52169,7 +52161,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261230080500 +0100" stop="20261230095500 +0100" channel="M+ Vamos">
@@ -57233,7 +57225,7 @@
   </programme>
   <programme start="20261227160000 +0100" stop="20261227181500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 4: Alcorcón - Gimnàstic</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -57241,9 +57233,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261227181500 +0100" stop="20261227203000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 4: Zaragoza - Cartagena</title>
@@ -61147,7 +61136,7 @@
   </programme>
   <programme start="20261229114500 +0100" stop="20261229121500 +0100" channel="SkyShowtime">
     <title>Frasier T1 E9 · Un manitas en casa</title>
-    <sub-title>2023 | TP | ★6.0/10</sub-title>
+    <sub-title>2023 | TP | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Frasier propone a Freddy que le ayude a hacer reformas en el piso.
 · País: Estados Unidos
 · Dirección: Kelsey Grammer, Peter Casey.
@@ -61159,7 +61148,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20261229121500 +0100" stop="20261229124500 +0100" channel="SkyShowtime">
@@ -64735,7 +64724,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227114300 +0100" stop="20261227150000 +0100" channel="Telecinco">
+  <programme start="20261227114300 +0100" stop="20261227145900 +0100" channel="Telecinco">
     <title>Got Talent España T11 E6</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Concurso) Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.
@@ -64750,7 +64739,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261227150000 +0100" stop="20261227153000 +0100" channel="Telecinco">
+  <programme start="20261227145900 +0100" stop="20261227153000 +0100" channel="Telecinco">
     <title>Informativos Telecinco Fin de Semana</title>
     <sub-title>★6.2/10</sub-title>
     <desc>(Información,Informativo) Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.
@@ -64848,7 +64837,7 @@
   </programme>
   <programme start="20261227220000 +0100" stop="20261228020000 +0100" channel="Telecinco">
     <title>Gran Hermano VIP. Noche de confesiones T9 E6</title>
-    <sub-title>2026 | ⑯</sub-title>
+    <sub-title>2026 | ⑯ | ★2.0/10</sub-title>
     <desc>(Entretenimiento,Telerrealidad) Los famosos de Gran Hermano VIP se enfrentan a revelaciones íntimas, viejas rencillas y emociones a flor de piel. Entre secretos, sorpresas y tensiones, la convivencia se transforma y surgen giros que pueden cambiar el destino del reality.
 · País: España</desc>
     <category>Entretenimiento, Telerrealidad</category>
@@ -64856,6 +64845,9 @@
     <rating system="ES">
       <value>16</value>
     </rating>
+    <star-rating system="ES">
+      <value>2.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261228020000 +0100" stop="20261228022500 +0100" channel="Telecinco">
     <title>Gran Madrid Show</title>
