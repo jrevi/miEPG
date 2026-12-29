@@ -4401,7 +4401,7 @@
     </star-rating>
   </programme>
   <programme start="20261229072900 +0100" stop="20261229075700 +0100" channel="AXN Movies">
-    <title>Close Up · Salma Hayek</title>
+    <title>Close Up: Salma Hayek</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
 · País: Estados Unidos
@@ -4674,7 +4674,7 @@
     </star-rating>
   </programme>
   <programme start="20261230063400 +0100" stop="20261230070000 +0100" channel="AXN Movies">
-    <title>Close Up · Christian Slater</title>
+    <title>Close Up: Christian Slater</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
 · País: Estados Unidos
@@ -15930,29 +15930,23 @@
   </programme>
   <programme start="20261229101000 +0100" stop="20261229121000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Países Bajos: Carrera</title>
-    <sub-title>2024 | TP | ★6.2/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4265736"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229121000 +0100" stop="20261229141500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Baréin: Carrera</title>
-    <sub-title>2023 | TP | ★6.4/10</sub-title>
+    <sub-title>2023 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4082025"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229141500 +0100" stop="20261229144000 +0100" channel="DAZN F1">
     <title>Código F1 T2026 · Brasil</title>
@@ -16706,13 +16700,16 @@
   </programme>
   <programme start="20270102072000 +0100" stop="20270102092000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Gran Bretaña: Carrera</title>
-    <sub-title>2023 | TP</sub-title>
+    <sub-title>2023 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112382"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.4/10</value>
+    </star-rating>
   </programme>
   <programme start="20270102092000 +0100" stop="20270102111500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Japón T2025 · Carrera</title>
@@ -17020,23 +17017,21 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261229120000 +0100" stop="20261229124500 +0100" channel="DAZN LaLiga">
-    <title>Semifinales T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Semifinales: Juventus - Real Madrid</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528335"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261229124500 +0100" stop="20261229133000 +0100" channel="DAZN LaLiga">
-    <title>Semifinales T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Semifinales: PSG - Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528337"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -17056,45 +17051,42 @@
     </star-rating>
   </programme>
   <programme start="20261229140000 +0100" stop="20261229144500 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Juventus - Atlético de Madrid</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528327"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261229144500 +0100" stop="20261229151500 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528329"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261229151500 +0100" stop="20261229160000 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: PSG - Barcelona</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528331"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261229160000 +0100" stop="20261229163000 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Espanyol - Betis</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528333"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -17144,23 +17136,21 @@
     </rating>
   </programme>
   <programme start="20261229173000 +0100" stop="20261229181500 +0100" channel="DAZN LaLiga">
-    <title>Semifinales T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Semifinales: Juventus - Real Madrid</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528335"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261229181500 +0100" stop="20261229190000 +0100" channel="DAZN LaLiga">
-    <title>Semifinales T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Semifinales: PSG - Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528337"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -17292,67 +17282,62 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261230120000 +0100" stop="20261230124500 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Juventus - Atlético de Madrid</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528327"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261230124500 +0100" stop="20261230131500 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528329"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261230131500 +0100" stop="20261230140000 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: PSG - Barcelona</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528331"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261230140000 +0100" stop="20261230143000 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Espanyol - Betis</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528333"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261230143000 +0100" stop="20261230151500 +0100" channel="DAZN LaLiga">
-    <title>Semifinales T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Semifinales: Juventus - Real Madrid</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528335"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261230151500 +0100" stop="20261230160000 +0100" channel="DAZN LaLiga">
-    <title>Semifinales T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Semifinales: PSG - Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528337"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -17560,67 +17545,62 @@
     </rating>
   </programme>
   <programme start="20261231180000 +0100" stop="20261231183000 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Juventus - Atlético de Madrid</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528327"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261231183000 +0100" stop="20261231191500 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528329"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261231191500 +0100" stop="20261231194500 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: PSG - Barcelona</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528331"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261231194500 +0100" stop="20261231203000 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Espanyol - Betis</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528333"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261231203000 +0100" stop="20261231211500 +0100" channel="DAZN LaLiga">
-    <title>Semifinales T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Semifinales: Juventus - Real Madrid</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528335"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261231211500 +0100" stop="20261231220000 +0100" channel="DAZN LaLiga">
-    <title>Semifinales T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Semifinales: PSG - Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
-· País: España</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528337"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21637,18 +21617,18 @@
     </rating>
   </programme>
   <programme start="20261229094500 +0100" stop="20261229111500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Gosau</title>
+    <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484871"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484871"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261229111500 +0100" stop="20261229130000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -21681,7 +21661,7 @@
     </rating>
   </programme>
   <programme start="20261229150000 +0100" stop="20261229160000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -21761,7 +21741,7 @@
     </rating>
   </programme>
   <programme start="20261229231000 +0100" stop="20261230000000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -21783,7 +21763,7 @@
     </rating>
   </programme>
   <programme start="20261230013000 +0100" stop="20261230023000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -21841,12 +21821,12 @@
     </rating>
   </programme>
   <programme start="20261230060000 +0100" stop="20261230063000 +0100" channel="Eurosport 1">
-    <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Gosau</title>
+    <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484871"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484871"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21874,7 +21854,7 @@
     </rating>
   </programme>
   <programme start="20261230080000 +0100" stop="20261230083000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -21926,7 +21906,7 @@
     </rating>
   </programme>
   <programme start="20261230114500 +0100" stop="20261230123000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -21937,12 +21917,12 @@
     </rating>
   </programme>
   <programme start="20261230123000 +0100" stop="20261230130000 +0100" channel="Eurosport 1">
-    <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Gosau</title>
+    <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484871"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484871"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21981,12 +21961,12 @@
     </rating>
   </programme>
   <programme start="20261230154500 +0100" stop="20261230161500 +0100" channel="Eurosport 1">
-    <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Gosau</title>
+    <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484871"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484871"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22003,7 +21983,7 @@
     </rating>
   </programme>
   <programme start="20261230164500 +0100" stop="20261230174500 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -22074,7 +22054,7 @@
     </star-rating>
   </programme>
   <programme start="20261230221500 +0100" stop="20261230233000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -22141,7 +22121,7 @@
     </rating>
   </programme>
   <programme start="20261231050000 +0100" stop="20261231060000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -22228,7 +22208,7 @@
     </rating>
   </programme>
   <programme start="20261231131500 +0100" stop="20261231134500 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -22441,7 +22421,7 @@
     </rating>
   </programme>
   <programme start="20270101093000 +0100" stop="20270101103000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -22598,7 +22578,7 @@
     </rating>
   </programme>
   <programme start="20270102050000 +0100" stop="20270102060000 +0100" channel="Eurosport 1">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -23014,7 +22994,7 @@
     </rating>
   </programme>
   <programme start="20261230000000 +0100" stop="20261230010000 +0100" channel="Eurosport 2">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -23036,12 +23016,12 @@
     </rating>
   </programme>
   <programme start="20261230030000 +0100" stop="20261230033000 +0100" channel="Eurosport 2">
-    <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Gosau</title>
+    <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484871"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484871"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23108,12 +23088,12 @@
     </star-rating>
   </programme>
   <programme start="20261230083000 +0100" stop="20261230090000 +0100" channel="Eurosport 2">
-    <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Gosau</title>
+    <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484871"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484871"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23130,7 +23110,7 @@
     </rating>
   </programme>
   <programme start="20261230093000 +0100" stop="20261230104500 +0100" channel="Eurosport 2">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -23306,7 +23286,7 @@
     </star-rating>
   </programme>
   <programme start="20261231030000 +0100" stop="20261231040000 +0100" channel="Eurosport 2">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -23392,12 +23372,12 @@
     </rating>
   </programme>
   <programme start="20261231090000 +0100" stop="20261231093000 +0100" channel="Eurosport 2">
-    <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Gosau</title>
+    <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484871"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484871"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23425,7 +23405,7 @@
     </rating>
   </programme>
   <programme start="20261231110000 +0100" stop="20261231114500 +0100" channel="Eurosport 2">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -23513,7 +23493,7 @@
     </rating>
   </programme>
   <programme start="20261231181500 +0100" stop="20261231190000 +0100" channel="Eurosport 2">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -23576,12 +23556,12 @@
     </rating>
   </programme>
   <programme start="20261231230000 +0100" stop="20261231233000 +0100" channel="Eurosport 2">
-    <title>Eslalon - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Gosau</title>
+    <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484871"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484871"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23656,7 +23636,7 @@
     </rating>
   </programme>
   <programme start="20270101054500 +0100" stop="20270101070000 +0100" channel="Eurosport 2">
-    <title>Supergigante T26/27 · Copa del mundo de esquí alpino M - Bormio</title>
+    <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
 · País: Italia</desc>
@@ -30413,7 +30393,7 @@
     </rating>
   </programme>
   <programme start="20261229120000 +0100" stop="20261229133000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Semifinales T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Semifinales</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) 30ª edición de este torneo de fútbol 7 internacional que se celebra en Gran Canaria.
 · País: España</desc>
@@ -43139,16 +43119,13 @@
   </programme>
   <programme start="20261229123000 +0100" stop="20261229140000 +0100" channel="M+ Golf">
     <title>Ladies European Tour T2026 · Solheim Cup. Jornada 2. Foursomes. Parte 2</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) La 20ª edición de la Solheim Cup llega a Bernardus, en Países Bajos. Europa intentará recuperar la Copa en casa con dos españolas en el eqiuipo, la debutante Julia López y la veterana Carlota Ciganda. USA busca su 12º triunfo en la competición.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4501219"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229140000 +0100" stop="20261229142500 +0100" channel="M+ Golf">
     <title>Lara Academy T5 · Hoy jugamos con Leticia Ras</title>
@@ -46679,7 +46656,8 @@
   <programme start="20261229081200 +0100" stop="20261229084100 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
+· País: España</desc>
     <category>Deportes, Fútbol 7</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528329"/>
     <rating system="ES">
@@ -46750,7 +46728,7 @@
     </star-rating>
   </programme>
   <programme start="20261229115700 +0100" stop="20261229123200 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Semifinales: Juventus - Real Madrid T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Semifinales: Juventus - Real Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
@@ -46956,7 +46934,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261230080000 +0100" stop="20261230082700 +0100" channel="M+ LaLiga">
+  <programme start="20261230080000 +0100" stop="20261230083700 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Juventus - Atlético de Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
@@ -46966,17 +46944,18 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230082700 +0100" stop="20261230085400 +0100" channel="M+ LaLiga">
+  <programme start="20261230083700 +0100" stop="20261230090700 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
+    <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
+· País: España</desc>
     <category>Deportes, Fútbol 7</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528329"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230085400 +0100" stop="20261230092100 +0100" channel="M+ LaLiga">
+  <programme start="20261230090700 +0100" stop="20261230093900 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: PSG - Barcelona</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
@@ -46986,7 +46965,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230092100 +0100" stop="20261230095000 +0100" channel="M+ LaLiga">
+  <programme start="20261230093900 +0100" stop="20261230101600 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Espanyol - Betis</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
@@ -46996,7 +46975,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230095000 +0100" stop="20261230114000 +0100" channel="M+ LaLiga">
+  <programme start="20261230101600 +0100" stop="20261230120500 +0100" channel="M+ LaLiga">
     <title>Copa del Rey Mapfre T26/27 · Dieciseisavos: Zamora - Real Betis</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Copa del Rey es el torneo con más historia del fútbol español.
@@ -47007,8 +46986,8 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230114000 +0100" stop="20261230121500 +0100" channel="M+ LaLiga">
-    <title>Semifinales: Juventus - Real Madrid T2026 · Torneo Internacional LaLiga FC Futures</title>
+  <programme start="20261230120500 +0100" stop="20261230122500 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Semifinales: Juventus - Real Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
@@ -47017,7 +46996,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230121500 +0100" stop="20261230125400 +0100" channel="M+ LaLiga">
+  <programme start="20261230122500 +0100" stop="20261230125400 +0100" channel="M+ LaLiga">
     <title>Semifinales: PSG - Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
@@ -47176,7 +47155,7 @@
     </star-rating>
   </programme>
   <programme start="20261231033000 +0100" stop="20261231040500 +0100" channel="M+ LaLiga">
-    <title>Semifinales: Juventus - Real Madrid T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Semifinales: Juventus - Real Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
@@ -47731,7 +47710,7 @@
       <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102080000 +0100" stop="20270102083000 +0100" channel="M+ LaLiga">
+  <programme start="20270102080000 +0100" stop="20270102082500 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E18</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -47742,7 +47721,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102083000 +0100" stop="20270102102500 +0100" channel="M+ LaLiga">
+  <programme start="20270102082500 +0100" stop="20270102103300 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: FC Barcelona - Real Sociedad</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -47753,7 +47732,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102102500 +0100" stop="20270102105500 +0100" channel="M+ LaLiga">
+  <programme start="20270102103300 +0100" stop="20270102110100 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E18</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -47764,7 +47743,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102105500 +0100" stop="20270102125000 +0100" channel="M+ LaLiga">
+  <programme start="20270102110100 +0100" stop="20270102125000 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: RC Celta - Atlético de Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
@@ -47840,7 +47819,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102180000 +0100" stop="20270102182400 +0100" channel="M+ LaLiga">
+  <programme start="20270102180000 +0100" stop="20270102182000 +0100" channel="M+ LaLiga">
     <title>DIRECTO Real Sociedad - CA Osasuna T26/27 · La Casa del Fútbol Previa</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Previa Liga Española. 1ª División.
@@ -47851,7 +47830,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102182400 +0100" stop="20270102203000 +0100" channel="M+ LaLiga">
+  <programme start="20270102182000 +0100" stop="20270102203000 +0100" channel="M+ LaLiga">
     <title>DIRECTO Jornada 18: Real Sociedad - CA Osasuna T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -47873,7 +47852,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102210000 +0100" stop="20270102220000 +0100" channel="M+ LaLiga">
+  <programme start="20270102210000 +0100" stop="20270102215900 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T10 · Mikel Merino</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
@@ -47889,7 +47868,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102220000 +0100" stop="20270102225500 +0100" channel="M+ LaLiga">
+  <programme start="20270102215900 +0100" stop="20270102225500 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. La Saga Llorente Gento</title>
     <sub-title>2021 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Desde Paco Gento a Marcos Llorente la familia ha figurado durante tres generaciones y dos deportes (fútbol y baloncesto) entre los mejores de cada especialidad.
@@ -47978,7 +47957,7 @@
     </rating>
   </programme>
   <programme start="20270102182400 +0100" stop="20270102203000 +0100" channel="M+ LaLiga HDR">
-    <title>DIRECTO Jornada 18: Real Sociedad - CA Osasuna T26/27 · LALIGA EA SPORTS</title>
+    <title>Jornada 18: Real Sociedad - CA Osasuna T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -52668,7 +52647,7 @@
     </star-rating>
   </programme>
   <programme start="20261229115700 +0100" stop="20261229123200 +0100" channel="M+ Vamos">
-    <title>DIRECTO Semifinales: Juventus - Real Madrid T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Semifinales: Juventus - Real Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.</desc>
     <category>Deportes, Fútbol 7</category>
@@ -54045,7 +54024,21 @@
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261229114000 +0100" stop="20261229122000 +0100" channel="Movistar Plus">
+  <programme start="20261229114000 +0100" stop="20261229114500 +0100" channel="Movistar Plus">
+    <title>El oso como personaje</title>
+    <sub-title>2026 | ⑦ | ★10.0/10</sub-title>
+    <desc>(Entretenimiento) Convertir a Cachou en protagonista fue un gran reto. Descubre cómo los efectos especiales lograron dar vida a un oso realista capaz de conectar con el espectador.
+· País: España</desc>
+    <category>Entretenimiento</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524971"/>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20261229114500 +0100" stop="20261229122500 +0100" channel="Movistar Plus">
     <title>Asesinatos bajo el muérdago T1 E3 · Villancicos en peligro. Parte 1</title>
     <sub-title>2024 | ⑯</sub-title>
     <desc>(Series,Thriller) Tras una serie de sospechosos accidentes entre las integrantes del coro local, Emily decide infiltrarse en la agrupación para investigar. Sam se muestra escéptico, mientras Violet asume nuevas responsabilidades en la tienda.
@@ -54060,7 +54053,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261229122000 +0100" stop="20261229130200 +0100" channel="Movistar Plus">
+  <programme start="20261229122500 +0100" stop="20261229130700 +0100" channel="Movistar Plus">
     <title>Asesinatos bajo el muérdago T1 E4 · Villancicos en peligro. Parte 2</title>
     <sub-title>2024 | ⑯</sub-title>
     <desc>(Series,Thriller) Los ataques contra las integrantes del coro son cada vez más peligrosos. Emily y Sam estrechan lazos mientras buscan al culpable. Entretanto, Emily recurre a las habilidades adquiridas en su antigua vida para ayudar a Violet.
@@ -54075,33 +54068,33 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20261229130200 +0100" stop="20261229141100 +0100" channel="Movistar Plus">
-    <title>Finlandia, el país más feliz</title>
-    <sub-title>2024 | TP | ★6.4/10</sub-title>
-    <desc>(Documentales,Sociedad) Cada 20 de marzo, coincidiendo con el Día Internacional de la Felicidad, la ONU publica un informe que mide la felicidad de varios países. Durante los últimos siete años el número 1 del ranking lo ocupa Finlandia. ¿Por qué?
+  <programme start="20261229130700 +0100" stop="20261229141900 +0100" channel="Movistar Plus">
+    <title>Somos monos</title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
-· Dirección: César Armas Morales.</desc>
-    <category>Documentales, Sociedad</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4425082"/>
+· Productora: Globomedia.</desc>
+    <category>Entretenimiento</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525048"/>
     <rating system="ES">
-      <value>TP</value>
+      <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.4/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261229141100 +0100" stop="20261229153900 +0100" channel="Movistar Plus">
-    <title>Bela: El Boss</title>
-    <sub-title>2026 | TP | ★5.4/10</sub-title>
-    <desc>(Documentales,Deportes) El pádel se ha consolidado como uno de los deportes de mayor crecimiento a nivel global. En el centro de este fenómeno se encuentra Fernando Belasteguín, el indiscutible “rey del pádel”, quien dominó el deporte como número 1 del mundo durante 16 años.
+  <programme start="20261229141900 +0100" stop="20261229153900 +0100" channel="Movistar Plus">
+    <title>El otro Chiquito</title>
+    <sub-title>2026 | ⑦ | ★6.8/10</sub-title>
+    <desc>(Documentales,Sociedad) Chiquito de la Calzada fue un ídolo indiscutible cuyo humor y lenguaje revolucionan España. Pero tras la aparición en televisión de Lucas Grijander, Gregorio siente arrebatada su identidad. Nace un litigio insólito: Chiquito contra Lucas Grijander.
 · País: España</desc>
-    <category>Documentales, Deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523784"/>
+    <category>Documentales, Sociedad</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4502699"/>
     <rating system="ES">
-      <value>TP</value>
+      <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>5.4/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261229153900 +0100" stop="20261229191100 +0100" channel="Movistar Plus">
@@ -55102,7 +55095,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101100200 +0100" stop="20270101113200 +0100" channel="Movistar Plus">
+  <programme start="20270101100200 +0100" stop="20270101113300 +0100" channel="Movistar Plus">
     <title>Tadeo Jones y la lámpara maravillosa</title>
     <sub-title>2026 | TP | ★8.4/10</sub-title>
     <desc>(Cine,Animación) Tadeo y Sara son ahora padres de Olimpia, una adorable e intrépida niña de dos años. Y Momia no lleva nada bien haber dejado de ser el favorito. Mientras están de vacaciones en Londres, Sara sigue la pista hacia una lámpara maravillosa.
@@ -55120,7 +55113,7 @@
       <value>8.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101113200 +0100" stop="20270101131700 +0100" channel="Movistar Plus">
+  <programme start="20270101113300 +0100" stop="20270101131900 +0100" channel="Movistar Plus">
     <title>Concierto homenaje Antonio Flores: Arriba los corazones</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Música,Concierto) Un homenaje de Alba Flores a su padre, cantando en público sus canciones, y de toda la familia Flores acompañados por grandes artistas, que recordaran los temas más famosos de Antonio Flores, un músico legendario.
@@ -55135,7 +55128,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101131700 +0100" stop="20270101145800 +0100" channel="Movistar Plus">
+  <programme start="20270101131900 +0100" stop="20270101145900 +0100" channel="Movistar Plus">
     <title>Flores para Antonio</title>
     <sub-title>2025 | ⑫ | ★7.2/10</sub-title>
     <desc>(Documentales,Biografía) Alba Flores se dispone a buscar la verdad sobre quién fue su padre, el músico legendario, Antonio Flores, fallecido cuando ella tenía 8 años. Alba dejó de cantar al perder a Antonio y ahora se dispone a recuperar su voz y su historia.
@@ -55149,7 +55142,7 @@
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101145800 +0100" stop="20270101153500 +0100" channel="Movistar Plus">
+  <programme start="20270101145900 +0100" stop="20270101153000 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · La inteligencia</title>
     <sub-title>2026 | ⑯</sub-title>
     <desc>(Entretenimiento,Humor) Los cómicos Patricia Conde y Dani Rovira visitan el plató de “Ilustres Ignorantes Viajeros” desde Bilbao para hablar de “La inteligencia” ¿Cómo definirían su inteligencia? ¿Cómo será nuestra vida dentro de 20 años con la inteligencia artificial?
@@ -55163,7 +55156,7 @@
       <value>16</value>
     </rating>
   </programme>
-  <programme start="20270101153500 +0100" stop="20270101184000 +0100" channel="Movistar Plus">
+  <programme start="20270101153000 +0100" stop="20270101183400 +0100" channel="Movistar Plus">
     <title>Titanic</title>
     <sub-title>1997 | ⑫ | ★6.8/10</sub-title>
     <desc>(Cine,Drama) Rose DeWitt Bukater y Jack Dawson vivirán un apasionado romance a espaldas de todos los pasajeros en el transatlántico Titanic.
@@ -55183,9 +55176,9 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101184000 +0100" stop="20270101195000 +0100" channel="Movistar Plus">
+  <programme start="20270101183400 +0100" stop="20270101194300 +0100" channel="Movistar Plus">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -55195,10 +55188,10 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.4/10</value>
+      <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101195000 +0100" stop="20270101210000 +0100" channel="Movistar Plus">
+  <programme start="20270101194300 +0100" stop="20270101205800 +0100" channel="Movistar Plus">
     <title>Elegí un mal día para ser cómico</title>
     <sub-title>2026 | ⑯ | ★7.0/10</sub-title>
     <desc>(Entretenimiento) Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
@@ -55213,7 +55206,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101210000 +0100" stop="20270101213000 +0100" channel="Movistar Plus">
+  <programme start="20270101205800 +0100" stop="20270101212900 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Los finales</title>
     <sub-title>2026 | ⑯ | ★7.2/10</sub-title>
     <desc>(Entretenimiento,Humor) La actriz Nikki García y el humorista Xavi Puig son los invitados de este capítulo de Ilustres en el que debaten sobre “Los finales” ¿Qué final les hubiera gustado cambiar en su vida: de una relación, una actuación, una comida…?
@@ -55230,7 +55223,7 @@
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101213000 +0100" stop="20270101220000 +0100" channel="Movistar Plus">
+  <programme start="20270101212900 +0100" stop="20270101220000 +0100" channel="Movistar Plus">
     <title>Leo Talks T7 · Expediente Harlem</title>
     <sub-title>2026 | ⑫ | ★7.2/10</sub-title>
     <desc>(Entretenimiento,Humor) Leo se adentra en lo paranormal: fantasmas, criaturas misteriosas, el monstruo del Lago Ness y brujas con escoba. Entre supersticiones, fotos borrosas y disparates históricos, demuestra que la credulidad humana sigue más viva que los propios fantasmas.
@@ -55245,9 +55238,9 @@
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101220000 +0100" stop="20270102003000 +0100" channel="Movistar Plus">
+  <programme start="20270101220000 +0100" stop="20270102003300 +0100" channel="Movistar Plus">
     <title>La bola negra</title>
-    <sub-title>2026 | ⑯ | ★10.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★9.4/10</sub-title>
     <desc>(Cine,Drama) Tres hombres de distintas épocas quedan unidos por el deseo, la represión y una herencia familiar silenciada. Desde la Guerra Civil hasta 2017, sus historias confluyen alrededor de una obra inacabada de Federico García Lorca.
 · País: España y Francia
 · Dirección: Javier Ambrossi, Javier Calvo.
@@ -55257,15 +55250,15 @@
 · Producción: Javier Calvo, Javier Ambrossi.
 · Productora: El Deseo, Atresmedia Cine, Movistar Plus+.</desc>
     <category>Cine, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525103"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528153"/>
     <rating system="ES">
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>10.0/10</value>
+      <value>9.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102003000 +0100" stop="20270102011200 +0100" channel="Movistar Plus">
+  <programme start="20270102003300 +0100" stop="20270102011600 +0100" channel="Movistar Plus">
     <title>El plan de las gemelas E1</title>
     <sub-title>2026 | ⑯ | ★6.4/10</sub-title>
     <desc>(Documentales,True crime) Golpes fuertes y extraños despiertan a una comunidad de vecinos que acaban asomándose por la mirilla. Un hombre friega sangre en el suelo y hay dos gemelas que se parecen como dos gotas de agua. ¿Qué ha pasado en el cuarto segunda?
@@ -55280,7 +55273,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102011200 +0100" stop="20270102015400 +0100" channel="Movistar Plus">
+  <programme start="20270102011600 +0100" stop="20270102015900 +0100" channel="Movistar Plus">
     <title>El plan de las gemelas E2</title>
     <sub-title>2026 | ⑯ | ★6.4/10</sub-title>
     <desc>(Documentales,True crime) “Con esta pistola eléctrica lo vamos a dejar frito”, los Mossos d’Esquadra logran un acceso privilegiado a la planificación del crimen. Se sumergen en la vida privada de los implicados a través de los mensajes que compartieron durante la preparación.
@@ -55295,7 +55288,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102015400 +0100" stop="20270102025000 +0100" channel="Movistar Plus">
+  <programme start="20270102015900 +0100" stop="20270102025500 +0100" channel="Movistar Plus">
     <title>El señor de las moscas T1 E1 · Piggy</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Tras un accidente de avión, un grupo de niños se encuentra atrapado en una isla desierta. Piggy encuentra sus gafas y conoce al carismático Ralph. Utilizando una caracola, reúnen a los demás chicos e intentan establecer cierto orden con Ralph como líder.
@@ -55312,7 +55305,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102025000 +0100" stop="20270102034600 +0100" channel="Movistar Plus">
+  <programme start="20270102025500 +0100" stop="20270102035100 +0100" channel="Movistar Plus">
     <title>El señor de las moscas T1 E2 · Jack</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Jack, que era miembro del coro, se transforma en un cazador primitivo. Lidera la cacería de un cerdo, pero deja que la hoguera de señalización se apague, perdiendo así una oportunidad de rescate. Avergonzado y sintiéndose excluido,.
@@ -55329,7 +55322,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102034600 +0100" stop="20270102044300 +0100" channel="Movistar Plus">
+  <programme start="20270102035100 +0100" stop="20270102044800 +0100" channel="Movistar Plus">
     <title>El señor de las moscas T1 E3 · Simon</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Simon tiene visiones y se enfrenta al Señor de las Moscas, la cabeza del cerdo que han cazado. El grupo de Jack roba el fuego y organiza un festín salvaje que culmina con una terrible tragedia.
@@ -55346,7 +55339,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102044300 +0100" stop="20270102054300 +0100" channel="Movistar Plus">
+  <programme start="20270102044800 +0100" stop="20270102054900 +0100" channel="Movistar Plus">
     <title>El señor de las moscas T1 E4 · Ralph</title>
     <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
     <desc>(Series,Drama) Ralph lucha por asumir los últimos acontecimientos y el descenso del grupo hacia el salvajismo. Su campamento es atacado y las gafas de Piggy son robadas, lo que aumenta aún más las tensiones. Ralph intenta razonar con Jack.
@@ -55364,11 +55357,22 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102054300 +0100" stop="20270102080000 +0100" channel="Movistar Plus">
-    <title>Documentales</title>
-    <desc>Programa por determinar...</desc>
+  <programme start="20270102054900 +0100" stop="20270102075500 +0100" channel="Movistar Plus">
+    <title>Imagine Dragons: Live from the Hollywood Bowl</title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <desc>(Música,Concierto) La aclamada banda Imagine Dragons, ganadora de un Grammy, se unió a la LA Film Orchestra para ofrecer una experiencia musical única: interpretar sus mayores éxitos y nuevas canciones con el icónico Hollywood Bowl como telón de fondo.
+· País: Estados Unidos
+· Dirección: Vincent Adam Paul.</desc>
+    <category>Música, Concierto</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4449993"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
-  <programme start="20270102080000 +0100" stop="20270102084800 +0100" channel="Movistar Plus">
+  <programme start="20270102075500 +0100" stop="20270102084300 +0100" channel="Movistar Plus">
     <title>Secretos y misterios de Tutankamón</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Historia) Un siglo después de uno de los momentos más famosos de la historia arqueológica, este documental de BBC analiza el descubrimiento de la momia de Tutankamón desde una perspectiva forense, explorando los métodos que empleó Carter durante seis días.
@@ -55384,7 +55388,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102084800 +0100" stop="20270102093500 +0100" channel="Movistar Plus">
+  <programme start="20270102084300 +0100" stop="20270102093000 +0100" channel="Movistar Plus">
     <title>La más grande: Acto I</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Documentales,Biografía) Rocío Jurado nace en un entorno adverso, soñando con ser artista. Tras mucho empeño y perseverancia, se va a Madrid junto a su madre en busca de una oportunidad. Sus primeros pasos en el espectáculo y en el amor no tardan en llegar.
@@ -55399,7 +55403,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102093500 +0100" stop="20270102102900 +0100" channel="Movistar Plus">
+  <programme start="20270102093000 +0100" stop="20270102102400 +0100" channel="Movistar Plus">
     <title>La más grande: Acto II</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Documentales,Biografía) Rocío logra la ascensión total al éxito comercial y mundial revirtiendo los cánones musicales, mezclando un género tradicional con una imagen y unas letras transgresoras. Mientras tanto, forma una familia, se casa con Pedro Carrasco y nace su hija.
@@ -55414,7 +55418,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102102900 +0100" stop="20270102110800 +0100" channel="Movistar Plus">
+  <programme start="20270102102400 +0100" stop="20270102110300 +0100" channel="Movistar Plus">
     <title>La más grande: Acto III</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Documentales,Biografía) Llegan los años 90 y con ellos “la modernidad”, la aparición de la prensa más dura y las privadas. Rocío se ha divorciado de Pedro y unos años después conoce a Ortega Cano. Es el momento de su consagración mediática y artística.
@@ -55429,7 +55433,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102110800 +0100" stop="20270102115500 +0100" channel="Movistar Plus">
+  <programme start="20270102110300 +0100" stop="20270102115000 +0100" channel="Movistar Plus">
     <title>La más grande: Acto IV</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Documentales,Biografía) Rocío hace pública su enfermedad y afronta un duro tratamiento. La vimos por última vez en el maravilloso proyecto que significó “Rocío Siempre” y con Jesús Quintero. Hace 20 años moría y nacía el mito, quedándose en nuestra memoria para siempre.
@@ -55444,9 +55448,9 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102115500 +0100" stop="20270102132000 +0100" channel="Movistar Plus">
+  <programme start="20270102115000 +0100" stop="20270102132000 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
-    <sub-title>2026 | TP | ★7.0/10</sub-title>
+    <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -55455,7 +55459,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>7.0/10</value>
+      <value>6.8/10</value>
     </star-rating>
   </programme>
   <programme start="20270102132000 +0100" stop="20270102153500 +0100" channel="Movistar Plus">
@@ -58513,7 +58517,7 @@
   </programme>
   <programme start="20261229084500 +0100" stop="20261229110500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 7: Coria - Extremadura</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -58521,13 +58525,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229110500 +0100" stop="20261229132000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 7: Cultural - Arenas Club</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -58535,9 +58536,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229132000 +0100" stop="20261229154500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 7: Lugo - Logroñés</title>
