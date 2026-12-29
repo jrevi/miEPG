@@ -15030,7 +15030,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261229202000 +0100" stop="20261229223000 +0100" channel="DAZN 2">
-    <title>DIRECTO Jornada 18: Tottenham - Brighton &amp; Hove Albion T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 18: Tottenham - Brighton &amp; Hove Albion</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -15189,8 +15189,8 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20261229202000 +0100" stop="20261229223000 +0100" channel="DAZN 3">
-    <title>DIRECTO Jornada 17: Hull City - Liverpool T26/27 · Premier League</title>
-    <sub-title>2026 | TP | ★10.0/10</sub-title>
+    <title>Premier League T26/27 · Jornada 17: Hull City - Liverpool</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los de Andoni Iraola no quieren descolgarse de la zona alta de la tabla en su visita al MKM Stadium.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -15198,9 +15198,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229223000 +0100" stop="20261230023000 +0100" channel="DAZN 3">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -15977,16 +15974,13 @@
   </programme>
   <programme start="20261229175500 +0100" stop="20261229194500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Italia: Carrera</title>
-    <sub-title>2024 | TP | ★6.0/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4283635"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229194500 +0100" stop="20261229214000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Arabia Saudi: Carrera</title>
@@ -17052,7 +17046,7 @@
     </rating>
   </programme>
   <programme start="20261229144500 +0100" stop="20261229151500 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villarreal</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -17064,7 +17058,7 @@
   </programme>
   <programme start="20261229151500 +0100" stop="20261229160000 +0100" channel="DAZN LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: PSG - Barcelona</title>
-    <sub-title>2026 | TP | ★9.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -17072,9 +17066,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>9.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229160000 +0100" stop="20261229163000 +0100" channel="DAZN LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Espanyol - Betis</title>
@@ -17168,26 +17159,29 @@
     </star-rating>
   </programme>
   <programme start="20261229193000 +0100" stop="20261229200000 +0100" channel="DAZN LaLiga">
-    <title>Finales: Tercer y cuarto puesto. Juventus - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Tercer y cuarto puesto. Juventus - PSG</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528718"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261229200000 +0100" stop="20261229210000 +0100" channel="DAZN LaLiga">
-    <title>Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229210000 +0100" stop="20261229223000 +0100" channel="DAZN LaLiga">
     <title>La Dazoneta T2 · Programa 17</title>
@@ -17218,26 +17212,29 @@
     </star-rating>
   </programme>
   <programme start="20261229230000 +0100" stop="20261229233000 +0100" channel="DAZN LaLiga">
-    <title>Finales: Tercer y cuarto puesto. Juventus - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Tercer y cuarto puesto. Juventus - PSG</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528718"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261229233000 +0100" stop="20261230003000 +0100" channel="DAZN LaLiga">
-    <title>Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230003000 +0100" stop="20261230004500 +0100" channel="DAZN LaLiga">
     <title>Masterclass T1 · Antony</title>
@@ -17291,7 +17288,7 @@
     </rating>
   </programme>
   <programme start="20261230124500 +0100" stop="20261230131500 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villarreal</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -17303,7 +17300,7 @@
   </programme>
   <programme start="20261230131500 +0100" stop="20261230140000 +0100" channel="DAZN LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: PSG - Barcelona</title>
-    <sub-title>2026 | TP | ★9.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -17311,9 +17308,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>9.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230140000 +0100" stop="20261230143000 +0100" channel="DAZN LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Espanyol - Betis</title>
@@ -17349,26 +17343,29 @@
     </rating>
   </programme>
   <programme start="20261230160000 +0100" stop="20261230163000 +0100" channel="DAZN LaLiga">
-    <title>Finales: Tercer y cuarto puesto. Juventus - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Tercer y cuarto puesto. Juventus - PSG</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528718"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261230163000 +0100" stop="20261230173000 +0100" channel="DAZN LaLiga">
-    <title>Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230173000 +0100" stop="20261230190000 +0100" channel="DAZN LaLiga">
     <title>Green Lions</title>
@@ -17562,7 +17559,7 @@
     </rating>
   </programme>
   <programme start="20261231183000 +0100" stop="20261231191500 +0100" channel="DAZN LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villarreal</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -17574,7 +17571,7 @@
   </programme>
   <programme start="20261231191500 +0100" stop="20261231194500 +0100" channel="DAZN LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: PSG - Barcelona</title>
-    <sub-title>2026 | TP | ★9.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -17582,9 +17579,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>9.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231194500 +0100" stop="20261231203000 +0100" channel="DAZN LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Espanyol - Betis</title>
@@ -17620,26 +17614,29 @@
     </rating>
   </programme>
   <programme start="20261231220000 +0100" stop="20261231223000 +0100" channel="DAZN LaLiga">
-    <title>Finales: Tercer y cuarto puesto. Juventus - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Tercer y cuarto puesto. Juventus - PSG</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528718"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261231223000 +0100" stop="20261231233000 +0100" channel="DAZN LaLiga">
-    <title>Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261231233000 +0100" stop="20270101003000 +0100" channel="DAZN LaLiga">
     <title>El Mundial de nuestras vidas</title>
@@ -17861,7 +17858,7 @@
     </star-rating>
   </programme>
   <programme start="20270102183000 +0100" stop="20270102184500 +0100" channel="DAZN LaLiga">
-    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 20: Eibar - Real Sociedad B</title>
+    <title>Resúmenes LALIGA HyperMotion T26/27 · Jornada 20: SD Eibar - Real Sociedad B</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El mejor resumen con lo más destacado de cada uno de los partidos de Segunda División. Las mejores jugadas, goles e imágenes de los encuentros que se disputan cada jornada en la competición de plata del fútbol español.
 · País: España</desc>
@@ -21587,7 +21584,7 @@
       <value>AGE228</value>
     </rating>
   </programme>
-  <programme start="20261229063000 +0100" stop="20261229073000 +0100" channel="Eurosport 1">
+  <programme start="20261229063200 +0100" stop="20261229073000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
@@ -21598,7 +21595,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229073000 +0100" stop="20261229083000 +0100" channel="Eurosport 1">
+  <programme start="20261229073000 +0100" stop="20261229083500 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
@@ -21609,7 +21606,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229083000 +0100" stop="20261229091500 +0100" channel="Eurosport 1">
+  <programme start="20261229083500 +0100" stop="20261229091200 +0100" channel="Eurosport 1">
     <title>Torneo de los Cuatro Trampolines F T26/27 · Oberstdorf - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La cita de Oberstdorf inaugura la histórica primera edición femenina del Torneo de los Cuatro Trampolines, coincidiendo además con el 75.º aniversario de esta mítica competición.
@@ -21620,7 +21617,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229091500 +0100" stop="20261229094500 +0100" channel="Eurosport 1">
+  <programme start="20261229091200 +0100" stop="20261229094500 +0100" channel="Eurosport 1">
     <title>Racing on the Edge T2026 E8</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La SailGP es una competición náutica que enfrenta por países a los tripulantes de catamaranes F50. Este espacio muestra toda la información del certamen, con reportajes, entrevistas e imágenes espectaculares.</desc>
@@ -21641,7 +21638,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229111500 +0100" stop="20261229130000 +0100" channel="Eurosport 1">
+  <programme start="20261229111500 +0100" stop="20261229125900 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -21652,18 +21649,18 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229130000 +0100" stop="20261229141500 +0100" channel="Eurosport 1">
+  <programme start="20261229125900 +0100" stop="20261229142400 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229141500 +0100" stop="20261229150000 +0100" channel="Eurosport 1">
+  <programme start="20261229142400 +0100" stop="20261229150300 +0100" channel="Eurosport 1">
     <title>Torneo de los Cuatro Trampolines F T26/27 · Oberstdorf - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La cita de Oberstdorf inaugura la histórica primera edición femenina del Torneo de los Cuatro Trampolines, coincidiendo además con el 75.º aniversario de esta mítica competición.
@@ -21674,7 +21671,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229150000 +0100" stop="20261229160000 +0100" channel="Eurosport 1">
+  <programme start="20261229150300 +0100" stop="20261229160000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -21685,18 +21682,18 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229160000 +0100" stop="20261229184500 +0100" channel="Eurosport 1">
+  <programme start="20261229160000 +0100" stop="20261229185400 +0100" channel="Eurosport 1">
     <title>Torneo de los Cuatro Trampolines M T26/27 · Oberstdorf - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229184500 +0100" stop="20261229190000 +0100" channel="Eurosport 1">
+  <programme start="20261229185400 +0100" stop="20261229190900 +0100" channel="Eurosport 1">
     <title>The Power of Sport T2026 · 22/11/2026</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El deporte puede servir de inspiración y de guía. Este espacio profundiza en esa idea y muestra cómo ha servido a muchos atletas a salir de situaciones complicadas de su vida.
@@ -21710,7 +21707,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261229190000 +0100" stop="20261229200000 +0100" channel="Eurosport 1">
+  <programme start="20261229190900 +0100" stop="20261229200900 +0100" channel="Eurosport 1">
     <title>Shooting Sports Show T2026 E2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa ofrece resúmenes de competiciones de tiro (Copa del Mundo, Europeos.
@@ -21721,7 +21718,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229200000 +0100" stop="20261229214000 +0100" channel="Eurosport 1">
+  <programme start="20261229200900 +0100" stop="20261229214300 +0100" channel="Eurosport 1">
     <title>Serving Sunshine</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Cine,Cine documental) Las academias y las pistas públicas de Florida han formado a generaciones de campeones.
@@ -21733,7 +21730,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229214000 +0100" stop="20261229221000 +0100" channel="Eurosport 1">
+  <programme start="20261229214300 +0100" stop="20261229221400 +0100" channel="Eurosport 1">
     <title>Powerboat Racing World Championship Magazine T2026 · Resumen Emiratos Árabes</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Los conductores de lanchas abordan canales estrechos a una velocidad vertiginosa en este campeonato. Una prueba acuática que es considerada la Fórmula 1 del mar.</desc>
@@ -21743,7 +21740,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229221000 +0100" stop="20261229231000 +0100" channel="Eurosport 1">
+  <programme start="20261229221400 +0100" stop="20261229231900 +0100" channel="Eurosport 1">
     <title>Mundial de Rally Raid - Resumen T2026 · Abu Dhabi Desert Challenge</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El Mundial de Rally Raid aglutina algunas de las pruebas más emblemáticas del motor.
@@ -21754,7 +21751,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229231000 +0100" stop="20261230000000 +0100" channel="Eurosport 1">
+  <programme start="20261229231900 +0100" stop="20261230001300 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -21765,18 +21762,18 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230000000 +0100" stop="20261230013000 +0100" channel="Eurosport 1">
+  <programme start="20261230001300 +0100" stop="20261230014700 +0100" channel="Eurosport 1">
     <title>Torneo de los Cuatro Trampolines M T26/27 · Oberstdorf - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230013000 +0100" stop="20261230023000 +0100" channel="Eurosport 1">
+  <programme start="20261230014700 +0100" stop="20261230023000 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -21793,7 +21790,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21851,7 +21848,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21862,7 +21859,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21914,7 +21911,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21947,7 +21944,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21958,7 +21955,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21991,7 +21988,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22107,7 +22104,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22118,7 +22115,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22162,7 +22159,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22173,7 +22170,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22205,7 +22202,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22283,7 +22280,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22347,7 +22344,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22383,7 +22380,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22619,7 +22616,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22725,7 +22722,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102173000 +0100" stop="20270102185000 +0100" channel="Eurosport 1">
+  <programme start="20270102173000 +0100" stop="20270102190000 +0100" channel="Eurosport 1">
     <title>DIRECTO Innsbruck - Clasificación T26/27 · Torneo de los Cuatro Trampolines M</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La tercera y decisiva parada de la 75.ª edición del Torneo de los Cuatro Trampolines.
@@ -22736,7 +22733,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102185000 +0100" stop="20270102200000 +0100" channel="Eurosport 1">
+  <programme start="20270102190000 +0100" stop="20270102200000 +0100" channel="Eurosport 1">
     <title>Esprín (10km) T26/27 · Copa del mundo de biatlón M - Pokljuka</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
@@ -22794,7 +22791,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229061500 +0100" stop="20261229071500 +0100" channel="Eurosport 2">
+  <programme start="20261229061600 +0100" stop="20261229071400 +0100" channel="Eurosport 2">
     <title>Tour de Francia F - Resumen</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Las carreteras galas acogieron el Tour de Francia femenino del 1 al 9 de agosto.
@@ -22808,7 +22805,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261229071500 +0100" stop="20261229083000 +0100" channel="Eurosport 2">
+  <programme start="20261229071400 +0100" stop="20261229082900 +0100" channel="Eurosport 2">
     <title>Resumen de la temporada ciclista F</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a los mejores momentos de la temporada ciclista femenina. El trabajo hace especial hincapié a las grandes rondas por etapas y a las clásicas del UCI World Tour.
@@ -22822,7 +22819,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261229083000 +0100" stop="20261229091500 +0100" channel="Eurosport 2">
+  <programme start="20261229082900 +0100" stop="20261229091000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Descenso</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -22833,7 +22830,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229091500 +0100" stop="20261229094500 +0100" channel="Eurosport 2">
+  <programme start="20261229091000 +0100" stop="20261229094500 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
@@ -22844,7 +22841,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229094500 +0100" stop="20261229110000 +0100" channel="Eurosport 2">
+  <programme start="20261229094500 +0100" stop="20261229105900 +0100" channel="Eurosport 2">
     <title>Torneo de los Cuatro Trampolines F T26/27 · Oberstdorf - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La cita de Oberstdorf inaugura la histórica primera edición femenina del Torneo de los Cuatro Trampolines, coincidiendo además con el 75.º aniversario de esta mítica competición.
@@ -22855,7 +22852,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229110000 +0100" stop="20261229123000 +0100" channel="Eurosport 2">
+  <programme start="20261229105900 +0100" stop="20261229123000 +0100" channel="Eurosport 2">
     <title>Resumen de la temporada ciclista M</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a los mejores momentos de la temporada ciclista masculina. El trabajo hace especial hincapié a las grandes rondas por etapas y a las clásicas del UCI World Tour.
@@ -22891,7 +22888,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229133000 +0100" stop="20261229145000 +0100" channel="Eurosport 2">
+  <programme start="20261229133000 +0100" stop="20261229144600 +0100" channel="Eurosport 2">
     <title>Copa del mundo de ciclocrós F T26/27 · Besanzón - Carrera</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) Besanzón regresa al calendario de la Copa del mundo como la octava manga de la temporada. El exigente circuito de La Malcombe pone a prueba a los aspirantes al triunfo.
@@ -22902,21 +22899,18 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229145000 +0100" stop="20261229150000 +0100" channel="Eurosport 2">
-    <title>Cycling Show T2026 · 30/06/2026</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
-    <desc>(Deportes,Programa deportes) El ciclismo es uno de los deportes más duros y exigentes de todos los que se practican, algo que lo convierten en todo un espectáculo. Este espacio repasa la actualidad del mundo de la bicicleta.
-· País: Reino Unido</desc>
-    <category>Deportes, Programa deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4339162"/>
+  <programme start="20261229144600 +0100" stop="20261229150000 +0100" channel="Eurosport 2">
+    <title>Copa del mundo de ciclocrós M T26/27 · Namur</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Ciclismo) El circuito de la Ciudadela uno de los trazados más icónicos y brutales del calendario, con rampas muy empinadas y laderas que desafían el equilibrio del más hábil. Mathieu van der Poel se impuso en Namur en 2025.
+· País: Bélgica</desc>
+    <category>Deportes, Ciclismo</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4483712"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
-  <programme start="20261229150000 +0100" stop="20261229163000 +0100" channel="Eurosport 2">
+  <programme start="20261229150000 +0100" stop="20261229163900 +0100" channel="Eurosport 2">
     <title>Copa del mundo de ciclocrós M T26/27 · Besanzón - Carrera</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Ciclismo) Besanzón regresa al calendario de la Copa del mundo como la octava manga de la temporada. El exigente circuito de La Malcombe pone a prueba a los aspirantes al triunfo.
@@ -22927,7 +22921,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229163000 +0100" stop="20261229180000 +0100" channel="Eurosport 2">
+  <programme start="20261229163900 +0100" stop="20261229180900 +0100" channel="Eurosport 2">
     <title>Resumen de la temporada ciclista M</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a los mejores momentos de la temporada ciclista masculina. El trabajo hace especial hincapié a las grandes rondas por etapas y a las clásicas del UCI World Tour.
@@ -22941,7 +22935,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20261229180000 +0100" stop="20261229190000 +0100" channel="Eurosport 2">
+  <programme start="20261229180900 +0100" stop="20261229190900 +0100" channel="Eurosport 2">
     <title>Anatomía del G.O.A.T.</title>
     <sub-title>2026 | ⑫ | ★6.4/10</sub-title>
     <desc>(Documentales,Deportes) Este documental explora el talento, la mentalidad y la ciencia detrás del extraordinario dominio de Tadej Pogacar en el ciclismo.
@@ -22957,7 +22951,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261229190000 +0100" stop="20261229203000 +0100" channel="Eurosport 2">
+  <programme start="20261229190900 +0100" stop="20261229203900 +0100" channel="Eurosport 2">
     <title>Abierto de Escocia de snooker T26/27 · Final: Zhou Yuelong - Wu Yize</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El último gran torneo antes del parón navideño en el circuito mundial de snooker. El Meadowbank Sports Centre de Edimburgo acoge esta cita englobada en las Home Nations Series del 14 al 20 de diciembre. Chris Wakelin defiende corona ante la élite.
@@ -22968,7 +22962,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229203000 +0100" stop="20261229213000 +0100" channel="Eurosport 2">
+  <programme start="20261229203900 +0100" stop="20261229213900 +0100" channel="Eurosport 2">
     <title>El partido que cambió el tenis</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) El duelo épico entre Djokovic y Nadal, en el que demostraron su gran forma física, su fortaleza mental y su intensidad emocional.
@@ -22985,29 +22979,29 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261229213000 +0100" stop="20261229220000 +0100" channel="Eurosport 2">
+  <programme start="20261229213900 +0100" stop="20261229220900 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229220000 +0100" stop="20261230000000 +0100" channel="Eurosport 2">
+  <programme start="20261229220900 +0100" stop="20261230001000 +0100" channel="Eurosport 2">
     <title>Torneo de los Cuatro Trampolines M T26/27 · Oberstdorf - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230000000 +0100" stop="20261230010000 +0100" channel="Eurosport 2">
+  <programme start="20261230001000 +0100" stop="20261230010700 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -23018,7 +23012,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230010000 +0100" stop="20261230030000 +0100" channel="Eurosport 2">
+  <programme start="20261230010700 +0100" stop="20261230030000 +0100" channel="Eurosport 2">
     <title>Abierto de Irlanda del Norte de snooker T26/27 · Kyren Wilson vs Jak Jones</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El Abierto de Irlanda del Norte de snooker se disputa del 18 al 25 de octubre en el Waterfront Hall de Belfast. Es un torneo clave de las Home Nations Series donde la élite busca el trofeo Alex Higgins. El inglés Jack Lisowski se impuso en 2025.
@@ -23046,7 +23040,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23068,7 +23062,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23118,7 +23112,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23233,7 +23227,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23255,7 +23249,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23280,7 +23274,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23402,7 +23396,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23413,7 +23407,7 @@
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
 · País: Alemania</desc>
     <category>Deportes, Saltos de esquí</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484886"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484886"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23586,7 +23580,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23644,7 +23638,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -23825,7 +23819,7 @@
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
 · País: Austria</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4484873"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484873"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -30441,7 +30435,7 @@
   </programme>
   <programme start="20261229173000 +0100" stop="20261229183000 +0100" channel="LaLiga TV Hypermotion">
     <title>LALIGA HYPERMOTION T26/27 · Jornada 19: UD Almería - Real Valladolid CF</title>
-    <sub-title>2026 | TP | ★7.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La UD Almería, segunda con 39 puntos, es uno de los tres equipos que todavía no han perdido como locales, con siete victorias y dos empates en su estadio. El Real Valladolid CF, décimo con 25 puntos, recuperó la sonrisa ante el CD Tenerife.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -30449,9 +30443,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>7.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229183000 +0100" stop="20261229190000 +0100" channel="LaLiga TV Hypermotion">
     <title>Tiempo de revisión T26/27 E16</title>
@@ -30479,15 +30470,18 @@
     </star-rating>
   </programme>
   <programme start="20261229193000 +0100" stop="20261229210000 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229210000 +0100" stop="20261229230000 +0100" channel="LaLiga TV Hypermotion">
     <title>LALIGA HYPERMOTION T26/27 · Jornada 19: Albacete BP - RCD Mallorca</title>
@@ -32060,7 +32054,7 @@
     </star-rating>
   </programme>
   <programme start="20261230101600 +0100" stop="20261230121600 +0100" channel="M+ Baloncesto">
-    <title>Jornada 15: Celta Femxa Zorka - Durán Maquinaria Ensino T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Celta Femxa Zorka - Durán Maquinaria Ensino</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -32071,7 +32065,7 @@
     </rating>
   </programme>
   <programme start="20261230121600 +0100" stop="20261230141600 +0100" channel="M+ Baloncesto">
-    <title>Jornada 15: Impulso 360 Estepona - Kutxabank Araski T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Impulso 360 Estepona - Kutxabank Araski</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -32082,7 +32076,7 @@
     </rating>
   </programme>
   <programme start="20261230141600 +0100" stop="20261230161600 +0100" channel="M+ Baloncesto">
-    <title>Jornada 15: Meins Avenida - Movistar Estudiantes T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Meins Avenida - Movistar Estudiantes</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -32093,7 +32087,7 @@
     </rating>
   </programme>
   <programme start="20261230161600 +0100" stop="20261230181600 +0100" channel="M+ Baloncesto">
-    <title>Jornada 15: Spar Girona - Baxi Ferrol T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Spar Girona - Baxi Ferrol</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -32128,7 +32122,7 @@
     </star-rating>
   </programme>
   <programme start="20261230203000 +0100" stop="20261230223000 +0100" channel="M+ Baloncesto">
-    <title>Jornada 15: Hozono Global Jairis - Inversus Gernika Bizkaia T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Hozono Global Jairis - Inversus Gernika Bizkaia</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -32139,7 +32133,7 @@
     </rating>
   </programme>
   <programme start="20261230223000 +0100" stop="20261231003000 +0100" channel="M+ Baloncesto">
-    <title>Jornada 15: Mirai Euskotren - Cadi la Seu T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Mirai Euskotren - Cadi la Seu</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -32150,8 +32144,8 @@
     </rating>
   </programme>
   <programme start="20261231003000 +0100" stop="20261231023000 +0100" channel="M+ Baloncesto">
-    <title>Jornada 15: Azulmarino Mallorca Palma - Innova TSN Leganés T26/27 · LF Endesa</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>LF Endesa T26/27 · Jornada 15: Azulmarino Mallorca Palma - Innova TSN Leganés</title>
+    <sub-title>2026 | TP | ★4.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -32159,6 +32153,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>4.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261231023000 +0100" stop="20261231080000 +0100" channel="M+ Baloncesto">
     <title>M+ Baloncesto</title>
@@ -32224,7 +32221,7 @@
     </star-rating>
   </programme>
   <programme start="20261229201000 +0100" stop="20261229203000 +0100" channel="M+ Baloncesto 2">
-    <title>DIRECTO Jornada 20: Baskonia - Valencia Basket T26/27 · Previa Euroliga de baloncesto</title>
+    <title>Previa Euroliga de baloncesto T26/27 · Jornada 20: Baskonia - Valencia Basket</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
@@ -32234,8 +32231,8 @@
     </rating>
   </programme>
   <programme start="20261229203000 +0100" stop="20261229223000 +0100" channel="M+ Baloncesto 2">
-    <title>Jornada 20: Baskonia - Valencia Basket T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 20: Baskonia - Valencia Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -32243,9 +32240,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229223000 +0100" stop="20261230063000 +0100" channel="M+ Baloncesto 2">
     <title>M+ Baloncesto 2</title>
@@ -32421,7 +32415,7 @@
     </star-rating>
   </programme>
   <programme start="20261229183100 +0100" stop="20261229184500 +0100" channel="M+ Baloncesto 3">
-    <title>DIRECTO Jornada 20: Fenerbahce - Panathinaikos T26/27 · Previa Euroliga de baloncesto</title>
+    <title>Previa Euroliga de baloncesto T26/27 · Jornada 20: Fenerbahce - Panathinaikos</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
@@ -32431,7 +32425,7 @@
     </rating>
   </programme>
   <programme start="20261229184500 +0100" stop="20261229204500 +0100" channel="M+ Baloncesto 3">
-    <title>Jornada 20: Fenerbahce - Panathinaikos T26/27 · Euroliga de baloncesto</title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 20: Fenerbahce - Panathinaikos</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Fenerbahce y Panathinaikos, segundo y tercero en la tabla, se miden en Estambul. Los turcos suman seis triunfos consecutivos en Euroliga. Los de Obradovic vienen de caer en Dubai.
 · País: España</desc>
@@ -32602,7 +32596,7 @@
     </star-rating>
   </programme>
   <programme start="20261229202500 +0100" stop="20261229222500 +0100" channel="M+ Baloncesto 4">
-    <title>DIRECTO Jornada 12: Kids&amp;Us Manresa - Balkan T26/27 · EuroCup</title>
+    <title>EuroCup T26/27 · Jornada 12: Kids&amp;Us Manresa - Balkan</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Competición europea de baloncesto que reúne a destacados equipos del continente en la lucha por el título de la EuroCup.
 · País: España</desc>
@@ -32762,7 +32756,7 @@
     </star-rating>
   </programme>
   <programme start="20261229194600 +0100" stop="20261229200000 +0100" channel="M+ Baloncesto 5">
-    <title>DIRECTO Jornada 20: Hapoel Tel Aviv - Maccabi Tel Aviv T26/27 · Previa Euroliga de baloncesto</title>
+    <title>Previa Euroliga de baloncesto T26/27 · Jornada 20: Hapoel Tel Aviv - Maccabi Tel Aviv</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
@@ -32772,7 +32766,7 @@
     </rating>
   </programme>
   <programme start="20261229200000 +0100" stop="20261229220000 +0100" channel="M+ Baloncesto 5">
-    <title>DIRECTO Jornada 20: Hapoel Tel Aviv - Maccabi Tel Aviv (VO) T26/27 · Euroliga de baloncesto</title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 20: Hapoel Tel Aviv - Maccabi Tel Aviv (VO)</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
@@ -37211,7 +37205,7 @@
     </star-rating>
   </programme>
   <programme start="20261229195500 +0100" stop="20261229220000 +0100" channel="M+ Deportes 2">
-    <title>DIRECTO Jornada 15: Meins Avenida - Movistar Estudiantes T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Meins Avenida - Movistar Estudiantes</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -37306,7 +37300,7 @@
     </star-rating>
   </programme>
   <programme start="20261229195500 +0100" stop="20261229220000 +0100" channel="M+ Deportes 3">
-    <title>DIRECTO Jornada 15: Mirai Euskotren - Cadi la Seu T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Mirai Euskotren - Cadi la Seu</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -37401,7 +37395,7 @@
     </star-rating>
   </programme>
   <programme start="20261229195500 +0100" stop="20261229215500 +0100" channel="M+ Deportes 4">
-    <title>DIRECTO Jornada 15: Hozono Global Jairis - Inversus Gernika Bizkaia T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Hozono Global Jairis - Inversus Gernika Bizkaia</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -37496,7 +37490,7 @@
     </star-rating>
   </programme>
   <programme start="20261229195500 +0100" stop="20261229220000 +0100" channel="M+ Deportes 5">
-    <title>DIRECTO Jornada 15: Impulso 360 Estepona - Kutxabank Araski T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Impulso 360 Estepona - Kutxabank Araski</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -37591,7 +37585,7 @@
     </star-rating>
   </programme>
   <programme start="20261229195500 +0100" stop="20261229220000 +0100" channel="M+ Deportes 6">
-    <title>DIRECTO Jornada 15: Celta Femxa Zorka - Durán Maquinaria Ensino T26/27 · LF Endesa</title>
+    <title>LF Endesa T26/27 · Jornada 15: Celta Femxa Zorka - Durán Maquinaria Ensino</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
@@ -37771,8 +37765,8 @@
     </rating>
   </programme>
   <programme start="20261229195500 +0100" stop="20261229220000 +0100" channel="M+ Deportes">
-    <title>DIRECTO Jornada 15: Azulmarino Mallorca Palma - Innova TSN Leganés T26/27 · LF Endesa</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>LF Endesa T26/27 · Jornada 15: Azulmarino Mallorca Palma - Innova TSN Leganés</title>
+    <sub-title>2026 | TP | ★4.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -37780,6 +37774,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>4.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229220000 +0100" stop="20261229234100 +0100" channel="M+ Deportes">
     <title>Copa Davis. Fase Final T2026 · Semifinal 2: Gran Bretaña - España Partido 1</title>
@@ -38026,8 +38023,8 @@
     </rating>
   </programme>
   <programme start="20261230231000 +0100" stop="20261231010500 +0100" channel="M+ Deportes">
-    <title>Jornada 20: Baskonia - Valencia Basket T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 20: Baskonia - Valencia Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -38035,9 +38032,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231010500 +0100" stop="20261231020000 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · ATP Season Review</title>
@@ -38169,7 +38163,7 @@
     </star-rating>
   </programme>
   <programme start="20261231090000 +0100" stop="20261231110000 +0100" channel="M+ Deportes">
-    <title>Jornada 12: Kids&amp;Us Manresa - Balkan T26/27 · EuroCup</title>
+    <title>EuroCup T26/27 · Jornada 12: Kids&amp;Us Manresa - Balkan</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Competición europea de baloncesto que reúne a destacados equipos del continente en la lucha por el título de la EuroCup.
 · País: España</desc>
@@ -38398,8 +38392,8 @@
     </rating>
   </programme>
   <programme start="20270101160500 +0100" stop="20270101175500 +0100" channel="M+ Deportes">
-    <title>Jornada 20: Baskonia - Valencia Basket T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 20: Baskonia - Valencia Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -38407,9 +38401,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20270101175500 +0100" stop="20270101203700 +0100" channel="M+ Deportes">
     <title>DIRECTO Cuartos de Final: Iowa Hawkeyes - Notre Dame T26/27 · NCAA Football Bowl Games</title>
@@ -43198,16 +43189,13 @@
   </programme>
   <programme start="20261229195000 +0100" stop="20261230001500 +0100" channel="M+ Golf">
     <title>Ladies European Tour T2026 · Solheim Cup. Jornada 2. Fourballs. Parte 2</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) La 20ª edición de la Solheim Cup llega a Bernardus, en Países Bajos. Europa intentará recuperar la Copa en casa con dos españolas en el eqiuipo, la debutante Julia López y la veterana Carlota Ciganda. USA busca su 12º triunfo en la competición.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4464052"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230001500 +0100" stop="20261230011500 +0100" channel="M+ Golf">
     <title>PGA Tour Season in Review</title>
@@ -46648,7 +46636,7 @@
     </rating>
   </programme>
   <programme start="20261229081200 +0100" stop="20261229084100 +0100" channel="M+ LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villarreal</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -46660,7 +46648,7 @@
   </programme>
   <programme start="20261229084100 +0100" stop="20261229091300 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: PSG - Barcelona</title>
-    <sub-title>2026 | TP | ★9.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -46668,9 +46656,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>9.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229091300 +0100" stop="20261229095100 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Espanyol - Betis</title>
@@ -46801,27 +46786,30 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261229192700 +0100" stop="20261229195400 +0100" channel="M+ LaLiga">
-    <title>DIRECTO Finales: Tercer y cuarto puesto. Juventus - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
+  <programme start="20261229192700 +0100" stop="20261229201000 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Tercer y cuarto puesto. Juventus - PSG</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528718"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261229195400 +0100" stop="20261229210000 +0100" channel="M+ LaLiga">
-    <title>Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+  <programme start="20261229201000 +0100" stop="20261229210000 +0100" channel="M+ LaLiga">
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229210000 +0100" stop="20261229225000 +0100" channel="M+ LaLiga">
     <title>Copa del Rey Mapfre T26/27 · Dieciseisavos: Reus - Real Sociedad</title>
@@ -46941,7 +46929,7 @@
     </rating>
   </programme>
   <programme start="20261230083700 +0100" stop="20261230090700 +0100" channel="M+ LaLiga">
-    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villareal</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Real Madrid - Villarreal</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
@@ -46953,7 +46941,7 @@
   </programme>
   <programme start="20261230090700 +0100" stop="20261230093900 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: PSG - Barcelona</title>
-    <sub-title>2026 | TP | ★9.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
@@ -46961,9 +46949,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>9.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230093900 +0100" stop="20261230101600 +0100" channel="M+ LaLiga">
     <title>Torneo Internacional LaLiga FC Futures T2026 · Cuartos de final: Espanyol - Betis</title>
@@ -47021,26 +47006,29 @@
     </rating>
   </programme>
   <programme start="20261230143700 +0100" stop="20261230150700 +0100" channel="M+ LaLiga">
-    <title>Finales: Tercer y cuarto puesto. Juventus - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Tercer y cuarto puesto. Juventus - PSG</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528718"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261230150700 +0100" stop="20261230160000 +0100" channel="M+ LaLiga">
-    <title>Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230160000 +0100" stop="20261230174500 +0100" channel="M+ LaLiga">
     <title>Copa del Rey Mapfre T26/27 · Dieciseisavos: Real Ávila - Real Madrid</title>
@@ -47174,26 +47162,29 @@
     </rating>
   </programme>
   <programme start="20261231044000 +0100" stop="20261231051500 +0100" channel="M+ LaLiga">
-    <title>Finales: Tercer y cuarto puesto. Juventus - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Tercer y cuarto puesto. Juventus - PSG</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528718"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261231051500 +0100" stop="20261231060700 +0100" channel="M+ LaLiga">
-    <title>Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261231060700 +0100" stop="20261231061700 +0100" channel="M+ LaLiga">
     <title>42 Legados T1 · Azul Celeste</title>
@@ -48514,7 +48505,7 @@
   </programme>
   <programme start="20261229174000 +0100" stop="20261229193000 +0100" channel="M+ Liga de Campeones">
     <title>UEFA Champions League T26/27 · Jornada 6: Manchester Utd. - Leipzig</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Manchester United (19º) y RB Leipzig (23º) chocan en la 6ª jornada de la Fase de liga en un duelo de rivales directos por el Top 8 de la Champions League.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
@@ -48522,9 +48513,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229193000 +0100" stop="20261229203000 +0100" channel="M+ Liga de Campeones">
     <title>Magazine Europa League T26/27 E8</title>
@@ -51887,8 +51875,8 @@
     </star-rating>
   </programme>
   <programme start="20261229195500 +0100" stop="20261229220000 +0100" channel="M+ Vamos 2">
-    <title>DIRECTO Jornada 12: Reyer - La Laguna Tenerife T26/27 · EuroCup</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>EuroCup T26/27 · Jornada 12: Reyer - La Laguna Tenerife</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Competición europea de baloncesto que reúne a destacados equipos del continente en la lucha por el título de la EuroCup.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -51896,9 +51884,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229220000 +0100" stop="20261230060000 +0100" channel="M+ Vamos 2">
     <title>M+ Vamos 2</title>
@@ -52224,8 +52209,8 @@
     </star-rating>
   </programme>
   <programme start="20261229195000 +0100" stop="20261229220000 +0100" channel="M+ Vamos 3">
-    <title>DIRECTO Jornada 15: Casademont Zaragoza - Valencia Basket T26/27 · LF Endesa</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <title>LF Endesa T26/27 · Jornada 15: Casademont Zaragoza - Valencia Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -52233,9 +52218,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229220000 +0100" stop="20261230080000 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
@@ -52709,6 +52691,7 @@
 · País: España
 · Presenta: Raúl Pérez.</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4414957"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -52760,26 +52743,29 @@
     </star-rating>
   </programme>
   <programme start="20261229192700 +0100" stop="20261229195400 +0100" channel="M+ Vamos">
-    <title>DIRECTO Finales: Tercer y cuarto puesto. Juventus - PSG T2026 · Torneo Internacional LaLiga FC Futures</title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Tercer y cuarto puesto. Juventus - PSG</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528718"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20261229195400 +0100" stop="20261229210000 +0100" channel="M+ Vamos">
-    <title>Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261229210000 +0100" stop="20261229215400 +0100" channel="M+ Vamos">
     <title>Informe Plus+. México 86 el vuelo del Buitre</title>
@@ -52825,8 +52811,8 @@
     </star-rating>
   </programme>
   <programme start="20261229233500 +0100" stop="20261230012600 +0100" channel="M+ Vamos">
-    <title>Jornada 20: Baskonia - Valencia Basket T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 20: Baskonia - Valencia Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -52834,13 +52820,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230012600 +0100" stop="20261230032400 +0100" channel="M+ Vamos">
-    <title>Jornada 15: Casademont Zaragoza - Valencia Basket T26/27 · LF Endesa</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <title>LF Endesa T26/27 · Jornada 15: Casademont Zaragoza - Valencia Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -52848,9 +52831,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230032400 +0100" stop="20261230033500 +0100" channel="M+ Vamos">
     <title>Top Bakalá T26/27 E16</title>
@@ -52865,15 +52845,18 @@
     </rating>
   </programme>
   <programme start="20261230033500 +0100" stop="20261230042800 +0100" channel="M+ Vamos">
-    <title>Finales: Final. Real Madrid - Real Betis T2026 · Torneo Internacional LaLiga FC Futures</title>
-    <sub-title>2026 | TP</sub-title>
+    <title>Torneo Internacional LaLiga FC Futures T2026 · Finales: Final. Real Madrid - Real Betis</title>
+    <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol 7) El campeonato organizado por LaLiga y la Fundación José Ramón de la Morena alcanza tres décadas de trayectoria reuniendo a las mayores promesas del fútbol base internacional.Los partidos se disputan en el Estadio de Gran Canaria.
 · País: España</desc>
     <category>Deportes, Fútbol 7</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4526514"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528720"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>8.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20261230042800 +0100" stop="20261230061400 +0100" channel="M+ Vamos">
     <title>Top 14 Rugby T26/27 · Jornada 13: Racing 92 - Stade Français</title>
@@ -52897,8 +52880,8 @@
     </rating>
   </programme>
   <programme start="20261230080500 +0100" stop="20261230095500 +0100" channel="M+ Vamos">
-    <title>Jornada 12: Reyer - La Laguna Tenerife T26/27 · EuroCup</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <title>EuroCup T26/27 · Jornada 12: Reyer - La Laguna Tenerife</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Competición europea de baloncesto que reúne a destacados equipos del continente en la lucha por el título de la EuroCup.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -52906,13 +52889,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230095500 +0100" stop="20261230114500 +0100" channel="M+ Vamos">
-    <title>Jornada 20: Baskonia - Valencia Basket T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 20: Baskonia - Valencia Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -52920,9 +52900,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230114500 +0100" stop="20261230124500 +0100" channel="M+ Vamos">
     <title>Universo Valdano T10 · Mikel Merino</title>
@@ -53137,8 +53114,8 @@
     </rating>
   </programme>
   <programme start="20261231072000 +0100" stop="20261231090500 +0100" channel="M+ Vamos">
-    <title>Jornada 15: Casademont Zaragoza - Valencia Basket T26/27 · LF Endesa</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <title>LF Endesa T26/27 · Jornada 15: Casademont Zaragoza - Valencia Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -53146,9 +53123,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231090500 +0100" stop="20261231105700 +0100" channel="M+ Vamos">
     <title>EuroCup T26/27 · Jornada 11: La Laguna Tenerife - Skyliners</title>
@@ -54064,7 +54038,7 @@
   </programme>
   <programme start="20261229130700 +0100" stop="20261229141900 +0100" channel="Movistar Plus">
     <title>Somos monos</title>
-    <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
+    <sub-title>2026 | ⑯ | ★8.4/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
 · País: España
 · Productora: Globomedia.</desc>
@@ -54074,7 +54048,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>8.2/10</value>
+      <value>8.4/10</value>
     </star-rating>
   </programme>
   <programme start="20261229141900 +0100" stop="20261229153900 +0100" channel="Movistar Plus">
@@ -54144,7 +54118,7 @@
     </star-rating>
   </programme>
   <programme start="20261229201000 +0100" stop="20261229203000 +0100" channel="Movistar Plus">
-    <title>DIRECTO Jornada 20: Baskonia - Valencia Basket T26/27 · Previa Euroliga de baloncesto</title>
+    <title>Previa Euroliga de baloncesto T26/27 · Jornada 20: Baskonia - Valencia Basket</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.</desc>
     <category>Deportes, Programa deportes</category>
@@ -54154,8 +54128,8 @@
     </rating>
   </programme>
   <programme start="20261229203000 +0100" stop="20261229223000 +0100" channel="Movistar Plus">
-    <title>Jornada 20: Baskonia - Valencia Basket T26/27 · Euroliga de baloncesto</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
+    <title>Euroliga de baloncesto T26/27 · Jornada 20: Baskonia - Valencia Basket</title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -54163,9 +54137,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229223000 +0100" stop="20261229230200 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · La inteligencia</title>
@@ -54296,7 +54267,7 @@
   </programme>
   <programme start="20261230054100 +0100" stop="20261230063300 +0100" channel="Movistar Plus">
     <title>Jesús: corona de espinas E4</title>
-    <sub-title>2024 | ⑦ | ★5.8/10</sub-title>
+    <sub-title>2024 | ⑦ | ★6.0/10</sub-title>
     <desc>(Documentales,Historia) Jesús era muy popular en Cafarnaúm, pero no caía bien a los fariseos. Se veían a sí mismos como defensores de la tradición religiosa judía. Trataron de mostrar los errores en las enseñanzas de Jesús o en sus curaciones para que la gente se alejase de él.
 · País: Estados Unidos
 · Dirección: Hereward Pelling.
@@ -54308,7 +54279,7 @@
       <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>5.8/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261230063300 +0100" stop="20261230070100 +0100" channel="Movistar Plus">
@@ -55382,7 +55353,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102084300 +0100" stop="20270102093000 +0100" channel="Movistar Plus">
+  <programme start="20270102084300 +0100" stop="20270102093100 +0100" channel="Movistar Plus">
     <title>La más grande: Acto I</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Documentales,Biografía) Rocío Jurado nace en un entorno adverso, soñando con ser artista. Tras mucho empeño y perseverancia, se va a Madrid junto a su madre en busca de una oportunidad. Sus primeros pasos en el espectáculo y en el amor no tardan en llegar.
@@ -55397,7 +55368,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102093000 +0100" stop="20270102102400 +0100" channel="Movistar Plus">
+  <programme start="20270102093100 +0100" stop="20270102102500 +0100" channel="Movistar Plus">
     <title>La más grande: Acto II</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Documentales,Biografía) Rocío logra la ascensión total al éxito comercial y mundial revirtiendo los cánones musicales, mezclando un género tradicional con una imagen y unas letras transgresoras. Mientras tanto, forma una familia, se casa con Pedro Carrasco y nace su hija.
@@ -55412,7 +55383,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102102400 +0100" stop="20270102110300 +0100" channel="Movistar Plus">
+  <programme start="20270102102500 +0100" stop="20270102110400 +0100" channel="Movistar Plus">
     <title>La más grande: Acto III</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Documentales,Biografía) Llegan los años 90 y con ellos “la modernidad”, la aparición de la prensa más dura y las privadas. Rocío se ha divorciado de Pedro y unos años después conoce a Ortega Cano. Es el momento de su consagración mediática y artística.
@@ -55427,7 +55398,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102110300 +0100" stop="20270102115000 +0100" channel="Movistar Plus">
+  <programme start="20270102110400 +0100" stop="20270102115400 +0100" channel="Movistar Plus">
     <title>La más grande: Acto IV</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Documentales,Biografía) Rocío hace pública su enfermedad y afronta un duro tratamiento. La vimos por última vez en el maravilloso proyecto que significó “Rocío Siempre” y con Jesús Quintero. Hace 20 años moría y nacía el mito, quedándose en nuestra memoria para siempre.
@@ -55442,7 +55413,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102115000 +0100" stop="20270102132000 +0100" channel="Movistar Plus">
+  <programme start="20270102115400 +0100" stop="20270102132000 +0100" channel="Movistar Plus">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
@@ -55456,7 +55427,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102132000 +0100" stop="20270102153500 +0100" channel="Movistar Plus">
+  <programme start="20270102132000 +0100" stop="20270102153900 +0100" channel="Movistar Plus">
     <title>DIRECTO Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
@@ -55467,7 +55438,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102153500 +0100" stop="20270102173000 +0100" channel="Movistar Plus">
+  <programme start="20270102153900 +0100" stop="20270102173000 +0100" channel="Movistar Plus">
     <title>Los Goonies</title>
     <sub-title>1985 | TP | ★8.4/10</sub-title>
     <desc>(Cine,Aventuras) Los Goonies, una pandilla de chavales que pasa su última mañana juntos antes de que la urbanización donde viven sea demolida, encuentran el mapa de un pirata del siglo XVII, Billy el Tuerto, en el que figura una cueva con un barco y un tesoro.
@@ -55520,7 +55491,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102203000 +0100" stop="20270102210000 +0100" channel="Movistar Plus">
+  <programme start="20270102203000 +0100" stop="20270102210200 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · Los fantasmas</title>
     <sub-title>2026 | ⑯ | ★6.4/10</sub-title>
     <desc>(Entretenimiento,Humor) La cómica Raquel Hervás y el actor Adam Jezierski visitan Ilustres para hablar de “Fantasmas” ¿Qué harían si vieran un fantasma en casa: huir, hablarle, cobrarle alquiler…? Si pudieran invocar al fantasma de una celebridad, ¿a quién llamarían?
@@ -55537,7 +55508,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102210000 +0100" stop="20270102213000 +0100" channel="Movistar Plus">
+  <programme start="20270102210200 +0100" stop="20270102213100 +0100" channel="Movistar Plus">
     <title>Leo Talks T7 · Infierno Urbano</title>
     <sub-title>2026 | ⑫ | ★6.6/10</sub-title>
     <desc>(Entretenimiento,Humor) Leo carga contra la vida urbana y analiza los disparates del día a día en la ciudad: turismo masivo, barrios clonados, cafés absurdamente caros y transporte cada vez más imposible. Una mirada cómica a un entorno cada vez más estresante y menos auténtico.
@@ -55552,7 +55523,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102213000 +0100" stop="20270102225500 +0100" channel="Movistar Plus">
+  <programme start="20270102213100 +0100" stop="20270102225500 +0100" channel="Movistar Plus">
     <title>Sin rodeos</title>
     <sub-title>2018 | ⑫ | ★6.8/10</sub-title>
     <desc>(Cine,Comedia) Paz tiene una vida aparentemente perfecta. Tiene trabajo, pareja, amigas... pero algo falla y se siente angustiada y agobiada. En su desesperación, acude a la consulta de un 'sanador' hindú que le ofrece la solución a sus problemas.
@@ -58220,291 +58191,291 @@
     </rating>
   </programme>
   <programme start="20261229060000 +0100" stop="20261229100000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261229100000 +0100" stop="20261229140000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261229140000 +0100" stop="20261229180000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261229180000 +0100" stop="20261229220000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261229220000 +0100" stop="20261230020000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261230020000 +0100" stop="20261230060000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261230060000 +0100" stop="20261230100000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261230100000 +0100" stop="20261230140000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261230140000 +0100" stop="20261230180000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261230180000 +0100" stop="20261230220000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261230220000 +0100" stop="20261231020000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261231020000 +0100" stop="20261231060000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261231060000 +0100" stop="20261231100000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261231100000 +0100" stop="20261231140000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261231140000 +0100" stop="20261231180000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261231180000 +0100" stop="20261231220000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20261231220000 +0100" stop="20270101020000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270101020000 +0100" stop="20270101060000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270101060000 +0100" stop="20270101100000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270101100000 +0100" stop="20270101140000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270101140000 +0100" stop="20270101180000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270101180000 +0100" stop="20270101220000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270101220000 +0100" stop="20270102020000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270102020000 +0100" stop="20270102060000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270102060000 +0100" stop="20270102100000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270102100000 +0100" stop="20270102140000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270102140000 +0100" stop="20270102180000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270102180000 +0100" stop="20270102220000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
   </programme>
   <programme start="20270102220000 +0100" stop="20270103020000 +0100" channel="PT | Sport TV 7">
-    <title>Pausa na programação</title>
-    <sub-title>m3</sub-title>
+    <title>Sem Transmissão</title>
+    <sub-title>2026 | m3</sub-title>
     <desc>(Variedades)</desc>
     <category>Variedades</category>
-    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fa4da078a3df7475e92c71af343eacad9&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
+    <icon src="https://mage.stream.nos.pt/mage/v1/Images?sourceUri=http%3A%2F%2Fvip.pam.local.internal%2FPAM.Images%2FStore%2Fe4719727222d42eb9a25844a47d93876&amp;profile=ott_1_452x340&amp;client_id=xe1dgrShwdR1DVOKGmsj8Ut4QLlGyOFI"/>
     <rating system="ES">
       <value>m3</value>
     </rating>
@@ -58555,7 +58526,7 @@
   </programme>
   <programme start="20261229180000 +0100" stop="20261229201500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 8: Avilés - Ourense</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -58563,13 +58534,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229201500 +0100" stop="20261229225000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 8: Cartagena - Europa</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -58577,9 +58545,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261229225000 +0100" stop="20261230011000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 8: Real Madrid Castilla - Antequera</title>
