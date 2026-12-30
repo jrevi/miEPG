@@ -14207,7 +14207,7 @@
   <programme start="20261230202000 +0100" stop="20261230222600 +0100" channel="DAZN 1">
     <title>DIRECTO Jornada 18: Fulham - Arsenal T26/27 · Premier League</title>
     <sub-title>2026 | TP | ★2.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
+    <desc>(Deportes,Fútbol) El Fulham de Arbeloa, sin victorias desde el mes de octubre y en puestos de descenso, se mide a un Arsenal líder que con un triunfo sacaría seis puntos al City, segundo.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500164"/>
@@ -15963,29 +15963,23 @@
   </programme>
   <programme start="20261230093000 +0100" stop="20261230113000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Miami: Carrera</title>
-    <sub-title>2023 | TP | ★6.0/10</sub-title>
+    <sub-title>2023 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4098484"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230113000 +0100" stop="20261230134500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Singapur: Carrera</title>
-    <sub-title>2024 | TP | ★6.2/10</sub-title>
+    <sub-title>2024 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4291808"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230134500 +0100" stop="20261230155000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Las Vegas T2025 · Carrera</title>
@@ -16720,13 +16714,16 @@
   </programme>
   <programme start="20270103044000 +0100" stop="20270103063500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Bélgica: Carrera</title>
-    <sub-title>2023 | TP</sub-title>
+    <sub-title>2023 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4113340"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103063500 +0100" stop="20270103083000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Arabia Saudí T2025 · Carrera</title>
@@ -16825,13 +16822,16 @@
   </programme>
   <programme start="20270103185500 +0100" stop="20270103210000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Japón: Carrera</title>
-    <sub-title>2024 | TP</sub-title>
+    <sub-title>2024 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2024 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4195079"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103210000 +0100" stop="20270103230000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Catar T2026 · Carrera</title>
@@ -32044,7 +32044,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261230080000 +0100" stop="20261230101600 +0100" channel="M+ Baloncesto">
+  <programme start="20261230080000 +0100" stop="20261230103300 +0100" channel="M+ Baloncesto">
     <title>M+ Baloncesto</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) M+ Baloncesto.</desc>
@@ -32057,7 +32057,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261230101600 +0100" stop="20261230122500 +0100" channel="M+ Baloncesto">
+  <programme start="20261230103300 +0100" stop="20261230124200 +0100" channel="M+ Baloncesto">
     <title>LF Endesa T26/27 · Jornada 15: Celta Femxa Zorka - Durán Maquinaria Ensino</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
@@ -32068,7 +32068,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230122500 +0100" stop="20261230141400 +0100" channel="M+ Baloncesto">
+  <programme start="20261230124200 +0100" stop="20261230143200 +0100" channel="M+ Baloncesto">
     <title>LF Endesa T26/27 · Jornada 15: Impulso 360 Estepona - Kutxabank Araski</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
@@ -32079,7 +32079,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230141400 +0100" stop="20261230161200 +0100" channel="M+ Baloncesto">
+  <programme start="20261230143200 +0100" stop="20261230162900 +0100" channel="M+ Baloncesto">
     <title>LF Endesa T26/27 · Jornada 15: Meins Avenida - Movistar Estudiantes</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
@@ -32090,7 +32090,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230161200 +0100" stop="20261230181600 +0100" channel="M+ Baloncesto">
+  <programme start="20261230162900 +0100" stop="20261230181600 +0100" channel="M+ Baloncesto">
     <title>LF Endesa T26/27 · Jornada 15: Spar Girona - Baxi Ferrol</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
@@ -32136,7 +32136,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261230223000 +0100" stop="20261231002900 +0100" channel="M+ Baloncesto">
+  <programme start="20261230223000 +0100" stop="20261231001500 +0100" channel="M+ Baloncesto">
     <title>LF Endesa T26/27 · Jornada 15: Mirai Euskotren - Cadi la Seu</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
@@ -32147,7 +32147,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231002900 +0100" stop="20261231023000 +0100" channel="M+ Baloncesto">
+  <programme start="20261231001500 +0100" stop="20261231023000 +0100" channel="M+ Baloncesto">
     <title>LF Endesa T26/27 · Jornada 15: Azulmarino Mallorca Palma - Innova TSN Leganés</title>
     <sub-title>2026 | TP | ★4.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos femeninos de básquet luchan por el título de liga. La competición se divide en una primera fase regular en la que los mejores clasificados acceden a las eliminatorias por el título. El actual campeón es el Valencia Basket.
@@ -37293,7 +37293,6 @@
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Otros deportes) M+ Deportes 3 -.</desc>
     <category>Deportes, Otros deportes</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M1853457V1621457"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -37750,7 +37749,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231080000 +0100" stop="20261231090000 +0100" channel="M+ Deportes">
+  <programme start="20261231080000 +0100" stop="20261231085500 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · ATP Season Review</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
@@ -37760,7 +37759,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231090000 +0100" stop="20261231110000 +0100" channel="M+ Deportes">
+  <programme start="20261231085500 +0100" stop="20261231105000 +0100" channel="M+ Deportes">
     <title>EuroCup T26/27 · Jornada 12: Kids&amp;Us Manresa - Balkan</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Competición europea de baloncesto que reúne a destacados equipos del continente en la lucha por el título de la EuroCup.
@@ -37771,7 +37770,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231110000 +0100" stop="20261231111400 +0100" channel="M+ Deportes">
+  <programme start="20261231105000 +0100" stop="20261231110500 +0100" channel="M+ Deportes">
     <title>VKS T2026 E270</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las mejores imágenes de los eventos deportivos nacionales e internacionales, entrevistas y seguimientos a los atletas del momento. Actualidad, dinamismo, fuerza y sobre todo, deportividad.</desc>
@@ -37781,7 +37780,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231111400 +0100" stop="20261231114400 +0100" channel="M+ Deportes">
+  <programme start="20261231110500 +0100" stop="20261231113600 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E51</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El apasionante mundo de los deportes al aire libre llega a nuestro canal para su repaso semanal.</desc>
@@ -37791,7 +37790,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231114400 +0100" stop="20261231132900 +0100" channel="M+ Deportes">
+  <programme start="20261231113600 +0100" stop="20261231133000 +0100" channel="M+ Deportes">
     <title>Top 14 Rugby T26/27 · Jornada 13: Racing 92 - Stade Français</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Rugby) El TOP14 celebra la Navidad con el apasionante Derby de París entre Racing 92 y Stade Français en el ‘Boxing Day’ por la 13ª jornada de la liga francesa.</desc>
@@ -37801,7 +37800,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231132900 +0100" stop="20261231152900 +0100" channel="M+ Deportes">
+  <programme start="20261231133000 +0100" stop="20261231152000 +0100" channel="M+ Deportes">
     <title>Jornada 20: Efes - FC Barcelona T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
@@ -37815,7 +37814,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231152900 +0100" stop="20261231200900 +0100" channel="M+ Deportes">
+  <programme start="20261231152000 +0100" stop="20261231200000 +0100" channel="M+ Deportes">
     <title>US Open T2026 · Masculino: Shelton - Alcaraz</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Tenis) Los Grand Slam son los torneos más importantes del circuito del tenis. Cada temporada, cuatro ciudades albergan estos eventos cargados de tradición: Melbourne, París, Londres y Nueva York.</desc>
@@ -37828,7 +37827,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231200900 +0100" stop="20261231203900 +0100" channel="M+ Deportes">
+  <programme start="20261231200000 +0100" stop="20261231203000 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E51</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El apasionante mundo de los deportes al aire libre llega a nuestro canal para su repaso semanal.</desc>
@@ -37838,7 +37837,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231203900 +0100" stop="20261231205900 +0100" channel="M+ Deportes">
+  <programme start="20261231203000 +0100" stop="20261231205000 +0100" channel="M+ Deportes">
     <title>Resumen Final Copa Davis</title>
     <sub-title>TP</sub-title>
     <desc>(Deportes,Tenis) Nadal se despide del tenis en la final a 8 de la Copa Davis que se disputa en Málaga. Las ocho mejores selecciones nacionales (España, Paises Bajos, Alemania, Canadá, Estados Unidos, Australia, Argentina e Italia) se miden en el Martín Carpena.</desc>
@@ -37848,7 +37847,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231205900 +0100" stop="20270101003400 +0100" channel="M+ Deportes">
+  <programme start="20261231205000 +0100" stop="20270101002500 +0100" channel="M+ Deportes">
     <title>Premier Padel Finals. Barcelona T2026 · Final: Tapia/Coello - Lebron/Augsburger</title>
     <sub-title>TP</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.
@@ -37859,7 +37858,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101003400 +0100" stop="20270101031400 +0100" channel="M+ Deportes">
+  <programme start="20270101002500 +0100" stop="20270101030500 +0100" channel="M+ Deportes">
     <title>Indycar T2026 · Carrera: Grand Prix of St Petersburg</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Las calles de St. Petersburg, en Florida, son el escenario de la primera prueba de la temporada 2026 del IndyCar. El español Álex Palou, que ganó aquí en 2025, busca la defensa del título, el cuarto, que consiguió la pasada temporada.</desc>
@@ -37869,7 +37868,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101031400 +0100" stop="20270101050400 +0100" channel="M+ Deportes">
+  <programme start="20270101030500 +0100" stop="20270101045500 +0100" channel="M+ Deportes">
     <title>Jornada 12: Riga Zelli - Burgos T26/27 · EuroCup</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Competición europea de baloncesto que reúne a destacados equipos del continente en la lucha por el título de la EuroCup.
@@ -37880,7 +37879,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101050400 +0100" stop="20270101051800 +0100" channel="M+ Deportes">
+  <programme start="20270101045500 +0100" stop="20270101051000 +0100" channel="M+ Deportes">
     <title>VKS T2026 E270</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las mejores imágenes de los eventos deportivos nacionales e internacionales, entrevistas y seguimientos a los atletas del momento. Actualidad, dinamismo, fuerza y sobre todo, deportividad.</desc>
@@ -37890,7 +37889,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101051800 +0100" stop="20270101061800 +0100" channel="M+ Deportes">
+  <programme start="20270101051000 +0100" stop="20270101061000 +0100" channel="M+ Deportes">
     <title>Highlights ATP T2026 · ATP Season Review</title>
     <sub-title>2026 | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Repaso de los mejores puntos, todas las imágenes y los grandes momentos de los torneos de ATP.</desc>
@@ -37900,7 +37899,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101061800 +0100" stop="20270101063300 +0100" channel="M+ Deportes">
+  <programme start="20270101061000 +0100" stop="20270101062500 +0100" channel="M+ Deportes">
     <title>VKS T2026 E270</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las mejores imágenes de los eventos deportivos nacionales e internacionales, entrevistas y seguimientos a los atletas del momento. Actualidad, dinamismo, fuerza y sobre todo, deportividad.</desc>
@@ -37910,7 +37909,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101063300 +0100" stop="20270101070100 +0100" channel="M+ Deportes">
+  <programme start="20270101062500 +0100" stop="20270101070000 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E51</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El apasionante mundo de los deportes al aire libre llega a nuestro canal para su repaso semanal.</desc>
@@ -37920,7 +37919,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101070100 +0100" stop="20270101080000 +0100" channel="M+ Deportes">
+  <programme start="20270101070000 +0100" stop="20270101080000 +0100" channel="M+ Deportes">
     <title>Informe Plus+. Golden Boys 2.0. El relevo del baloncesto español</title>
     <sub-title>2024 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) En 1999 una nueva generación de jugadores españoles llamaba a las puertas de la selección absoluta después de conquistar el Mundial Junior de Lisboa.
@@ -37968,7 +37967,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101121500 +0100" stop="20270101141500 +0100" channel="M+ Deportes">
+  <programme start="20270101121500 +0100" stop="20270101141000 +0100" channel="M+ Deportes">
     <title>Jornada 20: Efes - FC Barcelona T26/27 · Euroliga de baloncesto</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
@@ -37982,7 +37981,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101141500 +0100" stop="20270101160500 +0100" channel="M+ Deportes">
+  <programme start="20270101141000 +0100" stop="20270101160000 +0100" channel="M+ Deportes">
     <title>Torneo de Tokio T2026 · Final: Alcaraz - Lehecka</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Carlos Alcaraz acude al ATP 500 a defender el título logrado el año pasado y a seguir cogiendo la forma para el final de la temporada.</desc>
@@ -37992,7 +37991,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101160500 +0100" stop="20270101175500 +0100" channel="M+ Deportes">
+  <programme start="20270101160000 +0100" stop="20270101175500 +0100" channel="M+ Deportes">
     <title>Euroliga de baloncesto T26/27 · Jornada 20: Baskonia - Valencia Basket</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
@@ -42741,7 +42740,7 @@
   </programme>
   <programme start="20261230112800 +0100" stop="20261230122500 +0100" channel="M+ Golf">
     <title>LPGA Tour T2026 · Película Oficial AIG Women's Open</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Por cuarta vez en 50 años de historia, el AIG Womens Open se decidió en el playoff. Royal Lytham fue el escenario de uno de los torneos más emocionantes de los últimos años.
 · País: Estados Unidos</desc>
     <category>Deportes, Golf</category>
@@ -42749,22 +42748,16 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230122500 +0100" stop="20261230160000 +0100" channel="M+ Golf">
     <title>Ladies European Tour T2026 · Solheim Cup. Jornada 3. Parte 1</title>
-    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) La 20ª edición de la Solheim Cup llega a Bernardus, en Países Bajos. Europa intentará recuperar la Copa en casa con dos españolas en el eqiuipo, la debutante Julia López y la veterana Carlota Ciganda. USA busca su 12º triunfo en la competición.</desc>
     <category>Deportes, Golf</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4501223"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230160000 +0100" stop="20261230165400 +0100" channel="M+ Golf">
     <title>PGA Tour Season in Review</title>
@@ -42853,20 +42846,17 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231080000 +0100" stop="20261231113000 +0100" channel="M+ Golf">
-    <title>Ladies European Tour T2026 · KPMG Women's Irish Open (V.O). Jornada 4</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
-    <desc>(Deportes,Golf) El circuito europeo femenino viajará a 20 países por todo el mundo para un total de 32 torneos. Andalucía Costa del Sol Open de España pondrá por 4º año consecutivo el punto y final a la Race to Costa del Sol.</desc>
+  <programme start="20261231080000 +0100" stop="20261231120000 +0100" channel="M+ Golf">
+    <title>DP World Tour T25/26 · DS Automobiles 83° Open d'Italia. Jornada 4</title>
+    <sub-title>2025 | TP</sub-title>
+    <desc>(Deportes,Golf) La Armada Española (17 jugadores) ha viajado hasta Turín en busca del premio extra: un billete para el Open Championship, el último major del año.</desc>
     <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4496714"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4482836"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
-  <programme start="20261231113000 +0100" stop="20261231123000 +0100" channel="M+ Golf">
+  <programme start="20261231120000 +0100" stop="20261231130000 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · La Escuela del LPGA, el último examen</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Dura, larga, tensa, exigente...cualquiera de estos calificativos definen lo que es la fase final de la Escuela de la LPGA, donde rookies y veteranas luchan por esa ansiada tarjeta del LPGA. 3 españolas fueron este año a Alabama a pasar "El último examen".
@@ -42880,7 +42870,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231123000 +0100" stop="20261231130000 +0100" channel="M+ Golf">
+  <programme start="20261231130000 +0100" stop="20261231133000 +0100" channel="M+ Golf">
     <title>Campus M+ Golf T2026 · Juego corto</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) ¿Te has propuesto dejar de regalar golpes alrededor de green para el año nuevo? Nosotros te ayudamos con todas las claves para dominar el juego corto.
@@ -42891,7 +42881,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231130000 +0100" stop="20261231161000 +0100" channel="M+ Golf">
+  <programme start="20261231133000 +0100" stop="20261231164000 +0100" channel="M+ Golf">
     <title>LPGA Tour T2026 · US Women's Open. Jornada 4</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Cinco españolas se dan cita en el segundo grande de la temporada, el US Womens Open, que visita por primera vez Riviera Country Club. Un escenario icónico para recibir a las mejores golfistas dle mundo.</desc>
@@ -42901,7 +42891,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231161000 +0100" stop="20261231164000 +0100" channel="M+ Golf">
+  <programme start="20261231164000 +0100" stop="20261231171000 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · El ascenso de Ereño</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Pablo Ereño es el nuevo miembro de la Armada Española. A sus 22 años, se incorpora al DP World Tour tras la final de Hotelplanner Tour. Un torneo en el que Joseba Torres fue otro de los grandes protagonistas.
@@ -42915,7 +42905,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231164000 +0100" stop="20261231170500 +0100" channel="M+ Golf">
+  <programme start="20261231171000 +0100" stop="20261231173700 +0100" channel="M+ Golf">
     <title>Lara Academy T5 · Driver diferentes alturas de tee</title>
     <sub-title>2025 | TP | ★5.8/10</sub-title>
     <desc>(Deportes,Programa deportes) José Manuel Lara, dos veces ganador en el European Tour, se convierte en el profesor particular de los abonados de Movistar Golf con consejos en el campo de prácticas, situaciones reales, consultas de espectadores y análisis de los profesionales.
@@ -42930,7 +42920,7 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231170500 +0100" stop="20261231202500 +0100" channel="M+ Golf">
+  <programme start="20261231173700 +0100" stop="20261231210000 +0100" channel="M+ Golf">
     <title>LPGA Tour T2026 · The Chevron Championship. Jornada 4</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Llega el primer major de la temporada que este año vuelve a cambiar de sede. Memorial Park acogerá el primer grande que contará con 5 españolas: Carlota Ciganda, Julia López, Carla Tejedo, Paula Martín y Andrea Revuelta.</desc>
@@ -42943,7 +42933,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231202500 +0100" stop="20261231212500 +0100" channel="M+ Golf">
+  <programme start="20261231210000 +0100" stop="20261231215500 +0100" channel="M+ Golf">
     <title>PGA Tour Season in Review</title>
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
@@ -42956,7 +42946,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231212500 +0100" stop="20270101012000 +0100" channel="M+ Golf">
+  <programme start="20261231215500 +0100" stop="20270101015000 +0100" channel="M+ Golf">
     <title>LPGA Tour T2026 · The Amundi Evian Championship. Jornada 4. Parte 2</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Cuarto Major del golf femenino. Un año más, el imponente Evian Resort Golf Club, en el corazón de los Alpes franceses, pondrá a prueba a las mejores golfistas del mundo. Entre ellas, Carlota Ciganda, Julia Lóoez y Carla Tejedo.</desc>
@@ -42969,7 +42959,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101012000 +0100" stop="20270101080000 +0100" channel="M+ Golf">
+  <programme start="20270101015000 +0100" stop="20270101080000 +0100" channel="M+ Golf">
     <title>M+ Golf</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Sin clasificar,SIN CLASIFICAR) M+ Golf.</desc>
@@ -42979,7 +42969,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101080000 +0100" stop="20270101102500 +0100" channel="M+ Golf">
+  <programme start="20270101080000 +0100" stop="20270101102400 +0100" channel="M+ Golf">
     <title>Masters de Augusta T2026 · (World Feed) Jornada 4. Parte 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Primer Major de la temporada. Augusta National recibirá a Jon Rahm, Sergio García y José María Olazabal. Rory McIlroy defenderá Chaqueta Verde ante Scottie Scheffler, nº1 del mundo, Bryson Dechambeau o Justin Rose.</desc>
@@ -42989,7 +42979,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101102500 +0100" stop="20270101111500 +0100" channel="M+ Golf">
+  <programme start="20270101102400 +0100" stop="20270101111500 +0100" channel="M+ Golf">
     <title>PGA Tour Champions Learning Center T2026 · Season in review</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Golf) Fin de temporada del PGA Tour Champions, así que es el momento perfecto para hacer un repaso a lo que ha dado de sí este 2027 con un claro dominio de Stewart Cink.</desc>
@@ -43002,7 +42992,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101111500 +0100" stop="20270101114000 +0100" channel="M+ Golf">
+  <programme start="20270101111500 +0100" stop="20270101114100 +0100" channel="M+ Golf">
     <title>Lara Academy T5 · Hoy estamos con José María Manzanares</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) José Manuel Lara, dos veces ganador en el European Tour, se convierte en el profesor particular de los abonados de Movistar Golf con consejos en el campo de prácticas, situaciones reales, consultas de espectadores y análisis de los profesionales.
@@ -43017,7 +43007,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101114000 +0100" stop="20270101164000 +0100" channel="M+ Golf">
+  <programme start="20270101114100 +0100" stop="20270101164000 +0100" channel="M+ Golf">
     <title>Masters de Augusta T2026 · (World Feed) Jornada 4. Parte 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Primer Major de la temporada. Augusta National recibirá a Jon Rahm, Sergio García y José María Olazabal. Rory McIlroy defenderá Chaqueta Verde ante Scottie Scheffler, nº1 del mundo, Bryson Dechambeau o Justin Rose.</desc>
@@ -43040,7 +43030,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101194000 +0100" stop="20270101200500 +0100" channel="M+ Golf">
+  <programme start="20270101194000 +0100" stop="20270101200600 +0100" channel="M+ Golf">
     <title>Campus M+ Golf T2026 · Putt</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) ¡Con lo fácil que es el movimiento del putt y qué difícil parece a veces! Tranquilo… te esperan muchas alegrías en los greenes si sigues los consejos de nuestros profesores de Campus M+Golf.
@@ -43051,7 +43041,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101200500 +0100" stop="20270101210500 +0100" channel="M+ Golf">
+  <programme start="20270101200600 +0100" stop="20270101210500 +0100" channel="M+ Golf">
     <title>PGA Tour Season in Review</title>
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Golf) Se acabó la temporada 2026 del PGA Tour y en este programa repasamos lo que ha dado de sí un año en el que 8 jugadores han sido capaz de ganar más de una vez.</desc>
@@ -43098,7 +43088,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102041000 +0100" stop="20270102044000 +0100" channel="M+ Golf">
+  <programme start="20270102041000 +0100" stop="20270102043900 +0100" channel="M+ Golf">
     <title>Lara Academy T5 · Hoy jugamos con Jordi villacampa</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) José Manuel Lara, dos veces ganador en el European Tour, se convierte en el profesor particular de los abonados de Movistar Golf con consejos en el campo de prácticas, situaciones reales, consultas de espectadores y análisis de los profesionales.
@@ -43113,7 +43103,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102044000 +0100" stop="20270102053500 +0100" channel="M+ Golf">
+  <programme start="20270102043900 +0100" stop="20270102053400 +0100" channel="M+ Golf">
     <title>PGA Tour T2026 · Presidents Cup. Película Oficial 2026</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Con Medinah como testigo de excepción, el equipo Internacional estuvo cerca de conseguir hacer historia. Pero el orgullo estadounidense salió a relucir en la última jornada.</desc>
@@ -43123,7 +43113,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102053500 +0100" stop="20270102064000 +0100" channel="M+ Golf">
+  <programme start="20270102053400 +0100" stop="20270102064000 +0100" channel="M+ Golf">
     <title>Película Oficial Masters de Augusta 2026 T2026 · Especiales:</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Especiales: Película Oficial Masters de Augusta 2026 -.</desc>
@@ -43207,12 +43197,12 @@
     </star-rating>
   </programme>
   <programme start="20270102173500 +0100" stop="20270102183500 +0100" channel="M+ Golf">
-    <title>LPGA Tour T2026 · AIG Women's Open (World Feed) Jornada 4. Parte 3</title>
+    <title>LPGA Tour T2026 · Película Oficial AIG Women's Open</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Golf) Las mejores golfistas del mundo compiten por más de 118 millones de dólares, la cifra más alta en la historia del tour. Entre ellas, las españolas Carlota Ciganda y Azahara Muñoz.
+    <desc>(Deportes,Golf) Por cuarta vez en 50 años de historia, el AIG Womens Open se decidió en el playoff. Royal Lytham fue el escenario de uno de los torneos más emocionantes de los últimos años.
 · País: Estados Unidos</desc>
     <category>Deportes, Golf</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4489587"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4457759"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -43295,7 +43285,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103080000 +0100" stop="20270103083500 +0100" channel="M+ Golf">
+  <programme start="20270103080000 +0100" stop="20270103083100 +0100" channel="M+ Golf">
     <title>Sueños de Golf T2026 · 108 hoyos al límite</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Es la maratón golfística más tensa: la Final de la Escuela de clasificación del DPWT. 108 hoyos sin margen de error con los que tuvieron que lidiar Larrazábal, Repetto, Ballester y Cantero.
@@ -43306,7 +43296,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103083500 +0100" stop="20270103105500 +0100" channel="M+ Golf">
+  <programme start="20270103083100 +0100" stop="20270103105500 +0100" channel="M+ Golf">
     <title>Masters de Augusta T2026 · (World Feed) Jornada 4. Parte 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Primer Major de la temporada. Augusta National recibirá a Jon Rahm, Sergio García y José María Olazabal. Rory McIlroy defenderá Chaqueta Verde ante Scottie Scheffler, nº1 del mundo, Bryson Dechambeau o Justin Rose.</desc>
@@ -43371,7 +43361,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103181500 +0100" stop="20270103203500 +0100" channel="M+ Golf">
+  <programme start="20270103181500 +0100" stop="20270103204000 +0100" channel="M+ Golf">
     <title>Masters de Augusta T2026 · (World Feed) Jornada 4. Parte 1</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Primer Major de la temporada. Augusta National recibirá a Jon Rahm, Sergio García y José María Olazabal. Rory McIlroy defenderá Chaqueta Verde ante Scottie Scheffler, nº1 del mundo, Bryson Dechambeau o Justin Rose.</desc>
@@ -43381,7 +43371,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103203500 +0100" stop="20270103214000 +0100" channel="M+ Golf">
+  <programme start="20270103204000 +0100" stop="20270103214500 +0100" channel="M+ Golf">
     <title>Película Oficial Masters de Augusta 2026 T2026 · Especiales:</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Especiales: Película Oficial Masters de Augusta 2026 -.</desc>
@@ -43391,7 +43381,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103214000 +0100" stop="20270104014000 +0100" channel="M+ Golf">
+  <programme start="20270103214500 +0100" stop="20270104014500 +0100" channel="M+ Golf">
     <title>Masters de Augusta T2026 · (World Feed) Jornada 4. Parte 2</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Golf) Primer Major de la temporada. Augusta National recibirá a Jon Rahm, Sergio García y José María Olazabal. Rory McIlroy defenderá Chaqueta Verde ante Scottie Scheffler, nº1 del mundo, Bryson Dechambeau o Justin Rose.</desc>
@@ -48558,7 +48548,7 @@
   <programme start="20261230202000 +0100" stop="20261230223000 +0100" channel="M+ Liga de Campeones">
     <title>DIRECTO Jornada 18: Fulham - Arsenal T26/27 · Premier League</title>
     <sub-title>2026 | TP | ★2.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
+    <desc>(Deportes,Fútbol) El Fulham de Arbeloa, sin victorias desde el mes de octubre y en puestos de descenso, se mide a un Arsenal líder que con un triunfo sacaría seis puntos al City, segundo.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500164"/>
@@ -48712,7 +48702,7 @@
   <programme start="20261231155000 +0100" stop="20261231175500 +0100" channel="M+ Liga de Campeones">
     <title>Jornada 18: Fulham - Arsenal T26/27 · Premier League</title>
     <sub-title>2026 | TP | ★2.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
+    <desc>(Deportes,Fútbol) El Fulham de Arbeloa, sin victorias desde el mes de octubre y en puestos de descenso, se mide a un Arsenal líder que con un triunfo sacaría seis puntos al City, segundo.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500164"/>
@@ -48775,7 +48765,7 @@
   <programme start="20261231223000 +0100" stop="20270101003000 +0100" channel="M+ Liga de Campeones">
     <title>Jornada 18: Fulham - Arsenal T26/27 · Premier League</title>
     <sub-title>2026 | TP | ★2.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
+    <desc>(Deportes,Fútbol) El Fulham de Arbeloa, sin victorias desde el mes de octubre y en puestos de descenso, se mide a un Arsenal líder que con un triunfo sacaría seis puntos al City, segundo.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500164"/>
@@ -52254,7 +52244,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101152000 +0100" stop="20270101155200 +0100" channel="M+ Vamos 3">
+  <programme start="20270101152000 +0100" stop="20270101155400 +0100" channel="M+ Vamos 3">
     <title>Verdeliss. Más allá del miedo E1</title>
     <sub-title>2026 | TP | ★8.2/10</sub-title>
     <desc>(Documentales,Deportes) Verdeliss se prepara para dar el salto a atleta profesional real. Va a competir en A Coruña en el Campeonato del Mundo de 100 km (IAU). Mientras entrena, tiene que seguir con su día a día como influencer y el cuidado de sus ocho hijos.
@@ -52269,7 +52259,7 @@
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101155200 +0100" stop="20270101163000 +0100" channel="M+ Vamos 3">
+  <programme start="20270101155400 +0100" stop="20270101163300 +0100" channel="M+ Vamos 3">
     <title>Verdeliss. Más allá del miedo E2</title>
     <sub-title>2026 | TP | ★7.6/10</sub-title>
     <desc>(Documentales,Deportes) Su selección con España para el campeonato mundial de los 100 kilómetros no es un reto más. Aquí Verdeliss compite con las mejores atletas del mundo, en igualdad de condiciones, en un entorno donde nadie regala nada.
@@ -52284,7 +52274,7 @@
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101163000 +0100" stop="20270101184500 +0100" channel="M+ Vamos 3">
+  <programme start="20270101163300 +0100" stop="20270101184500 +0100" channel="M+ Vamos 3">
     <title>Premier Padel Finals. Barcelona T2026 · Final Femenina: Josemaría/González - Calvo/Fernández</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.
@@ -52295,7 +52285,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101184500 +0100" stop="20270101193500 +0100" channel="M+ Vamos 3">
+  <programme start="20270101184500 +0100" stop="20270101193800 +0100" channel="M+ Vamos 3">
     <title>Carolina Marín: la lucha infinita</title>
     <sub-title>2024 | TP | ★6.4/10</sub-title>
     <desc>(Documentales,Deportes) Carolina Marín ha anunciado su retirada. Este documental es una historia de éxito, dolor, sacrificio, esfuerzo y resiliencia sobre cómo el deporte puede ser cruel, pero la vida también puede ser reparadora.
@@ -52310,7 +52300,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101193500 +0100" stop="20270101210000 +0100" channel="M+ Vamos 3">
+  <programme start="20270101193800 +0100" stop="20270101210000 +0100" channel="M+ Vamos 3">
     <title>La mejor escaladora</title>
     <sub-title>2025 | ⑫ | ★6.4/10</sub-title>
     <desc>(Documentales,Deportes) "La mejor escaladora" acompaña a la alpinista de élite Emily Harrington en su intento de conquistar el Capitán de Yosemite en menos de 24 horas, una de las ascensiones más exigentes y peligrosas del mundo.
@@ -52359,17 +52349,17 @@
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4467409"/>
   </programme>
-  <programme start="20270102010000 +0100" stop="20270102090000 +0100" channel="M+ Vamos 3">
+  <programme start="20270102010000 +0100" stop="20270102090500 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
-    <sub-title>★6.2/10</sub-title>
+    <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) Vamos 3 tiene el objetivo de impulsar el deporte femenino y de hacer más accesibles las historias de nuestras deportistas.</desc>
     <category>Deportes, Deporte</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2497185V4246862"/>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102090000 +0100" stop="20270102095300 +0100" channel="M+ Vamos 3">
+  <programme start="20270102090500 +0100" stop="20270102100000 +0100" channel="M+ Vamos 3">
     <title>Serena Williams: La tormenta perfecta</title>
     <sub-title>2024 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Biografía) Por primera vez, Serena Williams pierde en la primera ronda de un Grand Slam. Para continuar en lo más alto del tenis en su treintena contrata a un nuevo entrenador: Patrick Mouratoglou.
@@ -52383,7 +52373,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102095300 +0100" stop="20270102104500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102100000 +0100" stop="20270102105000 +0100" channel="M+ Vamos 3">
     <title>Serena Williams: Éxodo</title>
     <sub-title>2024 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Biografía) Serena Williams regresa al Indian Wells tras 14 años de boicot al torneo.
@@ -52397,7 +52387,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102104500 +0100" stop="20270102131500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102105000 +0100" stop="20270102132000 +0100" channel="M+ Vamos 3">
     <title>FIBA Women's Basketball World Cup. Alemania 2026 T2026 · Final: USA - Francia</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Baloncesto) Las mejores jugadoras del mundo competirán del 4 al 13 de septiembre por llevarse la gloria en el mundial femenino de baloncesto. Berlín será sede de una competición en la que la selección española parte como una de las favoritas para llevarse el título.
@@ -52411,7 +52401,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102131500 +0100" stop="20270102140500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102132000 +0100" stop="20270102141500 +0100" channel="M+ Vamos 3">
     <title>Informe Plus+. Conchita 1994</title>
     <sub-title>2023 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Se cumplen 30 años de uno de los grandes hitos del deporte español. Cuando Conchita Martínez se coronó en la hierba de Wimbledon.
@@ -52425,7 +52415,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102140500 +0100" stop="20270102163500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102141500 +0100" stop="20270102164700 +0100" channel="M+ Vamos 3">
     <title>US Open T2026 · Femenino: Sabalenka - Rybakina</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Los Grand Slam son los torneos más importantes del circuito del tenis. Cada temporada, cuatro ciudades albergan estos eventos cargados de tradición: Melbourne, París, Londres y Nueva York.</desc>
@@ -52435,7 +52425,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102163500 +0100" stop="20270102171500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102164700 +0100" stop="20270102172500 +0100" channel="M+ Vamos 3">
     <title>Gracias, Carolina. Una mirada hacia delante</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Carolina Marín, campeona europea, mundial y olímpica de bádminton, se sienta con Amaya Valdemoro, la mejor jugadora de la historia del baloncesto español, para reflexionar sobre su nueva vida tras anunciar la retirada.
@@ -52451,7 +52441,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102171500 +0100" stop="20270102190500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102172500 +0100" stop="20270102191500 +0100" channel="M+ Vamos 3">
     <title>Liga Iberdrola de Rugby T25/26 · Final: Colina Clinic El Salvador - Silicius Majadahonda</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Rugby) Colina Clinic El Salvador y Silicius Majadahonda se enfrentan en una apasionante final de la Liga Iberdrola en los Campos de Pepe Rojo (Valladolid).</desc>
@@ -52464,7 +52454,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102190500 +0100" stop="20270102205500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102191500 +0100" stop="20270102210000 +0100" channel="M+ Vamos 3">
     <title>Euroliga femenina T25/26 · Semifinales: Galatasaray - Casademont Zaragoza</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos de Europa luchan por el título más codiciado. Valencia, Girona y Zaragoza son candidatos a llegar muy lejos. El objetivo es la Final a 6 que se jugará en Zaragoza en el mes de abril.
@@ -52478,7 +52468,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102205500 +0100" stop="20270102215500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102210000 +0100" stop="20270102220000 +0100" channel="M+ Vamos 3">
     <title>Informe Plus. La fe de Vicky</title>
     <sub-title>2026 | TP | ★8.2/10</sub-title>
     <desc>(Deportes,Programa deportes) La mejor futbolista joven de Europa. Dos veces premio Kopa. A sus 20 años, Vicky López tiene ya un palmarés futbolístico impresionante, con el FC Barcelona y con la selección española.
@@ -52492,7 +52482,7 @@
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102215500 +0100" stop="20270102231000 +0100" channel="M+ Vamos 3">
+  <programme start="20270102220000 +0100" stop="20270102231500 +0100" channel="M+ Vamos 3">
     <title>CUPRA FIP Finals Tarragona T2026 · Final: Velasco/Eugenio - Caldera/Goenaga</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Caldera/Goenaga -.
@@ -52506,7 +52496,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102231000 +0100" stop="20270103000500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102231500 +0100" stop="20270103001000 +0100" channel="M+ Vamos 3">
     <title>Universo Valdano T4 · Alexia Putellas</title>
     <sub-title>2021 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
@@ -52522,7 +52512,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103000500 +0100" stop="20270103010000 +0100" channel="M+ Vamos 3">
+  <programme start="20270103001000 +0100" stop="20270103010500 +0100" channel="M+ Vamos 3">
     <title>Informe Plus+. Andrea Fuentes, locura artística</title>
     <sub-title>2025 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Andrea Fuentes ha sido uno de los nombres del deporte español en 2025. Pero su historia va mucho más allá, desde sus años de nadadora a las órdenes de Anna Tarrés a su medalla de plata con Estados Unidos, digna de un guion de Hollywood.
@@ -52536,14 +52526,14 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103010000 +0100" stop="20270103090000 +0100" channel="M+ Vamos 3">
+  <programme start="20270103010500 +0100" stop="20270103090000 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
-    <sub-title>★6.2/10</sub-title>
+    <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) Vamos 3 tiene el objetivo de impulsar el deporte femenino y de hacer más accesibles las historias de nuestras deportistas.</desc>
     <category>Deportes, Deporte</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2497185V4246862"/>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20270103090000 +0100" stop="20270103105500 +0100" channel="M+ Vamos 3">
@@ -52557,7 +52547,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103105500 +0100" stop="20270103115500 +0100" channel="M+ Vamos 3">
+  <programme start="20270103105500 +0100" stop="20270103115600 +0100" channel="M+ Vamos 3">
     <title>OXER Hípica T2026 · CSIW Casas Novas. Gran Premio Longines</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Hípica) Competición hípica del máximo nivel. Los mejores Concursos de Salto Internacionales y la Liga Nacional de Salto de la Real Federación Hípico Española.
@@ -52571,7 +52561,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103115500 +0100" stop="20270103123200 +0100" channel="M+ Vamos 3">
+  <programme start="20270103115600 +0100" stop="20270103123200 +0100" channel="M+ Vamos 3">
     <title>Verdeliss, 7 maratones 7 continentes 7 días E1</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Documentales,Deportes) Estefanía Unzu, la atleta e influencer, más conocida como Verdeliss, se enfrenta al mayor reto de su carrera: correr 7 MARATONES en 7 CONTINENTES durante 7 DÍAS consecutivos. Un viaje salvaje, trepidante y exigente en el que pondrá a prueba sus límites.
@@ -52657,7 +52647,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103200000 +0100" stop="20270103205500 +0100" channel="M+ Vamos 3">
+  <programme start="20270103200000 +0100" stop="20270103205200 +0100" channel="M+ Vamos 3">
     <title>Informe Plus+. Manuela Vos. Derribando límites</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) La vida de Manuela Vos empezó de nuevo el 5 de julio de 2021. Un accidente escalando en los Picos de Europa le provocó graves lesiones. La holandesa, que corría maratones y ironmans, que encontraba paz y refugio en la montaña, quedó tetrapléjica.
@@ -52671,7 +52661,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103205500 +0100" stop="20270103215500 +0100" channel="M+ Vamos 3">
+  <programme start="20270103205200 +0100" stop="20270103220500 +0100" channel="M+ Vamos 3">
     <title>Carreras de Caballos- Turf T2026 · 27/12/2026 Hipódromo de Dos Hermanas</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Las carreras de caballos son un espectáculo extendido por todo el mundo y generan multitud de apuestas. Monturas y jinetes se exprimen al máximo para llegar a la meta en el menor tiempo posible.</desc>
@@ -52681,7 +52671,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103215500 +0100" stop="20270103231000 +0100" channel="M+ Vamos 3">
+  <programme start="20270103220500 +0100" stop="20270103231800 +0100" channel="M+ Vamos 3">
     <title>Desirée Vila, ganas de vivir</title>
     <sub-title>2026 | ⑦ | ★6.4/10</sub-title>
     <desc>(Documentales,Deportes) El Langui dirige "Desirée Vila. Ganas de vivir", un documental que narra la extraordinaria historia de Desirée Vila, una joven atleta paralímpica cuya vida cambió drásticamente tras perder una pierna por negligencia médica.
@@ -52697,7 +52687,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103231000 +0100" stop="20270104000000 +0100" channel="M+ Vamos 3">
+  <programme start="20270103231800 +0100" stop="20270104000400 +0100" channel="M+ Vamos 3">
     <title>Serena Williams: Éxodo</title>
     <sub-title>2024 | ⑯ | ★6.2/10</sub-title>
     <desc>(Documentales,Biografía) Serena Williams regresa al Indian Wells tras 14 años de boicot al torneo.
@@ -52900,7 +52890,7 @@
   <programme start="20261230233000 +0100" stop="20261231012000 +0100" channel="M+ Vamos">
     <title>Jornada 18: Fulham - Arsenal T26/27 · Premier League</title>
     <sub-title>2026 | TP | ★2.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
+    <desc>(Deportes,Fútbol) El Fulham de Arbeloa, sin victorias desde el mes de octubre y en puestos de descenso, se mide a un Arsenal líder que con un triunfo sacaría seis puntos al City, segundo.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500164"/>
@@ -53014,7 +53004,7 @@
   <programme start="20261231131500 +0100" stop="20261231150200 +0100" channel="M+ Vamos">
     <title>Jornada 18: Fulham - Arsenal T26/27 · Premier League</title>
     <sub-title>2026 | TP | ★2.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
+    <desc>(Deportes,Fútbol) El Fulham de Arbeloa, sin victorias desde el mes de octubre y en puestos de descenso, se mide a un Arsenal líder que con un triunfo sacaría seis puntos al City, segundo.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500164"/>
@@ -53611,7 +53601,7 @@
   <programme start="20270102050600 +0100" stop="20270102065200 +0100" channel="M+ Vamos">
     <title>Jornada 18: Fulham - Arsenal T26/27 · Premier League</title>
     <sub-title>2026 | TP | ★2.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
+    <desc>(Deportes,Fútbol) El Fulham de Arbeloa, sin victorias desde el mes de octubre y en puestos de descenso, se mide a un Arsenal líder que con un triunfo sacaría seis puntos al City, segundo.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500164"/>
@@ -54206,7 +54196,7 @@
   <programme start="20261230202000 +0100" stop="20261230223000 +0100" channel="Movistar Plus">
     <title>DIRECTO Jornada 18: Fulham - Arsenal T26/27 · Premier League</title>
     <sub-title>2026 | TP | ★2.0/10</sub-title>
-    <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
+    <desc>(Deportes,Fútbol) El Fulham de Arbeloa, sin victorias desde el mes de octubre y en puestos de descenso, se mide a un Arsenal líder que con un triunfo sacaría seis puntos al City, segundo.
 · País: Reino Unido</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500164"/>
@@ -59097,7 +59087,7 @@
   </programme>
   <programme start="20261230084500 +0100" stop="20261230110500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 9: Rayo Majadahonda - Sant Andreu</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59105,13 +59095,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230110500 +0100" stop="20261230132000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 9: Gimnàstic - Hércules</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -59119,9 +59106,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261230132000 +0100" stop="20261230154500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 9: Alcorcón - Ibiza</title>
