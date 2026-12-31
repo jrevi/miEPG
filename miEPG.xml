@@ -4107,95 +4107,6 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231000700 +0100" stop="20261231015200 +0100" channel="AXN Movies">
-    <title>Exposados</title>
-    <sub-title>2010 | TP | ★6.4/10</sub-title>
-    <desc>(Cine,Comedia romántica) Milo Boyd es un cazarrecompensas que está viviendo una mala racha, hasta que le asignan el encargo de sus sueños: capturar a su exmujer, la periodista Nicole Hurley, que ha violado su libertad condicional.
-· País: Estados Unidos
-· Dirección: Andy Tennant.
-· Reparto: Gerard Butler, Jennifer Aniston, Matt Malloy, Jason Sudeikis.
-· Guion: Sarah Thorp.
-· Música: George Fenton.
-· Productora: Columbia Pictures.</desc>
-    <category>Cine, Comedia romántica</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4302202"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231015200 +0100" stop="20261231033900 +0100" channel="AXN Movies">
-    <title>Estado de sitio</title>
-    <sub-title>1998 | ⑯ | ★6.4/10</sub-title>
-    <desc>(Cine,Acción) Una serie de atentados terroristas empiezan a alarmar a la ciudad de Nueva York. Tres agentes intentarán resolver la situación.
-· País: Estados Unidos
-· Dirección: Simon West, Maggie Grace, Edward Zwick.
-· Reparto: Joseph Hodge, Jeffrey Waid, Tom Mcdermott, Sherry Ham-Bernard, Joey Naber, Said Faraj.
-· Guion: Edward Zwick, Menno Meyjes, Lawrence Wright.
-· Música: Graeme Revell.
-· Producción: Edward Zwick, Lynda Obst.
-· Productora: Lynda Obst Productions, The Bedford Falls Company, Lynda Obst, Peter Schindler, Robin Budd, Twentieth Century Fox.</desc>
-    <category>Cine, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP173435"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231033900 +0100" stop="20261231040700 +0100" channel="AXN Movies">
-    <title>Close Up: Emma Stone</title>
-    <sub-title>2023 | TP | ★5.8/10</sub-title>
-    <desc>(Documentales,Documental cine) Serie documental que hace un repaso a la biografía y carrera de los actores más importantes y populares de la industria hollywoodiense.
-· País: Estados Unidos</desc>
-    <category>Documentales, Documental cine</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4416759"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231040700 +0100" stop="20261231055500 +0100" channel="AXN Movies">
-    <title>John Q</title>
-    <sub-title>2002 | ⑯ | ★6.6/10</sub-title>
-    <desc>(Cine,Thriller) John Q. se ve obligado a secuestrar a los ocupantes de un hospital porque su hijo necesita un trasplante de corazón.
-· País: Estados Unidos
-· Dirección: Nick Cassavetes.
-· Reparto: Michael Jaye, Rick Sood, Kirsta Teague, Shera Danese, Paul Johansson, Power.
-· Guion: James Kearns.
-· Música: Aaron Zigman.
-· Producción: Mark Burg, Oren Koules.
-· Productora: Michael De Luca, Dale De La Torre, Richard Saperstein, Mathew Hart, Avram 'Butch' Kaplan, Oren Koules.</desc>
-    <category>Cine, Thriller</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F1355539"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231055500 +0100" stop="20261231060300 +0100" channel="AXN Movies">
-    <title>Zoom In T1 · Pobres criaturas</title>
-    <sub-title>2024 | ⑦ | ★6.2/10</sub-title>
-    <desc>(Cine,Programa de cine) Actores y directores dan su visión de la película que han hecho.
-· País: Estados Unidos
-· Dirección: Merce Wynne.
-· Reparto: Yorgos Lanthimos, Willem Dafoe.</desc>
-    <category>Cine, Programa de cine</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4300883"/>
-    <rating system="ES">
-      <value>7</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
   <programme start="20261231060300 +0100" stop="20261231080900 +0100" channel="AXN Movies">
     <title>Un pueblo llamado Dante's Peak</title>
     <sub-title>1997 | ⑫ | ★6.4/10</sub-title>
@@ -4451,7 +4362,7 @@
     </star-rating>
   </programme>
   <programme start="20270101034100 +0100" stop="20270101040800 +0100" channel="AXN Movies">
-    <title>Close Up · Ryan Gosling</title>
+    <title>Close Up: Ryan Gosling</title>
     <sub-title>2023 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Documental cine) Serie documental que hace un repaso a la biografía y carrera de los actores más importantes y populares de la industria hollywoodiense.
 · País: Estados Unidos</desc>
@@ -4485,7 +4396,7 @@
     </star-rating>
   </programme>
   <programme start="20270101053100 +0100" stop="20270101055900 +0100" channel="AXN Movies">
-    <title>Close Up · Margot Robbie</title>
+    <title>Close Up: Margot Robbie</title>
     <sub-title>2023 | TP | ★5.8/10</sub-title>
     <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
 · País: Estados Unidos</desc>
@@ -4785,11 +4696,41 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102060200 +0100" stop="20270102082300 +0100" channel="AXN Movies">
-    <title>AXN Movies</title>
-    <desc>Programa por determinar...</desc>
+  <programme start="20270102060200 +0100" stop="20270102075900 +0100" channel="AXN Movies">
+    <title>Notting Hill</title>
+    <sub-title>1999 | TP | ★7.6/10</sub-title>
+    <desc>(Cine,Comedia) La vida tediosa del dueño de una librería de Londres, Will Thacker, cambia cuando la famosa actriz estadounidense Anna Scott visita su tienda. Un encuentro casual posterior conduce a un romance y a una lucha por reconciliar sus vidas tan diferentes.
+· País: Estados Unidos y Reino Unido
+· Dirección: Roger Michell.
+· Reparto: Julia Roberts, Hugh Grant, Samuel West, Hugh Bonneville, Tony Armatrading, Rhys Ifans.
+· Guion: Helen Fielding, Richard Curtis, Patrick Dempsey.
+· Música: Trevor Jones.
+· Producción: Duncan Kenworthy.
+· Productora: PolyGram Filmed Entertainment, Duncan Kenworthy, Tim Bevan, Working Title Films, Bookshop Productions, Notting Hill Pictures.</desc>
+    <category>Cine, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4171685"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>7.6/10</value>
+    </star-rating>
   </programme>
-  <programme start="20270102082300 +0100" stop="20270102101800 +0100" channel="AXN Movies">
+  <programme start="20270102075900 +0100" stop="20270102082500 +0100" channel="AXN Movies">
+    <title>Close Up: Johnny Depp</title>
+    <sub-title>2023 | TP | ★6.0/10</sub-title>
+    <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
+· País: Estados Unidos</desc>
+    <category>Documentales, Documental cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4372632"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102082500 +0100" stop="20270102102000 +0100" channel="AXN Movies">
     <title>Regreso al futuro</title>
     <sub-title>1985 | ⑫ | ★7.4/10</sub-title>
     <desc>(Cine,Ciencia ficción) El adolescente Marty McFly llega accidentalmente a 1955 en un DeLorean que viaja en el tiempo y que ha inventado su amigo íntimo, el excéntrico científico Doc Brown.
@@ -4809,7 +4750,7 @@
       <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102101800 +0100" stop="20270102120500 +0100" channel="AXN Movies">
+  <programme start="20270102102000 +0100" stop="20270102120600 +0100" channel="AXN Movies">
     <title>Regreso al futuro II · Regreso al futuro 2</title>
     <sub-title>1989 | TP | ★7.0/10</sub-title>
     <desc>(Cine,Ciencia ficción) Cuando Marty McFly y Doc Brown evitan un desastre futuro solo para descubrir que su propia línea temporal se ha transformado, el dúo se embarca en una misión para reparar el continuo espacio-tiempo.
@@ -4829,7 +4770,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102120500 +0100" stop="20270102140000 +0100" channel="AXN Movies">
+  <programme start="20270102120600 +0100" stop="20270102140000 +0100" channel="AXN Movies">
     <title>Regreso al futuro III · Regreso al futuro 3</title>
     <sub-title>1990 | TP | ★6.6/10</sub-title>
     <desc>(Cine,Ciencia ficción) Marty McFly viaja hasta 1885 para sacar de apuros a Doc, que se ha enamorado perdidamente de una maestra. Tendrán que escapar de una banda de pistoleros del Salvaje Oeste antes de la muerte inesperada de Doc.
@@ -4849,7 +4790,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102140000 +0100" stop="20270102160500 +0100" channel="AXN Movies">
+  <programme start="20270102140000 +0100" stop="20270102160400 +0100" channel="AXN Movies">
     <title>Van Helsing</title>
     <sub-title>2004 | ⑫ | ★6.8/10</sub-title>
     <desc>(Cine,Terror) Gabriel Van Helsing, el famoso asesino de monstruos, viaja a Transilvania para ayudar a Anna Valerious a derrotar al Conde Drácula, que planea lanzar una antigua maldición sobre su familia.
@@ -4869,7 +4810,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102160500 +0100" stop="20270102175300 +0100" channel="AXN Movies">
+  <programme start="20270102160400 +0100" stop="20270102175200 +0100" channel="AXN Movies">
     <title>Noche y día</title>
     <sub-title>2010 | ⑯ | ★6.8/10</sub-title>
     <desc>(Cine,Acción) Él es un agente secreto al que han enviado a una misión sin retorno; ella, una chica normal. Sus caminos no tendrían que haberse cruzado nunca, pero, cuando lo hacen, sus vidas cambian para siempre.
@@ -4888,7 +4829,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102175300 +0100" stop="20270102201700 +0100" channel="AXN Movies">
+  <programme start="20270102175200 +0100" stop="20270102201600 +0100" channel="AXN Movies">
     <title>El informe Pelícano · El informe pelícano</title>
     <sub-title>1993 | ⑫ | ★6.8/10</sub-title>
     <desc>(Cine,Thriller) Un informe sobre el asesinato de dos jueces, basado en meras especulaciones, ha puesto en riesgo la vida de su autora.
@@ -4907,7 +4848,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102201700 +0100" stop="20270102220000 +0100" channel="AXN Movies">
+  <programme start="20270102201600 +0100" stop="20270102220000 +0100" channel="AXN Movies">
     <title>Fargo</title>
     <sub-title>1996 | ⑱ | ★7.8/10</sub-title>
     <desc>(Cine,Thriller) Un vendedor de coches de Minnesota está tan endeudado que contrata a dos matones para que secuestren a su mujer. Lo que pretende es cobrar un rescate al acomodado padre de ésta, pagar a los matones una pequeña parte y saldar sus deudas con el resto.
@@ -4927,7 +4868,7 @@
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102220000 +0100" stop="20270102235300 +0100" channel="AXN Movies">
+  <programme start="20270102220000 +0100" stop="20270102235400 +0100" channel="AXN Movies">
     <title>El último mohicano</title>
     <sub-title>1992 | ⑫ | ★7.0/10</sub-title>
     <desc>(Cine,Aventuras) Un indio mohicano y la hija de un oficial británico se enamoran durante la guerra que franceses e ingleses libran en Norteamérica por el control de las colonias.
@@ -4947,7 +4888,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102235300 +0100" stop="20270103015200 +0100" channel="AXN Movies">
+  <programme start="20270102235400 +0100" stop="20270103014800 +0100" channel="AXN Movies">
     <title>Frenético</title>
     <sub-title>1988 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Thriller) Una pareja va a París para revivir su luna de miel, pero el viaje se convierte en una incesante búsqueda cuando ella desaparece.
@@ -4967,7 +4908,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103015200 +0100" stop="20270103032800 +0100" channel="AXN Movies">
+  <programme start="20270103014800 +0100" stop="20270103032400 +0100" channel="AXN Movies">
     <title>: Hombres de negro III · Men in Black 3</title>
     <sub-title>2012 | ⑦ | ★6.8/10</sub-title>
     <desc>(Cine,Comedia) En sus 15 años de servicio, el agente J ha visto cosas inexplicables, pero nada le produce tanta perplejidad como su compañero, el agente K. Cuando el destino del planeta y la vida de K son puestos en peligro, J tendrá que hacer un viaje al pasado.
@@ -4987,7 +4928,24 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103032800 +0100" stop="20270103051100 +0100" channel="AXN Movies">
+  <programme start="20270103032400 +0100" stop="20270103035000 +0100" channel="AXN Movies">
+    <title>Close Up: Halle Berry</title>
+    <sub-title>2023 | TP | ★5.8/10</sub-title>
+    <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
+· País: Estados Unidos
+· Dirección: Martin Saint Charles.
+· Reparto: Halle Berry, Angela Valley.
+· Productora: David Freydt.</desc>
+    <category>Documentales, Documental cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4374693"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>5.8/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103035000 +0100" stop="20270103053200 +0100" channel="AXN Movies">
     <title>Men In Black: International · Men in Black International</title>
     <sub-title>2019 | ⑦ | ★6.8/10</sub-title>
     <desc>(Cine,Comedia) Cuando era una niña, los Hombres de Negro borraron los recuerdos de sus padres... pero no los de Molly. Siempre ha querido ser una de ellos, y parece que ha conseguido encontrarlos.
@@ -5007,7 +4965,24 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103051100 +0100" stop="20270103084100 +0100" channel="AXN Movies">
+  <programme start="20270103053200 +0100" stop="20270103055900 +0100" channel="AXN Movies">
+    <title>Close Up: Tobey Maguire</title>
+    <sub-title>2023 | TP | ★6.2/10</sub-title>
+    <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
+· País: Estados Unidos
+· Dirección: Martin Saint Charles.
+· Reparto: Angela Valley, Tobey Maguire.
+· Productora: David Freydt.</desc>
+    <category>Documentales, Documental cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MAXNP4375466"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103055900 +0100" stop="20270103082300 +0100" channel="AXN Movies">
     <title>2012</title>
     <sub-title>2009 | ⑦ | ★6.6/10</sub-title>
     <desc>(Cine,Acción) El calendario maya lo predice: el mundo se acaba en 2012 con desastres naturales como erupciones volcánicas, tifones y glaciares deshelándose.
@@ -5027,7 +5002,23 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103084100 +0100" stop="20270103103100 +0100" channel="AXN Movies">
+  <programme start="20270103082300 +0100" stop="20270103084800 +0100" channel="AXN Movies">
+    <title>Close Up: Charlize Theron</title>
+    <sub-title>2023 | TP | ★6.2/10</sub-title>
+    <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
+· País: Estados Unidos
+· Dirección: Scott van Beever.
+· Reparto: Angela Valley, Charlize Theron.</desc>
+    <category>Documentales, Documental cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4375460"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103084800 +0100" stop="20270103103700 +0100" channel="AXN Movies">
     <title>Exposados</title>
     <sub-title>2010 | TP | ★6.4/10</sub-title>
     <desc>(Cine,Comedia romántica) Milo Boyd es un cazarrecompensas que está viviendo una mala racha, hasta que le asignan el encargo de sus sueños: capturar a su exmujer, la periodista Nicole Hurley, que ha violado su libertad condicional.
@@ -5046,7 +5037,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103103100 +0100" stop="20270103122500 +0100" channel="AXN Movies">
+  <programme start="20270103103700 +0100" stop="20270103123000 +0100" channel="AXN Movies">
     <title>Speed: Máxima potencia</title>
     <sub-title>1994 | ⑱ | ★6.8/10</sub-title>
     <desc>(Cine,Acción) El policía de Los Ángeles Jack Traven queda atrapado en un autobús urbano en el que unos terroristas han colocado una bomba, programada para explotar si el vehículo disminuye su velocidad a menos de 50 millas por hora.
@@ -5065,7 +5056,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103122500 +0100" stop="20270103142600 +0100" channel="AXN Movies">
+  <programme start="20270103123000 +0100" stop="20270103143100 +0100" channel="AXN Movies">
     <title>Speed 2</title>
     <sub-title>1997 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Acción) Un miembro de la policía de Los Ángeles y su novia se encuentran en un barco que está a punto de explotar. Juntos deben enfrentarse a increíbles peligros para evitar la catástrofe.
@@ -5085,10 +5076,10 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103142600 +0100" stop="20270103162900 +0100" channel="AXN Movies">
+  <programme start="20270103143100 +0100" stop="20270103163200 +0100" channel="AXN Movies">
     <title>Notting Hill</title>
     <sub-title>1999 | TP | ★7.6/10</sub-title>
-    <desc>(Cine,Comedia) La vida de William Thacker, el propietario de una tienda de libros, cambia de la noche a la mañana cuando conoce a Anna Scott, la más rutilante y glamurosa estrella de Hollywood.
+    <desc>(Cine,Comedia) La vida tediosa del dueño de una librería de Londres, Will Thacker, cambia cuando la famosa actriz estadounidense Anna Scott visita su tienda. Un encuentro casual posterior conduce a un romance y a una lucha por reconciliar sus vidas tan diferentes.
 · País: Estados Unidos y Reino Unido
 · Dirección: Roger Michell.
 · Reparto: Julia Roberts, Hugh Grant, Samuel West, Hugh Bonneville, Tony Armatrading, Rhys Ifans.
@@ -5097,7 +5088,7 @@
 · Producción: Duncan Kenworthy.
 · Productora: PolyGram Filmed Entertainment, Duncan Kenworthy, Tim Bevan, Working Title Films, Bookshop Productions, Notting Hill Pictures.</desc>
     <category>Cine, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F2603011"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4171685"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -5105,7 +5096,7 @@
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103162900 +0100" stop="20270103180600 +0100" channel="AXN Movies">
+  <programme start="20270103163200 +0100" stop="20270103180600 +0100" channel="AXN Movies">
     <title>Muere otra vez</title>
     <sub-title>2020 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Acción) Un oficial de las fuerzas especiales ya retirado se ve obligado a vivir una y otra vez en bucle el día de su muerte.
@@ -5163,7 +5154,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103220000 +0100" stop="20270103234300 +0100" channel="AXN Movies">
+  <programme start="20270103220000 +0100" stop="20270103234400 +0100" channel="AXN Movies">
     <title>La fuerza de la naturaleza</title>
     <sub-title>2020 | ⑯ | ★6.0/10</sub-title>
     <desc>(Cine,Acción) En Puerto Rico se espera la llegada de un terrible huracán con vientos de más de 257 kilómetros por hora. Mientras unos intentan protegerse, otros tienen planes muy diferentes.
@@ -5183,7 +5174,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103234300 +0100" stop="20270104012100 +0100" channel="AXN Movies">
+  <programme start="20270103234400 +0100" stop="20270104011900 +0100" channel="AXN Movies">
     <title>Instinto peligroso</title>
     <sub-title>2021 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Acción) Un exasesino a sueldo (Scott Eastwood) acude al funeral de su hermano en una recóndita isla cuando un grupo de mercenarios irrumpe en busca del dinero que el fallecido les debía.
@@ -5202,7 +5193,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104012100 +0100" stop="20270104024100 +0100" channel="AXN Movies">
+  <programme start="20270104011900 +0100" stop="20270104023900 +0100" channel="AXN Movies">
     <title>Padres adoptivos</title>
     <sub-title>2019 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) Coline y André se llevan muy bien con su hija, Garance, y con su yerno, Harold. Pero Garance decide romper con Harold y prohíbe a sus padres que lo vuelvan a ver. Los suegros no se hacen a la idea.
@@ -5220,7 +5211,23 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104024100 +0100" stop="20270104042800 +0100" channel="AXN Movies">
+  <programme start="20270104023900 +0100" stop="20270104030600 +0100" channel="AXN Movies">
+    <title>Close Up: Nicolas Cage</title>
+    <sub-title>2023 | TP | ★6.0/10</sub-title>
+    <desc>(Documentales,Documental cine) Amplio recorrido por la vida y filmografía de las estrellas más relevantes del panorama hollywoodiense.
+· País: Estados Unidos
+· Dirección: David Freydt.
+· Reparto: Nicolas Cage, Angela Valley.</desc>
+    <category>Documentales, Documental cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4375462"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270104030600 +0100" stop="20270104045200 +0100" channel="AXN Movies">
     <title>Cazafantasmas: Imperio helado</title>
     <sub-title>2024 | ⑦ | ★6.2/10</sub-title>
     <desc>(Cine,Fantástico) Nueva York, 1904. Los bomberos descubren una sala completamente congelada… incluidos los humanos. La única con vida es una mujer con una esfera de latón.
@@ -5240,7 +5247,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104042800 +0100" stop="20270104065200 +0100" channel="AXN Movies">
+  <programme start="20270104045200 +0100" stop="20270104064900 +0100" channel="AXN Movies">
     <title>Duplicity</title>
     <sub-title>2009 | ⑦ | ★6.4/10</sub-title>
     <desc>(Cine,Thriller) La ex agente de la CIA Claire Stenwick y el ex agente del MI6 Ray Koval han abandonado el mundo del espionaje gubernamental por un mundo mucho más lucrativo: la guerra fría entre dos multinacionales rivales.
@@ -5260,7 +5267,23 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104065200 +0100" stop="20270104084400 +0100" channel="AXN Movies">
+  <programme start="20270104064900 +0100" stop="20270104065900 +0100" channel="AXN Movies">
+    <title>Zoom In T1 · Pobres criaturas</title>
+    <sub-title>2024 | ⑦ | ★6.2/10</sub-title>
+    <desc>(Cine,Programa de cine) Actores y directores dan su visión de la película que han hecho.
+· País: Estados Unidos
+· Dirección: Merce Wynne.
+· Reparto: Yorgos Lanthimos, Willem Dafoe.</desc>
+    <category>Cine, Programa de cine</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MSETP4300883"/>
+    <rating system="ES">
+      <value>7</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270104065900 +0100" stop="20270104085100 +0100" channel="AXN Movies">
     <title>Mujercitas</title>
     <sub-title>1994 | TP | ★6.8/10</sub-title>
     <desc>(Cine,Drama) Con su marido en la Guerra Civil estadounidense, Marmee se queda sola con sus cuatro hijas: la espiritual Jo, un torbellino de energía con vocación literaria; la conservadora Meg, la más formal; la frágil Beth y la romántica Amy.
@@ -5280,7 +5303,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104084400 +0100" stop="20270104102600 +0100" channel="AXN Movies">
+  <programme start="20270104085100 +0100" stop="20270104103300 +0100" channel="AXN Movies">
     <title>: Hombres de negro III · Men in Black 3</title>
     <sub-title>2012 | ⑦ | ★6.8/10</sub-title>
     <desc>(Cine,Comedia) En sus 15 años de servicio, el agente J ha visto cosas inexplicables, pero nada le produce tanta perplejidad como su compañero, el agente K. Cuando el destino del planeta y la vida de K son puestos en peligro, J tendrá que hacer un viaje al pasado.
@@ -5300,7 +5323,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104102600 +0100" stop="20270104121500 +0100" channel="AXN Movies">
+  <programme start="20270104103300 +0100" stop="20270104122200 +0100" channel="AXN Movies">
     <title>Men In Black: International · Men in Black International</title>
     <sub-title>2019 | ⑦ | ★6.8/10</sub-title>
     <desc>(Cine,Comedia) Cuando era una niña, los Hombres de Negro borraron los recuerdos de sus padres... pero no los de Molly. Siempre ha querido ser una de ellos, y parece que ha conseguido encontrarlos.
@@ -5320,7 +5343,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104121500 +0100" stop="20270104144500 +0100" channel="AXN Movies">
+  <programme start="20270104122200 +0100" stop="20270104145300 +0100" channel="AXN Movies">
     <title>2012</title>
     <sub-title>2009 | ⑦ | ★6.6/10</sub-title>
     <desc>(Cine,Acción) El calendario maya lo predice: el mundo se acaba en 2012 con desastres naturales como erupciones volcánicas, tifones y glaciares deshelándose.
@@ -5340,7 +5363,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104144500 +0100" stop="20270104163000 +0100" channel="AXN Movies">
+  <programme start="20270104145300 +0100" stop="20270104163500 +0100" channel="AXN Movies">
     <title>Un pueblo llamado Dante's Peak</title>
     <sub-title>1997 | ⑫ | ★6.4/10</sub-title>
     <desc>(Cine,Acción) Un vulcanólogo prevé una erupción en las cercanías de Dante's Peak. A pesar de las investigaciones, nadie creerá al experto.
@@ -5360,7 +5383,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104163000 +0100" stop="20270104182300 +0100" channel="AXN Movies">
+  <programme start="20270104163500 +0100" stop="20270104182500 +0100" channel="AXN Movies">
     <title>Estado de sitio</title>
     <sub-title>1998 | ⑯ | ★6.4/10</sub-title>
     <desc>(Cine,Acción) Una serie de atentados terroristas empiezan a alarmar a la ciudad de Nueva York. Tres agentes intentarán resolver la situación.
@@ -5380,7 +5403,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104182300 +0100" stop="20270104202200 +0100" channel="AXN Movies">
+  <programme start="20270104182500 +0100" stop="20270104202400 +0100" channel="AXN Movies">
     <title>John Q</title>
     <sub-title>2002 | ⑯ | ★6.6/10</sub-title>
     <desc>(Cine,Thriller) John Q. se ve obligado a secuestrar a los ocupantes de un hospital porque su hijo necesita un trasplante de corazón.
@@ -5400,7 +5423,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104202200 +0100" stop="20270104220000 +0100" channel="AXN Movies">
+  <programme start="20270104202400 +0100" stop="20270104220000 +0100" channel="AXN Movies">
     <title>Superpoli de centro comercial</title>
     <sub-title>2009 | TP | ★6.0/10</sub-title>
     <desc>(Cine,Comedia) Paul Blart es un padre soltero que trata de ganarse la vida como oficial de seguridad en un centro comercial. Cuando un atraco cierra las puertas del centro, el oficial de seguridad tendrá que convertirse en un auténtico policía.
@@ -5420,7 +5443,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104220000 +0100" stop="20270104234100 +0100" channel="AXN Movies">
+  <programme start="20270104220000 +0100" stop="20270104234200 +0100" channel="AXN Movies">
     <title>Crueldad Intolerable · Crueldad intolerable</title>
     <sub-title>2003 | TP | ★6.4/10</sub-title>
     <desc>(Cine,Comedia) Un brillante abogado de divorcios debe enfrentarse a la ambiciosa e irresistible ex esposa de uno de sus clientes.
@@ -5440,7 +5463,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270104234100 +0100" stop="20270105013000 +0100" channel="AXN Movies">
+  <programme start="20270104234200 +0100" stop="20270105013000 +0100" channel="AXN Movies">
     <title>La joya del Nilo</title>
     <sub-title>1985 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Aventuras) La escritora Joan Wilder y el intrépido Jack Colton se enfrentan a los peligros del desierto para salvar a una misteriosa joya.
@@ -13045,8 +13068,10 @@
   <programme start="20270101004200 +0100" stop="20270101010500 +0100" channel="DAZN 1">
     <title>MotoGP Features T2026 · Manu González "Iceman" - Nacido para ser campeón</title>
     <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Programa deportes) Descubrimos la historia de Manu González, 'Iceman', y su camino hacia la élite del motociclismo, marcado por el talento, el sacrificio y la ambición de ser campeón.</desc>
+    <desc>(Deportes,Programa deportes) Descubrimos la historia de Manu González, 'Iceman', y su camino hacia la élite del motociclismo, marcado por el talento, el sacrificio y la ambición de ser campeón.
+· País: España</desc>
     <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498698"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -13370,8 +13395,8 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20270104130000 +0100" stop="20270104154500 +0100" channel="DAZN 1">
-    <title>NFL T26/27 · Jornada 17: Philadelphia Eagles @ San Francisco 49ers</title>
-    <sub-title>2027 | TP</sub-title>
+    <title>Jornada 17: San Francisco 49ers - Philadelphia Eagles T26/27 · NFL</title>
+    <sub-title>2027 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol americano) Los 49ers reciben a los Eagles en la decimoséptima semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol americano</category>
@@ -13379,6 +13404,9 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>10.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20270104154500 +0100" stop="20270104174500 +0100" channel="DAZN 1">
     <title>Disfruta de DAZN en Movistar Plus</title>
@@ -13836,7 +13864,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20270102175700 +0100" stop="20270102200000 +0100" channel="DAZN 2">
-    <title>Serie A Calcio T26/27 · Jornada 17: Roma - Frosinone</title>
+    <title>DIRECTO Jornada 17: Roma - Frosinone T26/27 · Serie A Calcio</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) El fútbol italiano cuenta con uno de los campeonatos más prestigiosos de todo el planeta, la Serie A. La liga cuenta con gigantes del fútbol mundial y cultiva alguna de las rivalidades más encarnizadas de este deporte. El Inter defiende 'Scudetto'.
 · País: Italia</desc>
@@ -13981,11 +14009,11 @@
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20270101220000 +0100" stop="20270102071500 +0100" channel="DAZN 3">
+  <programme start="20270101220000 +0100" stop="20270102020000 +0100" channel="DAZN 3">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20270102071500 +0100" stop="20270102140000 +0100" channel="DAZN 3">
+  <programme start="20270102020000 +0100" stop="20270102140000 +0100" channel="DAZN 3">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
@@ -14008,11 +14036,25 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102180000 +0100" stop="20270102220000 +0100" channel="DAZN 3">
+  <programme start="20270102180000 +0100" stop="20270102212500 +0100" channel="DAZN 3">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20270102220000 +0100" stop="20270103060000 +0100" channel="DAZN 3">
+  <programme start="20270102212500 +0100" stop="20270102220000 +0100" channel="DAZN 3">
+    <title>DIRECTO Jornada 17: Sporting Portugal - Santa Clara T26/27 · Liga portuguesa</title>
+    <sub-title>2027 | TP</sub-title>
+    <desc>(Deportes,Fútbol) El Sporting recibe al Santa Clara en la lucha por los puestos europeos de la tabla.</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2224"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20270102220000 +0100" stop="20270102232800 +0100" channel="DAZN 3">
+    <title>Disfruta de DAZN en Movistar Plus</title>
+    <desc>Programa por determinar...</desc>
+  </programme>
+  <programme start="20270102232800 +0100" stop="20270103060000 +0100" channel="DAZN 3">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
@@ -14028,33 +14070,29 @@
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20270103180000 +0100" stop="20270103190000 +0100" channel="DAZN 3">
+  <programme start="20270103180000 +0100" stop="20270103220000 +0100" channel="DAZN 3">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
-  <programme start="20270103190000 +0100" stop="20270103220000 +0100" channel="DAZN 3">
-    <title>NFL</title>
-    <sub-title>2026 | TP | ★6.8/10</sub-title>
-    <desc>(Deportes,Fútbol americano) Retransmisión de los partidos más interesantes de la Liga profesional de fútbol americano, la NFL.
+  <programme start="20270103220000 +0100" stop="20270103222100 +0100" channel="DAZN 3">
+    <title>Disfruta de DAZN en Movistar Plus</title>
+    <desc>Programa por determinar...</desc>
+  </programme>
+  <programme start="20270103222100 +0100" stop="20270104014800 +0100" channel="DAZN 3">
+    <title>DIRECTO Jornada 17: San Francisco 49ers - Philadelphia Eagles T26/27 · NFL</title>
+    <sub-title>2027 | TP | ★10.0/10</sub-title>
+    <desc>(Deportes,Fútbol americano) Los 49ers reciben a los Eagles en la decimoséptima semana de la temporada regular de la NFL.
 · País: Estados Unidos</desc>
     <category>Deportes, Fútbol americano</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498807"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4528098"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103220000 +0100" stop="20270103223000 +0100" channel="DAZN 3">
-    <title>Disfruta de DAZN en Movistar Plus</title>
-    <desc>Programa por determinar...</desc>
-  </programme>
-  <programme start="20270103223000 +0100" stop="20270104020000 +0100" channel="DAZN 3">
-    <title>Disfruta de DAZN en Movistar Plus</title>
-    <desc>Programa por determinar...</desc>
-  </programme>
-  <programme start="20270104020000 +0100" stop="20270104060000 +0100" channel="DAZN 3">
+  <programme start="20270104014800 +0100" stop="20270104060000 +0100" channel="DAZN 3">
     <title>Disfruta de DAZN en Movistar Plus</title>
     <desc>Programa por determinar...</desc>
   </programme>
@@ -14707,16 +14745,13 @@
   </programme>
   <programme start="20261231103000 +0100" stop="20261231124000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Canadá: Carrera</title>
-    <sub-title>2023 | TP | ★6.2/10</sub-title>
+    <sub-title>2023 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4101714"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231124000 +0100" stop="20261231145000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Abu Dabi T2025 · Carrera</title>
@@ -15365,13 +15400,16 @@
   </programme>
   <programme start="20270103165000 +0100" stop="20270103185500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Miami T2025 · Carrera</title>
-    <sub-title>2025 | TP</sub-title>
+    <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4372129"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103185500 +0100" stop="20270103210000 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2024 · GP de Japón: Carrera</title>
@@ -20505,7 +20543,7 @@
     </rating>
   </programme>
   <programme start="20261231121000 +0100" stop="20261231131500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Garmisch - Partenkirchen - Clasificación T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Garmisch - Partenkirchen - Clasificación</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
@@ -20549,7 +20587,7 @@
     </rating>
   </programme>
   <programme start="20261231161500 +0100" stop="20261231174000 +0100" channel="Eurosport 1">
-    <title>Garmisch - Partenkirchen - Clasificación T26/27 · Torneo de los Cuatro Trampolines M</title>
+    <title>DIRECTO Garmisch - Partenkirchen - Clasificación T26/27 · Torneo de los Cuatro Trampolines M</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La tradicional cita de Año Nuevo en Garmisch-Partenkirchen es la prueba más especial de la temporada y la segunda parada del prestigioso Torneo de los Cuatro Trampolines. El esloveno Domen Prevc defiende tanto la victoria en este trampolín como el título.
 · País: Alemania</desc>
@@ -22846,6 +22884,10 @@
       <value>TP</value>
     </rating>
   </programme>
+  <programme start="20261231003000 +0100" stop="20261231010000 +0100" channel="FOX SPORTS 2">
+    <title>En boxes speedway</title>
+    <desc>Sin detalles...</desc>
+  </programme>
   <programme start="20261231010000 +0100" stop="20261231020000 +0100" channel="FOX SPORTS 2">
     <title>CT Drive</title>
     <desc>Sin detalles...</desc>
@@ -22934,8 +22976,16 @@
     <title>Sale por 3</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270101020000 +0100" stop="20270101040000 +0100" channel="FOX SPORTS 2">
-    <title>Voleibol Argentino · División de Honor Femenina: Boca Juniors vs. Gimnasia y Esgrima de La Plata</title>
+  <programme start="20270101020000 +0100" stop="20270101030000 +0100" channel="FOX SPORTS 2">
+    <title>Show Turf</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270101030000 +0100" stop="20270101033000 +0100" channel="FOX SPORTS 2">
+    <title>Rally Argentino</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270101033000 +0100" stop="20270101040000 +0100" channel="FOX SPORTS 2">
+    <title>En boxes speedway</title>
     <desc>Sin detalles...</desc>
   </programme>
   <programme start="20270101040000 +0100" stop="20270101043000 +0100" channel="FOX SPORTS 2">
@@ -23030,152 +23080,218 @@
     <title>Voleibol Argentino · División de Honor Femenina: Boca Juniors vs. Gimnasia y Esgrima de La Plata</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270102073000 +0100" stop="20270102083000 +0100" channel="FOX SPORTS 2">
+  <programme start="20270102073000 +0100" stop="20270102110000 +0100" channel="FOX SPORTS 2">
     <title>Tenis de Mesa</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270102083000 +0100" stop="20270102110000 +0100" channel="FOX SPORTS 2">
-    <title>Voleibol Argentino</title>
+  <programme start="20270102110000 +0100" stop="20270102133000 +0100" channel="FOX SPORTS 2">
+    <title>Tenis de Mesa</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270102110000 +0100" stop="20270102120000 +0100" channel="FOX SPORTS 2">
-    <title>Fight Inc: Inside the UFC</title>
+  <programme start="20270102133000 +0100" stop="20270102140000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270102120000 +0100" stop="20270102150000 +0100" channel="FOX SPORTS 2">
-    <title>UFC Reloaded</title>
+  <programme start="20270102140000 +0100" stop="20270102143000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270102150000 +0100" stop="20270102180000 +0100" channel="FOX SPORTS 2">
-    <title>UFC 178: En Español: Preliminares: Johnson vs. Cariaso</title>
+  <programme start="20270102143000 +0100" stop="20270102150000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270102180000 +0100" stop="20270102210000 +0100" channel="FOX SPORTS 2">
-    <title>UFC Fight Night: Adesanya vs. Imavov</title>
+  <programme start="20270102150000 +0100" stop="20270102153000 +0100" channel="FOX SPORTS 2">
+    <title>Rally Argentino</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270102210000 +0100" stop="20270102233000 +0100" channel="FOX SPORTS 2">
-    <title>Beach Handball</title>
+  <programme start="20270102153000 +0100" stop="20270102160000 +0100" channel="FOX SPORTS 2">
+    <title>Surf &amp; Rock</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270102233000 +0100" stop="20270103013000 +0100" channel="FOX SPORTS 2">
-    <title>Baloncesto Liga ACB</title>
+  <programme start="20270102160000 +0100" stop="20270102170000 +0100" channel="FOX SPORTS 2">
+    <title>Sale X3</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103013000 +0100" stop="20270103043000 +0100" channel="FOX SPORTS 2">
-    <title>UFC Fight Night: Adesanya vs. Imavov</title>
+  <programme start="20270102170000 +0100" stop="20270102190000 +0100" channel="FOX SPORTS 2">
+    <title>La cocina del fútbol</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103043000 +0100" stop="20270103073000 +0100" channel="FOX SPORTS 2">
-    <title>UFC 178: En Español: Preliminares: Johnson vs. Cariaso</title>
+  <programme start="20270102190000 +0100" stop="20270102223000 +0100" channel="FOX SPORTS 2">
+    <title>Voleibol Argentino · Copa ACLAV, final: UPCN San Juan Vóley vs. Ciudad Vóley</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103073000 +0100" stop="20270103100000 +0100" channel="FOX SPORTS 2">
-    <title>Voleibol Argentino</title>
+  <programme start="20270102223000 +0100" stop="20270102230000 +0100" channel="FOX SPORTS 2">
+    <title>En boxes speedway</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270102230000 +0100" stop="20270102233000 +0100" channel="FOX SPORTS 2">
+    <title>Paradise Extreme</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270102233000 +0100" stop="20270103003000 +0100" channel="FOX SPORTS 2">
+    <title>CT Drive</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103003000 +0100" stop="20270103010000 +0100" channel="FOX SPORTS 2">
+    <title>Rally Argentino</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103010000 +0100" stop="20270103013000 +0100" channel="FOX SPORTS 2">
+    <title>Surf &amp; Rock</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103013000 +0100" stop="20270103023000 +0100" channel="FOX SPORTS 2">
+    <title>Moving</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103023000 +0100" stop="20270103043000 +0100" channel="FOX SPORTS 2">
+    <title>3dt</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103043000 +0100" stop="20270103050000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103050000 +0100" stop="20270103053000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103053000 +0100" stop="20270103060000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103060000 +0100" stop="20270103070000 +0100" channel="FOX SPORTS 2">
+    <title>FIA WEC · 6 Horas de Imola: Carrera</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103070000 +0100" stop="20270103080000 +0100" channel="FOX SPORTS 2">
+    <title>FIA WEC · 6 Horas de Spa-Francorchamps: Carrera</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103080000 +0100" stop="20270103090000 +0100" channel="FOX SPORTS 2">
+    <title>Campeonato Mundial de Resistencia de la FIA · 24 horas de Le Mans, parte 5</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103090000 +0100" stop="20270103100000 +0100" channel="FOX SPORTS 2">
+    <title>FIA WEC · 6 Horas de São Paulo</title>
     <desc>Sin detalles...</desc>
   </programme>
   <programme start="20270103100000 +0100" stop="20270103110000 +0100" channel="FOX SPORTS 2">
-    <title>Moving</title>
+    <title>Campeonato Mundial de Resistencia de la FIA T2026 E139 · Fecha 5: Lone Star Le Mans</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103110000 +0100" stop="20270103120000 +0100" channel="FOX SPORTS 2">
-    <title>Fight Inc: Inside the UFC</title>
+  <programme start="20270103110000 +0100" stop="20270103130000 +0100" channel="FOX SPORTS 2">
+    <title>La cocina del fútbol</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103120000 +0100" stop="20270103123000 +0100" channel="FOX SPORTS 2">
+  <programme start="20270103130000 +0100" stop="20270103133000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103133000 +0100" stop="20270103140000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103140000 +0100" stop="20270103143000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103143000 +0100" stop="20270103153000 +0100" channel="FOX SPORTS 2">
+    <title>Los elegidos</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103153000 +0100" stop="20270103160000 +0100" channel="FOX SPORTS 2">
+    <title>Upgrade Golf</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103160000 +0100" stop="20270103180000 +0100" channel="FOX SPORTS 2">
+    <title>Voleibol Argentino · División de Honor Femenina: Boca Juniors vs. Gimnasia y Esgrima de La Plata</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103180000 +0100" stop="20270103190000 +0100" channel="FOX SPORTS 2">
+    <title>Sale X3</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103190000 +0100" stop="20270103220000 +0100" channel="FOX SPORTS 2">
+    <title>Seattle Seahawks vs. Carolina Panthers · Fútbol Americano NFL</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103220000 +0100" stop="20270104013000 +0100" channel="FOX SPORTS 2">
+    <title>Detroit Lions vs. Chicago Bears · Fútbol Americano NFL</title>
+    <desc>Los Detroit Lions y los Chicago Bears se enfrentan en un partido de fútbol americano.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/detroit_lions_vs_chicago_bears.png"/>
+  </programme>
+  <programme start="20270104013000 +0100" stop="20270104020000 +0100" channel="FOX SPORTS 2">
     <title>Surf &amp; Rock</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103123000 +0100" stop="20270103130000 +0100" channel="FOX SPORTS 2">
-    <title>Marketing registrado</title>
+  <programme start="20270104020000 +0100" stop="20270104023000 +0100" channel="FOX SPORTS 2">
+    <title>Paradise Extreme</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103130000 +0100" stop="20270103150000 +0100" channel="FOX SPORTS 2">
-    <title>Baloncesto Liga ACB</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270103150000 +0100" stop="20270103173000 +0100" channel="FOX SPORTS 2">
-    <title>Voleibol Argentino</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270103173000 +0100" stop="20270103183000 +0100" channel="FOX SPORTS 2">
+  <programme start="20270104023000 +0100" stop="20270104033000 +0100" channel="FOX SPORTS 2">
     <title>Moving</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103183000 +0100" stop="20270103190000 +0100" channel="FOX SPORTS 2">
-    <title>Surf &amp; Rock</title>
+  <programme start="20270104033000 +0100" stop="20270104043000 +0100" channel="FOX SPORTS 2">
+    <title>Cuerpo Técnico</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103190000 +0100" stop="20270103213000 +0100" channel="FOX SPORTS 2">
-    <title>Voleibol Argentino</title>
+  <programme start="20270104043000 +0100" stop="20270104053000 +0100" channel="FOX SPORTS 2">
+    <title>CT Drive</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103213000 +0100" stop="20270103220000 +0100" channel="FOX SPORTS 2">
-    <title>UFC Ultimate Knockouts</title>
+  <programme start="20270104053000 +0100" stop="20270104063000 +0100" channel="FOX SPORTS 2">
+    <title>Show Turf</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103220000 +0100" stop="20270104003000 +0100" channel="FOX SPORTS 2">
-    <title>Voleibol Argentino</title>
+  <programme start="20270104063000 +0100" stop="20270104070000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104003000 +0100" stop="20270104010000 +0100" channel="FOX SPORTS 2">
-    <title>Fuera de eje</title>
+  <programme start="20270104070000 +0100" stop="20270104073000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104010000 +0100" stop="20270104033000 +0100" channel="FOX SPORTS 2">
-    <title>Voleibol Argentino</title>
+  <programme start="20270104073000 +0100" stop="20270104080000 +0100" channel="FOX SPORTS 2">
+    <title>Leyendas del Rugby</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104033000 +0100" stop="20270104040000 +0100" channel="FOX SPORTS 2">
-    <title>Marketing registrado</title>
+  <programme start="20270104080000 +0100" stop="20270104110000 +0100" channel="FOX SPORTS 2">
+    <title>Seattle Seahawks vs. Carolina Panthers · Fútbol Americano NFL</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104040000 +0100" stop="20270104070000 +0100" channel="FOX SPORTS 2">
-    <title>UFC Reloaded</title>
+  <programme start="20270104110000 +0100" stop="20270104143000 +0100" channel="FOX SPORTS 2">
+    <title>Detroit Lions vs. Chicago Bears · Fútbol Americano NFL</title>
+    <desc>Los Detroit Lions y los Chicago Bears se enfrentan en un partido de fútbol americano.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/detroit_lions_vs_chicago_bears.png"/>
+  </programme>
+  <programme start="20270104143000 +0100" stop="20270104170000 +0100" channel="FOX SPORTS 2">
+    <title>Tenis de Mesa</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104070000 +0100" stop="20270104100000 +0100" channel="FOX SPORTS 2">
-    <title>Voleibol Argentino</title>
+  <programme start="20270104170000 +0100" stop="20270104180000 +0100" channel="FOX SPORTS 2">
+    <title>La cocina del fútbol · Fernando Signorini</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104100000 +0100" stop="20270104103000 +0100" channel="FOX SPORTS 2">
-    <title>Surf &amp; Rock</title>
+  <programme start="20270104180000 +0100" stop="20270104193000 +0100" channel="FOX SPORTS 2">
+    <title>Backbone</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104103000 +0100" stop="20270104110000 +0100" channel="FOX SPORTS 2">
-    <title>UFC Ultimate Knockouts</title>
+  <programme start="20270104193000 +0100" stop="20270104200000 +0100" channel="FOX SPORTS 2">
+    <title>Rally Argentino</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104110000 +0100" stop="20270104120000 +0100" channel="FOX SPORTS 2">
-    <title>Fight Inc: Inside the UFC</title>
+  <programme start="20270104200000 +0100" stop="20270104210000 +0100" channel="FOX SPORTS 2">
+    <title>Campeonato Mundial de Resistencia de la FIA T2026 E172 · 6 horas de Fuji</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104120000 +0100" stop="20270104140000 +0100" channel="FOX SPORTS 2">
-    <title>UFC Clásicos</title>
+  <programme start="20270104210000 +0100" stop="20270104220000 +0100" channel="FOX SPORTS 2">
+    <title>Los elegidos</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104140000 +0100" stop="20270104160000 +0100" channel="FOX SPORTS 2">
-    <title>Baloncesto Liga ACB</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104160000 +0100" stop="20270104190000 +0100" channel="FOX SPORTS 2">
-    <title>UFC Fight Night: Adesanya vs. Imavov</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104190000 +0100" stop="20270104200000 +0100" channel="FOX SPORTS 2">
-    <title>Moving</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104200000 +0100" stop="20270104203000 +0100" channel="FOX SPORTS 2">
-    <title>Fuera de eje</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104203000 +0100" stop="20270104223000 +0100" channel="FOX SPORTS 2">
-    <title>Baloncesto Liga ACB</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104223000 +0100" stop="20270105010000 +0100" channel="FOX SPORTS 2">
-    <title>Tenis ATP Challenger Tour</title>
+  <programme start="20270104220000 +0100" stop="20270105000000 +0100" channel="FOX SPORTS 2">
+    <title>Voleibol Argentino · División de Honor Femenina: Boca Juniors vs. Gimnasia y Esgrima de La Plata</title>
     <desc>Sin detalles...</desc>
   </programme>
   <programme start="20261231000000 +0100" stop="20261231010000 +0100" channel="FOX SPORTS 3">
@@ -23420,7 +23536,7 @@
     <icon src="https://imagenes.gatotv.com/categorias/deportes/palmeiras_vs_estudiantes_de_la_plata.png"/>
   </programme>
   <programme start="20270102205000 +0100" stop="20270102230000 +0100" channel="FOX SPORTS 3">
-    <title>Fútbol Ligue 1</title>
+    <title>Monaco vs. Nice · Fútbol: Ligue 1</title>
     <desc>Sin detalles...</desc>
   </programme>
   <programme start="20270102230000 +0100" stop="20270103000000 +0100" channel="FOX SPORTS 3">
@@ -23429,6 +23545,87 @@
   </programme>
   <programme start="20270103000000 +0100" stop="20270103010000 +0100" channel="FOX SPORTS 3">
     <title>Premier Padel</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103010000 +0100" stop="20270103020000 +0100" channel="FOX SPORTS 3">
+    <title>Premier Padel</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103020000 +0100" stop="20270103040000 +0100" channel="FOX SPORTS 3">
+    <title>Nations Championship 2026</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103040000 +0100" stop="20270103050000 +0100" channel="FOX SPORTS 3">
+    <title>Espanyol vs. Barcelona · Fútbol LaLiga</title>
+    <desc>Desde el estadio Cornellá-El Prat ubicado en la ciudad de Cornellá y El Prat, Barcelona, España, se enfrentan los equipos Real Club Deportivo Espanyol versus el Fútbol Club Barcelona.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/espanyol_vs_barcelona.png"/>
+  </programme>
+  <programme start="20270103050000 +0100" stop="20270103060000 +0100" channel="FOX SPORTS 3">
+    <title>Premier Padel</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103060000 +0100" stop="20270103080000 +0100" channel="FOX SPORTS 3">
+    <title>Francia vs. Sudafrica · Rugby Campeonato Mundial Sub-20</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103080000 +0100" stop="20270103090000 +0100" channel="FOX SPORTS 3">
+    <title>ESPN Compact</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103090000 +0100" stop="20270103100000 +0100" channel="FOX SPORTS 3">
+    <title>ESPN Compact</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103100000 +0100" stop="20270103110000 +0100" channel="FOX SPORTS 3">
+    <title>ESPN Compact</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103110000 +0100" stop="20270103120000 +0100" channel="FOX SPORTS 3">
+    <title>ESPN Compact</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103120000 +0100" stop="20270103130000 +0100" channel="FOX SPORTS 3">
+    <title>Campeonato mundial de MotoGP</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103130000 +0100" stop="20270103140000 +0100" channel="FOX SPORTS 3">
+    <title>ESPN Compact</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103140000 +0100" stop="20270103160000 +0100" channel="FOX SPORTS 3">
+    <title>Nueva Zelanda vs. Francia · Nations Championship 2026</title>
+    <desc>La selección de Nueva Zelanda se enfrenta con la selección de Francia en un evento deportivo.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/nueva_zelanda_vs_francia.png"/>
+  </programme>
+  <programme start="20270103160000 +0100" stop="20270103163000 +0100" channel="FOX SPORTS 3">
+    <title>Acción de la NBA</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103163000 +0100" stop="20270103183000 +0100" channel="FOX SPORTS 3">
+    <title>Australia vs. Irlanda · Nations Championship 2026</title>
+    <desc>La selección de Australia se enfrenta con la selección de Irlanda en un evento deportivo.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/australia_vs_irlanda.png"/>
+  </programme>
+  <programme start="20270103183000 +0100" stop="20270103203000 +0100" channel="FOX SPORTS 3">
+    <title>Australia vs. Francia · Nations Championship 2026</title>
+    <desc>La selección de Australia se enfrenta con la selección de Francia en un evento deportivo.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/australia_vs_francia.png"/>
+  </programme>
+  <programme start="20270103203000 +0100" stop="20270103205000 +0100" channel="FOX SPORTS 3">
+    <title>Palmeiras vs. Estudiantes de La Plata · Fútbol Conmebol Copa Libertadores</title>
+    <desc>La Sociedade Esportiva Palmeiras de São Paulo se enfrenta al Club Estudiantes de La Plata.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/palmeiras_vs_estudiantes_de_la_plata.png"/>
+  </programme>
+  <programme start="20270103205000 +0100" stop="20270103230000 +0100" channel="FOX SPORTS 3">
+    <title>Celta de Vigo vs. Deportivo La Coruña · Fútbol LaLiga</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103230000 +0100" stop="20270104000000 +0100" channel="FOX SPORTS 3">
+    <title>ESPN Compact</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270104000000 +0100" stop="20270104010000 +0100" channel="FOX SPORTS 3">
+    <title>ESPN Compact</title>
     <desc>Sin detalles...</desc>
   </programme>
   <programme start="20261231000000 +0100" stop="20261231020000 +0100" channel="FOX SPORTS">
@@ -23582,14 +23779,10 @@
     <desc>El Racing Club de Lens se enfrenta al Fotballklubben Bodø/Glimt.</desc>
     <icon src="https://imagenes.gatotv.com/categorias/deportes/lens_vs_bodo_glimt.png"/>
   </programme>
-  <programme start="20270102090000 +0100" stop="20270102103000 +0100" channel="FOX SPORTS">
+  <programme start="20270102090000 +0100" stop="20270102110000 +0100" channel="FOX SPORTS">
     <title>Manchester United vs. RB Leipzig · Fútbol UEFA Champions League</title>
     <desc>El Manchester United Football Club se enfrenta al RasenBallsport Leipzig.</desc>
     <icon src="https://imagenes.gatotv.com/categorias/deportes/manchester_united_vs_rb_leipzig.png"/>
-  </programme>
-  <programme start="20270102103000 +0100" stop="20270102110000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Copa Italia</title>
-    <desc>Sin detalles...</desc>
   </programme>
   <programme start="20270102110000 +0100" stop="20270102120000 +0100" channel="FOX SPORTS">
     <title>La Vuelta</title>
@@ -23660,119 +23853,105 @@
     <desc>Sin detalles...</desc>
   </programme>
   <programme start="20270103103000 +0100" stop="20270103110000 +0100" channel="FOX SPORTS">
-    <title>Charlas Fox Sports</title>
+    <title>El Show de la Copa Libertadores T2026</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103110000 +0100" stop="20270103113000 +0100" channel="FOX SPORTS">
-    <title>Baloncesto Liga ACB</title>
+  <programme start="20270103110000 +0100" stop="20270103130000 +0100" channel="FOX SPORTS">
+    <title>Burnley vs. Sheffield United · Fútbol EFL Championship</title>
+    <desc>El Burnley Football Club se enfrenta con el Sheffield United Football Club en un partido de fútbol.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/burnley_vs_sheffield_united.png"/>
+  </programme>
+  <programme start="20270103130000 +0100" stop="20270103140000 +0100" channel="FOX SPORTS">
+    <title>Telemétrico</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103113000 +0100" stop="20270103133000 +0100" channel="FOX SPORTS">
-    <title>Baloncesto Liga ACB</title>
+  <programme start="20270103140000 +0100" stop="20270103160000 +0100" channel="FOX SPORTS">
+    <title>Automovilismo Fórmula 1 · Gran Premio de Gran Bretaña: Carrera principal</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103133000 +0100" stop="20270103140000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Copa Italia</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270103140000 +0100" stop="20270103143000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Copa Italia</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270103143000 +0100" stop="20270103150000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Copa Italia</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270103150000 +0100" stop="20270103170000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Conmebol Copa Libertadores</title>
+  <programme start="20270103160000 +0100" stop="20270103170000 +0100" channel="FOX SPORTS">
+    <title>Ojo el caño T2026 · Fin de año</title>
     <desc>Sin detalles...</desc>
   </programme>
   <programme start="20270103170000 +0100" stop="20270103180000 +0100" channel="FOX SPORTS">
-    <title>Telemétrico</title>
+    <title>Manos arriba</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103180000 +0100" stop="20270103200000 +0100" channel="FOX SPORTS">
-    <title>Baloncesto Liga ACB</title>
+  <programme start="20270103180000 +0100" stop="20270103183000 +0100" channel="FOX SPORTS">
+    <title>El Show de la Copa Libertadores T2026</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103200000 +0100" stop="20270103220000 +0100" channel="FOX SPORTS">
-    <title>Automovilismo Fórmula 1</title>
+  <programme start="20270103183000 +0100" stop="20270103190000 +0100" channel="FOX SPORTS">
+    <title>Sergio Hernandez: En la vuelta</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270103220000 +0100" stop="20270104000000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Conmebol Copa Libertadores</title>
+  <programme start="20270103190000 +0100" stop="20270103210000 +0100" channel="FOX SPORTS">
+    <title>Gil Vicente vs. Braga · Fútbol Copa de Portugal</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104000000 +0100" stop="20270104003000 +0100" channel="FOX SPORTS">
+  <programme start="20270103210000 +0100" stop="20270103230000 +0100" channel="FOX SPORTS">
+    <title>Automovilismo Fórmula 1 · Gran Premio de Bélgica: Carrera principal</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270103230000 +0100" stop="20270104010000 +0100" channel="FOX SPORTS">
+    <title>Millwall vs. Wolverhampton Wanderers · Fútbol EFL Championship</title>
+    <desc>El Millwall Football Club se enfrenta con el Wolverhampton Wanderers Football Club en un partido de fútbol.</desc>
+    <icon src="https://imagenes.gatotv.com/categorias/deportes/millwall_vs_wolverhampton_wanderers.png"/>
+  </programme>
+  <programme start="20270104010000 +0100" stop="20270104020000 +0100" channel="FOX SPORTS">
+    <title>Marketing registrado</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270104020000 +0100" stop="20270104030000 +0100" channel="FOX SPORTS">
+    <title>Máxima velocidad</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270104030000 +0100" stop="20270104050000 +0100" channel="FOX SPORTS">
+    <title>Gil Vicente vs. Braga · Fútbol Copa de Portugal</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270104050000 +0100" stop="20270104080000 +0100" channel="FOX SPORTS">
+    <title>Fútbol Conmebol Copa Libertadores · Palmeiras vs. Estudiantes (LP)</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270104080000 +0100" stop="20270104083000 +0100" channel="FOX SPORTS">
+    <title>Línea de 3 · Fernado Ferrara</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270104083000 +0100" stop="20270104103000 +0100" channel="FOX SPORTS">
+    <title>Automovilismo Fórmula 1 · Gran Premio de Azerbaiyán: Carrera principal</title>
+    <desc>Sin detalles...</desc>
+  </programme>
+  <programme start="20270104103000 +0100" stop="20270104110000 +0100" channel="FOX SPORTS">
     <title>El show de la UEFA Champions League</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104003000 +0100" stop="20270104010000 +0100" channel="FOX SPORTS">
-    <title>Charlas Fox Sports</title>
+  <programme start="20270104110000 +0100" stop="20270104130000 +0100" channel="FOX SPORTS">
+    <title>Gil Vicente vs. Braga · Fútbol Copa de Portugal</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104010000 +0100" stop="20270104030000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Conmebol Copa Libertadores</title>
+  <programme start="20270104130000 +0100" stop="20270104150000 +0100" channel="FOX SPORTS">
+    <title>Automovilismo Fórmula 1 · Gran Premio de Singapur: Carrera principal</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104030000 +0100" stop="20270104040000 +0100" channel="FOX SPORTS">
-    <title>Máxima Velocidad</title>
+  <programme start="20270104150000 +0100" stop="20270104170000 +0100" channel="FOX SPORTS">
+    <title>Automovilismo Fórmula 1 · Gran Premio de Estados Unidos: Carrera principal</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104040000 +0100" stop="20270104060000 +0100" channel="FOX SPORTS">
-    <title>Fútbol UEFA Champions League</title>
+  <programme start="20270104170000 +0100" stop="20270104190000 +0100" channel="FOX SPORTS">
+    <title>Fútbol UEFA Champions League · Barcelona vs. Feyenoord</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104060000 +0100" stop="20270104080000 +0100" channel="FOX SPORTS">
-    <title>Fútbol UEFA Champions League</title>
+  <programme start="20270104190000 +0100" stop="20270104210000 +0100" channel="FOX SPORTS">
+    <title>Fútbol UEFA Champions League · Real Madrid vs. Inter de Milán</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104080000 +0100" stop="20270104090000 +0100" channel="FOX SPORTS">
-    <title>Máxima Velocidad</title>
+  <programme start="20270104210000 +0100" stop="20270104220000 +0100" channel="FOX SPORTS">
+    <title>Fox Sports Verano</title>
     <desc>Sin detalles...</desc>
   </programme>
-  <programme start="20270104090000 +0100" stop="20270104093000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Copa Italia</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104093000 +0100" stop="20270104100000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Copa Italia</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104100000 +0100" stop="20270104110000 +0100" channel="FOX SPORTS">
-    <title>Telemétrico</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104110000 +0100" stop="20270104120000 +0100" channel="FOX SPORTS">
-    <title>Máxima Velocidad</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104120000 +0100" stop="20270104140000 +0100" channel="FOX SPORTS">
-    <title>Fútbol UEFA Champions League</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104140000 +0100" stop="20270104160000 +0100" channel="FOX SPORTS">
-    <title>Fútbol UEFA Champions League</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104160000 +0100" stop="20270104180000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Conmebol Copa Libertadores</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104180000 +0100" stop="20270104200000 +0100" channel="FOX SPORTS">
-    <title>Fútbol Conmebol Copa Libertadores</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104200000 +0100" stop="20270104220000 +0100" channel="FOX SPORTS">
-    <title>Automovilismo Fórmula 1</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104220000 +0100" stop="20270104230000 +0100" channel="FOX SPORTS">
-    <title>La Vuelta</title>
-    <desc>Sin detalles...</desc>
-  </programme>
-  <programme start="20270104230000 +0100" stop="20270105003000 +0100" channel="FOX SPORTS">
-    <title>La zona</title>
+  <programme start="20270104220000 +0100" stop="20270105000000 +0100" channel="FOX SPORTS">
+    <title>Fútbol UEFA Champions League · FC Porto vs. Manchester City</title>
     <desc>Sin detalles...</desc>
   </programme>
   <programme start="20261231003000 +0100" stop="20261231010600 +0100" channel="Iberalia TV">
@@ -34947,13 +35126,16 @@
   </programme>
   <programme start="20270103013000 +0100" stop="20270103040500 +0100" channel="M+ Deportes">
     <title>Premier Padel. Madrid T2026 · Final Femenina: Triay/Brea - Josemaría/González</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4459250"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103040500 +0100" stop="20270103060500 +0100" channel="M+ Deportes">
     <title>Diamond League T2026 · Meeting: Bruselas</title>
@@ -42393,7 +42575,7 @@
   </programme>
   <programme start="20261231104000 +0100" stop="20261231123100 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 2: Elche CF - FC Barcelona</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -42401,9 +42583,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231123100 +0100" stop="20261231133000 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T9 · Filipe Luís</title>
@@ -54813,7 +54992,7 @@
   </programme>
   <programme start="20261231084500 +0100" stop="20261231110500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 10: Real Unión - Avilés</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -54821,13 +55000,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231110500 +0100" stop="20261231132000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 11: Alcorcón - Jaén</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -54835,9 +55011,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231132000 +0100" stop="20261231154500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 11: Europa - Atlético de Madrid B</title>
@@ -57545,172 +57718,6 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231000600 +0100" stop="20261231005500 +0100" channel="SkyShowtime">
-    <title>Tulsa King T4 E10 · Entrevista de despedida</title>
-    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
-    <desc>(Series,Drama) El imperio de Dwight está al borde del abismo, pero una traición brutal cambia el equilibrio de poder.
-· País: Estados Unidos
-· Reparto: Sylvester Stallone, Andrea Savage, Martin Starr, Leon Jay Williams, Max Casella, Domenick Lombardozzi.
-· Productora: 101 Studios.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4524648"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>7.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231005500 +0100" stop="20261231014100 +0100" channel="SkyShowtime">
-    <title>Suits T8 E8 · Coral Gables</title>
-    <sub-title>2018 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Series,Drama) Gretchen comete un grave error. Harvey ayuda a Samantha a resolver una vieja disputa.
-· País: Estados Unidos
-· Reparto: Rick Hoffman, Gabriel Macht, Sarah Rafferty, Dulé Hill, Katherine Heigl, Amanda Schull.
-· Productora: Dutch Oven.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4389685"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231014100 +0100" stop="20261231021500 +0100" channel="SkyShowtime">
-    <title>Trion T1 E3</title>
-    <sub-title>2026 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Series,Drama) Tora espera a Hugo, mientras el silencio se llena con recuerdos de su juventud.
-· País: Suecia</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4474468"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231021500 +0100" stop="20261231025000 +0100" channel="SkyShowtime">
-    <title>Trion T1 E4</title>
-    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
-    <desc>(Series,Drama) La relación entre Thora y Hugo se intensifica. August acude a terapia.
-· País: Suecia</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4474468"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231025000 +0100" stop="20261231033500 +0100" channel="SkyShowtime">
-    <title>Allegiance T3 E4 · Lunes gris</title>
-    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
-    <desc>(Series,Acción) La investigación del equipo saca a la luz unos hallazgos impactantes tras localizar a una mujer herida.
-· País: Canadá</desc>
-    <category>Series, Acción</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4487092"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231033500 +0100" stop="20261231035500 +0100" channel="SkyShowtime">
-    <title>Behind the glass T1 E7 · Spring Mountain</title>
-    <sub-title>2021 | TP | ★6.0/10</sub-title>
-    <desc>(Series,Drama) Un vistazo exclusivo al pasado y al presente de una de las bodegas más importantes de California.
-· País: Estados Unidos
-· Dirección: Jason Wise.
-· Reparto: Matthew Kaner, Laura Fiorvanti, Dermot Whelan, Jenny Blatty.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4196012"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231035500 +0100" stop="20261231041600 +0100" channel="SkyShowtime">
-    <title>Behind the glass T1 E8 · Stolpman</title>
-    <sub-title>2021 | TP | ★6.2/10</sub-title>
-    <desc>(Series,Drama) Un padre y un hijo de Santa Bárbara cambian etiquetas de vino local por uvas de Europa.
-· País: Estados Unidos
-· Dirección: Jason Wise.
-· Reparto: Matthew Kaner, Laura Fiorvanti, Dermot Whelan, Jenny Blatty.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4196012"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231041600 +0100" stop="20261231043600 +0100" channel="SkyShowtime">
-    <title>Behind the glass T1 E9 · Ca' del Bosco</title>
-    <sub-title>2022 | TP | ★6.0/10</sub-title>
-    <desc>(Series,Drama) Un sueño de toda la vida se convierte en una realidad para esta maravillosa bodega en Franciacorta, Italia.
-· País: Estados Unidos
-· Dirección: Jason Wise.
-· Reparto: Matthew Kaner, Laura Fiorvanti, Dermot Whelan, Jenny Blatty.</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4196012"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231043600 +0100" stop="20261231050000 +0100" channel="SkyShowtime">
-    <title>Blind Tasting Sessions T3 E9 · Jessica y Pete Stolpman</title>
-    <sub-title>2021 | TP | ★6.2/10</sub-title>
-    <desc>(Series,Drama) Los cónyuges Jessica y Pete Stolpan de Stolpman Vineyards se reúnen para degustar vinos a ciegas.
-· País: Estados Unidos</desc>
-    <category>Series, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4198075"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231050000 +0100" stop="20261231053300 +0100" channel="SkyShowtime">
-    <title>Hacks T2 E1 · Correrá la sangre</title>
-    <sub-title>2022 | ⑯ | ★5.8/10</sub-title>
-    <desc>(Series,Comedia) Deborah está deseando probar su nuevo material, mientras Ava teme las consecuencias de un email muy polémico.
-· País: Estados Unidos
-· Reparto: Jean Smart, Hannah Einbinder, Carl Clemons-Hopkins, Mark Indelicato, Rose Abdoo, Paul W. Downs, Megan Stalter, Christopher McDonald, Johnny Sibilly.</desc>
-    <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4256016"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20261231053300 +0100" stop="20261231060300 +0100" channel="SkyShowtime">
-    <title>Hacks T2 E2 · Quid Pro Quo</title>
-    <sub-title>2022 | ⑯ | ★5.8/10</sub-title>
-    <desc>(Series,Comedia) Deborah disfruta de la vida en la carretera. Ava sopesa el valor de la honestidad. Jimmy descubre la dura realidad de hacer negocios en Hollywood.
-· País: Estados Unidos
-· Reparto: Jean Smart, Hannah Einbinder, Carl Clemons-Hopkins, Mark Indelicato, Rose Abdoo, Paul W. Downs, Megan Stalter, Christopher McDonald, Johnny Sibilly.</desc>
-    <category>Series, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4256018"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
-  </programme>
   <programme start="20261231060300 +0100" stop="20261231062500 +0100" channel="SkyShowtime">
     <title>La Patrulla Canina T3 E24 · La Patrulla salva una Planta Gigante; La Patrulla se Atasca</title>
     <sub-title>2016 | TP | ★6.0/10</sub-title>
@@ -58104,7 +58111,7 @@
   </programme>
   <programme start="20261231183100 +0100" stop="20261231191200 +0100" channel="SkyShowtime">
     <title>Suits T8 E9 · Moción de aplazamiento</title>
-    <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2018 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Drama) Samantha y Alex hacen lo que pueden para negociar la paz entre sus clientes.
 · País: Estados Unidos
 · Reparto: Rick Hoffman, Gabriel Macht, Sarah Rafferty, Dulé Hill, Katherine Heigl, Amanda Schull.
@@ -58115,7 +58122,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20261231191200 +0100" stop="20261231194400 +0100" channel="SkyShowtime">
@@ -58213,7 +58220,7 @@
   </programme>
   <programme start="20270101002000 +0100" stop="20270101010500 +0100" channel="SkyShowtime">
     <title>Suits T8 E9 · Moción de aplazamiento</title>
-    <sub-title>2018 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2018 | ⑫ | ★5.8/10</sub-title>
     <desc>(Series,Drama) Samantha y Alex hacen lo que pueden para negociar la paz entre sus clientes.
 · País: Estados Unidos
 · Reparto: Rick Hoffman, Gabriel Macht, Sarah Rafferty, Dulé Hill, Katherine Heigl, Amanda Schull.
@@ -58224,7 +58231,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20270101010500 +0100" stop="20270101014000 +0100" channel="SkyShowtime">
@@ -58386,7 +58393,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101070500 +0100" stop="20270101073000 +0100" channel="SkyShowtime">
+  <programme start="20270101070500 +0100" stop="20270101071000 +0100" channel="SkyShowtime">
     <title>Abby Hatcher T2 E15 · La princesa Flug va a esquiar; La exposición de arte de Mo y Bo</title>
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Infantil,Dibujos animados) La princesa Flug finge que sabe esquiar; Abby intenta ayudar a Mo y a Bo a ganar la exposición de arte.
@@ -58403,7 +58410,24 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101073000 +0100" stop="20270101075500 +0100" channel="SkyShowtime">
+  <programme start="20270101071000 +0100" stop="20270101073300 +0100" channel="SkyShowtime">
+    <title>Abby Hatcher T2 E15 · La princesa Flug va a esquiar; La exposición de arte de Mo y Bo</title>
+    <sub-title>2019 | TP | ★6.2/10</sub-title>
+    <desc>(Infantil,Dibujos animados) La princesa Flug finge que sabe esquiar; Abby intenta ayudar a Mo y a Bo a ganar la exposición de arte.
+· País: Canadá y Estados Unidos
+· Dirección: Kyran Kelly.
+· Reparto: Jacob Soley, Macy Drouin, Wyatt White, Leo Orgil.
+· Productora: Spin Master Studios.</desc>
+    <category>Infantil, Dibujos animados</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4162958"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270101073300 +0100" stop="20270101075600 +0100" channel="SkyShowtime">
     <title>Dora, la exploradora T8 E18 · Dora y Botas ayudan al hada madrina</title>
     <sub-title>2013 | TP | ★6.4/10</sub-title>
     <desc>(Infantil,Dibujos animados) Dora y Botas ayudan al hada madrina a arreglar su varita mágica para recuperar a su perrito.
@@ -58419,7 +58443,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101075500 +0100" stop="20270101084000 +0100" channel="SkyShowtime">
+  <programme start="20270101075600 +0100" stop="20270101084000 +0100" channel="SkyShowtime">
     <title>Valiente: Una historia de Tracker</title>
     <sub-title>2025 | ⑦ | ★6.0/10</sub-title>
     <desc>(Infantil,Aventuras) Tracker y su equipo retan a un villano que amenaza a los animales nocturnos de la Jungla Sombría.
@@ -58452,7 +58476,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101090500 +0100" stop="20270101093000 +0100" channel="SkyShowtime">
+  <programme start="20270101090500 +0100" stop="20270101093400 +0100" channel="SkyShowtime">
     <title>The Office T3 E19 · La negociación</title>
     <sub-title>2007 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Roy quiere venganza. Darryl busca un aumento. Angela pregunta por el acto heroico de Dwight.
@@ -58468,7 +58492,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101093000 +0100" stop="20270101095500 +0100" channel="SkyShowtime">
+  <programme start="20270101093400 +0100" stop="20270101095500 +0100" channel="SkyShowtime">
     <title>The Office T3 E20 · Prevención de riesgos laborales</title>
     <sub-title>2007 | ⑦ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Andy vuelve de sus clases de control de la ira; Michael monta un truco para probar un punto.
@@ -58498,7 +58522,7 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101101500 +0100" stop="20270101103500 +0100" channel="SkyShowtime">
+  <programme start="20270101101500 +0100" stop="20270101103600 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T4 E4 · Hasta las últimas consecuencias</title>
     <sub-title>2020 | TP | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Cuando Adam y Andi le dan consejos sobre citas a Teddy, terminan poniéndole en una situación incómoda.
@@ -58512,7 +58536,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101103500 +0100" stop="20270101110500 +0100" channel="SkyShowtime">
+  <programme start="20270101103600 +0100" stop="20270101110500 +0100" channel="SkyShowtime">
     <title>Hacks T2 E3 · Confía en el proceso</title>
     <sub-title>2022 | ⑯ | ★5.8/10</sub-title>
     <desc>(Series,Comedia dramática) Deborah sigue trabajando en la carretera. Ava adopta un nuevo estilo de vida. Marcus se siente abrumado por la vida sin Wilson.
@@ -58527,7 +58551,7 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101110500 +0100" stop="20270101113500 +0100" channel="SkyShowtime">
+  <programme start="20270101110500 +0100" stop="20270101114000 +0100" channel="SkyShowtime">
     <title>Hacks T2 E4 · La mujer de la capitana</title>
     <sub-title>2022 | ⑯ | ★6.0/10</sub-title>
     <desc>(Series,Comedia dramática) Deb tiene problemas para conectar con su público en un crucero. Ava lidia con algo inesperado.
@@ -58542,7 +58566,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101113500 +0100" stop="20270101120500 +0100" channel="SkyShowtime">
+  <programme start="20270101114000 +0100" stop="20270101120800 +0100" channel="SkyShowtime">
     <title>Frasier T2 E5 · The Squash Courtship of Freddys Father</title>
     <sub-title>2024 | TP | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Frasier se pregunta por qué tiene más en común con la hija de Bebe Glazer que con su propio hijo.
@@ -58558,7 +58582,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101120500 +0100" stop="20270101123500 +0100" channel="SkyShowtime">
+  <programme start="20270101120800 +0100" stop="20270101123500 +0100" channel="SkyShowtime">
     <title>Frasier T2 E6 · Cabo Cod</title>
     <sub-title>2024 | TP | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Frasier pide ayuda a Roz para planear un fin de semana romántico para Eve y Freddy.
@@ -58590,7 +58614,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101130000 +0100" stop="20270101132500 +0100" channel="SkyShowtime">
+  <programme start="20270101130000 +0100" stop="20270101132900 +0100" channel="SkyShowtime">
     <title>The Office T3 E19 · La negociación</title>
     <sub-title>2007 | ⑦ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Roy quiere venganza. Darryl busca un aumento. Angela pregunta por el acto heroico de Dwight.
@@ -58606,7 +58630,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101132500 +0100" stop="20270101135000 +0100" channel="SkyShowtime">
+  <programme start="20270101132900 +0100" stop="20270101135000 +0100" channel="SkyShowtime">
     <title>The Office T3 E20 · Prevención de riesgos laborales</title>
     <sub-title>2007 | ⑦ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Andy vuelve de sus clases de control de la ira; Michael monta un truco para probar un punto.
@@ -58622,7 +58646,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101135000 +0100" stop="20270101141000 +0100" channel="SkyShowtime">
+  <programme start="20270101135000 +0100" stop="20270101141100 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T4 E3 · Los expedientes ex</title>
     <sub-title>2020 | TP | ★5.8/10</sub-title>
     <desc>(Series,Comedia) Adam y Don se ponen protectores con Lowell cuando creen que podría volver con su exesposa.
@@ -58636,7 +58660,7 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101141000 +0100" stop="20270101143000 +0100" channel="SkyShowtime">
+  <programme start="20270101141100 +0100" stop="20270101143100 +0100" channel="SkyShowtime">
     <title>Un hombre, un plan T4 E4 · Hasta las últimas consecuencias</title>
     <sub-title>2020 | TP | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Cuando Adam y Andi le dan consejos sobre citas a Teddy, terminan poniéndole en una situación incómoda.
@@ -58650,7 +58674,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101143000 +0100" stop="20270101160500 +0100" channel="SkyShowtime">
+  <programme start="20270101143100 +0100" stop="20270101160500 +0100" channel="SkyShowtime">
     <title>Bob Esponja: Una aventura pirata</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Cine,Cine familiar) Con el objetivo de conseguir su certificado de pirata, Bob Esponja sigue al Holandés Errante hasta las profundidades del océano.
@@ -58681,7 +58705,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101181000 +0100" stop="20270101201500 +0100" channel="SkyShowtime">
+  <programme start="20270101181000 +0100" stop="20270101201800 +0100" channel="SkyShowtime">
     <title>Song Sung Blue. Canción para dos · Song Sung Blue (Canción para dos)</title>
     <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Drama romántico) Dos músicos en horas bajas forman una banda tributo a Neil Diamond, demostrando que nunca es demasiado tarde para encontrar el amor y perseguir los sueños.
@@ -58701,7 +58725,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101201500 +0100" stop="20270101210000 +0100" channel="SkyShowtime">
+  <programme start="20270101201800 +0100" stop="20270101210000 +0100" channel="SkyShowtime">
     <title>Allegiance T3 E6 · Impulso</title>
     <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Acción) Sabrina recurre a un aliado inesperado para hacer frente a la amenaza de drogas tóxicas en Surrey.
@@ -58735,7 +58759,7 @@
   </programme>
   <programme start="20270101214500 +0100" stop="20270101223000 +0100" channel="SkyShowtime">
     <title>Marshals: Una historia de Yellowstone T1 E6 · De entre las sombras</title>
-    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Oeste) Kace debe decirle a Tate que su amiga, una víctima del tráfico de personas, puede haber desaparecido.
 · País: Estados Unidos
 · Dirección: Greg Yaitanes, Christopher Chulack.
@@ -58748,7 +58772,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20270101223000 +0100" stop="20270102005000 +0100" channel="SkyShowtime">
@@ -58771,7 +58795,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102005000 +0100" stop="20270102014500 +0100" channel="SkyShowtime">
+  <programme start="20270102005000 +0100" stop="20270102014900 +0100" channel="SkyShowtime">
     <title>Dexter: Resurrection T2 E4 · Sangre joven</title>
     <sub-title>2026 | ⑯ | ★6.6/10</sub-title>
     <desc>(Series,Policíaca) Cuando Dexter investiga el legado de un joven asesino, debe decidir si el Código es aplicable en este caso.
@@ -58787,7 +58811,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102014500 +0100" stop="20270102034000 +0100" channel="SkyShowtime">
+  <programme start="20270102014900 +0100" stop="20270102034000 +0100" channel="SkyShowtime">
     <title>Scream 7</title>
     <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Cine,Terror) Cuando Ghostface regresa con sed de venganza al tranquilo pueblo donde Sidney Prescott ha construido una nueva vida junto a su familia, ella se da cuenta de que su hija es el próximo objetivo.
@@ -58874,7 +58898,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102073000 +0100" stop="20270102084000 +0100" channel="SkyShowtime">
+  <programme start="20270102073000 +0100" stop="20270102084100 +0100" channel="SkyShowtime">
     <title>La leyenda de Frosty el muñeco de nieve</title>
     <sub-title>2005 | ⑦ | ★6.0/10</sub-title>
     <desc>(Cine,Cine familiar) Cuando Frosty, el muñeco de nieve, llega a la ciudad, les demuestra a los niños del lugar que la magia existe, a pesar de la oposición del malvado director de la escuela primaria Evergreen, Hank Pankley.
@@ -58891,9 +58915,9 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102084000 +0100" stop="20270102102500 +0100" channel="SkyShowtime">
+  <programme start="20270102084100 +0100" stop="20270102102500 +0100" channel="SkyShowtime">
     <title>La casa de muñecas de Gabby: La película</title>
-    <sub-title>2025 | ⑦ | ★6.0/10</sub-title>
+    <sub-title>2025 | ⑦ | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) Gabby emprende una aventura para recuperar su casa de muñecas y reunir de nuevo a los gatitos.
 · País: Canadá y Estados Unidos
 · Dirección: Ryan Crego.
@@ -58908,7 +58932,7 @@
       <value>7</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20270102102500 +0100" stop="20270102120000 +0100" channel="SkyShowtime">
@@ -58943,7 +58967,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102134500 +0100" stop="20270102152500 +0100" channel="SkyShowtime">
+  <programme start="20270102134500 +0100" stop="20270102152600 +0100" channel="SkyShowtime">
     <title>Entre dos maridos</title>
     <sub-title>2017 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,SIN CLASIFICAR) La icónica estrella de cine Eve Wilde planea su cuarta boda con el famoso escritor inglés Harold Alcott, pero las pasiones y el conflicto se encienden cuando los invitados y su exmarido se presentan a la celebración.
@@ -58962,7 +58986,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102152500 +0100" stop="20270102171500 +0100" channel="SkyShowtime">
+  <programme start="20270102152600 +0100" stop="20270102171500 +0100" channel="SkyShowtime">
     <title>Admisión imposible</title>
     <sub-title>⑫ | ★6.0/10</sub-title>
     <desc>(Cine,Drama) Dos padres decididos llegan a extremos insospechados para matricular a sus hijos en un centro de preescolar, lo que desencadena una competencia cada vez más intensa con resultados inesperados.
@@ -59048,7 +59072,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102224000 +0100" stop="20270102232500 +0100" channel="SkyShowtime">
+  <programme start="20270102224000 +0100" stop="20270102232600 +0100" channel="SkyShowtime">
     <title>Marshals: Una historia de Yellowstone T1 E5 · Las chicas perdidas</title>
     <sub-title>2026 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Oeste) Kayce y Tate se encuentran con un viejo amigo de Tate de la reserva.
@@ -59066,9 +59090,9 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102232500 +0100" stop="20270103001000 +0100" channel="SkyShowtime">
+  <programme start="20270102232600 +0100" stop="20270103001000 +0100" channel="SkyShowtime">
     <title>Marshals: Una historia de Yellowstone T1 E6 · De entre las sombras</title>
-    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
+    <sub-title>2026 | ⑫ | ★6.2/10</sub-title>
     <desc>(Series,Oeste) Kace debe decirle a Tate que su amiga, una víctima del tráfico de personas, puede haber desaparecido.
 · País: Estados Unidos
 · Dirección: Greg Yaitanes, Christopher Chulack.
@@ -59081,7 +59105,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20270103001000 +0100" stop="20270103010000 +0100" channel="SkyShowtime">
