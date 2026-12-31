@@ -12936,7 +12936,7 @@
   </programme>
   <programme start="20261231130000 +0100" stop="20261231135400 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Portugal T2025 · Carrera Moto3</title>
-    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Portugal es la 21ª prueba del Mundial de motociclismo.
 · País: Portugal</desc>
     <category>Deportes, Motociclismo</category>
@@ -12944,13 +12944,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231135400 +0100" stop="20261231145400 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Portugal T2025 · Carrera Moto2</title>
-    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motociclismo) El GP de Portugal es la 21ª prueba del Mundial de motociclismo.
 · País: Portugal</desc>
     <category>Deportes, Motociclismo</category>
@@ -12958,13 +12955,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231145400 +0100" stop="20261231162300 +0100" channel="DAZN 1">
     <title>MotoGP - GP de Portugal T2026 · Carrera MotoGP</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motociclismo) Con 60 puntos de ventaja sobre Jorge Martín, Marc Márquez tiene una gran oportunidad matemática de coronarse de forma anticipada campeón del mundo de MotoGP.
 · País: Portugal</desc>
     <category>Deportes, Motociclismo</category>
@@ -12972,9 +12966,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231162300 +0100" stop="20261231170100 +0100" channel="DAZN 1">
     <title>Código MotoGP T2026 · Portugal</title>
@@ -13297,7 +13288,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20270103145000 +0100" stop="20270103172000 +0100" channel="DAZN 1">
-    <title>DIRECTO Jornada 19: Chelsea - Newcastle United T26/27 · Premier League</title>
+    <title>DIRECTO Jornada 19: Chelsea - Newcastle T26/27 · Premier League</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -14043,7 +14034,8 @@
   <programme start="20270102212500 +0100" stop="20270102220000 +0100" channel="DAZN 3">
     <title>DIRECTO Jornada 17: Sporting Portugal - Santa Clara T26/27 · Liga portuguesa</title>
     <sub-title>2027 | TP</sub-title>
-    <desc>(Deportes,Fútbol) El Sporting recibe al Santa Clara en la lucha por los puestos europeos de la tabla.</desc>
+    <desc>(Deportes,Fútbol) El Sporting recibe al Santa Clara en la lucha por los puestos europeos de la tabla.
+· País: Portugal</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/GCPLPC2224"/>
     <rating system="ES">
@@ -14755,16 +14747,13 @@
   </programme>
   <programme start="20261231124000 +0100" stop="20261231145000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Abu Dabi T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4443950"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231145000 +0100" stop="20261231151500 +0100" channel="DAZN F1">
     <title>Código F1 T2026 · Abu Dabi</title>
@@ -20488,7 +20477,18 @@
       <value>TE</value>
     </rating>
   </programme>
-  <programme start="20261231063000 +0100" stop="20261231070000 +0100" channel="Eurosport 1">
+  <programme start="20261231060100 +0100" stop="20261231063300 +0100" channel="Eurosport 1">
+    <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon gigante - 2ª manga</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
+· País: Austria</desc>
+    <category>Deportes, Esquí alpino</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4484869"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20261231063300 +0100" stop="20261231070200 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
@@ -20499,7 +20499,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231070000 +0100" stop="20261231083000 +0100" channel="Eurosport 1">
+  <programme start="20261231070200 +0100" stop="20261231083400 +0100" channel="Eurosport 1">
     <title>Torneo de los Cuatro Trampolines M T26/27 · Oberstdorf - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
@@ -20510,7 +20510,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231083000 +0100" stop="20261231100000 +0100" channel="Eurosport 1">
+  <programme start="20261231083400 +0100" stop="20261231100100 +0100" channel="Eurosport 1">
     <title>Abierto de Inglaterra de snooker T26/27 · Ali Carter vs Mark Williams</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) Las grandes estrellas del paño se miden en el Brentwood Centre de Essex. Todas ellas buscan relevar al ausente Mark Allen. Judd Trump y Kyren Wilson parten como favoritos, pero en el snooker nada está escrito.
@@ -20521,7 +20521,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231100000 +0100" stop="20261231110000 +0100" channel="Eurosport 1">
+  <programme start="20261231100100 +0100" stop="20261231110100 +0100" channel="Eurosport 1">
     <title>The Ocean Race Magazine T2026 · Previa 2027</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un espacio que condensa la actualidad, la aventura humana y el trasfondo técnico y medioambiental de la regata oceánica por equipos más exigente del mundo, la Ocean Race. La edición de 2027 parte en enero desde Alicante.</desc>
@@ -20531,7 +20531,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231110000 +0100" stop="20261231121000 +0100" channel="Eurosport 1">
+  <programme start="20261231110100 +0100" stop="20261231121000 +0100" channel="Eurosport 1">
     <title>Torneo de los Cuatro Trampolines M T26/27 · Oberstdorf - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
@@ -20565,7 +20565,7 @@
     </rating>
   </programme>
   <programme start="20261231134500 +0100" stop="20261231154500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Garmisch - Partenkirchen - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Garmisch - Partenkirchen - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
@@ -20587,7 +20587,7 @@
     </rating>
   </programme>
   <programme start="20261231161500 +0100" stop="20261231174000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Garmisch - Partenkirchen - Clasificación T26/27 · Torneo de los Cuatro Trampolines M</title>
+    <title>Torneo de los Cuatro Trampolines M T26/27 · Garmisch - Partenkirchen - Clasificación</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La tradicional cita de Año Nuevo en Garmisch-Partenkirchen es la prueba más especial de la temporada y la segunda parada del prestigioso Torneo de los Cuatro Trampolines. El esloveno Domen Prevc defiende tanto la victoria en este trampolín como el título.
 · País: Alemania</desc>
@@ -20597,7 +20597,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231174000 +0100" stop="20261231192000 +0100" channel="Eurosport 1">
+  <programme start="20261231174000 +0100" stop="20261231191700 +0100" channel="Eurosport 1">
     <title>Serving Sunshine</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Cine,Cine documental) Las academias y las pistas públicas de Florida han formado a generaciones de campeones.
@@ -20609,7 +20609,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231192000 +0100" stop="20261231200000 +0100" channel="Eurosport 1">
+  <programme start="20261231191700 +0100" stop="20261231195800 +0100" channel="Eurosport 1">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
@@ -20620,7 +20620,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231200000 +0100" stop="20261231220000 +0100" channel="Eurosport 1">
+  <programme start="20261231195800 +0100" stop="20261231220000 +0100" channel="Eurosport 1">
     <title>Campeonato del Reino Unido de snooker T25/26 · Final: Judd Trump vs Mark Selby</title>
     <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Snooker) La ciudad de York alberga el campeonato del Reino Unido del 29 de noviembre al 7 de diciembre. Se trata de la primera cita de la denominada Triple Corona de este deporte (junto al Masters y al Mundial). Judd Trump es el defensor del título.
@@ -20663,7 +20663,7 @@
     </star-rating>
   </programme>
   <programme start="20270101000000 +0100" stop="20270101013000 +0100" channel="Eurosport 1">
-    <title>Garmisch - Partenkirchen - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Garmisch - Partenkirchen - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
@@ -20721,7 +20721,7 @@
     </rating>
   </programme>
   <programme start="20270101054500 +0100" stop="20270101070000 +0100" channel="Eurosport 1">
-    <title>Garmisch - Partenkirchen - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Garmisch - Partenkirchen - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
@@ -20778,7 +20778,7 @@
     </rating>
   </programme>
   <programme start="20270101103000 +0100" stop="20270101114000 +0100" channel="Eurosport 1">
-    <title>Garmisch - Partenkirchen - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Garmisch - Partenkirchen - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
@@ -20800,7 +20800,7 @@
     </rating>
   </programme>
   <programme start="20270101124500 +0100" stop="20270101140500 +0100" channel="Eurosport 1">
-    <title>Garmisch - Partenkirchen - Clasificación T26/27 · Torneo de los Cuatro Trampolines M</title>
+    <title>Torneo de los Cuatro Trampolines M T26/27 · Garmisch - Partenkirchen - Clasificación</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La tradicional cita de Año Nuevo en Garmisch-Partenkirchen es la prueba más especial de la temporada y la segunda parada del prestigioso Torneo de los Cuatro Trampolines. El esloveno Domen Prevc defiende tanto la victoria en este trampolín como el título.
 · País: Alemania</desc>
@@ -21584,7 +21584,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231070000 +0100" stop="20261231080000 +0100" channel="Eurosport 2">
+  <programme start="20261231065800 +0100" stop="20261231075700 +0100" channel="Eurosport 2">
     <title>Tour de Francia - Resumen final 2026</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Un repaso a todo lo vivido en las carreteras galas durante el Tour de Francia de 2026. La gran cita del pelotón internacional volvió a atraer a los mejores ciclistas del planeta.
@@ -21598,7 +21598,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231080000 +0100" stop="20261231083000 +0100" channel="Eurosport 2">
+  <programme start="20261231075700 +0100" stop="20261231083000 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
@@ -21609,7 +21609,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231083000 +0100" stop="20261231090000 +0100" channel="Eurosport 2">
+  <programme start="20261231083000 +0100" stop="20261231090200 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
@@ -21620,7 +21620,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231090000 +0100" stop="20261231093000 +0100" channel="Eurosport 2">
+  <programme start="20261231090200 +0100" stop="20261231092900 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 1ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
@@ -21631,7 +21631,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231093000 +0100" stop="20261231100000 +0100" channel="Eurosport 2">
+  <programme start="20261231092900 +0100" stop="20261231095900 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino F - Gosau T26/27 · Eslalon - 2ª manga</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) El circuito femenino de esquí alpino visita por primera vez Gosau.
@@ -21642,7 +21642,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231100000 +0100" stop="20261231110000 +0100" channel="Eurosport 2">
+  <programme start="20261231095900 +0100" stop="20261231105800 +0100" channel="Eurosport 2">
     <title>Torneo de los Cuatro Trampolines M T26/27 · Oberstdorf - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La parada de Oberstdorf (28 y 29 de diciembre de 2026) es el arranque oficial de la 75.ª edición del Torneo de los Cuatro Trampolines, una de las citas más prestigiosas y mediáticas de todo el invierno deportivo.
@@ -21653,7 +21653,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231110000 +0100" stop="20261231114500 +0100" channel="Eurosport 2">
+  <programme start="20261231105800 +0100" stop="20261231114400 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -21664,7 +21664,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231114500 +0100" stop="20261231123000 +0100" channel="Eurosport 2">
+  <programme start="20261231114400 +0100" stop="20261231122700 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Descenso</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -21675,7 +21675,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231123000 +0100" stop="20261231133000 +0100" channel="Eurosport 2">
+  <programme start="20261231122700 +0100" stop="20261231133200 +0100" channel="Eurosport 2">
     <title>Hall Of Fame Cortina Milán 2026 T2026 · 23/02/2026</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Los Juegos Olímpicos de Cortina Milán han dejado escenas inolvidables para los amantes de los deportes de invierno. Este espacio recuerda los mejores momentos protagonizados por los deportistas en el norte de Italia.</desc>
@@ -21688,7 +21688,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231133000 +0100" stop="20261231153000 +0100" channel="Eurosport 2">
+  <programme start="20261231133200 +0100" stop="20261231153000 +0100" channel="Eurosport 2">
     <title>Masters de Shanghái de snooker T26/27 · Final: Kyren Wilson vs Judd Trump</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Snooker) El Masters de Shanghái se juega del 27 de julio al 2 de agosto en el Luwan Indoor Stadium.
@@ -21727,7 +21727,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20261231174500 +0100" stop="20261231181500 +0100" channel="Eurosport 2">
+  <programme start="20261231174500 +0100" stop="20261231181600 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Descenso</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -21738,7 +21738,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231181500 +0100" stop="20261231190000 +0100" channel="Eurosport 2">
+  <programme start="20261231181600 +0100" stop="20261231190200 +0100" channel="Eurosport 2">
     <title>Copa del mundo de esquí alpino M - Bormio T26/27 · Supergigante</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) Uno de los monumentos más exigentes de la velocidad masculina.
@@ -21749,8 +21749,8 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231190000 +0100" stop="20261231200000 +0100" channel="Eurosport 2">
-    <title>Garmisch - Partenkirchen - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+  <programme start="20261231190200 +0100" stop="20261231200100 +0100" channel="Eurosport 2">
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Garmisch - Partenkirchen - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
@@ -21760,7 +21760,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20261231200000 +0100" stop="20261231210000 +0100" channel="Eurosport 2">
+  <programme start="20261231200100 +0100" stop="20261231210000 +0100" channel="Eurosport 2">
     <title>Lo mejor del Open de Australia</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El Open de Australia abrió a lo grande la temporada tenística del año. Este espacio rememora los mejores momentos del Grand Slam oceánico.
@@ -21849,7 +21849,7 @@
     </star-rating>
   </programme>
   <programme start="20270101030000 +0100" stop="20270101041500 +0100" channel="Eurosport 2">
-    <title>Garmisch - Partenkirchen - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Garmisch - Partenkirchen - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
@@ -21893,7 +21893,7 @@
     </rating>
   </programme>
   <programme start="20270101070000 +0100" stop="20270101081500 +0100" channel="Eurosport 2">
-    <title>Garmisch - Partenkirchen - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Garmisch - Partenkirchen - Trampolín largo</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Alemania</desc>
@@ -34692,16 +34692,13 @@
   </programme>
   <programme start="20261231152500 +0100" stop="20261231200500 +0100" channel="M+ Deportes">
     <title>US Open T2026 · Masculino: Shelton - Alcaraz</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Tenis) Los Grand Slam son los torneos más importantes del circuito del tenis. Cada temporada, cuatro ciudades albergan estos eventos cargados de tradición: Melbourne, París, Londres y Nueva York.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4501250"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231200500 +0100" stop="20261231203500 +0100" channel="M+ Deportes">
     <title>World of free sports T2026 E51</title>
@@ -35116,13 +35113,16 @@
   </programme>
   <programme start="20270102224000 +0100" stop="20270103013000 +0100" channel="M+ Deportes">
     <title>Premier Padel. Madrid T2026 · Final Masculina: Nieto/Yanguas - Galán/Chingotto</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Pádel) Sigue en Movistar Plus+ la temporada Premier Padel 2026, la competición que reúne a las grandes figuras del pádel mundial en un extenso calendario de torneos repartidos por distintos países.</desc>
     <category>Deportes, Pádel</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4459256"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20270103013000 +0100" stop="20270103040500 +0100" channel="M+ Deportes">
     <title>Premier Padel. Madrid T2026 · Final Femenina: Triay/Brea - Josemaría/González</title>
@@ -42602,7 +42602,7 @@
   </programme>
   <programme start="20261231133000 +0100" stop="20261231151900 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 3: Real Madrid - Málaga</title>
-    <sub-title>2026 | TP | ★6.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -42610,9 +42610,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231151900 +0100" stop="20261231162000 +0100" channel="M+ LaLiga">
     <title>Los Otros T1 · Enemigo Al Ghandour</title>
@@ -42631,7 +42628,7 @@
   </programme>
   <programme start="20261231162000 +0100" stop="20261231182000 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 4: Valencia CF - FC Barcelona</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -42639,9 +42636,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231182000 +0100" stop="20261231191500 +0100" channel="M+ LaLiga">
     <title>Soy Leyenda T1 · Samuel Eto`o</title>
@@ -42799,7 +42793,7 @@
       <value>5.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101100100 +0100" stop="20270101110000 +0100" channel="M+ LaLiga">
+  <programme start="20270101100100 +0100" stop="20270101110100 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T5 · Ferran Torres</title>
     <sub-title>2022 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
@@ -42815,7 +42809,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101110000 +0100" stop="20270101125500 +0100" channel="M+ LaLiga">
+  <programme start="20270101110100 +0100" stop="20270101125600 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 11: FC Barcelona - Deportivo Alavés</title>
     <sub-title>2026 | TP | ★8.2/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -42829,7 +42823,7 @@
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101125500 +0100" stop="20270101132500 +0100" channel="M+ LaLiga">
+  <programme start="20270101125600 +0100" stop="20270101132300 +0100" channel="M+ LaLiga">
     <title>Informe Robinson T7 · De Conchi Amancio a Conchi Maradona</title>
     <sub-title>2019 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Hace 50 años se disputó el primer partido de fútbol femenino en España. Ocurrió en Madrid y el encuentro acabó con un resultado de cinco goles a uno a favor del Sizam, un equipo liderado por una adolescente de 13 años de nombre Conchi Sánchez.
@@ -42844,7 +42838,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101132500 +0100" stop="20270101151500 +0100" channel="M+ LaLiga">
+  <programme start="20270101132300 +0100" stop="20270101151100 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 12: Atlético de Madrid - FC Barcelona</title>
     <sub-title>2026 | TP | ★7.8/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -42858,7 +42852,7 @@
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101151500 +0100" stop="20270101162000 +0100" channel="M+ LaLiga">
+  <programme start="20270101151100 +0100" stop="20270101161300 +0100" channel="M+ LaLiga">
     <title>Los Otros T2 · Uruguayos</title>
     <sub-title>2019 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Con tres millones y medio de habitantes, ningún otro país tiene tantos títulos internacionales. Uruguay no es sólo el país más pequeño en ganar un Mundial (dos veces). ¿Qué tiene Uruguay que le hace ser distinto a todos los otros países del mundo?
@@ -42873,7 +42867,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101162000 +0100" stop="20270101181100 +0100" channel="M+ LaLiga">
+  <programme start="20270101161300 +0100" stop="20270101180300 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 13: R. Racing Club - Real Sociedad</title>
     <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Fútbol) Tras vencer a domicilio por primera vez en liga, el Rácing regresa al Sardinero para jugar ante una Real que solo suma una derrota en sus últimos nueve partidos oficiales.
@@ -42887,7 +42881,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101181100 +0100" stop="20270101191000 +0100" channel="M+ LaLiga">
+  <programme start="20270101180300 +0100" stop="20270101190200 +0100" channel="M+ LaLiga">
     <title>Universo Valdano T8 · Antony</title>
     <sub-title>2025 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) El brasileño Antony, delantero del Real Betis, se sienta junto a Jorge Valdano para repasar la trayectoria de este joven y destacado jugador.
@@ -42903,7 +42897,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101191000 +0100" stop="20270101210700 +0100" channel="M+ LaLiga">
+  <programme start="20270101190200 +0100" stop="20270101210000 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 14: Elche CF - Atlético de Madrid</title>
     <sub-title>2026 | TP | ★7.8/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -42917,7 +42911,7 @@
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101210700 +0100" stop="20270101213600 +0100" channel="M+ LaLiga">
+  <programme start="20270101210000 +0100" stop="20270101213200 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E18</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -42928,7 +42922,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270101213600 +0100" stop="20270101233700 +0100" channel="M+ LaLiga">
+  <programme start="20270101213200 +0100" stop="20270101233200 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 15: FC Barcelona - RC Celta</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -42942,7 +42936,7 @@
       <value>8.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101233700 +0100" stop="20270102000500 +0100" channel="M+ LaLiga">
+  <programme start="20270101233200 +0100" stop="20270102000500 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E18</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -42953,7 +42947,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102000500 +0100" stop="20270102021000 +0100" channel="M+ LaLiga">
+  <programme start="20270102000500 +0100" stop="20270102020900 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 15: Atlético de Madrid - Real Betis</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -42967,7 +42961,7 @@
       <value>8.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102021000 +0100" stop="20270102024000 +0100" channel="M+ LaLiga">
+  <programme start="20270102020900 +0100" stop="20270102024100 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E18</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -42978,7 +42972,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102024000 +0100" stop="20270102043000 +0100" channel="M+ LaLiga">
+  <programme start="20270102024100 +0100" stop="20270102043100 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 15: Sevilla FC - Málaga CF</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -42992,7 +42986,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102043000 +0100" stop="20270102050000 +0100" channel="M+ LaLiga">
+  <programme start="20270102043100 +0100" stop="20270102050300 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E18</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -43003,7 +42997,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102050000 +0100" stop="20270102064700 +0100" channel="M+ LaLiga">
+  <programme start="20270102050300 +0100" stop="20270102064900 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 16: Málaga CF - FC Barcelona</title>
     <sub-title>2026 | TP | ★8.2/10</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -43017,7 +43011,7 @@
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102064700 +0100" stop="20270102080000 +0100" channel="M+ LaLiga">
+  <programme start="20270102064900 +0100" stop="20270102080000 +0100" channel="M+ LaLiga">
     <title>Los Otros T2 · España antes del Tiquitaca</title>
     <sub-title>2019 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Los Otros se sumerge de lleno en una era desconocida para millones de aficionados, plena de historias y personajes increíbles que pertenecen a un fútbol español difícilmente reconocible a día de hoy.
@@ -48834,7 +48828,7 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101193000 +0100" stop="20270101202500 +0100" channel="M+ Vamos">
+  <programme start="20270101193000 +0100" stop="20270101202200 +0100" channel="M+ Vamos">
     <title>Informe Plus+. Ahora Quini</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) El asturiano Quini conquistó a la afición del Sporting y la del Barça gracias a sus goles, pero también por su carácter cercano. En 1981, solo unos días después del fallido intento de golpe de estado, el delantero centro azulgrana fue secuestrado.
@@ -48848,7 +48842,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101202500 +0100" stop="20270101220000 +0100" channel="M+ Vamos">
+  <programme start="20270101202200 +0100" stop="20270101215500 +0100" channel="M+ Vamos">
     <title>Brasil 2002: la verdadera historia</title>
     <sub-title>2022 | TP | ★6.4/10</sub-title>
     <desc>(Documentales,Deportes) Después de la derrota ante Francia en la final de 98, la selección brasileña fue rechazada como nunca. Cuatro años después, en la Copa del Mundo de 2002, Scolari toma la decisión de competir con un equipo joven, lleno de esperanzas e incertidumbres.
@@ -48865,8 +48859,8 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270101220000 +0100" stop="20270102010000 +0100" channel="M+ Vamos">
-    <title>Cuartos de Final: BYU Cougars - Georgia Bulldogs T26/27 · NCAA Football Bowl Games</title>
+  <programme start="20270101215500 +0100" stop="20270102005300 +0100" channel="M+ Vamos">
+    <title>DIRECTO Cuartos de Final: BYU Cougars - Georgia Bulldogs T26/27 · NCAA Football Bowl Games</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol americano) Los mejores partidos de fútbol americano universitario incluidas las Bowls más destacadas y las semifinales por el Campeonato Nacional.</desc>
     <category>Deportes, Fútbol americano</category>
@@ -48875,7 +48869,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102010000 +0100" stop="20270102030500 +0100" channel="M+ Vamos">
+  <programme start="20270102005300 +0100" stop="20270102025800 +0100" channel="M+ Vamos">
     <title>Next Gen ATP Finals T2026 · Final: Landaluce - Blanch</title>
     <sub-title>2026 | TP | ★6.6/10</sub-title>
     <desc>(Deportes,Tenis) Los Masters 1000 son los torneos más importantes después de los Grand Slam y forman parte del ATP Tour. Se celebran en Norteamérica, Europa y Asia y se juegan en pista rápida y tierra batida. El Campeón consigue 1000 puntos para el ranking ATP.</desc>
@@ -48888,7 +48882,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102030500 +0100" stop="20270102031800 +0100" channel="M+ Vamos">
+  <programme start="20270102025800 +0100" stop="20270102031100 +0100" channel="M+ Vamos">
     <title>Top Bakalá T26/27 E17</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -48900,7 +48894,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102031800 +0100" stop="20270102050600 +0100" channel="M+ Vamos">
+  <programme start="20270102031100 +0100" stop="20270102050700 +0100" channel="M+ Vamos">
     <title>Euroliga de baloncesto T26/27 · Jornada 20: Efes - FC Barcelona</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
@@ -48914,7 +48908,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102050600 +0100" stop="20270102065200 +0100" channel="M+ Vamos">
+  <programme start="20270102050700 +0100" stop="20270102064900 +0100" channel="M+ Vamos">
     <title>Premier League T26/27 · Jornada 18: Fulham - Arsenal</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Fulham de Arbeloa, sin victorias desde el mes de octubre y en puestos de descenso, se mide a un Arsenal líder que con un triunfo sacaría seis puntos al City, segundo.
@@ -48925,7 +48919,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102065200 +0100" stop="20270102084500 +0100" channel="M+ Vamos">
+  <programme start="20270102064900 +0100" stop="20270102084500 +0100" channel="M+ Vamos">
     <title>Euroliga de baloncesto T26/27 · Jornada 20: Real Madrid - Dubai</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 20 mejores equipos del continente luchan por el título de la Euroliga, que este año se decidirá en la Final 4 de Abu Dabi. La armada española estará compuesta por Real Madrid, Barça, Valencia y Baskonia.
@@ -49687,7 +49681,7 @@
   </programme>
   <programme start="20261231134500 +0100" stop="20261231143800 +0100" channel="Movistar Plus">
     <title>Madonna &amp; Graham: Confessions II</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Documentales,Música) Madonna habla con más franqueza que nunca, explorando su nueva música, su proceso creativo, su vida familiar, su espiritualidad y su ambición inquebrantable.
 · País: Reino Unido
 · Dirección: Karen McGann.</desc>
@@ -49697,7 +49691,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>5.6/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20261231143800 +0100" stop="20261231153000 +0100" channel="Movistar Plus">
@@ -55014,7 +55008,7 @@
   </programme>
   <programme start="20261231132000 +0100" stop="20261231154500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 11: Europa - Atlético de Madrid B</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -55022,13 +55016,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231154500 +0100" stop="20261231180000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 12: Extremadura - Pontevedra</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -55036,9 +55027,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20261231180000 +0100" stop="20261231201500 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 12: Logroñés - Arenas Club</title>
