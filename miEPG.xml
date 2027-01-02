@@ -13526,7 +13526,7 @@
   </programme>
   <programme start="20270102153400 +0100" stop="20270102155000 +0100" channel="DAZN 1">
     <title>Premier Corner by Guiness 0,0 · Mikel Arteta</title>
-    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Entrevista a Mikel Arteta, técnico del Arsenal que ha vuelto a ilusionar a la afición 'gunner' y promete hacer grandes cosas en el conjunto del norte de Londres.
 · País: España</desc>
     <category>Deportes, Programa deportes</category>
@@ -13535,7 +13535,7 @@
       <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.4/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
   <programme start="20270102155000 +0100" stop="20270102175600 +0100" channel="DAZN 1">
@@ -13594,7 +13594,7 @@
     <desc>(Deportes,Fútbol) La Ligue 1 celebra esta temporada la 89ª edición. El PSG es el defensor del título.
 · País: Francia</desc>
     <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M1218162V4483142"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/M2747937V4483142"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -15429,29 +15429,23 @@
   </programme>
   <programme start="20270102092000 +0100" stop="20270102111500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Japón T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★5.8/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4364132"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102111500 +0100" stop="20270102132500 +0100" channel="DAZN F1">
     <title>Mundial de Fórmula 1 T2023 · GP de Hungría: Carrera</title>
-    <sub-title>2023 | TP | ★6.0/10</sub-title>
+    <sub-title>2023 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2023 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4113425"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102132500 +0100" stop="20270102155000 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Baréin T2026 · Carrera</title>
@@ -16155,16 +16149,13 @@
   </programme>
   <programme start="20270106062000 +0100" stop="20270106081500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Japón T2025 · Carrera</title>
-    <sub-title>2025 | TP | ★5.8/10</sub-title>
+    <sub-title>2025 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2025 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4364132"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
   </programme>
   <programme start="20270106081500 +0100" stop="20270106084000 +0100" channel="DAZN F1">
     <title>True Driver T2024 · Ayrton Senna: 30 años de Eterna Leyenda</title>
@@ -20969,7 +20960,7 @@
     </rating>
   </programme>
   <programme start="20270102094500 +0100" stop="20270102111500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
@@ -20980,7 +20971,7 @@
     </rating>
   </programme>
   <programme start="20270102111500 +0100" stop="20270102124500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Esprín (10km) T26/27 · Copa del mundo de biatlón M - Pokljuka</title>
+    <title>Copa del mundo de biatlón M - Pokljuka T26/27 · Esprín (10km)</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
@@ -21046,7 +21037,7 @@
     </rating>
   </programme>
   <programme start="20270102190000 +0100" stop="20270102200000 +0100" channel="Eurosport 1">
-    <title>Esprín (10km) T26/27 · Copa del mundo de biatlón M - Pokljuka</title>
+    <title>Copa del mundo de biatlón M - Pokljuka T26/27 · Esprín (10km)</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
@@ -21079,7 +21070,7 @@
     </rating>
   </programme>
   <programme start="20270102230000 +0100" stop="20270102233000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
@@ -21112,7 +21103,7 @@
     </rating>
   </programme>
   <programme start="20270103013000 +0100" stop="20270103023000 +0100" channel="Eurosport 1">
-    <title>Esprín (10km) T26/27 · Copa del mundo de biatlón M - Pokljuka</title>
+    <title>Copa del mundo de biatlón M - Pokljuka T26/27 · Esprín (10km)</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
@@ -21123,7 +21114,7 @@
     </rating>
   </programme>
   <programme start="20270103023000 +0100" stop="20270103031500 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
@@ -21156,7 +21147,7 @@
     </rating>
   </programme>
   <programme start="20270103050000 +0100" stop="20270103060000 +0100" channel="Eurosport 1">
-    <title>Esprín (10km) T26/27 · Copa del mundo de biatlón M - Pokljuka</title>
+    <title>Copa del mundo de biatlón M - Pokljuka T26/27 · Esprín (10km)</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
@@ -21207,7 +21198,7 @@
     </rating>
   </programme>
   <programme start="20270103083000 +0100" stop="20270103090000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
@@ -21515,7 +21506,7 @@
     </rating>
   </programme>
   <programme start="20270104173000 +0100" stop="20270104191500 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Flachau</title>
+    <title>DIRECTO Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino F - Flachau</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La estación austriaca de Flachau acoge una nueva cita de la Copa del mundo.
 · País: Austria</desc>
@@ -22058,7 +22049,7 @@
     </rating>
   </programme>
   <programme start="20270102101500 +0100" stop="20270102112500 +0100" channel="Eurosport 2">
-    <title>DIRECTO 20km Salida en masa estilo clásico T26/27 · Copa del mundo de esquí de fondo F - Les Rousses</title>
+    <title>Copa del mundo de esquí de fondo F - Les Rousses T26/27 · 20km Salida en masa estilo clásico</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) Por primera vez en la historia, la estación francesa abre y forma parte del Tour de Ski.
 · País: Francia</desc>
@@ -22104,7 +22095,7 @@
     </star-rating>
   </programme>
   <programme start="20270102140500 +0100" stop="20270102151500 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo clásico T26/27 · Copa del mundo de esquí de fondo - Les Rousses</title>
+    <title>DIRECTO 20km Salida en masa estilo clásico T26/27 · Copa del mundo de esquí de fondo - Les Rousses</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí de fondo) Por primera vez en la historia, la estación francesa abre y forma parte del Tour de Ski.
 · País: Francia</desc>
@@ -22137,7 +22128,7 @@
     </rating>
   </programme>
   <programme start="20270102171500 +0100" stop="20270102174500 +0100" channel="Eurosport 2">
-    <title>Esprín (10km) T26/27 · Copa del mundo de biatlón M - Pokljuka</title>
+    <title>Copa del mundo de biatlón M - Pokljuka T26/27 · Esprín (10km)</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
@@ -22170,7 +22161,7 @@
     </rating>
   </programme>
   <programme start="20270102190000 +0100" stop="20270102193000 +0100" channel="Eurosport 2">
-    <title>Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
@@ -22291,7 +22282,7 @@
     </rating>
   </programme>
   <programme start="20270103040000 +0100" stop="20270103044500 +0100" channel="Eurosport 2">
-    <title>Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
@@ -22324,7 +22315,7 @@
     </rating>
   </programme>
   <programme start="20270103064500 +0100" stop="20270103073000 +0100" channel="Eurosport 2">
-    <title>Eslalon gigante - 1ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 1ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
@@ -33956,7 +33947,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102075000 +0100" stop="20270102092300 +0100" channel="M+ Comedia">
+  <programme start="20270102075000 +0100" stop="20270102092200 +0100" channel="M+ Comedia">
     <title>Objetivo: Bin Laden</title>
     <sub-title>2016 | ⑦ | ★6.0/10</sub-title>
     <desc>(Cine,Comedia) Basada en la verdadera historia de Gary Faulkner, un exconvicto que intenta 11 veces viajar a la región de Pakistán para dar caza a Osama Bin Laden con sólo una espada.
@@ -33975,7 +33966,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102092300 +0100" stop="20270102111700 +0100" channel="M+ Comedia">
+  <programme start="20270102092200 +0100" stop="20270102111700 +0100" channel="M+ Comedia">
     <title>Abracadaver</title>
     <sub-title>2024 | ⑫ | ★6.0/10</sub-title>
     <desc>(Cine,Comedia) Tres hermanos magos se reúnen para salvar a su padre. En la "Noche de los Muertos", deben robar una momia de una fortaleza, enfrentando peligros que desafían su habilidad y ponen en juego su lealtad y legado familiar.
@@ -33991,7 +33982,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102111700 +0100" stop="20270102131700 +0100" channel="M+ Comedia">
+  <programme start="20270102111700 +0100" stop="20270102131600 +0100" channel="M+ Comedia">
     <title>Espías</title>
     <sub-title>2015 | ⑯ | ★7.2/10</sub-title>
     <desc>(Cine,Comedia) Susan Cooper es una analista de la CIA que ayuda al agente secreto Bradley Fine a realizar sus misiones. Cuando Fine desaparece, Cooper se ofrecerá voluntaria para abandonar las oficinas centrales.
@@ -34011,7 +34002,7 @@
       <value>7.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102131700 +0100" stop="20270102145400 +0100" channel="M+ Comedia">
+  <programme start="20270102131600 +0100" stop="20270102145300 +0100" channel="M+ Comedia">
     <title>Mr. Deeds</title>
     <sub-title>2002 | TP | ★6.4/10</sub-title>
     <desc>(Cine,Comedia) El buenazo de Deeds es un tipo dulce y adorable que lleva una vida sencilla como pizzero de un pueblo de Nueva Inglaterra, donde se ha convertido en una celebridad por su particular manera de entretener a sus clientes recitándoles poemas.
@@ -34031,7 +34022,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102145400 +0100" stop="20270102162800 +0100" channel="M+ Comedia">
+  <programme start="20270102145300 +0100" stop="20270102162800 +0100" channel="M+ Comedia">
     <title>Si la cosa funciona</title>
     <sub-title>2009 | ⑦ | ★7.2/10</sub-title>
     <desc>(Cine,Comedia) Un excéntrico y maduro hombre de Nueva York abandona su acomodada vida para llevar una existencia más bohemia. De este modo conocerá a una bella joven del sur y todo ello desemboca en una serie de enredos personales y sentimentales.
@@ -34090,24 +34081,22 @@
       <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102194100 +0100" stop="20270102201300 +0100" channel="M+ Comedia">
-    <title>Ilustres ignorantes T20 · La inteligencia</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
-    <desc>(Entretenimiento,Humor) Los cómicos Patricia Conde y Dani Rovira visitan el plató de “Ilustres Ignorantes Viajeros” desde Bilbao para hablar de “La inteligencia” ¿Cómo definirían su inteligencia? ¿Cómo será nuestra vida dentro de 20 años con la inteligencia artificial?
+  <programme start="20270102194100 +0100" stop="20270102201000 +0100" channel="M+ Comedia">
+    <title>Leo Talks T7 · Crimen desorganizado</title>
+    <sub-title>2026 | ⑫ | ★6.4/10</sub-title>
+    <desc>(Entretenimiento,Humor) Leo desmonta la idea de que vivimos tiempos más peligrosos. Entre quinquis, radiocasetes robados, alarmas absurdas, contraseñas ridículas y estafas online, demuestra que hay menos atracos que antes, aunque seguimos viviendo con más miedo que nunca.
 · País: España
-· Presenta: Javier Coronas.
-· Dirección: Javier Coronas.
-· Productora: Movistar+.</desc>
+· Presenta: Leo Harlem.</desc>
     <category>Entretenimiento, Humor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525485"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504307"/>
     <rating system="ES">
-      <value>16</value>
+      <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102201300 +0100" stop="20270102220000 +0100" channel="M+ Comedia">
+  <programme start="20270102201000 +0100" stop="20270102215600 +0100" channel="M+ Comedia">
     <title>Los Cazafantasmas</title>
     <sub-title>1984 | TP | ★7.8/10</sub-title>
     <desc>(Cine,Fantástico) Tras ser expulsados de la universidad donde realizan sus trabajos de investigación, tres parapsicólogos deciden montar un negocio dedicado a liberar Nueva York de todo tipo de fenómenos psíquicos.
@@ -34127,7 +34116,7 @@
       <value>7.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102220000 +0100" stop="20270102234900 +0100" channel="M+ Comedia">
+  <programme start="20270102215600 +0100" stop="20270102234500 +0100" channel="M+ Comedia">
     <title>Cazafantasmas II</title>
     <sub-title>1989 | TP | ★7.6/10</sub-title>
     <desc>(Cine,Acción) Cinco años después de salvar a la ciudad de Nueva York de la mayor amenaza sobrenatural de la historia, los Cazafantasmas han pasado al olvido ante la ausencia de amenazas ectoplásmicas en la ciudad.
@@ -34147,7 +34136,7 @@
       <value>7.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102234900 +0100" stop="20270102235500 +0100" channel="M+ Comedia">
+  <programme start="20270102234500 +0100" stop="20270102235100 +0100" channel="M+ Comedia">
     <title>Se tiene que morir mucha gente (Extras) T1 E3 · ¿Qué hay en mi bolso?</title>
     <sub-title>2026 | ⑯ | ★6.2/10</sub-title>
     <desc>(Series,Making of) El equipo de la serie nos cuenta detalles del proyecto.</desc>
@@ -34160,7 +34149,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102235500 +0100" stop="20270103012000 +0100" channel="M+ Comedia">
+  <programme start="20270102235100 +0100" stop="20270103011600 +0100" channel="M+ Comedia">
     <title>Ali G anda suelto</title>
     <sub-title>2002 | ⑱ | ★6.4/10</sub-title>
     <desc>(Cine,Comedia) Ali G moviliza a todos los suyos para entrar en política cuando se anuncia el cierre del centro de ocio de su barrio.
@@ -34179,7 +34168,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103012000 +0100" stop="20270103023100 +0100" channel="M+ Comedia">
+  <programme start="20270103011600 +0100" stop="20270103022700 +0100" channel="M+ Comedia">
     <title>Saturday Night Live T52 · Jalen Brunson / KATSEYE</title>
     <sub-title>2026 | ⑦ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Humor) El campeón de la NBA Jalen Brunson debuta como anfitrión de “Saturday Night Live”. KATSEYE será el invitado musical. El grupo femenino global, nominado a los Premios Grammy, lanzó recientemente su tercer EP, “WILD”,.
@@ -34193,7 +34182,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103023100 +0100" stop="20270103042100 +0100" channel="M+ Comedia">
+  <programme start="20270103022700 +0100" stop="20270103041800 +0100" channel="M+ Comedia">
     <title>Los amos de la noticia</title>
     <sub-title>2013 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Comedia) El periodista Ron Burgundy, el hombre del tiempo Brick Tamland, el reportero Brian Fantana y el chico de los deportes Champ Kind vuelven a unir fuerzas para enfrentarse a un reto aún más difícil: trabajar en el primer canal de noticias 24 horas.
@@ -34213,7 +34202,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103042100 +0100" stop="20270103053900 +0100" channel="M+ Comedia">
+  <programme start="20270103041800 +0100" stop="20270103053600 +0100" channel="M+ Comedia">
     <title>Un mundo maravilloso</title>
     <sub-title>2024 | ⑫ | ★6.2/10</sub-title>
     <desc>(Cine,Ciencia ficción) En un futuro no muy lejano donde los humanos dependen completamente de los robots, Max decide ganar dinero rápido secuestrando un robot de última generación para venderlo por piezas. Pero todo sale mal.
@@ -34231,6 +34220,26 @@
     </rating>
     <star-rating system="ES">
       <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270103053600 +0100" stop="20270103053900 +0100" channel="M+ Comedia">
+    <title>Las irresponsables</title>
+    <sub-title>2025 | ⑫ | ★5.8/10</sub-title>
+    <desc>(Cine,Drama) Nuria, Lila y Andrea son tres mujeres en crisis a las que les prestan una lujosa casa para pasar el fin de semana. Después de la primera noche todo cambia cuando las inseguridades, secretos e impulsos irrefrenables de cada una saltan por los aires.
+· País: España
+· Dirección: Laura Mañá.
+· Reparto: Laia Marull, Betsy Túrnez, Àgata Roca, Berto Romero, Jordi Sánchez.
+· Guion: Laura Mañá, Marta Buchaca.
+· Música: Xavier Capellas.
+· Producción: Ibon Cormenzana, Ignasi Estapé.
+· Productora: Afrodita Audiovisual, A.I.E, Arcadia Motion Pictures.</desc>
+    <category>Cine, Drama</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4428833"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20270103053900 +0100" stop="20270103070600 +0100" channel="M+ Comedia">
@@ -35673,16 +35682,13 @@
   </programme>
   <programme start="20270102123000 +0100" stop="20270102150200 +0100" channel="M+ Deportes">
     <title>MLB T2026 · World Series: Tampa Bay Rays - Milwaukee Brewers (Partido 5)</title>
-    <sub-title>2026 | TP | ★7.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Béisbol) Las grandes Ligas de Béisbol tienen un lugar privilegiado en Movistar +, donde ofrecemos los mejores partidos de cada jornada entre los equipos más destacados de la Liga Americana y de la Liga Nacional. Incluida la cita más importante, las World Series.</desc>
     <category>Deportes, Béisbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4512900"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>7.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102150200 +0100" stop="20270102180400 +0100" channel="M+ Deportes">
     <title>NHL T25/26 · Stanley Cup: Las Vegas G. Knights - Carolina Hurricanes (Partido 6)</title>
@@ -36279,13 +36285,16 @@
   </programme>
   <programme start="20270105181500 +0100" stop="20270105195300 +0100" channel="M+ Deportes">
     <title>Torneo de Viena T2026 · Final: De Miñaur - Alcaraz</title>
-    <sub-title>2026 | TP</sub-title>
+    <sub-title>2026 | TP | ★7.0/10</sub-title>
     <desc>(Deportes,Tenis) Los mejores tenistas recorren las pistas de todo el mundo luchando por ir sumando puntos que les aúpen a lo más alto del Ranking ATP. En arcilla, en hierba o en pista dura estos torneos se agrupan en cuatro categorías: 250, 500, 1000 y Grand Slams.</desc>
     <category>Deportes, Tenis</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4515469"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>7.0/10</value>
+    </star-rating>
   </programme>
   <programme start="20270105195300 +0100" stop="20270105205300 +0100" channel="M+ Deportes">
     <title>Vamos al Frontón T2026 · Altuna III/Ezkurdia // Zabala/Rezusta (Bilbo)</title>
@@ -44585,7 +44594,7 @@
   <programme start="20270102182000 +0100" stop="20270102203000 +0100" channel="M+ LaLiga">
     <title>DIRECTO Jornada 18: Real Sociedad - CA Osasuna T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2027 | TP</sub-title>
-    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+    <desc>(Deportes,Fútbol) Real Sociedad y Osasuna abren 2027 en Anoeta. Los donostiarras buscan un triunfo para meterse en puestos europeos. Osasuna arranca el año con seis puntos sobre el descenso.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4491143"/>
@@ -44742,7 +44751,7 @@
   <programme start="20270103091600 +0100" stop="20270103111000 +0100" channel="M+ LaLiga">
     <title>Jornada 18: Real Sociedad - CA Osasuna T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2027 | TP</sub-title>
-    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+    <desc>(Deportes,Fútbol) Real Sociedad y Osasuna abren 2027 en Anoeta. Los donostiarras buscan un triunfo para meterse en puestos europeos. Osasuna arranca el año con seis puntos sobre el descenso.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4491143"/>
@@ -45098,7 +45107,7 @@
   <programme start="20270104220500 +0100" stop="20270105000000 +0100" channel="M+ LaLiga">
     <title>Jornada 18: Real Sociedad - CA Osasuna T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2027 | TP</sub-title>
-    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+    <desc>(Deportes,Fútbol) Real Sociedad y Osasuna abren 2027 en Anoeta. Los donostiarras buscan un triunfo para meterse en puestos europeos. Osasuna arranca el año con seis puntos sobre el descenso.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4491143"/>
@@ -45344,7 +45353,7 @@
   <programme start="20270105161000 +0100" stop="20270105180500 +0100" channel="M+ LaLiga">
     <title>Jornada 18: Real Sociedad - CA Osasuna T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2027 | TP</sub-title>
-    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+    <desc>(Deportes,Fútbol) Real Sociedad y Osasuna abren 2027 en Anoeta. Los donostiarras buscan un triunfo para meterse en puestos europeos. Osasuna arranca el año con seis puntos sobre el descenso.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4491143"/>
@@ -46052,7 +46061,7 @@
   <programme start="20270102182400 +0100" stop="20270102203000 +0100" channel="M+ LaLiga HDR">
     <title>Jornada 18: Real Sociedad - CA Osasuna T26/27 · LALIGA EA SPORTS</title>
     <sub-title>2027 | TP</sub-title>
-    <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
+    <desc>(Deportes,Fútbol) Real Sociedad y Osasuna abren 2027 en Anoeta. Los donostiarras buscan un triunfo para meterse en puestos europeos. Osasuna arranca el año con seis puntos sobre el descenso.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4491143"/>
@@ -50292,7 +50301,7 @@
   </programme>
   <programme start="20270102105000 +0100" stop="20270102132000 +0100" channel="M+ Vamos 3">
     <title>FIBA Women's Basketball World Cup. Alemania 2026 T2026 · Final: USA - Francia</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Las mejores jugadoras del mundo competirán del 4 al 13 de septiembre por llevarse la gloria en el mundial femenino de baloncesto. Berlín será sede de una competición en la que la selección española parte como una de las favoritas para llevarse el título.
 · País: Estados Unidos</desc>
     <category>Deportes, Baloncesto</category>
@@ -50300,9 +50309,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102132000 +0100" stop="20270102141500 +0100" channel="M+ Vamos 3">
     <title>Informe Plus+. Conchita 1994</title>
@@ -51983,7 +51989,7 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102200000 +0100" stop="20270102203000 +0100" channel="Movistar Plus">
+  <programme start="20270102200000 +0100" stop="20270102203300 +0100" channel="Movistar Plus">
     <title>DIRECTO 02/01/2027 Tramo 2 T26/27 · DeportePlus Sábado</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) De la mano de Iñaki Aguirregabiria, el programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
@@ -51994,21 +52000,19 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102203000 +0100" stop="20270102210200 +0100" channel="Movistar Plus">
-    <title>Ilustres ignorantes T20 · Los fantasmas</title>
-    <sub-title>2026 | ⑯ | ★6.4/10</sub-title>
-    <desc>(Entretenimiento,Humor) La cómica Raquel Hervás y el actor Adam Jezierski visitan Ilustres para hablar de “Fantasmas” ¿Qué harían si vieran un fantasma en casa: huir, hablarle, cobrarle alquiler…? Si pudieran invocar al fantasma de una celebridad, ¿a quién llamarían?
+  <programme start="20270102203300 +0100" stop="20270102210200 +0100" channel="Movistar Plus">
+    <title>Leo Talks T7 · Sayonara, Humanidad</title>
+    <sub-title>2026 | ⑫ | ★7.2/10</sub-title>
+    <desc>(Entretenimiento,Humor) Leo imagina el fin del mundo con el humor que le caracteriza: sectas, bulos, científicos catastrofistas, gente que se casa con objetos insólitos, tecnologías que nos vuelven más dependientes y una humanidad empeñada en extinguirse por méritos propios.
 · País: España
-· Presenta: Javier Coronas.
-· Dirección: Javier Coronas.
-· Productora: Movistar+.</desc>
+· Presenta: Leo Harlem.</desc>
     <category>Entretenimiento, Humor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4515816"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504307"/>
     <rating system="ES">
-      <value>16</value>
+      <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.4/10</value>
+      <value>7.2/10</value>
     </star-rating>
   </programme>
   <programme start="20270102210200 +0100" stop="20270102213100 +0100" channel="Movistar Plus">
@@ -52046,7 +52050,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102225500 +0100" stop="20270103002500 +0100" channel="Movistar Plus">
+  <programme start="20270102225500 +0100" stop="20270103002900 +0100" channel="Movistar Plus">
     <title>02/01/2027 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
@@ -52057,21 +52061,19 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103002500 +0100" stop="20270103005600 +0100" channel="Movistar Plus">
-    <title>Ilustres ignorantes T20 · La inteligencia</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
-    <desc>(Entretenimiento,Humor) Los cómicos Patricia Conde y Dani Rovira visitan el plató de “Ilustres Ignorantes Viajeros” desde Bilbao para hablar de “La inteligencia” ¿Cómo definirían su inteligencia? ¿Cómo será nuestra vida dentro de 20 años con la inteligencia artificial?
+  <programme start="20270103002900 +0100" stop="20270103005600 +0100" channel="Movistar Plus">
+    <title>Leo Talks T7 · Sayonara, Humanidad</title>
+    <sub-title>2026 | ⑫ | ★7.2/10</sub-title>
+    <desc>(Entretenimiento,Humor) Leo imagina el fin del mundo con el humor que le caracteriza: sectas, bulos, científicos catastrofistas, gente que se casa con objetos insólitos, tecnologías que nos vuelven más dependientes y una humanidad empeñada en extinguirse por méritos propios.
 · País: España
-· Presenta: Javier Coronas.
-· Dirección: Javier Coronas.
-· Productora: Movistar+.</desc>
+· Presenta: Leo Harlem.</desc>
     <category>Entretenimiento, Humor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525485"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504307"/>
     <rating system="ES">
-      <value>16</value>
+      <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.2/10</value>
     </star-rating>
   </programme>
   <programme start="20270103005600 +0100" stop="20270103022400 +0100" channel="Movistar Plus">
@@ -58596,7 +58598,7 @@
   </programme>
   <programme start="20270102102000 +0100" stop="20270102130000 +0100" channel="Primera Federación">
     <title>Primera Federación T26/27 · Jornada 15: Huesca - Murcia</title>
-    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -58604,9 +58606,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102130000 +0100" stop="20270102151500 +0100" channel="Primera Federación">
     <title>DIRECTO Jornada 18: Mirandés - Cultural T26/27 · Primera Federación</title>
@@ -65689,7 +65688,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102075400 +0100" stop="20270102084000 +0100" channel="Telecinco">
+  <programme start="20270102075400 +0100" stop="20270102084100 +0100" channel="Telecinco">
     <title>Love Shopping TV</title>
     <sub-title>2024 | TP | ★6.0/10</sub-title>
     <desc>(Ocio y Aficiones,Televenta) Espacio de teletienda en el que se ofrecen demostraciones de productos, que se pueden adquirir llamando por teléfono.
@@ -65703,7 +65702,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102084000 +0100" stop="20270102094000 +0100" channel="Telecinco">
+  <programme start="20270102084100 +0100" stop="20270102094300 +0100" channel="Telecinco">
     <title>Más Que Coches T32 E1</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Entretenimiento,Magacín) Espacio informativo dedicado al mundo del motor que se adentra en todos los ámbitos relacionados con los automóviles, como el deporte o los nuevos modelos de coches. Incluye entrevistas en profundidad sobre el sector del motor.
@@ -65714,7 +65713,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102094000 +0100" stop="20270102104500 +0100" channel="Telecinco">
+  <programme start="20270102094300 +0100" stop="20270102104500 +0100" channel="Telecinco">
     <title>Got Talent: All-Stars. Momentazos T1 E1</title>
     <sub-title>2023 | ⑦ | ★5.6/10</sub-title>
     <desc>(Entretenimiento,Concurso) Selección de los mejores momentos del concurso que busca a los mejores entre los finalistas de otras ediciones de ‘Got Talent’.
@@ -65728,7 +65727,7 @@
       <value>5.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102104500 +0100" stop="20270102114500 +0100" channel="Telecinco">
+  <programme start="20270102104500 +0100" stop="20270102114900 +0100" channel="Telecinco">
     <title>Got Talent: All-Stars. Momentazos T1 E2</title>
     <sub-title>2023 | ⑦ | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Concurso) Selección de los mejores momentos del concurso que busca a los mejores entre los finalistas de otras ediciones de ‘Got Talent’.
@@ -65742,7 +65741,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102114500 +0100" stop="20270102150000 +0100" channel="Telecinco">
+  <programme start="20270102114900 +0100" stop="20270102150000 +0100" channel="Telecinco">
     <title>Got Talent España T11 E9</title>
     <sub-title>2026 | ⑦ | ★6.4/10</sub-title>
     <desc>(Entretenimiento,Concurso) Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.
