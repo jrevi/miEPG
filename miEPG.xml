@@ -13511,7 +13511,7 @@
     </star-rating>
   </programme>
   <programme start="20270102132000 +0100" stop="20270102153400 +0100" channel="DAZN 1">
-    <title>DIRECTO Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -13539,7 +13539,7 @@
     </star-rating>
   </programme>
   <programme start="20270102155000 +0100" stop="20270102175600 +0100" channel="DAZN 1">
-    <title>DIRECTO Jornada 19: Arsenal - Ipswich Town T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Arsenal - Ipswich Town</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -13744,7 +13744,7 @@
     </star-rating>
   </programme>
   <programme start="20270103223400 +0100" stop="20270104003500 +0100" channel="DAZN 1">
-    <title>Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -13933,7 +13933,7 @@
     </rating>
   </programme>
   <programme start="20270105182000 +0100" stop="20270105202000 +0100" channel="DAZN 1">
-    <title>Jornada 19: Arsenal - Ipswich Town T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Arsenal - Ipswich Town</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -14404,7 +14404,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20270102155000 +0100" stop="20270102175300 +0100" channel="DAZN 2">
-    <title>DIRECTO Jornada 19: Liverpool - Coventry City T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Liverpool - Coventry City</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -14621,7 +14621,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20270102155000 +0100" stop="20270102180000 +0100" channel="DAZN 3">
-    <title>DIRECTO Jornada 19: Nottingham Forest - Fulham T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Nottingham Forest - Fulham</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -14791,7 +14791,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20270102155000 +0100" stop="20270102170000 +0100" channel="DAZN 4">
-    <title>DIRECTO Jornada 19: Brentford - Crystal Palace T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brentford - Crystal Palace</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) El torneo doméstico de clubes más visto del planeta destaca por su alta competitividad, ritmo físico intenso y estrellas mundiales sobre el césped. El Arsenal es el defensor de la corona.
 · País: Reino Unido</desc>
@@ -15472,16 +15472,13 @@
   </programme>
   <programme start="20270102161500 +0100" stop="20270102172500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de España. Madrid T2026 · Box, Box</title>
-    <sub-title>2026 | TP | ★5.6/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Motor) Vuelven las rectas frenéticas, las curvas imposibles y los adelantamientos al límite: ya está aquí el Mundial de Fórmula 1. La temporada 2026 promete más emoción y espectáculo que nunca.</desc>
     <category>Deportes, Motor</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4498940"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>5.6/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102172500 +0100" stop="20270102183500 +0100" channel="DAZN F1">
     <title>Mundial F1 - GP de Singapur T2026 · Sprint</title>
@@ -16322,7 +16319,7 @@
     </star-rating>
   </programme>
   <programme start="20270102154500 +0100" stop="20270102161500 +0100" channel="DAZN LaLiga 2">
-    <title>DIRECTO Levante - Valencia T26/27 · DAZN Previa</title>
+    <title>DAZN Previa T26/27 · Levante - Valencia</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Toda la información previa a los partidos que va a emitir DAZN. Las noticias, las estadísticas, el análisis y los datos necesarios para disfrutar más de los encuentros.
 · País: España</desc>
@@ -16333,7 +16330,7 @@
     </rating>
   </programme>
   <programme start="20270102161500 +0100" stop="20270102181500 +0100" channel="DAZN LaLiga 2">
-    <title>DIRECTO Jornada 18: Levante - Valencia T26/27 · LALIGA EA SPORTS</title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 18: Levante - Valencia</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -16344,7 +16341,7 @@
     </rating>
   </programme>
   <programme start="20270102181500 +0100" stop="20270102184500 +0100" channel="DAZN LaLiga 2">
-    <title>Levante - Valencia T26/27 · DAZN Post</title>
+    <title>DIRECTO Levante - Valencia T26/27 · DAZN Post</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Tras la disputa de los encuentros, es tiempo para el análisis. Este espacio desmenuza los partidos ofrecidos por DAZN con las mejores imágenes, intenta esclarecer las polémicas y da la palabra a los que han sido los protagonistas sobre el césped.
 · País: España</desc>
@@ -16488,7 +16485,7 @@
     </rating>
   </programme>
   <programme start="20270102133000 +0100" stop="20270102140000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Rayo - Atlético de Madrid T26/27 · DAZN Previa</title>
+    <title>DAZN Previa T26/27 · Rayo - Atlético de Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Toda la información previa a los partidos que va a emitir DAZN. Las noticias, las estadísticas, el análisis y los datos necesarios para disfrutar más de los encuentros.
 · País: España</desc>
@@ -16499,7 +16496,7 @@
     </rating>
   </programme>
   <programme start="20270102140000 +0100" stop="20270102160000 +0100" channel="DAZN LaLiga">
-    <title>DIRECTO Jornada 18: Rayo - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 18: Rayo - Atlético de Madrid</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -16510,7 +16507,7 @@
     </rating>
   </programme>
   <programme start="20270102160000 +0100" stop="20270102163000 +0100" channel="DAZN LaLiga">
-    <title>Rayo - Atlético de Madrid T26/27 · DAZN Post</title>
+    <title>DAZN Post T26/27 · Rayo - Atlético de Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) Tras la disputa de los encuentros, es tiempo para el análisis. Este espacio desmenuza los partidos ofrecidos por DAZN con las mejores imágenes, intenta esclarecer las polémicas y da la palabra a los que han sido los protagonistas sobre el césped.
 · País: España</desc>
@@ -16994,7 +16991,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20270104120000 +0100" stop="20270104140000 +0100" channel="DAZN LaLiga">
-    <title>Jornada 18: Levante - Valencia T26/27 · LALIGA EA SPORTS</title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 18: Levante - Valencia</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -17516,7 +17513,7 @@
     </rating>
   </programme>
   <programme start="20270106170000 +0100" stop="20270106190000 +0100" channel="DAZN LaLiga">
-    <title>Jornada 18: Levante - Valencia T26/27 · LALIGA EA SPORTS</title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 18: Levante - Valencia</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -17527,7 +17524,7 @@
     </rating>
   </programme>
   <programme start="20270106190000 +0100" stop="20270106210000 +0100" channel="DAZN LaLiga">
-    <title>Jornada 18: Rayo - Atlético de Madrid T26/27 · LALIGA EA SPORTS</title>
+    <title>LALIGA EA SPORTS T26/27 · Jornada 18: Rayo - Atlético de Madrid</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
 · País: España</desc>
@@ -20965,7 +20962,7 @@
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490421"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490421"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -20976,24 +20973,24 @@
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490409"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490409"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270102124500 +0100" stop="20270102140000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490423"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490423"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270102140000 +0100" stop="20270102152500 +0100" channel="Eurosport 1">
-    <title>DIRECTO Esprín (7,5 km) T26/27 · Copa del mundo de biatlón F - Pokljuka</title>
+    <title>Copa del mundo de biatlón F - Pokljuka T26/27 · Esprín (7,5 km)</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
@@ -21004,7 +21001,7 @@
     </rating>
   </programme>
   <programme start="20270102152500 +0100" stop="20270102170000 +0100" channel="Eurosport 1">
-    <title>DIRECTO Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Innsbruck - Trampolín largo</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Austria</desc>
@@ -21015,12 +21012,12 @@
     </rating>
   </programme>
   <programme start="20270102170000 +0100" stop="20270102173000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490423"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490423"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21042,7 +21039,7 @@
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490409"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490409"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21059,7 +21056,7 @@
     </rating>
   </programme>
   <programme start="20270102220000 +0100" stop="20270102230000 +0100" channel="Eurosport 1">
-    <title>Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Innsbruck - Trampolín largo</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Austria</desc>
@@ -21075,24 +21072,24 @@
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490421"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490421"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270102233000 +0100" stop="20270103000000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490423"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490423"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270103000000 +0100" stop="20270103013000 +0100" channel="Eurosport 1">
-    <title>Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Innsbruck - Trampolín largo</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Austria</desc>
@@ -21108,7 +21105,7 @@
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490409"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490409"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21119,24 +21116,24 @@
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490421"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490421"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270103031500 +0100" stop="20270103040000 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490423"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490423"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270103040000 +0100" stop="20270103050000 +0100" channel="Eurosport 1">
-    <title>Esprín (7,5 km) T26/27 · Copa del mundo de biatlón F - Pokljuka</title>
+    <title>Copa del mundo de biatlón F - Pokljuka T26/27 · Esprín (7,5 km)</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
@@ -21152,7 +21149,7 @@
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490409"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490409"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21187,7 +21184,7 @@
     </star-rating>
   </programme>
   <programme start="20270103080000 +0100" stop="20270103083000 +0100" channel="Eurosport 1">
-    <title>Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Innsbruck - Trampolín largo</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Austria</desc>
@@ -21203,18 +21200,18 @@
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490421"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490421"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270103090000 +0100" stop="20270103094500 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490423"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490423"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -21275,7 +21272,7 @@
     </rating>
   </programme>
   <programme start="20270103162000 +0100" stop="20270103184500 +0100" channel="Eurosport 1">
-    <title>Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines M</title>
+    <title>DIRECTO Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines M</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) La tradicional cita de Año Nuevo en Garmisch-Partenkirchen es la prueba más especial de la temporada y la segunda parada del prestigioso Torneo de los Cuatro Trampolines. El esloveno Domen Prevc defiende tanto la victoria en este trampolín como el título.
 · País: Austria</desc>
@@ -21528,7 +21525,7 @@
     </rating>
   </programme>
   <programme start="20270104203000 +0100" stop="20270104214500 +0100" channel="Eurosport 1">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Flachau</title>
+    <title>DIRECTO Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino F - Flachau</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La estación austriaca de Flachau acoge una nueva cita de la Copa del mundo.
 · País: Austria</desc>
@@ -22095,7 +22092,7 @@
     </star-rating>
   </programme>
   <programme start="20270102140500 +0100" stop="20270102151500 +0100" channel="Eurosport 2">
-    <title>DIRECTO 20km Salida en masa estilo clásico T26/27 · Copa del mundo de esquí de fondo - Les Rousses</title>
+    <title>Copa del mundo de esquí de fondo - Les Rousses T26/27 · 20km Salida en masa estilo clásico</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí de fondo) Por primera vez en la historia, la estación francesa abre y forma parte del Tour de Ski.
 · País: Francia</desc>
@@ -22106,7 +22103,7 @@
     </rating>
   </programme>
   <programme start="20270102151500 +0100" stop="20270102161500 +0100" channel="Eurosport 2">
-    <title>DIRECTO Gullegem - Carrera M T26/27 · Ciclocross Superprestige</title>
+    <title>Ciclocross Superprestige T26/27 · Gullegem - Carrera M</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
@@ -22133,24 +22130,24 @@
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490409"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490409"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270102174500 +0100" stop="20270102181500 +0100" channel="Eurosport 2">
-    <title>Esprín (7,5 km) T26/27 · Copa del mundo de biatlón F - Pokljuka</title>
+    <title>Copa del mundo de biatlón F - Pokljuka T26/27 · Esprín (7,5 km)</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Deporte invierno) Por primera vez en su historia, Pokljuka acoge las carreras inaugurales de Año Nuevo en la Copa del mundo de biatlón. La cita eslovena destaca por su exigencia física en altitud y por un campo de tiro traicionero entre bosques.
 · País: Eslovenia</desc>
     <category>Deportes, Deporte invierno</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490411"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490411"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270102181500 +0100" stop="20270102190000 +0100" channel="Eurosport 2">
-    <title>20km Salida en masa estilo clásico T26/27 · Copa del mundo de esquí de fondo - Les Rousses</title>
+    <title>Copa del mundo de esquí de fondo - Les Rousses T26/27 · 20km Salida en masa estilo clásico</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí de fondo) Por primera vez en la historia, la estación francesa abre y forma parte del Tour de Ski.
 · País: Francia</desc>
@@ -22166,24 +22163,24 @@
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490421"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490421"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270102193000 +0100" stop="20270102201500 +0100" channel="Eurosport 2">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490423"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490423"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270102201500 +0100" stop="20270102210000 +0100" channel="Eurosport 2">
-    <title>Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Innsbruck - Trampolín largo</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Austria</desc>
@@ -22219,7 +22216,7 @@
     </rating>
   </programme>
   <programme start="20270102230000 +0100" stop="20270103000000 +0100" channel="Eurosport 2">
-    <title>Gullegem - Carrera M T26/27 · Ciclocross Superprestige</title>
+    <title>Ciclocross Superprestige T26/27 · Gullegem - Carrera M</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Ciclismo) El Superprestige es uno de los prestigiosos y antiguos campeonatos de ciclocrós, disputado desde 1982. La temporada 2026/2027 mantiene su formato clásico de ocho exigentes pruebas puntuables en circuitos belgas.
 · País: Bélgica</desc>
@@ -22271,7 +22268,7 @@
     </star-rating>
   </programme>
   <programme start="20270103030000 +0100" stop="20270103040000 +0100" channel="Eurosport 2">
-    <title>Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Innsbruck - Trampolín largo</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Austria</desc>
@@ -22287,24 +22284,24 @@
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490421"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490421"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270103044500 +0100" stop="20270103054500 +0100" channel="Eurosport 2">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490423"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490423"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270103054500 +0100" stop="20270103064500 +0100" channel="Eurosport 2">
-    <title>Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Innsbruck - Trampolín largo</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Austria</desc>
@@ -22320,18 +22317,18 @@
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490421"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490421"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
   </programme>
   <programme start="20270103073000 +0100" stop="20270103080500 +0100" channel="Eurosport 2">
-    <title>Eslalon gigante - 2ª manga T26/27 · Copa del mundo de esquí alpino M - Kranjska Gora</title>
+    <title>Copa del mundo de esquí alpino M - Kranjska Gora T26/27 · Eslalon gigante - 2ª manga</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Esquí alpino) La cita masculina de la Copa del Mundo en Kranjska Gora abre el calendario alpino de 2027. Se trata de una parada absolutamente técnica, con pruebas de eslalon gigante y de eslalon sobre la pista eslovena.
 · País: Eslovenia</desc>
     <category>Deportes, Esquí alpino</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESPP4490423"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/MESP2P4490423"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
@@ -22378,7 +22375,7 @@
     </star-rating>
   </programme>
   <programme start="20270103114500 +0100" stop="20270103123000 +0100" channel="Eurosport 2">
-    <title>Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Innsbruck - Trampolín largo</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Austria</desc>
@@ -22714,7 +22711,7 @@
     </star-rating>
   </programme>
   <programme start="20270104214500 +0100" stop="20270104224500 +0100" channel="Eurosport 2">
-    <title>Innsbruck - Trampolín largo T26/27 · Torneo de los Cuatro Trampolines F</title>
+    <title>Torneo de los Cuatro Trampolines F T26/27 · Innsbruck - Trampolín largo</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Saltos de esquí) El mítico trampolín del Bergisel acoge por primera vez en la historia una competición femenina dentro del Torneo de los Cuatro Trampolines. El viento y la altura convierten la cita en un ejercicio de precisión y nervios templados.
 · País: Austria</desc>
@@ -29067,8 +29064,8 @@
     </rating>
   </programme>
   <programme start="20270102140000 +0100" stop="20270102161500 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Jornada 20: SD Eibar - Real Sociedad B T26/27 · LALIGA HYPERMOTION</title>
-    <sub-title>2027 | TP | ★10.0/10</sub-title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 20: SD Eibar - Real Sociedad B</title>
+    <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) La SD Eibar abre el año en Ipurua instalada en la promoción de ascenso, cuarta con 32 puntos. La Real Sociedad B llega desde el puesto 19, con 17 puntos y a dos de la permanencia.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -29076,13 +29073,10 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102161500 +0100" stop="20270102183000 +0100" channel="LaLiga TV Hypermotion">
-    <title>DIRECTO Jornada 20: Girona FC - CE Sabadell T26/27 · LALIGA HYPERMOTION</title>
-    <sub-title>2027 | TP | ★10.0/10</sub-title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 20: Girona FC - CE Sabadell</title>
+    <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Girona FC necesita reencontrarse con la victoria para volver a la promoción de ascenso, de la que le separa un solo punto. El CE Sabadell aterriza con cinco partidos sin perder y con la confianza de su triunfo por 2-1 ante la UD Las Palmas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -29090,9 +29084,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102183000 +0100" stop="20270102203000 +0100" channel="LaLiga TV Hypermotion">
     <title>DIRECTO Jornada 20: Real Valladolid CF - Burgos T26/27 · LALIGA HYPERMOTION</title>
@@ -29145,8 +29136,8 @@
     </rating>
   </programme>
   <programme start="20270102233000 +0100" stop="20270103013000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Jornada 20: Girona FC - CE Sabadell T26/27 · LALIGA HYPERMOTION</title>
-    <sub-title>2027 | TP | ★10.0/10</sub-title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 20: Girona FC - CE Sabadell</title>
+    <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) El Girona FC necesita reencontrarse con la victoria para volver a la promoción de ascenso, de la que le separa un solo punto. El CE Sabadell aterriza con cinco partidos sin perder y con la confianza de su triunfo por 2-1 ante la UD Las Palmas.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -29154,9 +29145,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20270103013000 +0100" stop="20270103053000 +0100" channel="LaLiga TV Hypermotion">
     <title>LALIGA TV HYPERMOTION</title>
@@ -29167,8 +29155,8 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20270103073000 +0100" stop="20270103093000 +0100" channel="LaLiga TV Hypermotion">
-    <title>Jornada 20: SD Eibar - Real Sociedad B T26/27 · LALIGA HYPERMOTION</title>
-    <sub-title>2027 | TP | ★10.0/10</sub-title>
+    <title>LALIGA HYPERMOTION T26/27 · Jornada 20: SD Eibar - Real Sociedad B</title>
+    <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) La SD Eibar abre el año en Ipurua instalada en la promoción de ascenso, cuarta con 32 puntos. La Real Sociedad B llega desde el puesto 19, con 17 puntos y a dos de la permanencia.
 · País: España</desc>
     <category>Deportes, Fútbol</category>
@@ -29176,9 +29164,6 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>10.0/10</value>
-    </star-rating>
   </programme>
   <programme start="20270103093000 +0100" stop="20270103113000 +0100" channel="LaLiga TV Hypermotion">
     <title>Jornada 20: Real Valladolid CF - Burgos T26/27 · LALIGA HYPERMOTION</title>
@@ -31429,8 +31414,8 @@
   </programme>
   <programme start="20270102133000 +0100" stop="20270102153500 +0100" channel="M+ Cine Español">
     <title>Tierra</title>
-    <sub-title>1996 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Cine,Drama) Un hombre llega a un pueblo remoto para fumigar y, bajo un cielo eléctrico, conoce a dos mujeres que lo ayudan a enfrentar su doble personalidad.
+    <sub-title>1996 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Cine,Drama) Ángel, un fumigador solitario, es llamado para que acabe con una plaga de cochinillas que está provocando que el vino tenga un extraño sabor. Al llegar a la zona, el hombre es testigo de cómo un rayo mata a varias ovejas y deja moribundo a un pastor.
 · País: España
 · Dirección: Julio Medem.
 · Reparto: Carmelo Gómez, Emma Suárez, Karra Elejalde, Silke, Nancho Novo, Txema Blasco, Ane Sánchez, Juan José Suárez, Ricardo Amador, César Vea, Pepe Viyuela, Alicia Agut, Miguel Palenzuela, Ana Sánchez, José Amador, Adelfina Serrano, Vicente Haro Marón, Cesare Vea.
@@ -31439,9 +31424,9 @@
 · Producción: Fernando de Garcillán.
 · Productora: Lolafilms, Sogepaq, Sogetel.</desc>
     <category>Cine, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4411604"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3830369"/>
     <rating system="ES">
-      <value>12</value>
+      <value>16</value>
     </rating>
     <star-rating system="ES">
       <value>6.2/10</value>
@@ -32866,7 +32851,7 @@
   </programme>
   <programme start="20270102233500 +0100" stop="20270102234500 +0100" channel="M+ Clásicos">
     <title>Así se hizo 'La bola negra'. Pruebas de cámara</title>
-    <sub-title>2026 | ⑯ | ★7.0/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.2/10</sub-title>
     <desc>(Entretenimiento) Javier Calvo, Javier Ambrossi y Gris Jordana nos guían a lo largo de las pruebas de cámara que realizaron antes y durante el rodaje de 'La bola negra’.
 · País: España
 · Dirección: Javier Calvo.</desc>
@@ -32876,7 +32861,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>7.0/10</value>
+      <value>7.2/10</value>
     </star-rating>
   </programme>
   <programme start="20270102234500 +0100" stop="20270103012700 +0100" channel="M+ Clásicos">
@@ -34222,7 +34207,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103053600 +0100" stop="20270103053900 +0100" channel="M+ Comedia">
+  <programme start="20270103053600 +0100" stop="20270103070500 +0100" channel="M+ Comedia">
     <title>Las irresponsables</title>
     <sub-title>2025 | ⑫ | ★5.8/10</sub-title>
     <desc>(Cine,Drama) Nuria, Lila y Andrea son tres mujeres en crisis a las que les prestan una lujosa casa para pasar el fin de semana. Después de la primera noche todo cambia cuando las inseguridades, secretos e impulsos irrefrenables de cada una saltan por los aires.
@@ -34242,27 +34227,7 @@
       <value>5.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103053900 +0100" stop="20270103070600 +0100" channel="M+ Comedia">
-    <title>Las irresponsables</title>
-    <sub-title>2025 | ⑫ | ★5.8/10</sub-title>
-    <desc>(Cine,Drama) Nuria, Lila y Andrea son tres mujeres en crisis a las que les prestan una lujosa casa para pasar el fin de semana. Después de la primera noche todo cambia cuando las inseguridades, secretos e impulsos irrefrenables de cada una saltan por los aires.
-· País: España
-· Dirección: Laura Mañá.
-· Reparto: Laia Marull, Betsy Túrnez, Àgata Roca, Berto Romero, Jordi Sánchez.
-· Guion: Laura Mañá, Marta Buchaca.
-· Música: Xavier Capellas.
-· Producción: Ibon Cormenzana, Ignasi Estapé.
-· Productora: Afrodita Audiovisual, A.I.E, Arcadia Motion Pictures.</desc>
-    <category>Cine, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4428833"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>5.8/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20270103070600 +0100" stop="20270103080000 +0100" channel="M+ Comedia">
+  <programme start="20270103070500 +0100" stop="20270103080000 +0100" channel="M+ Comedia">
     <title>Hugh Grant: el galán imperfecto</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Documentales,Biografía) Realizado con su consentimiento y colaboración, este documental ofrece el retrato de un actor que, a pesar del enorme éxito de sus comedias románticas y sus icónicas interpretaciones, nunca ha recibido el reconocimiento que merece.
@@ -35692,16 +35657,13 @@
   </programme>
   <programme start="20270102150200 +0100" stop="20270102180400 +0100" channel="M+ Deportes">
     <title>NHL T25/26 · Stanley Cup: Las Vegas G. Knights - Carolina Hurricanes (Partido 6)</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Hockey hielo) La NHL (National Hockey League), regresa con su calendario oficial de 82 partidos, que disputan sus 32 equipos, empezando en octubre, finalizando en abril la temporada.</desc>
     <category>Deportes, Hockey hielo</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4482061"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102180400 +0100" stop="20270102202500 +0100" channel="M+ Deportes">
     <title>Nitto ATP Finals 2026 T2026 · Final: Zverev - Alcaraz</title>
@@ -35777,16 +35739,13 @@
   </programme>
   <programme start="20270103060500 +0100" stop="20270103080500 +0100" channel="M+ Deportes">
     <title>Diamond League T2026 · Meeting: Bruselas II</title>
-    <sub-title>TP | ★6.2/10</sub-title>
+    <sub-title>TP</sub-title>
     <desc>(Deportes,Atletismo) La Diamond League volverá a ser uno de los grandes focos de atención del atletismo en la temporada 2025. Serán 14 citas repartidas entre Europa, Asia, África y Estados Unidos, con la gran final de regreso en Zúrich (Suiza) durante el 27 y 28 de agosto.</desc>
     <category>Deportes, Atletismo</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4475316"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20270103080500 +0100" stop="20270103082500 +0100" channel="M+ Deportes">
     <title>En estado puro T2026 E32</title>
@@ -41696,7 +41655,7 @@
   </programme>
   <programme start="20270103181700 +0100" stop="20270103195300 +0100" channel="M+ Hits">
     <title>Austin Powers</title>
-    <sub-title>1996 | ⑯ | ★6.8/10</sub-title>
+    <sub-title>1996 | ⑯ | ★6.6/10</sub-title>
     <desc>(Cine,Comedia) El seductor agente secreto Austin Powers nunca rechaza una misión. En 1967, cuando su archienemigo es colocado en suspensión criogénica y enviado al espacio, Austin se ofrece para someterse al mismo proceso y acabar con él cuando reaparezca.
 · País: Alemania, Estados Unidos y España
 · Dirección: Jay Roach.
@@ -41711,7 +41670,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>6.6/10</value>
     </star-rating>
   </programme>
   <programme start="20270103195300 +0100" stop="20270103215000 +0100" channel="M+ Hits">
@@ -44471,7 +44430,7 @@
       <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102080000 +0100" stop="20270102082500 +0100" channel="M+ LaLiga">
+  <programme start="20270102080000 +0100" stop="20270102083100 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E18</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -44482,7 +44441,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102082500 +0100" stop="20270102103300 +0100" channel="M+ LaLiga">
+  <programme start="20270102083100 +0100" stop="20270102103900 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: FC Barcelona - Real Sociedad</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -44493,7 +44452,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102103300 +0100" stop="20270102110100 +0100" channel="M+ LaLiga">
+  <programme start="20270102103900 +0100" stop="20270102111100 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E18</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -44504,7 +44463,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102110100 +0100" stop="20270102125000 +0100" channel="M+ LaLiga">
+  <programme start="20270102111100 +0100" stop="20270102125800 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: RC Celta - Atlético de Madrid</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Jornada rara para el Celta que jugó en lunes ante el RCDE. El equipo de Giráldez sigue intentando alejarse de los puestos de descenso con el gol como problema. Los rojiblancos jugaron Copa entre semana y Simeone se verá obligado a repartir esfuerzos.
@@ -44515,7 +44474,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102125000 +0100" stop="20270102132000 +0100" channel="M+ LaLiga">
+  <programme start="20270102125800 +0100" stop="20270102133000 +0100" channel="M+ LaLiga">
     <title>LALIGA Show T26/27 E18</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) La previa de cada jornada de LaLiga. Además, el espacio se complementa con entrevistas a los protagonistas de la competición y reportajes sobre temas de actualidad.
@@ -44526,7 +44485,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102132000 +0100" stop="20270102151500 +0100" channel="M+ LaLiga">
+  <programme start="20270102133000 +0100" stop="20270102152100 +0100" channel="M+ LaLiga">
     <title>LALIGA EA SPORTS T26/27 · Jornada 17: CA Osasuna - Villarreal CF</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Fútbol) Los mejores clubes del país protagonizan LaLiga, el campeonato de la regularidad del fútbol español. El torneo es una carrera de fondo en la que los equipos pelean por sus metas: la salvación, Europa, la Champions o el título.
@@ -44537,7 +44496,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102151500 +0100" stop="20270102160500 +0100" channel="M+ LaLiga">
+  <programme start="20270102152100 +0100" stop="20270102160700 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. Canito. El ídolo rebelde</title>
     <sub-title>2023 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) José Cano "Canito" fue un jugador singular con una biografía tormentosa. Enorme jugador, destinado a convertirse en uno de los grandes futbolistas de su época por su talento y su físico. Pero su carácter rebelde e indomable le impidió alcanzar la gloria.
@@ -44551,7 +44510,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102160500 +0100" stop="20270102172500 +0100" channel="M+ LaLiga">
+  <programme start="20270102160700 +0100" stop="20270102172700 +0100" channel="M+ LaLiga">
     <title>El fútbol según Raúl T1 · El fútbol sin balón</title>
     <sub-title>2020 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) En tiempos de confinamiento, Raúl, encerrado en su casa, echa la vista atrás para recordar todas aquellas historias que ha contado a lo largo de su trayecto profesional en las pantallas de Movistar +.
@@ -44566,7 +44525,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102172500 +0100" stop="20270102180000 +0100" channel="M+ LaLiga">
+  <programme start="20270102172700 +0100" stop="20270102180000 +0100" channel="M+ LaLiga">
     <title>90 años de historias T2019 · Ronaldo Nazario</title>
     <sub-title>2019 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Jugó en el FCBarcelona y Real Madrid y firmó de azulgrana uno de los goles más bonitos de la historia de LaLiga en Santiago de Compostela. Con el club blanco anotó uno de los goles más rápidos del campeonato.
@@ -44629,7 +44588,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102215900 +0100" stop="20270102225500 +0100" channel="M+ LaLiga">
+  <programme start="20270102215900 +0100" stop="20270102230000 +0100" channel="M+ LaLiga">
     <title>Informe Plus+. La Saga Llorente Gento</title>
     <sub-title>2021 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Desde Paco Gento a Marcos Llorente la familia ha figurado durante tres generaciones y dos deportes (fútbol y baloncesto) entre los mejores de cada especialidad.
@@ -44643,8 +44602,8 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102225500 +0100" stop="20270103001500 +0100" channel="M+ LaLiga">
-    <title>02/01/2027 T26/27 · DeportePlus</title>
+  <programme start="20270102230000 +0100" stop="20270103001500 +0100" channel="M+ LaLiga">
+    <title>DIRECTO 02/01/2027 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -46091,7 +46050,7 @@
     </star-rating>
   </programme>
   <programme start="20270102230000 +0100" stop="20270103001500 +0100" channel="M+ LaLiga HDR">
-    <title>02/01/2027 T26/27 · DeportePlus</title>
+    <title>DIRECTO 02/01/2027 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -46717,7 +46676,7 @@
     </rating>
   </programme>
   <programme start="20270102132000 +0100" stop="20270102153000 +0100" channel="M+ Liga de Campeones">
-    <title>DIRECTO Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -46767,7 +46726,7 @@
     </rating>
   </programme>
   <programme start="20270102212000 +0100" stop="20270102232000 +0100" channel="M+ Liga de Campeones">
-    <title>Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -46918,7 +46877,7 @@
     </rating>
   </programme>
   <programme start="20270103193000 +0100" stop="20270103213000 +0100" channel="M+ Liga de Campeones">
-    <title>Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -47789,7 +47748,7 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102135200 +0100" stop="20270102143900 +0100" channel="M+ Originales">
+  <programme start="20270102135200 +0100" stop="20270102144000 +0100" channel="M+ Originales">
     <title>La más grande: Acto IV</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Documentales,Biografía) Rocío hace pública su enfermedad y afronta un duro tratamiento. La vimos por última vez en el maravilloso proyecto que significó “Rocío Siempre” y con Jesús Quintero. Hace 20 años moría y nacía el mito, quedándose en nuestra memoria para siempre.
@@ -47804,22 +47763,327 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102143900 +0100" stop="20270102155100 +0100" channel="M+ Originales">
-    <title>Elegí un mal día para ser cómico</title>
-    <sub-title>2026 | ⑯ | ★7.2/10</sub-title>
-    <desc>(Entretenimiento) Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
+  <programme start="20270102144000 +0100" stop="20270102145400 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E1 · Enero</title>
+    <sub-title>2023 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) El reparto de las sobras de Nochebuena, otra vez los mantecados, un cambio de imagen de Berta que no convence a Jose Ramón y el encuentro de un señor perdido en la calle.
 · País: España
-· Presenta: Héctor de Miguel.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4520775"/>
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112932"/>
     <rating system="ES">
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>7.2/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102155100 +0100" stop="20270102170000 +0100" channel="M+ Originales">
+  <programme start="20270102145400 +0100" stop="20270102150900 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E2 · Febrero</title>
+    <sub-title>2023 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) La hermana de Berta está harta de las visitas sin avisar, sobre todo de sus padres. Berta organiza una comida para hablarlo, la hermana no aparece y José Ramón se lleva a los suegros a dar una vuelta.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112945"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102150900 +0100" stop="20270102152400 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E3 · Marzo</title>
+    <sub-title>2023 | ⑯ | ★6.0/10</sub-title>
+    <desc>(Series,Comedia) Berta piensa que la vida con José Ramón se está volviendo monótona. Mientras, en el trabajo de José Ramón tienen problemas con unas palomas. Berta conoce a Pilar, una chica que tiene una tienda al lado de la guardería.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112947"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102152400 +0100" stop="20270102154500 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E4 · Abril</title>
+    <sub-title>2023 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Berta y José Ramón se quedan sin vacaciones de Semana Santa, así que Berta decide aprovechar esos días para relajarse, leer, ordenar armarios... Pero es incapaz. Deciden ir a por una caja que los padres de Berta han dejado para ellos.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112968"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102154500 +0100" stop="20270102160000 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E5 · Mayo</title>
+    <sub-title>2023 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Pilar le pide a Berta que le acerque en coche a un banco del extrarradio, pero les pilla un atasco y Pilar le cuenta toda su vida. Berta cae en que la suya ha estado exenta de emociones.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4113615"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102160000 +0100" stop="20270102161700 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E6 · Junio</title>
+    <sub-title>2023 | ⑯ | ★6.0/10</sub-title>
+    <desc>(Series,Comedia) Pilar invita a Berta y José Ramón a una fiesta en la que José Ramón no acaba de encajar, así que Berta le pide que se abra un poquito más a la gente. Como la madre de José Ramón, que hace amigos en cualquier sitio.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112969"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102161700 +0100" stop="20270102163300 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E7 · Julio</title>
+    <sub-title>2023 | ⑯ | ★6.0/10</sub-title>
+    <desc>(Series,Comedia) Una cena en casa de Pilar con su amigo Pepelu, que vive en Tailandia, deriva en un conato de orgía y hace que José Ramón se plantee abrir la relación. Al vecino se le rompe una bolsa con cuscús y deja el ascensor lleno de caldo.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112952"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102163300 +0100" stop="20270102165100 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E8 · Agosto</title>
+    <sub-title>2023 | ⑯ | ★6.0/10</sub-title>
+    <desc>(Series,Comedia) Berta quería ir de vacaciones a Tailandia, pero acaban en Almuñécar, como todos los años. José Ramón se ve obligado a volver a casa por un asunto familiar de extrema gravedad. Berta decide quedarse en Almuñécar.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112956"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102165100 +0100" stop="20270102170700 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E9 · Septiembre</title>
+    <sub-title>2023 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Berta piensa en su relación al observar que todos los de su entorno se han enamorado, incluida su hermana. Mientras, José Ramón anda preocupado por un malentendido con Festus, un africano que pide en la calle.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4113616"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102170700 +0100" stop="20270102172400 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E10 · Octubre</title>
+    <sub-title>2023 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) El vínculo entre la hermana de Berta y su padre llega a extremos que Berta no alcanza a comprender. José Ramón conoce a su padre y entabla una relación estrechísima con él. Crece la tensión en la pareja.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112959"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102172400 +0100" stop="20270102174000 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E11 · Noviembre</title>
+    <sub-title>2023 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) El ambiente en casa de Berta y José Ramón se vuelve irrespirable. Pero una cadena de casualidades acaba volviendo a unir a la pareja y dándole nuevos bríos para afrontar las inminentes navidades.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112962"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102174000 +0100" stop="20270102180200 +0100" channel="M+ Originales">
+    <title>Poquita fe T1 E12 · Diciembre</title>
+    <sub-title>2023 | ⑯ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Pilar decide cambiar de aires y le ofrece a Berta unirse a ella. Berta necesita pensar, pero los compromisos familiares no le dejan. En plena reflexión de ambos, tienen que acudir a la boda de una vecina rumana.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, Chani Martín, Julia de Castro, María Jesús Hoyos, Marta Fernández-Muro, Juan Lombardero.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4112964"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102180200 +0100" stop="20270102182200 +0100" channel="M+ Originales">
+    <title>Poquita fe T2 E1</title>
+    <sub-title>2025 | ⑫ | ★6.4/10</sub-title>
+    <desc>(Series,Comedia) A Berta y José Ramón les echan del piso, y el estado del mercado inmobiliario les obliga a tomar una decisión extrema: irse a vivir con los padres de ella. Un milagro de última hora viene a salvarles, pero el milagro tiene trampa.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419747"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102182200 +0100" stop="20270102184200 +0100" channel="M+ Originales">
+    <title>Poquita fe T2 E2</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) No es fácil mantener a salvo la intimidad viviendo en casa ajena. Más difícil aún es adivinar de dónde va a venir la solución.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419750"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102184200 +0100" stop="20270102185800 +0100" channel="M+ Originales">
+    <title>Poquita fe T2 E3</title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Series,Comedia) La vida se complica. En un momento, se desvanece la única esperanza que tenían Berta y José Ramón de volver a vivir solos. Y encima, la hermana se acopla también en el chalet.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419753"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102185800 +0100" stop="20270102192200 +0100" channel="M+ Originales">
+    <title>Poquita fe T2 E4</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Cada vez son más gente viviendo en casa de los padres de Berta. La pareja planea una fuga que finalmente se queda a medias.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419783"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102192200 +0100" stop="20270102193900 +0100" channel="M+ Originales">
+    <title>Poquita fe T2 E5</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Desde que José Ramón vive con su madre, Berta y él se ven cada vez menos, así que quedan para una cena romántica que no sale como esperaban.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419755"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102193900 +0100" stop="20270102200200 +0100" channel="M+ Originales">
+    <title>Poquita fe T2 E6</title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Series,Comedia) José Ramón acaba viviendo con el exvecino. Berta, cada vez más sola, empieza a mirar atrás y le empiezan a venir recuerdos de antiguos amores.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419757"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102200200 +0100" stop="20270102202200 +0100" channel="M+ Originales">
+    <title>Poquita fe T2 E7</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Berta, viendo que José Ramón sigue de casa en casa y tan a gusto, no quiere ser menos y se va a vivir con Pilar. Y así, cuando más alejados están el uno del otro, llega el momento que llevaban esperando desde hacía tiempo.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419759"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102202200 +0100" stop="20270102204700 +0100" channel="M+ Originales">
+    <title>Poquita fe T2 E8</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Final de temporada. Todo se desmadra. Y justo en medio del caos, Berta y José Ramón deben tomar una decisión importante, pero ¿están listos?
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419760"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102204700 +0100" stop="20270102215800 +0100" channel="M+ Originales">
     <title>Somos monos</title>
     <sub-title>2026 | ⑯ | ★8.2/10</sub-title>
     <desc>(Entretenimiento) Ángel Martín recorre las contradicciones de una sociedad que, mientras avanza tecnológicamente, parece perder el sentido común, la empatía y la capacidad de pensar por sí misma. ¿Y si estuviéramos involucionando como especie?
@@ -47834,7 +48098,22 @@
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102170000 +0100" stop="20270102173200 +0100" channel="M+ Originales">
+  <programme start="20270102215800 +0100" stop="20270102231000 +0100" channel="M+ Originales">
+    <title>Elegí un mal día para ser cómico</title>
+    <sub-title>2026 | ⑯ | ★7.2/10</sub-title>
+    <desc>(Entretenimiento) Héctor de Miguel reúne a ocho grandes humoristas para revelar sus experiencias más divertidas y surrealistas encima de un escenario y fuera de él. Anécdotas 100% reales que descubren la cara menos conocida de la vida de un cómico.
+· País: España
+· Presenta: Héctor de Miguel.</desc>
+    <category>Entretenimiento</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4520775"/>
+    <rating system="ES">
+      <value>16</value>
+    </rating>
+    <star-rating system="ES">
+      <value>7.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102231000 +0100" stop="20270102234200 +0100" channel="M+ Originales">
     <title>Vida perfecta T2 E1 · Cuando sí, pero no</title>
     <sub-title>2021 | ⑱ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Seis meses después de dar a luz, María no sabe cómo relacionarse con Juanito. Tras su crisis con Pablo, Cris parece tenerlo todo bajo control. Esther sorprende con un nuevo trabajo, una nueva novia y una boda en el horizonte.
@@ -47851,7 +48130,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102173200 +0100" stop="20270102180300 +0100" channel="M+ Originales">
+  <programme start="20270102234200 +0100" stop="20270103001100 +0100" channel="M+ Originales">
     <title>Vida perfecta T2 E2 · Cuando intentas volver a empezar</title>
     <sub-title>2021 | ⑱ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) María decide ir a terapia con reservas. Cris y Pablo viven los inicios de tener una relación abierta, pero no es tan fácil como parece. Esther empieza a darse cuenta de todo lo que la diferencia de Julia.
@@ -47868,7 +48147,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102180300 +0100" stop="20270102183300 +0100" channel="M+ Originales">
+  <programme start="20270103001100 +0100" stop="20270103004000 +0100" channel="M+ Originales">
     <title>Vida perfecta T2 E3 · Cuando quieres lo que no tienes</title>
     <sub-title>2021 | ⑱ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) Gari está obsesionado con sacarse el carnet de conducir. Esther y Julia visitan la masía donde van a celebrar la boda. Pablo no se siente cómodo con su relación abierta con Cris y quiere cerrarla de nuevo.
@@ -47885,7 +48164,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102183300 +0100" stop="20270102190000 +0100" channel="M+ Originales">
+  <programme start="20270103004000 +0100" stop="20270103010900 +0100" channel="M+ Originales">
     <title>Vida perfecta T2 E4 · Cuando todo viene de lejos</title>
     <sub-title>2021 | ⑱ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) María sigue con su relación de pareja, pero pronto surgen los problemas. Cris y Pablo vuelven a tener una relación de dos. Esther no se atreve a hablar con Julia sobre sus dudas y busca evadirse del conflicto saliendo de fiesta.
@@ -47902,7 +48181,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102190000 +0100" stop="20270102193500 +0100" channel="M+ Originales">
+  <programme start="20270103010900 +0100" stop="20270103014200 +0100" channel="M+ Originales">
     <title>Vida perfecta T2 E5 · Cuando te pierdes en el bosque</title>
     <sub-title>2021 | ⑱ | ★6.0/10</sub-title>
     <desc>(Series,Comedia) María, Cris y Esther se van de retiro espiritual los días previos a la boda de Esther. Gari y Xosé liman asperezas. Cris está obsesionada con Álex y se plantea si está siendo demasiado insistente con sus mensajes.
@@ -47919,7 +48198,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102193500 +0100" stop="20270102200900 +0100" channel="M+ Originales">
+  <programme start="20270103014200 +0100" stop="20270103021600 +0100" channel="M+ Originales">
     <title>Vida perfecta T2 E6 · Cuando te miras en el espejo</title>
     <sub-title>2021 | ⑱ | ★6.2/10</sub-title>
     <desc>(Series,Comedia) Episodio final. Es el día de la boda de Esther y Julia. Cris se enfrenta definitivamente a su crisis matrimonial. María se reencuentra con Xosé y aprovecha para recuperar la confianza de Gari.
@@ -47936,7 +48215,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102200900 +0100" stop="20270102220000 +0100" channel="M+ Originales">
+  <programme start="20270103021600 +0100" stop="20270103040900 +0100" channel="M+ Originales">
     <title>Los mejores años de nuestra vida</title>
     <sub-title>2026 | ⑫ | ★7.0/10</sub-title>
     <desc>(Documentales,Música) Narra la trayectoria de Hombres G durante más de cuatro décadas. Con material inédito y testimonios exclusivos, el documental desvela momentos nunca contados que reflejan la esencia y el legado de una banda de cuatro amigos que sigue uniendo generaciones.
@@ -47950,24 +48229,22 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102220000 +0100" stop="20270102223200 +0100" channel="M+ Originales">
-    <title>Ilustres ignorantes T20 · La inteligencia</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
-    <desc>(Entretenimiento,Humor) Los cómicos Patricia Conde y Dani Rovira visitan el plató de “Ilustres Ignorantes Viajeros” desde Bilbao para hablar de “La inteligencia” ¿Cómo definirían su inteligencia? ¿Cómo será nuestra vida dentro de 20 años con la inteligencia artificial?
+  <programme start="20270103040900 +0100" stop="20270103043700 +0100" channel="M+ Originales">
+    <title>Leo Talks T7 · Crimen desorganizado</title>
+    <sub-title>2026 | ⑫ | ★6.4/10</sub-title>
+    <desc>(Entretenimiento,Humor) Leo desmonta la idea de que vivimos tiempos más peligrosos. Entre quinquis, radiocasetes robados, alarmas absurdas, contraseñas ridículas y estafas online, demuestra que hay menos atracos que antes, aunque seguimos viviendo con más miedo que nunca.
 · País: España
-· Presenta: Javier Coronas.
-· Dirección: Javier Coronas.
-· Productora: Movistar+.</desc>
+· Presenta: Leo Harlem.</desc>
     <category>Entretenimiento, Humor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525485"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504307"/>
     <rating system="ES">
-      <value>16</value>
+      <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102223200 +0100" stop="20270102230000 +0100" channel="M+ Originales">
+  <programme start="20270103043700 +0100" stop="20270103050600 +0100" channel="M+ Originales">
     <title>Expediente Pérez T1 · Turismo</title>
     <sub-title>2021 | TP | ★6.0/10</sub-title>
     <desc>(Entretenimiento,Humor) Bienvenidos al informativo más largo de la tele. Antonio García Ferreras informa, durante todo el verano y sin levantarse de la mesa, sobre el comportamiento de los turistas tras el fin del estado de alarma.
@@ -47982,7 +48259,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102230000 +0100" stop="20270103000000 +0100" channel="M+ Originales">
+  <programme start="20270103050600 +0100" stop="20270103060300 +0100" channel="M+ Originales">
     <title>Informe Plus. Ba-lon-ces-to. 2006. Más allá del oro</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Los doce campeones del mundo de Japón 2006, con Pau Gasol, Juan Carlos Navarro y Jorge Garbajosa a la cabeza, se reúnen en esta nueva entrega de Informe Plus para recordar el campeonato que cambió el deporte español.
@@ -47996,111 +48273,34 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103000000 +0100" stop="20270103015100 +0100" channel="M+ Originales">
-    <title>Soy Nevenka</title>
-    <sub-title>2024 | ⑫ | ★6.6/10</sub-title>
-    <desc>(Cine,Drama) Año 2000, Nevenka Fernández, de 24 años, concejala del Ayuntamiento de Ponferrada, sufre una persecución despiadada, en lo sentimental y en lo profesional, por parte del alcalde, Ismael Álvarez, acostumbrado a hacer su voluntad en cualquier ámbito.
+  <programme start="20270103060300 +0100" stop="20270103063400 +0100" channel="M+ Originales">
+    <title>Bakalá T26/27 E11</title>
+    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
 · País: España
-· Dirección: Icíar Bollaín.
-· Reparto: Mireia Oriol, Urko Olazabal, Lucía Veiga.
-· Guion: Isa Campo, Icíar Bollaín.
-· Productora: Feelgood Media.</desc>
-    <category>Cine, Drama</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4339169"/>
+· Presenta: Raúl Pérez.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4414957"/>
     <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.6/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20270103015100 +0100" stop="20270103033000 +0100" channel="M+ Originales">
-    <title>Flores para Antonio</title>
-    <sub-title>2025 | ⑫ | ★7.2/10</sub-title>
-    <desc>(Documentales,Biografía) Alba Flores se dispone a buscar la verdad sobre quién fue su padre, el músico legendario, Antonio Flores, fallecido cuando ella tenía 8 años. Alba dejó de cantar al perder a Antonio y ahora se dispone a recuperar su voz y su historia.
-· País: España</desc>
-    <category>Documentales, Biografía</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4461307"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>7.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20270103033000 +0100" stop="20270103042100 +0100" channel="M+ Originales">
-    <title>Lola: Ni canta, ni baila</title>
-    <sub-title>2021 | ⑫ | ★6.4/10</sub-title>
-    <desc>(Documentales,Música) Los primeros años de la carrera y la vida de Lola Flores, sus primeros años en Jerez de la Frontera, donde nace, su primera oportunidad con la película 'Martingala', sus años con Manolo Caracol y su gran oportunidad, su primera gira por América.
-· País: España
-· Dirección: Israel del Santo.</desc>
-    <category>Documentales, Música</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3958352"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.4/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20270103042100 +0100" stop="20270103051200 +0100" channel="M+ Originales">
-    <title>Lola: La Faraona</title>
-    <sub-title>2021 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Documentales,Música) Años 50, la época dorada de Lola Flores. Su popularidad no tiene fronteras y su vida es la de la actriz de Hollywood que siempre soñó, pero su mayor deseo es casarse y formar una familia y, por fin, conoce a Antonio González, 'El Pescaílla'.
-· País: España
-· Dirección: Israel del Santo.</desc>
-    <category>Documentales, Música</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3958354"/>
-    <rating system="ES">
-      <value>12</value>
+      <value>TP</value>
     </rating>
     <star-rating system="ES">
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103051200 +0100" stop="20270103060200 +0100" channel="M+ Originales">
-    <title>Lola: Extraterrestre</title>
-    <sub-title>2021 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Documentales,Música) Lola Flores se adapta a los nuevos tiempos que corren, son los 60 y los 70 y Lola moderniza su estilo, además se ha convertido en madre de tres hijos, pero con la llegada de los 80 su matrimonio, su salud y su vida profesional se ven muy afectados.
+  <programme start="20270103063400 +0100" stop="20270103070500 +0100" channel="M+ Originales">
+    <title>Bakalá T26/27 E12</title>
+    <sub-title>2026 | TP | ★5.8/10</sub-title>
+    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
 · País: España
-· Dirección: Israel del Santo.</desc>
-    <category>Documentales, Música</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3958356"/>
+· Presenta: Raúl Pérez.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4414957"/>
     <rating system="ES">
-      <value>12</value>
+      <value>TP</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20270103060200 +0100" stop="20270103065600 +0100" channel="M+ Originales">
-    <title>Lola: El brillo de los ojos</title>
-    <sub-title>2021 | ⑫ | ★6.2/10</sub-title>
-    <desc>(Documentales,Música) Lola Flores sufre uno de sus mayores escándalos con la reclamación de Hacienda, lucha por sacar a su hijo de las adicciones y su salud está muy debilitada, pero logra hacer que nadie la olvide y sigue trabajando de manera incansable hasta el final.
-· País: España
-· Dirección: Israel del Santo.</desc>
-    <category>Documentales, Música</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F3958358"/>
-    <rating system="ES">
-      <value>12</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
-  </programme>
-  <programme start="20270103065600 +0100" stop="20270103070500 +0100" channel="M+ Originales">
-    <title>Soy una pringada con Carlos González y Milo Quifes</title>
-    <sub-title>2026 | ⑯ | ★6.0/10</sub-title>
-    <desc>(Entretenimiento) Soy una pringada entrevista a dos de los protagonistas de 'La bola negra', Carlos González y Milo Quifes.
-· País: España
-· Reparto: Milo, Carlos González.</desc>
-    <category>Entretenimiento</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4523820"/>
-    <rating system="ES">
-      <value>16</value>
-    </rating>
-    <star-rating system="ES">
-      <value>6.0/10</value>
+      <value>5.8/10</value>
     </star-rating>
   </programme>
   <programme start="20270103070500 +0100" stop="20270103085600 +0100" channel="M+ Originales">
@@ -48133,7 +48333,7 @@
   </programme>
   <programme start="20270103090400 +0100" stop="20270103093600 +0100" channel="M+ Originales">
     <title>Ilustres ignorantes T20 · La inteligencia</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
     <desc>(Entretenimiento,Humor) Los cómicos Patricia Conde y Dani Rovira visitan el plató de “Ilustres Ignorantes Viajeros” desde Bilbao para hablar de “La inteligencia” ¿Cómo definirían su inteligencia? ¿Cómo será nuestra vida dentro de 20 años con la inteligencia artificial?
 · País: España
 · Presenta: Javier Coronas.
@@ -48145,7 +48345,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20270103093600 +0100" stop="20270103100900 +0100" channel="M+ Originales">
@@ -48367,7 +48567,7 @@
   </programme>
   <programme start="20270103201900 +0100" stop="20270103205100 +0100" channel="M+ Originales">
     <title>Ilustres ignorantes T20 · La inteligencia</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
     <desc>(Entretenimiento,Humor) Los cómicos Patricia Conde y Dani Rovira visitan el plató de “Ilustres Ignorantes Viajeros” desde Bilbao para hablar de “La inteligencia” ¿Cómo definirían su inteligencia? ¿Cómo será nuestra vida dentro de 20 años con la inteligencia artificial?
 · País: España
 · Presenta: Javier Coronas.
@@ -48379,7 +48579,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20270103205100 +0100" stop="20270103220500 +0100" channel="M+ Originales">
@@ -49938,16 +50138,13 @@
   </programme>
   <programme start="20270102124000 +0100" stop="20270102144400 +0100" channel="M+ Vamos 2">
     <title>Diamond League T2026 · Meeting: Bruselas II</title>
-    <sub-title>TP | ★6.2/10</sub-title>
+    <sub-title>TP</sub-title>
     <desc>(Deportes,Atletismo) La Diamond League volverá a ser uno de los grandes focos de atención del atletismo en la temporada 2025. Serán 14 citas repartidas entre Europa, Asia, África y Estados Unidos, con la gran final de regreso en Zúrich (Suiza) durante el 27 y 28 de agosto.</desc>
     <category>Deportes, Atletismo</category>
     <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4475316"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
   <programme start="20270102144400 +0100" stop="20270102162500 +0100" channel="M+ Vamos 2">
     <title>Soy Carl Lewis</title>
@@ -49965,9 +50162,9 @@
       <value>6.6/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102162500 +0100" stop="20270102181000 +0100" channel="M+ Vamos 2">
+  <programme start="20270102162500 +0100" stop="20270102180800 +0100" channel="M+ Vamos 2">
     <title>FIBA Women's Basketball World Cup. Alemania 2026 T2026 · Semifinales: España - USA</title>
-    <sub-title>2026 | TP | ★6.2/10</sub-title>
+    <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Baloncesto) Las mejores jugadoras del mundo competirán del 4 al 13 de septiembre por llevarse la gloria en el mundial femenino de baloncesto. Berlín será sede de una competición en la que la selección española parte como una de las favoritas para llevarse el título.
 · País: España</desc>
     <category>Deportes, Baloncesto</category>
@@ -49975,11 +50172,8 @@
     <rating system="ES">
       <value>TP</value>
     </rating>
-    <star-rating system="ES">
-      <value>6.2/10</value>
-    </star-rating>
   </programme>
-  <programme start="20270102181000 +0100" stop="20270102193500 +0100" channel="M+ Vamos 2">
+  <programme start="20270102180800 +0100" stop="20270102193200 +0100" channel="M+ Vamos 2">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
@@ -49993,7 +50187,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102193500 +0100" stop="20270102203000 +0100" channel="M+ Vamos 2">
+  <programme start="20270102193200 +0100" stop="20270102202700 +0100" channel="M+ Vamos 2">
     <title>Maillot Verde. Otra forma de ganar · El rey de la montaña</title>
     <sub-title>2026 | TP | ★9.0/10</sub-title>
     <desc>(Documentales,Deportes) Tras años de trabajo, Caja Rural-Seguros RGA arranca el Tour de Francia consciente de que nadie espera grandes resultados de ellos. Frente a las enormes estructuras de los mejores equipos del mundo, parten como uno de los conjuntos más modestos.
@@ -50007,7 +50201,7 @@
       <value>9.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102203000 +0100" stop="20270102213000 +0100" channel="M+ Vamos 2">
+  <programme start="20270102202700 +0100" stop="20270102212500 +0100" channel="M+ Vamos 2">
     <title>Maillot Verde. Otra forma de ganar · Sobrevivir al Tour</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Documentales,Deportes) Con el paso de los días, el Tour deja de ser una carrera para convertirse en una cuestión de resistencia. Las fuerzas empiezan a escasear, las lesiones aparecen y la fatiga se instala en cada miembro del equipo.
@@ -50021,7 +50215,7 @@
       <value>8.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102213000 +0100" stop="20270103013000 +0100" channel="M+ Vamos 2">
+  <programme start="20270102212500 +0100" stop="20270103012500 +0100" channel="M+ Vamos 2">
     <title>Wimbledon T2026 · Masculino: Sinner - Zverev</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Tenis) En el tenis hay cuatro Grand Slams. Todos son importantes y legendarios. Pero Wimbledon… Wimbledon es otra cosa. Tiene otro aura. Las leyendas son más leyendas si ganan en el All England Tennis Club.</desc>
@@ -50034,7 +50228,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103013000 +0100" stop="20270103033500 +0100" channel="M+ Vamos 2">
+  <programme start="20270103012500 +0100" stop="20270103033000 +0100" channel="M+ Vamos 2">
     <title>Investec Champions Cup T25/26 · Final: Union Bordeaux Bègles - Leinster Rugby</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Rugby) Bordeaux-Bègles y Leinster, dos colosos del rugby europeo, protagonizan una apasionante final de Champions Cup en el estadio de San Mamés.
@@ -50048,7 +50242,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103033500 +0100" stop="20270103084500 +0100" channel="M+ Vamos 2">
+  <programme start="20270103033000 +0100" stop="20270103084500 +0100" channel="M+ Vamos 2">
     <title>M+ Vamos 2</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) M+ Vamos 2 -.</desc>
@@ -50334,7 +50528,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102164700 +0100" stop="20270102172500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102164700 +0100" stop="20270102172400 +0100" channel="M+ Vamos 3">
     <title>Gracias, Carolina. Una mirada hacia delante</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Carolina Marín, campeona europea, mundial y olímpica de bádminton, se sienta con Amaya Valdemoro, la mejor jugadora de la historia del baloncesto español, para reflexionar sobre su nueva vida tras anunciar la retirada.
@@ -50350,7 +50544,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102172500 +0100" stop="20270102191500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102172400 +0100" stop="20270102191300 +0100" channel="M+ Vamos 3">
     <title>Liga Iberdrola de Rugby T25/26 · Final: Colina Clinic El Salvador - Silicius Majadahonda</title>
     <sub-title>2025 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Rugby) Colina Clinic El Salvador y Silicius Majadahonda se enfrentan en una apasionante final de la Liga Iberdrola en los Campos de Pepe Rojo (Valladolid).</desc>
@@ -50363,7 +50557,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102191500 +0100" stop="20270102210000 +0100" channel="M+ Vamos 3">
+  <programme start="20270102191300 +0100" stop="20270102205800 +0100" channel="M+ Vamos 3">
     <title>Euroliga femenina T25/26 · Semifinales: Galatasaray - Casademont Zaragoza</title>
     <sub-title>2026 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Baloncesto) Los 16 mejores equipos de Europa luchan por el título más codiciado. Valencia, Girona y Zaragoza son candidatos a llegar muy lejos. El objetivo es la Final a 6 que se jugará en Zaragoza en el mes de abril.
@@ -50377,7 +50571,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102210000 +0100" stop="20270102220000 +0100" channel="M+ Vamos 3">
+  <programme start="20270102205800 +0100" stop="20270102215700 +0100" channel="M+ Vamos 3">
     <title>Informe Plus. La fe de Vicky</title>
     <sub-title>2026 | TP | ★8.2/10</sub-title>
     <desc>(Deportes,Programa deportes) La mejor futbolista joven de Europa. Dos veces premio Kopa. A sus 20 años, Vicky López tiene ya un palmarés futbolístico impresionante, con el FC Barcelona y con la selección española.
@@ -50391,7 +50585,7 @@
       <value>8.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102220000 +0100" stop="20270102231500 +0100" channel="M+ Vamos 3">
+  <programme start="20270102215700 +0100" stop="20270102231100 +0100" channel="M+ Vamos 3">
     <title>CUPRA FIP Finals Tarragona T2026 · Final: Velasco/Eugenio - Caldera/Goenaga</title>
     <sub-title>TP | ★6.0/10</sub-title>
     <desc>(Deportes,Pádel) Caldera/Goenaga -.
@@ -50405,7 +50599,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102231500 +0100" stop="20270103001000 +0100" channel="M+ Vamos 3">
+  <programme start="20270102231100 +0100" stop="20270103000700 +0100" channel="M+ Vamos 3">
     <title>Universo Valdano T4 · Alexia Putellas</title>
     <sub-title>2021 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Programa deportes) Una mirada futbolística con los ojos de Jorge Valdano. El argentino es una de las voces más autorizadas y respetadas del mundo del balompié. En este espacio, conversa con personajes que ya son historia de este deporte.
@@ -50421,7 +50615,7 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103001000 +0100" stop="20270103010500 +0100" channel="M+ Vamos 3">
+  <programme start="20270103000700 +0100" stop="20270103010200 +0100" channel="M+ Vamos 3">
     <title>Informe Plus+. Andrea Fuentes, locura artística</title>
     <sub-title>2025 | TP | ★6.4/10</sub-title>
     <desc>(Deportes,Programa deportes) Andrea Fuentes ha sido uno de los nombres del deporte español en 2025. Pero su historia va mucho más allá, desde sus años de nadadora a las órdenes de Anna Tarrés a su medalla de plata con Estados Unidos, digna de un guion de Hollywood.
@@ -50435,7 +50629,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103010500 +0100" stop="20270103090000 +0100" channel="M+ Vamos 3">
+  <programme start="20270103010200 +0100" stop="20270103090000 +0100" channel="M+ Vamos 3">
     <title>M+ Vamos 3</title>
     <sub-title>★6.0/10</sub-title>
     <desc>(Deportes,Deporte) Vamos 3 tiene el objetivo de impulsar el deporte femenino y de hacer más accesibles las historias de nuestras deportistas.</desc>
@@ -50729,7 +50923,7 @@
       <value>7.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102140400 +0100" stop="20270102153000 +0100" channel="M+ Vamos">
+  <programme start="20270102140400 +0100" stop="20270102152900 +0100" channel="M+ Vamos">
     <title>Informe Plus. Amaya Valdemoro. Un caballo de carreras</title>
     <sub-title>2026 | TP | ★6.8/10</sub-title>
     <desc>(Deportes,Programa deportes) Leyenda del baloncesto español. En 2026 entró en el Salón de la Fama del Baloncesto Femenino porque fue una estrella cuando su disciplina carecía de repercusión y abrió el camino para que miles de niñas supieran que ser jugadora profesional era posible.
@@ -50743,7 +50937,7 @@
       <value>6.8/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102153000 +0100" stop="20270102162600 +0100" channel="M+ Vamos">
+  <programme start="20270102152900 +0100" stop="20270102162500 +0100" channel="M+ Vamos">
     <title>Maillot Verde. Otra forma de ganar · El rey de la montaña</title>
     <sub-title>2026 | TP | ★9.0/10</sub-title>
     <desc>(Documentales,Deportes) Tras años de trabajo, Caja Rural-Seguros RGA arranca el Tour de Francia consciente de que nadie espera grandes resultados de ellos. Frente a las enormes estructuras de los mejores equipos del mundo, parten como uno de los conjuntos más modestos.
@@ -50757,7 +50951,7 @@
       <value>9.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102162600 +0100" stop="20270102172500 +0100" channel="M+ Vamos">
+  <programme start="20270102162500 +0100" stop="20270102172500 +0100" channel="M+ Vamos">
     <title>Maillot Verde. Otra forma de ganar · Sobrevivir al Tour</title>
     <sub-title>2026 | TP | ★8.0/10</sub-title>
     <desc>(Documentales,Deportes) Con el paso de los días, el Tour deja de ser una carrera para convertirse en una cuestión de resistencia. Las fuerzas empiezan a escasear, las lesiones aparecen y la fatiga se instala en cada miembro del equipo.
@@ -50771,16 +50965,48 @@
       <value>8.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102172500 +0100" stop="20270102192700 +0100" channel="M+ Vamos">
-    <title>DIRECTO Jornada 17: Al Qadsiah - Al Khaleej T26/27 · Liga Saudí</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
-· País: Arabia Saudí</desc>
-    <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527522"/>
+  <programme start="20270102172500 +0100" stop="20270102182300 +0100" channel="M+ Vamos">
+    <title>Informe Plus. Ba-lon-ces-to. 2006. Más allá del oro</title>
+    <sub-title>2026 | TP | ★6.4/10</sub-title>
+    <desc>(Deportes,Programa deportes) Los doce campeones del mundo de Japón 2006, con Pau Gasol, Juan Carlos Navarro y Jorge Garbajosa a la cabeza, se reúnen en esta nueva entrega de Informe Plus para recordar el campeonato que cambió el deporte español.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4500715"/>
     <rating system="ES">
       <value>TP</value>
     </rating>
+    <star-rating system="ES">
+      <value>6.4/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102182300 +0100" stop="20270102185200 +0100" channel="M+ Vamos">
+    <title>Bakalá T26/27 E17</title>
+    <sub-title>2026 | TP | ★6.0/10</sub-title>
+    <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
+· País: España
+· Presenta: Raúl Pérez.</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4414957"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102185200 +0100" stop="20270102192700 +0100" channel="M+ Vamos">
+    <title>Informe Plus+. El mejor equipo de Zupo</title>
+    <sub-title>2025 | TP | ★6.2/10</sub-title>
+    <desc>(Deportes,Programa deportes) Zupo Equisoain se ha convertido en una de las figuras más relevantes en los banquillos del balonmano español. Consiguió todos los títulos posibles y también salvar a varios equipos del descenso. Después de 36 años como técnico, Zupo ha vuelto a Cuenca.
+· País: España</desc>
+    <category>Deportes, Programa deportes</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4442964"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
   </programme>
   <programme start="20270102192700 +0100" stop="20270102203500 +0100" channel="M+ Vamos">
     <title>¡Qué suerte hemos tenido!</title>
@@ -50810,8 +51036,8 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102224500 +0100" stop="20270103003500 +0100" channel="M+ Vamos">
-    <title>Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+  <programme start="20270102224500 +0100" stop="20270103003600 +0100" channel="M+ Vamos">
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -50824,7 +51050,7 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103003500 +0100" stop="20270103010500 +0100" channel="M+ Vamos">
+  <programme start="20270103003600 +0100" stop="20270103010600 +0100" channel="M+ Vamos">
     <title>Bakalá T26/27 E16</title>
     <sub-title>2026 | TP | ★6.0/10</sub-title>
     <desc>(Deportes,Programa deportes) Un programa que combina el deporte actual con lo mejor del archivo de la casa. Te contamos todo lo acontecido durante la semana, a la vez que recordamos imágenes míticas. Todo ello amenizado con la voz de Raúl Pérez y sus personajes.
@@ -50839,7 +51065,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103010500 +0100" stop="20270103023500 +0100" channel="M+ Vamos">
+  <programme start="20270103010600 +0100" stop="20270103023700 +0100" channel="M+ Vamos">
     <title>02/01/2027 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
@@ -50850,7 +51076,7 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103023500 +0100" stop="20270103042500 +0100" channel="M+ Vamos">
+  <programme start="20270103023700 +0100" stop="20270103043100 +0100" channel="M+ Vamos">
     <title>Liga Saudí T26/27 · Jornada 17: Al Nassr - Al Hilal</title>
     <sub-title>2026 | TP | ★7.4/10</sub-title>
     <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
@@ -50864,7 +51090,18 @@
       <value>7.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103042500 +0100" stop="20270103054500 +0100" channel="M+ Vamos">
+  <programme start="20270103054500 +0100" stop="20270103073500 +0100" channel="M+ Vamos">
+    <title>Jornada 17: Al Qadsiah - Al Khaleej T26/27 · Liga Saudí</title>
+    <sub-title>2026 | TP</sub-title>
+    <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
+· País: Arabia Saudí</desc>
+    <category>Deportes, Fútbol</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527522"/>
+    <rating system="ES">
+      <value>TP</value>
+    </rating>
+  </programme>
+  <programme start="20270103043100 +0100" stop="20270103055100 +0100" channel="M+ Vamos">
     <title>Torneo de Marrakech T2026 · Final: Trungelliti - Jodar</title>
     <sub-title>2026 | TP | ★6.2/10</sub-title>
     <desc>(Deportes,Tenis) Los torneos ATP 250 son el nivel más bajo de los torneos anuales de tenis masculino en el ATP Tour principal, después de los cuatro torneos Grand Slam, ATP Finals, ATP Torneos Masters 1000 y torneos ATP 500.
@@ -50878,19 +51115,8 @@
       <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270103054500 +0100" stop="20270103073500 +0100" channel="M+ Vamos">
-    <title>Jornada 17: Al Qadsiah - Al Khaleej T26/27 · Liga Saudí</title>
-    <sub-title>2026 | TP</sub-title>
-    <desc>(Deportes,Fútbol) La Liga Profesional Saudí 2026-27 es la 51.ª edición del Campeonato de Fútbol de Arabia Saudí, la máxima división del fútbol saudí desde su fundación en 1976. El actual campeón es Al-Nassr.
-· País: Arabia Saudí</desc>
-    <category>Deportes, Fútbol</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4527522"/>
-    <rating system="ES">
-      <value>TP</value>
-    </rating>
-  </programme>
   <programme start="20270103073500 +0100" stop="20270103092300 +0100" channel="M+ Vamos">
-    <title>Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -51081,7 +51307,7 @@
     </rating>
   </programme>
   <programme start="20270104023000 +0100" stop="20270104042000 +0100" channel="M+ Vamos">
-    <title>Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -51389,7 +51615,7 @@
     </star-rating>
   </programme>
   <programme start="20270105063000 +0100" stop="20270105081500 +0100" channel="M+ Vamos">
-    <title>Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -51646,7 +51872,7 @@
     </rating>
   </programme>
   <programme start="20270106034900 +0100" stop="20270106053500 +0100" channel="M+ Vamos">
-    <title>Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -51931,7 +52157,7 @@
     </star-rating>
   </programme>
   <programme start="20270102132000 +0100" stop="20270102153900 +0100" channel="Movistar Plus">
-    <title>DIRECTO Jornada 19: Brighton - Manchester Utd. T26/27 · Premier League</title>
+    <title>Premier League T26/27 · Jornada 19: Brighton - Manchester Utd</title>
     <sub-title>2026 | TP | ★10.0/10</sub-title>
     <desc>(Deportes,Fútbol) El Brighton va muy en serio. Los de Hürzeler están aprovechando las fechas navideñas para no alejarse del primer puesto. Aunque el Man United sigue titubeante se empieza a ver el trabajo de Pochettino con el único objetivo de la salvación.
 · País: Reino Unido</desc>
@@ -51989,7 +52215,7 @@
       <value>10.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102200000 +0100" stop="20270102203300 +0100" channel="Movistar Plus">
+  <programme start="20270102200000 +0100" stop="20270102202100 +0100" channel="Movistar Plus">
     <title>DIRECTO 02/01/2027 Tramo 2 T26/27 · DeportePlus Sábado</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) De la mano de Iñaki Aguirregabiria, el programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
@@ -52000,58 +52226,136 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270102203300 +0100" stop="20270102210200 +0100" channel="Movistar Plus">
-    <title>Leo Talks T7 · Sayonara, Humanidad</title>
-    <sub-title>2026 | ⑫ | ★7.2/10</sub-title>
-    <desc>(Entretenimiento,Humor) Leo imagina el fin del mundo con el humor que le caracteriza: sectas, bulos, científicos catastrofistas, gente que se casa con objetos insólitos, tecnologías que nos vuelven más dependientes y una humanidad empeñada en extinguirse por méritos propios.
+  <programme start="20270102202100 +0100" stop="20270102204100 +0100" channel="Movistar Plus">
+    <title>Poquita fe T2 E1</title>
+    <sub-title>2025 | ⑫ | ★6.4/10</sub-title>
+    <desc>(Series,Comedia) A Berta y José Ramón les echan del piso, y el estado del mercado inmobiliario les obliga a tomar una decisión extrema: irse a vivir con los padres de ella. Un milagro de última hora viene a salvarles, pero el milagro tiene trampa.
 · País: España
-· Presenta: Leo Harlem.</desc>
-    <category>Entretenimiento, Humor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504307"/>
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419747"/>
     <rating system="ES">
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>7.2/10</value>
+      <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102210200 +0100" stop="20270102213100 +0100" channel="Movistar Plus">
-    <title>Leo Talks T7 · Infierno Urbano</title>
-    <sub-title>2026 | ⑫ | ★6.6/10</sub-title>
-    <desc>(Entretenimiento,Humor) Leo carga contra la vida urbana y analiza los disparates del día a día en la ciudad: turismo masivo, barrios clonados, cafés absurdamente caros y transporte cada vez más imposible. Una mirada cómica a un entorno cada vez más estresante y menos auténtico.
+  <programme start="20270102204100 +0100" stop="20270102205700 +0100" channel="Movistar Plus">
+    <title>Poquita fe T2 E2</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) No es fácil mantener a salvo la intimidad viviendo en casa ajena. Más difícil aún es adivinar de dónde va a venir la solución.
 · País: España
-· Presenta: Leo Harlem.</desc>
-    <category>Entretenimiento, Humor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504307"/>
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419750"/>
     <rating system="ES">
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.6/10</value>
+      <value>6.2/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102213100 +0100" stop="20270102225500 +0100" channel="Movistar Plus">
-    <title>Sin rodeos</title>
-    <sub-title>2018 | ⑫ | ★6.8/10</sub-title>
-    <desc>(Cine,Comedia) Paz tiene una vida aparentemente perfecta. Tiene trabajo, pareja, amigas... pero algo falla y se siente angustiada y agobiada. En su desesperación, acude a la consulta de un 'sanador' hindú que le ofrece la solución a sus problemas.
+  <programme start="20270102205700 +0100" stop="20270102211800 +0100" channel="Movistar Plus">
+    <title>Poquita fe T2 E3</title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Series,Comedia) La vida se complica. En un momento, se desvanece la única esperanza que tenían Berta y José Ramón de volver a vivir solos. Y encima, la hermana se acopla también en el chalet.
 · País: España
-· Dirección: Santiago Segura.
-· Reparto: Maribel Verdú, Toni Acosta, Diego Martín, Santiago Segura, Candela Peña, David Guapo.
-· Guion: Santiago Segura, Benigno López Moure, Marta González de Vega.
-· Música: Roque Baños, Tessy Díez.
-· Producción: Santiago Segura, Mikel Lejarza, Mercedes Gamero.
-· Productora: Movistar+, Atresmedia Cine, Sin Filtro la Película, Bowfinger International Pictures, Instituto de la Cinematografía y de las Artes Audiovisuales (ICAA), Mogambo.</desc>
-    <category>Cine, Comedia</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4049182"/>
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419753"/>
     <rating system="ES">
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102225500 +0100" stop="20270103002900 +0100" channel="Movistar Plus">
-    <title>02/01/2027 T26/27 · DeportePlus</title>
+  <programme start="20270102211800 +0100" stop="20270102213700 +0100" channel="Movistar Plus">
+    <title>Poquita fe T2 E4</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Cada vez son más gente viviendo en casa de los padres de Berta. La pareja planea una fuga que finalmente se queda a medias.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419783"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102213700 +0100" stop="20270102215400 +0100" channel="Movistar Plus">
+    <title>Poquita fe T2 E5</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Desde que José Ramón vive con su madre, Berta y él se ven cada vez menos, así que quedan para una cena romántica que no sale como esperaban.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419755"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102215400 +0100" stop="20270102221700 +0100" channel="Movistar Plus">
+    <title>Poquita fe T2 E6</title>
+    <sub-title>2025 | ⑫ | ★6.0/10</sub-title>
+    <desc>(Series,Comedia) José Ramón acaba viviendo con el exvecino. Berta, cada vez más sola, empieza a mirar atrás y le empiezan a venir recuerdos de antiguos amores.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419757"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.0/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102221700 +0100" stop="20270102223800 +0100" channel="Movistar Plus">
+    <title>Poquita fe T2 E7</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Berta, viendo que José Ramón sigue de casa en casa y tan a gusto, no quiere ser menos y se va a vivir con Pilar. Y así, cuando más alejados están el uno del otro, llega el momento que llevaban esperando desde hacía tiempo.
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419759"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102223800 +0100" stop="20270102230000 +0100" channel="Movistar Plus">
+    <title>Poquita fe T2 E8</title>
+    <sub-title>2025 | ⑫ | ★6.2/10</sub-title>
+    <desc>(Series,Comedia) Final de temporada. Todo se desmadra. Y justo en medio del caos, Berta y José Ramón deben tomar una decisión importante, pero ¿están listos?
+· País: España
+· Dirección: Pepón Montero.
+· Reparto: Raúl Cimas, Esperanza Pedreño, María Jesús Hoyos, Juan Lombardero, Chani Martín, Marta Fernández-Muro, Julia de Castro, Enrique Martínez, Pilar Gómez.</desc>
+    <category>Series, Comedia</category>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4419760"/>
+    <rating system="ES">
+      <value>12</value>
+    </rating>
+    <star-rating system="ES">
+      <value>6.2/10</value>
+    </star-rating>
+  </programme>
+  <programme start="20270102230000 +0100" stop="20270103002500 +0100" channel="Movistar Plus">
+    <title>DIRECTO 02/01/2027 T26/27 · DeportePlus</title>
     <sub-title>2026 | TP</sub-title>
     <desc>(Deportes,Programa deportes) El programa Deporte Plus+ se emite en directo todos los sábados de esta nueva temporada con la última hora de la información deportiva.
 · País: España</desc>
@@ -52061,19 +52365,21 @@
       <value>TP</value>
     </rating>
   </programme>
-  <programme start="20270103002900 +0100" stop="20270103005600 +0100" channel="Movistar Plus">
-    <title>Leo Talks T7 · Sayonara, Humanidad</title>
-    <sub-title>2026 | ⑫ | ★7.2/10</sub-title>
-    <desc>(Entretenimiento,Humor) Leo imagina el fin del mundo con el humor que le caracteriza: sectas, bulos, científicos catastrofistas, gente que se casa con objetos insólitos, tecnologías que nos vuelven más dependientes y una humanidad empeñada en extinguirse por méritos propios.
+  <programme start="20270103002500 +0100" stop="20270103005600 +0100" channel="Movistar Plus">
+    <title>Ilustres ignorantes T20 · La inteligencia</title>
+    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
+    <desc>(Entretenimiento,Humor) Los cómicos Patricia Conde y Dani Rovira visitan el plató de “Ilustres Ignorantes Viajeros” desde Bilbao para hablar de “La inteligencia” ¿Cómo definirían su inteligencia? ¿Cómo será nuestra vida dentro de 20 años con la inteligencia artificial?
 · País: España
-· Presenta: Leo Harlem.</desc>
+· Presenta: Javier Coronas.
+· Dirección: Javier Coronas.
+· Productora: Movistar+.</desc>
     <category>Entretenimiento, Humor</category>
-    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4504307"/>
+    <icon src="https://www.movistarplus.es/recorte/n/dispficha/F4525485"/>
     <rating system="ES">
-      <value>12</value>
+      <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>7.2/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20270103005600 +0100" stop="20270103022400 +0100" channel="Movistar Plus">
@@ -52377,7 +52683,7 @@
   </programme>
   <programme start="20270103210000 +0100" stop="20270103213200 +0100" channel="Movistar Plus">
     <title>Ilustres ignorantes T20 · La inteligencia</title>
-    <sub-title>2026 | ⑯ | ★6.8/10</sub-title>
+    <sub-title>2026 | ⑯ | ★7.4/10</sub-title>
     <desc>(Entretenimiento,Humor) Los cómicos Patricia Conde y Dani Rovira visitan el plató de “Ilustres Ignorantes Viajeros” desde Bilbao para hablar de “La inteligencia” ¿Cómo definirían su inteligencia? ¿Cómo será nuestra vida dentro de 20 años con la inteligencia artificial?
 · País: España
 · Presenta: Javier Coronas.
@@ -52389,7 +52695,7 @@
       <value>16</value>
     </rating>
     <star-rating system="ES">
-      <value>6.8/10</value>
+      <value>7.4/10</value>
     </star-rating>
   </programme>
   <programme start="20270103213200 +0100" stop="20270103230000 +0100" channel="Movistar Plus">
@@ -58608,7 +58914,7 @@
     </rating>
   </programme>
   <programme start="20270102130000 +0100" stop="20270102151500 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 18: Mirandés - Cultural T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 18: Mirandés - Cultural</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -58630,7 +58936,7 @@
     </rating>
   </programme>
   <programme start="20270102163000 +0100" stop="20270102184500 +0100" channel="Primera Federación">
-    <title>DIRECTO Jornada 18: Real Madrid Castilla - Europa T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 18: Real Madrid Castilla - Europa</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -58666,7 +58972,7 @@
     </rating>
   </programme>
   <programme start="20270102232000 +0100" stop="20270103014000 +0100" channel="Primera Federación">
-    <title>Jornada 18: Mirandés - Cultural T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 18: Mirandés - Cultural</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -58677,7 +58983,7 @@
     </rating>
   </programme>
   <programme start="20270103014000 +0100" stop="20270103040000 +0100" channel="Primera Federación">
-    <title>Jornada 18: Real Madrid Castilla - Europa T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 18: Real Madrid Castilla - Europa</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -58939,7 +59245,7 @@
     </rating>
   </programme>
   <programme start="20270105210500 +0100" stop="20270105232500 +0100" channel="Primera Federación">
-    <title>Jornada 18: Mirandés - Cultural T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 18: Mirandés - Cultural</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -58969,7 +59275,7 @@
     <desc>Programa por determinar...</desc>
   </programme>
   <programme start="20270106083000 +0100" stop="20270106105500 +0100" channel="Primera Federación">
-    <title>Jornada 18: Real Madrid Castilla - Europa T26/27 · Primera Federación</title>
+    <title>Primera Federación T26/27 · Jornada 18: Real Madrid Castilla - Europa</title>
     <sub-title>2027 | TP</sub-title>
     <desc>(Deportes,Fútbol) La Primera Federación es la categoría de bronce del fútbol español. Esta es la sexta edición de esta competición, llamada anteriormente Primera RFEF, en la que 40 clubes, encuadrados en dos grupos de 20, se enfrentarán durante 38 jornadas.
 · País: España</desc>
@@ -61507,7 +61813,7 @@
   </programme>
   <programme start="20270102232600 +0100" stop="20270103001000 +0100" channel="SkyShowtime">
     <title>Marshals: Una historia de Yellowstone T1 E6 · De entre las sombras</title>
-    <sub-title>2026 | ⑫ | ★6.2/10</sub-title>
+    <sub-title>2026 | ⑫ | ★6.0/10</sub-title>
     <desc>(Series,Oeste) Kace debe decirle a Tate que su amiga, una víctima del tráfico de personas, puede haber desaparecido.
 · País: Estados Unidos
 · Dirección: Greg Yaitanes, Christopher Chulack.
@@ -61520,7 +61826,7 @@
       <value>12</value>
     </rating>
     <star-rating system="ES">
-      <value>6.2/10</value>
+      <value>6.0/10</value>
     </star-rating>
   </programme>
   <programme start="20270103001000 +0100" stop="20270103010000 +0100" channel="SkyShowtime">
@@ -65741,7 +66047,7 @@
       <value>6.0/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102114900 +0100" stop="20270102150000 +0100" channel="Telecinco">
+  <programme start="20270102114900 +0100" stop="20270102145900 +0100" channel="Telecinco">
     <title>Got Talent España T11 E9</title>
     <sub-title>2026 | ⑦ | ★6.4/10</sub-title>
     <desc>(Entretenimiento,Concurso) Concurso que busca nuevas promesas de diferentes disciplinas artísticas en España.
@@ -65756,7 +66062,7 @@
       <value>6.4/10</value>
     </star-rating>
   </programme>
-  <programme start="20270102150000 +0100" stop="20270102153000 +0100" channel="Telecinco">
+  <programme start="20270102145900 +0100" stop="20270102153000 +0100" channel="Telecinco">
     <title>Informativos Telecinco Fin de Semana</title>
     <sub-title>★6.2/10</sub-title>
     <desc>(Información,Informativo) Roberto Arce conduce las diferentes ediciones de los informativos del fin de semana con las últimas noticias a nivel nacional e internacional.
